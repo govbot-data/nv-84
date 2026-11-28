@@ -1,0 +1,1358 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 27
+SENATE BILL NO. 27–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE OFFICE OF THE MILITARY)
+PREFILED NOVEMBER 2, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Makes various changes relating to the Office of the
+Military. (BDR 36-155)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the military; changing the name of the Office of
+the Military to the Department of the Military; changing
+references to Office regulations to Department
+regulations; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law establishes the Office of the Military and requires the Office,
+2 under direction of the Governor, to supervise the military affairs of this State. (NRS
+3 412.064) Section 6 of this bill changes the name of the Office to the Department of
+4 the Military. Sections 1, 2, 4, 7-16, 18, 19, 25-27, 38 and 52-60 of this bill replace
+5 references to the Office of the Military with references to the Department of the
+6 Military.
+7 Existing law provides that the forces of the Nevada National Guard must be
+8 organized, armed, disciplined, governed, administrated and trained as prescribed by
+9 Office regulations, in addition to applicable federal laws and other regulations.
+10 (NRS 412.116) Sections 2-5, 17-24, 28-37 and 39-51 of this bill replace references
+11 to “Office regulations” with references to “Department regulations.”
+-
+*SB27*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 412.014 is hereby amended to read as follows:
+2 412.014 [“Office”] “Department” means the [Office]
+3 Department of the Military, including, without limitation, the
+4 Nevada Army National Guard and the Nevada Air National Guard.
+5 Sec. 2. NRS 412.016 is hereby amended to read as follows:
+6 412.016 [“Office] “Department regulations” means regulations
+7 issued by the Governor and regulations adopted by the [Office]
+8 Department of the Military subject to the approval of the Governor.
+9 Sec. 3. NRS 412.036 is hereby amended to read as follows:
+10 412.036 All matters relating to the organization, discipline and
+11 government of the Nevada National Guard not otherwise provided
+12 for in this chapter or in [Office] Department regulations must be
+13 decided by the custom and usage of the United States Army or
+14 United States Air Force, respectively.
+15 Sec. 4. NRS 412.048 is hereby amended to read as follows:
+16 412.048 The Adjutant General shall serve as the Chief of Staff
+17 to the Governor, the Director of the [Office] Department of the
+18 Military and the Commander of the Nevada National Guard, and:
+19 1. Is responsible, under the direction of the Governor, for the
+20 supervision of all matters pertaining to the administration,
+21 discipline, mobilization, organization and training of the Nevada
+22 National Guard, reservists of the Nevada National Guard and
+23 volunteer military organizations licensed by the Governor.
+24 2. Shall perform all duties required of him or her by the laws of
+25 the United States and of the State of Nevada, and the regulations
+26 issued thereunder.
+27 3. Shall employ such deputies, assistants and other personnel
+28 as he or she deems necessary to assist in the performance of those
+29 duties required of the Adjutant General as Director of the [Office.]
+30 Department. The Adjutant General may so employ either members
+31 of the Nevada National Guard or civilian personnel. The duties of
+32 all deputies, assistants and other personnel appointed must be
+33 prescribed by [Office] Department regulations. All such employees
+34 are in the unclassified service of the State except civilian, clerical,
+35 administrative, maintenance and custodial employees who are in the
+36 classified service of the State.
+37 Sec. 5. NRS 412.054 is hereby amended to read as follows:
+38 412.054 1. The Adjutant General may appoint:
+39 (a) A Deputy Adjutant General from the Nevada Army National
+40 Guard or the Nevada Air National Guard; and
+41 (b) Two Assistant Adjutants General, one each from the Nevada
+42 Army National Guard and the Nevada Air National Guard.
+-
+*SB27*
+
+– 3 –
+1 2. The Deputy Adjutant General and Assistant Adjutants
+2 General serve at the pleasure of the Adjutant General or until
+3 relieved by reason of resignation, withdrawal of federal recognition
+4 or for cause to be determined by a court-martial.
+5 3. To be eligible for appointment to the office of Deputy
+6 Adjutant General or Assistant Adjutant General, a person must be an
+7 officer of the Nevada National Guard and be federally recognized in
+8 the grade of colonel or higher and must have completed at least 4
+9 years of service in the Nevada National Guard as a federally
+10 recognized officer.
+11 4. The Deputy Adjutant General or an Assistant Adjutant
+12 General may be appointed in the grade of colonel or higher, but not
+13 exceeding that of brigadier general. The Deputy Adjutant General or
+14 an Assistant Adjutant General may be promoted by the Governor to
+15 any grade not exceeding that of brigadier general.
+16 5. The Deputy Adjutant General and Assistant Adjutants
+17 General shall perform such duties as may be assigned by the
+18 Adjutant General.
+19 6. The Deputy Adjutant General is in the unclassified service
+20 of the State and, except as otherwise provided in NRS 284.143, shall
+21 not hold any other city, county, state or federal office of profit.
+22 7. In the event of the absence or inability of the Adjutant
+23 General to perform his or her duties, the Adjutant General shall
+24 designate by [Office] Department regulations:
+25 (a) The Deputy Adjutant General to perform the duties of the
+26 Adjutant General as Acting Adjutant General.
+27 (b) If the Deputy Adjutant General is unavailable, one of the
+28 Assistant Adjutants General to perform the duties of the Adjutant
+29 General as Acting Adjutant General.
+30 (c) If the Deputy Adjutant General and the Assistant Adjutants
+31 General are not available, any national guard officer to perform the
+32 duties of the Adjutant General as Acting Adjutant General.
+33  The designated Deputy Adjutant General, designated Assistant
+34 Adjutant General or designated officer may continue to receive his
+35 or her authorized salary while so serving as Acting Adjutant
+36 General, and shall so serve until the Adjutant General is again able
+37 to perform the duties of the office, or if the office is vacant, until an
+38 Adjutant General is regularly appointed and qualified.
+39 Sec. 6. NRS 412.064 is hereby amended to read as follows:
+40 412.064 1. The [Office] Department of the Military is hereby
+41 established. The [Office,] Department, under the direction of the
+42 Governor, shall supervise the military affairs of the State.
+43 2. The [Office] Department shall adopt, subject to the approval
+44 of the Governor, necessary regulations for the organization,
+45 government, armament, equipment, training and compensation of
+-
+*SB27*
+
+– 4 –
+1 the militia of the State in conformity with the provisions of this
+2 chapter and the laws of the United States.
+3 3. The [Office] Department shall make such changes in the
+4 military organization of the Nevada National Guard as are necessary
+5 from time to time to conform to the requirements of the laws of the
+6 United States and the directives of the National Guard Bureau.
+7 4. The [Office] Department shall fix the location of the units
+8 and headquarters of the Nevada National Guard, and shall, subject
+9 to the approval of the National Guard Bureau, transfer, attach,
+10 consolidate or inactivate any organization or unit when in its
+11 judgment the efficiency of the present organization will be increased
+12 thereby.
+13 5. The [Office] Department may establish and continue awards
+14 and decorations and approve the design therefor, which must
+15 conform to the requirements of the laws of the United States and the
+16 directives of the National Guard Bureau.
+17 Sec. 7. NRS 412.066 is hereby amended to read as follows:
+18 412.066 The enumeration of duties and functions in NRS
+19 412.064 to 412.109, inclusive, shall not be deemed exclusive nor
+20 construed as a limitation on the powers and authorities vested in the
+21 [Office] Department by other provisions of law.
+22 Sec. 8. NRS 412.068 is hereby amended to read as follows:
+23 412.068 1. The [Office] Department is under the supervision
+24 and control of the Adjutant General, who shall also serve as Director
+25 of the [Office.] Department.
+26 2. The Adjutant General is responsible for the performance of
+27 the duties imposed upon the [Office,] Department, and for such
+28 other duties as may be prescribed by this chapter or by the
+29 Governor.
+30 Sec. 9. NRS 412.072 is hereby amended to read as follows:
+31 412.072 The Adjutant General shall organize and reorganize
+32 the [Office] Department as necessary to the accomplishment of its
+33 functions and duties. Such organization or reorganization must be
+34 approved by the Governor before it is carried out.
+35 Sec. 10. NRS 412.076 is hereby amended to read as follows:
+36 412.076 1. Members of the militia of the State who are
+37 ordered to state active duty under the provisions of this chapter shall
+38 be deemed to be temporary employees of the State for the purposes
+39 of subsection 9 of NRS 286.297.
+40 2. Regular employees of the [Office] Department may be
+41 ordered to state active duty under this chapter without jeopardizing
+42 their status as regular employees. Employees so ordered must be in
+43 an authorized leave status from their regular military office
+44 employment during the period served on active duty.
+-
+*SB27*
+
+– 5 –
+1 Sec. 11. NRS 412.082 is hereby amended to read as follows:
+2 412.082 Unless otherwise specially provided in this chapter,
+3 the State Controller shall draw warrants on the State Treasury for all
+4 authenticated bills of the [Office] Department as approved by the
+5 Adjutant General or the person designated by the Adjutant General,
+6 in favor of the persons to whom the State is indebted for military
+7 purposes.
+8 Sec. 12. NRS 412.088 is hereby amended to read as follows:
+9 412.088 1. The [Office] Department may adopt and provide
+10 suitable medals, prizes or other awards for the promotion of rifle
+11 practice by duly organized rifle clubs of the Nevada Firearms
+12 Coalition and organizations and members of the Nevada National
+13 Guard when funds are available and appropriated by the State or the
+14 Federal Government.
+15 2. The Adjutant General shall encourage and promote rifle and
+16 pistol practice by Nevada clubs affiliated with the National Rifle
+17 Association of America, and select and appoint representatives from
+18 those clubs to attend the annual national rifle and pistol matches.
+19 Not more than $1,000 of the amount appropriated for the support of
+20 the Adjutant General’s office may be used annually in the purchase
+21 of ammunition to be used by such rifle clubs, which ammunition
+22 must be sold at cost plus transportation charges.
+23 Sec. 13. NRS 412.094 is hereby amended to read as follows:
+24 412.094 1. The [Office] Department has control of armories
+25 and shall prescribe the regulations governing armories. All state and
+26 United States property must, if possible, be kept in armories and the
+27 commanders of troops using the armories are responsible for the
+28 safekeeping and proper care of such property and its protection
+29 against damage, misappropriation or loss. Armories, while occupied
+30 by troops, shall be deemed to be military posts under the exclusive
+31 jurisdiction of the officer commanding the post.
+32 2. Any property licensed or leased to the State by the Federal
+33 Government for military use is under the control of the [Office.]
+34 Department.
+35 Sec. 14. NRS 412.096 is hereby amended to read as follows:
+36 412.096 The Adjutant General may, within the limits of money
+37 appropriated or authorized to be expended, for the support of the
+38 [Office,] Department, purchase insurance against loss or mysterious
+39 disappearance of equipment or supplies.
+40 Sec. 15. NRS 412.102 is hereby amended to read as follows:
+41 412.102 1. The [Office] Department shall provide and
+42 maintain armories suitable for conducting drills and the safekeeping
+43 of federal military property, with light, water and heat, for the units
+44 of the Nevada National Guard organized in the several counties of
+45 the State.
+-
+*SB27*
+
+– 6 –
+1 2. The expenses of procuring and maintaining the armories,
+2 and the monthly allowance to cover incidental expenses which may
+3 be incurred by each unit, may be paid from the appropriation for the
+4 support of the Nevada National Guard or from other available
+5 money.
+6 Sec. 16. NRS 412.104 is hereby amended to read as follows:
+7 412.104 The [Office] Department may reconvey to any
+8 municipal corporation or other political subdivision of this state any
+9 lands that have been or may be conveyed by such subdivision to the
+10 State of Nevada for the use of the Nevada National Guard when the
+11 [Office] Department determines that such lands are no longer
+12 necessary for the use of the Nevada National Guard.
+13 Sec. 17. NRS 412.106 is hereby amended to read as follows:
+14 412.106 An armory may be used by a member or unit of the
+15 Nevada National Guard, veterans’ organization, any federal, state or
+16 local governmental entity or any other person, if the use:
+17 1. Does not interfere with the use of the facility by the Nevada
+18 National Guard;
+19 2. Does not result in the risk of:
+20 (a) A breach of the peace;
+21 (b) Harm to persons; or
+22 (c) Harm to state or federal property; and
+23 3. Is in accordance with [Office] Department regulations
+24 issued pursuant to this chapter.
+25 Sec. 18. NRS 412.108 is hereby amended to read as follows:
+26 412.108 1. The person or governmental entity applying for
+27 the rental of an armory or space within an armory must execute and
+28 deliver a written agreement which must include among its
+29 provisions:
+30 (a) The full name and address of the applicant;
+31 (b) The purpose for which its use is desired;
+32 (c) The nature and manner of the intended use of the space;
+33 (d) A reasonable rental, which may include a security deposit, to
+34 be paid for that use; and
+35 (e) The amounts to be paid for heating, lighting, janitorial and
+36 other services connected with its use.
+37 2. The terms and provisions of the agreement must be
+38 governed by [Office] Department regulations issued pursuant to this
+39 chapter, which regulations must include provisions designed to
+40 prevent unfair competition with privately owned property and
+41 business.
+42 3. No agreement for use made pursuant to subsection 1 is
+43 effective until the agreement or lease has been approved and
+44 executed by the officer in charge of the armory or the officer’s
+45 authorized representative, and has been approved by his or her
+-
+*SB27*
+
+– 7 –
+1 military superiors as prescribed by [Office] Department regulations
+2 issued pursuant to this chapter.
+3 4. No agreement or lease made pursuant to subsection 1 may
+4 be assigned in whole or in part nor may space be sublet to or used
+5 by a person or entity not a party to the agreement, unless each
+6 assignment, subletting or use is first approved in writing by the
+7 officer in charge of the armory or the officer’s authorized
+8 representative.
+9 5. All money paid or given, directly or indirectly, for the rental
+10 of an armory or to obtain an agreement or permission to use the
+11 armory are use fees within the meaning of this section and must be
+12 paid to the officer in charge of the armory or the officer’s authorized
+13 representative. Any person other than the officer in charge of the
+14 armory or the officer’s authorized representative who receives that
+15 money shall immediately pay over the money to the officer in
+16 charge of the armory or the officer’s authorized representative, who
+17 shall immediately forward the money to the office of the Adjutant
+18 General to be placed in an account in the State General Fund
+19 entitled the Adjutant General’s Special Armory Account, to be used
+20 by the [Office] Department to:
+21 (a) Make necessary repairs and improvements of state armories;
+22 (b) Construct new facilities;
+23 (c) Fund military activities and affairs;
+24 (d) Further relations with the community in which the armory is
+25 located; and
+26 (e) Further relations with the State.
+27 6. The expenditures made pursuant to subsection 5 must be
+28 made according to [Office] Department regulations and must be
+29 approved by a board of three persons appointed by the Adjutant
+30 General.
+31 7. When the use of an armory is by a federal, state, county or
+32 municipal bureau, agency or department or by any of the Armed
+33 Forces of the United States or any of the reserve components
+34 thereof, or by any unit of the reserve officers training corps, the
+35 Adjutant General may require the execution of a contract or
+36 agreement for that use, upon such terms and conditions as he or she
+37 prescribes.
+38 Sec. 19. NRS 412.109 is hereby amended to read as follows:
+39 412.109 1. Except as otherwise provided in NRS 412.108,
+40 the person or governmental entity applying for the rental of any
+41 facility of the [Office] Department must execute and deliver a
+42 written agreement which must include among its provisions:
+43 (a) The full name and address of the applicant;
+44 (b) The purpose for which its use is desired;
+45 (c) The nature and manner of the intended use of the space;
+-
+*SB27*
+
+– 8 –
+1 (d) A reasonable rental, which may include a security deposit, to
+2 be paid for that use; and
+3 (e) The amounts to be paid for heating, lighting, janitorial and
+4 other services connected with its use.
+5 2. The terms and provisions of the agreement must be
+6 governed by [Office] Department regulations issued pursuant to this
+7 chapter, which regulations must include provisions designed to
+8 prevent unfair competition with privately owned property and
+9 business.
+10 3. No agreement for use made pursuant to subsection 1 is
+11 effective until the agreement or lease has been approved and
+12 executed as prescribed by [Office] Department regulations issued
+13 pursuant to this chapter.
+14 4. No agreement or lease made pursuant to subsection 1 may
+15 be assigned in whole or in part nor may space be sublet to or used
+16 by a person or entity not a party to the agreement, unless each
+17 assignment, subletting or use is first approved in writing by the
+18 [Office.] Department.
+19 5. All money paid or given, directly or indirectly, for the rental
+20 of a facility or to obtain an agreement or permission to use the
+21 facility are use fees within the meaning of this section and must be
+22 paid to the [Office] Department to be deposited in the State General
+23 Fund for credit to the [Office.] Department.
+24 6. When the use of a facility is by a federal, state, county or
+25 municipal bureau, agency or department or by any of the Armed
+26 Forces of the United States or any of the reserve components
+27 thereof, or by any unit of the reserve officers training corps, the
+28 Adjutant General may require the execution of a contract or
+29 agreement for that use, upon such terms and conditions as he or she
+30 prescribes.
+31 Sec. 20. NRS 412.116 is hereby amended to read as follows:
+32 412.116 1. The forces of the Nevada National Guard must be
+33 organized, armed, disciplined, governed, administered and trained as
+34 prescribed by applicable federal laws and regulations and [Office]
+35 Department regulations.
+36 2. It hereby is declared to be the policy of the State that there
+37 must be an equality of treatment and opportunity for all persons in
+38 the Nevada National Guard without regard to race, creed, color,
+39 gender, sexual orientation, gender identity or expression, or national
+40 origin.
+41 Sec. 21. NRS 412.118 is hereby amended to read as follows:
+42 412.118 Members and units of the Nevada National Guard
+43 shall assemble for training and shall participate in field training
+44 periods and active duty for training periods, maneuvers, schools,
+45 conferences or other similar duties at such times and places as are
+-
+*SB27*
+
+– 9 –
+1 prescribed therefor by applicable federal laws and regulations and
+2 [Office] Department regulations. In addition to these periods, the
+3 commander of any organization may require the officers, warrant
+4 officers and enlisted personnel of his or her command to meet for
+5 ceremonies, parades or training at such times and places as he or she
+6 may appoint.
+7 Sec. 22. NRS 412.122 is hereby amended to read as follows:
+8 412.122 1. The Governor may in case of invasion, disaster,
+9 insurrection, riot, breach of the peace, or imminent danger thereof,
+10 or other substantial threat to life or property, or upon a request for
+11 assistance from a political subdivision or governmental utility, as
+12 defined in NRS 239C.050, that has experienced a significant
+13 cybersecurity incident, order into active service of the State for such
+14 a period, to such an extent and in such a manner as he or she deems
+15 necessary all or any part of the Nevada National Guard. The
+16 authority of the Governor includes the power to order the Nevada
+17 National Guard or any part thereof to function under the operational
+18 control of the United States Army, Navy or Air Force commander in
+19 charge of the defense of any area within the State which is invaded
+20 or attacked or is or may be threatened with invasion or attack.
+21 2. In case of the absence of the Governor from the State, or if it
+22 is impossible to communicate immediately with the Governor, the
+23 civil officer making a requisition for troops may, if the civil officer
+24 deems the necessity imminent and not admitting of delay, serve a
+25 copy of the requisition, together with a statement of the Governor’s
+26 absence or the impossibility of immediately communicating with the
+27 Governor, upon the following officers in this order:
+28 (a) Lieutenant Governor;
+29 (b) Adjutant General; and
+30 (c) Other officers designated in a chain of command prescribed
+31 by [Office] Department regulations.
+32  If the call is afterward disapproved by the Governor, the troops
+33 called into service must be disbanded immediately.
+34 3. The Governor may order into active service of the State for
+35 such a period, to such an extent and in such a manner as the
+36 Governor deems necessary units or individual members of the
+37 Nevada National Guard when in his or her judgment the services of
+38 the units or members are required for:
+39 (a) The furtherance of the organization, maintenance, discipline
+40 or training of the Nevada National Guard;
+41 (b) The welfare of the public; or
+42 (c) Ceremonial functions of the State Government.
+43 4. Whenever any portion of the Nevada National Guard is
+44 employed pursuant to subsection 1, the Governor, if in his or her
+45 judgment the maintenance of law and order will thereby be
+-
+*SB27*
+
+– 10 –
+1 promoted, may by proclamation declare the county or city in which
+2 the troops are serving, or any specified portion thereof, to be under
+3 martial law.
+4 Sec. 23. NRS 412.128 is hereby amended to read as follows:
+5 412.128 1. Whenever the Governor deems it necessary in
+6 time of peace, the Governor may call all or any part of the reservists
+7 of the Nevada National Guard or volunteer military organizations
+8 licensed by the Governor into active service to be organized
+9 pursuant to [Office] Department regulations to augment the Nevada
+10 National Guard as an internal security force.
+11 2. In time of war, the Governor may call all or any part of the
+12 reservists of the Nevada National Guard or volunteer military
+13 organizations licensed by the Governor into active service to be
+14 organized pursuant to [Office] Department regulations to replace
+15 the Nevada National Guard as a state force when the Nevada
+16 National Guard is ordered into federal service.
+17 3. Whenever laws of the United States authorize the
+18 organization of such state forces under federal recognition, the
+19 Governor or Adjutant General may promulgate such [Office]
+20 Department regulations as are necessary to comply with such
+21 federal laws and obtain federal recognition for the force authorized
+22 by this section.
+23 Sec. 24. NRS 412.134 is hereby amended to read as follows:
+24 412.134 1. Reservists and volunteers called out for duty must
+25 be mustered at once into the service of the State for such period as
+26 the Governor directs, not exceeding the limits provided by
+27 NRS 412.188.
+28 2. Except as otherwise expressly provided by [Office]
+29 Department regulations, all the military forces must be organized as
+30 prescribed for organization of the Nevada National Guard at the
+31 time, and must be officered, equipped, trained and commanded
+32 according to the laws and regulations governing the Nevada
+33 National Guard, as nearly as practicable, and all laws relating to the
+34 Nevada National Guard or to the duties, rights, privileges or
+35 immunities of the members thereof shall apply to and govern the
+36 other military forces and the members thereof, so far as applicable,
+37 but the age limits for initial appointment of officers in the federally
+38 recognized National Guard do not apply to officers of the other
+39 military forces.
+40 3. The pay and allowances of the officers and enlisted
+41 personnel of all branches of the military forces on active duty in the
+42 service of the State must be the same as provided for the Nevada
+43 National Guard when on such duty.
+-
+*SB27*
+
+– 11 –
+1 4. The Governor may receive from the Federal Government
+2 any arms, equipment, munitions, supplies and other grants for the
+3 use of the military forces of the State that may be available.
+4 5. The military forces must be uniformed in such manner as the
+5 Governor may prescribe, subject to federal laws or regulations and
+6 [Office] Department regulations.
+7 Sec. 25. NRS 412.1393 is hereby amended to read as follows:
+8 412.1393 1. Any member of the Nevada National Guard or
+9 the National Guard of another state who believes his or her
+10 employment was terminated in violation of NRS 412.139 may,
+11 within 60 days after receiving a notice of termination, request a
+12 hearing before the Labor Commissioner to determine if his or her
+13 employment was so terminated.
+14 2. The [Office] Department shall supply the member with all
+15 forms needed to request such a hearing. The Labor Commissioner
+16 shall conduct the hearing in the manner provided in NRS 607.205 to
+17 607.220, inclusive.
+18 3. Notwithstanding any other provision of law, if for any
+19 reason the Labor Commissioner does not determine that the
+20 employment of the member was terminated in violation of NRS
+21 412.139, the member may, within 120 days after receiving a notice
+22 of termination, bring a civil action in any district court in this State
+23 against his or her employer seeking such a determination.
+24 Sec. 26. NRS 412.1435 is hereby amended to read as follows:
+25 412.1435 1. The Patriot Relief Account is hereby created as a
+26 special account in the State General Fund.
+27 2. The money in the Patriot Relief Account does not lapse to
+28 the State General Fund at the end of any fiscal year. The interest and
+29 income earned on the sum of:
+30 (a) The money in the Patriot Relief Account, after deducting any
+31 applicable charges; and
+32 (b) Unexpended appropriations made to the Patriot Relief
+33 Account from the State General Fund,
+34  must be credited to the Account. All claims against the Patriot
+35 Relief Account must be paid as other claims against the State are
+36 paid.
+37 3. The [Office] Department may accept gifts, grants and
+38 donations from any source for deposit in the Patriot Relief Account.
+39 4. To the extent money is available from legislative
+40 appropriation or otherwise in the Patriot Relief Account, the money
+41 in the Patriot Relief Account may only be used to provide:
+42 (a) Reimbursement to a member of the Nevada National Guard
+43 for the cost of:
+44 (1) Premiums on a policy of group life insurance purchased
+45 pursuant to the provisions of 38 U.S.C. §§ 1965 et seq.; or
+-
+*SB27*
+
+– 12 –
+1 (2) Textbooks required for a course of study in which the
+2 member is enrolled at an institution within the Nevada System of
+3 Higher Education; and
+4 (b) Monetary relief from economic hardships experienced by a
+5 member of the Nevada National Guard.
+6 5. The Adjutant General shall adopt any regulations necessary
+7 to determine eligibility for reimbursement or monetary relief from
+8 the Patriot Relief Account and to carry out a program to provide
+9 such reimbursement and monetary relief.
+10 Sec. 27. NRS 412.1555 is hereby amended to read as follows:
+11 412.1555 1. There is hereby created the Nevada War on
+12 Terrorism Medal.
+13 2. The [Office] Department shall award the Nevada War on
+14 Terrorism Medal to:
+15 (a) A member of the Reserves who is a resident of this State or a
+16 member of the Nevada National Guard who:
+17 (1) Is called into active duty in the Armed Forces of the
+18 United States on or after September 11, 2001, in support of the
+19 global war on terrorism; and
+20 (2) Serves on state active duty status or pursuant to Title 10
+21 or 32 of U.S.C.
+22 (b) A civilian employee of a state or local governmental agency
+23 or the Nevada National Guard who, during the course of
+24 employment, provides services in support of the global war on
+25 terrorism and who qualifies for the medal pursuant to criteria
+26 established by the [Office] Department pursuant to subsection 3.
+27 3. The [Office] Department shall:
+28 (a) Establish a suitable design for the medal, including a ribbon,
+29 badge or other insignia to be worn with or in place of the medal.
+30 (b) Procure the manufacture of the medal, ribbon, badge or other
+31 insignia.
+32 (c) If the recipient is a member of the Nevada National Guard,
+33 ensure that award of the medal is properly reflected in the service
+34 records of the recipient.
+35 (d) Establish procedures to identify members of the Reserves
+36 entitled to award of the medal.
+37 (e) Adopt regulations to carry out the provisions of this section.
+38 The regulations must include, without limitation:
+39 (1) Rules for wearing the medal, ribbon, badge or other
+40 insignia with the uniform of the Nevada National Guard;
+41 (2) Provisions for the posthumous award of a medal; and
+42 (3) Criteria for determining those persons who are entitled to
+43 an award of the medal.
+-
+*SB27*
+
+– 13 –
+1 4. As used in this section, “Reserves” means the Air Force
+2 Reserve, Army Reserve, Coast Guard Reserve, Marine Corps
+3 Reserve and Navy Reserve.
+4 Sec. 28. NRS 412.158 is hereby amended to read as follows:
+5 412.158 The provisions of this chapter relating to
+6 commissioned officers apply to warrant officers, except that warrant
+7 officers who have been absent without leave may be discharged as
+8 prescribed by applicable federal laws and regulations and [Office]
+9 Department regulations.
+10 Sec. 29. NRS 412.162 is hereby amended to read as follows:
+11 412.162 The Nevada Military Academy is hereby created, to
+12 consist of supervisory personnel as authorized by the National
+13 Guard Bureau and such number of cadets as meets the qualifications
+14 and requirements of the State of Nevada as set forth in [Office]
+15 Department regulations.
+16 Sec. 30. NRS 412.164 is hereby amended to read as follows:
+17 412.164 1. No person may be appointed or promoted as a
+18 commissioned officer of the Nevada National Guard unless he or
+19 she has passed such examination as to his or her physical, moral and
+20 professional qualifications as may be prescribed by applicable
+21 federal laws and regulations and [Office] Department regulations.
+22 2. No person may be recognized as a commissioned officer of
+23 the Nevada National Guard and no appointment as such may
+24 become effective until he or she has taken and subscribed to the oath
+25 of office prescribed in NRS 412.166. The oath may be administered
+26 and certified by any commissioned officer of the Nevada National
+27 Guard, or other person authorized to administer oaths under the laws
+28 of the State of Nevada, and no charge may be made for that act.
+29 Sec. 31. NRS 412.168 is hereby amended to read as follows:
+30 412.168 1. Commissioned officers may be assigned,
+31 reassigned, transferred or detailed to and from units within the
+32 Nevada National Guard as prescribed by applicable federal laws and
+33 regulations and [Office] Department regulations.
+34 2. An officer must reside within reasonable commuting
+35 distance of the station to which the officer’s unit is assigned. The
+36 Adjutant General shall determine what constitutes a reasonable
+37 distance in all cases of doubt.
+38 Sec. 32. NRS 412.172 is hereby amended to read as follows:
+39 412.172 1. A commissioned officer of the Nevada National
+40 Guard may tender his or her resignation at any time. A resignation
+41 must be tendered in writing through proper military channels in
+42 accordance with applicable federal laws and regulations and
+43 [Office] Department regulations. A resignation takes effect when
+44 properly accepted and announced in orders.
+-
+*SB27*
+
+– 14 –
+1 2. A commissioned officer desiring to accept an appointment
+2 or to enlist in the active Army, Navy, Air Force, Marine Corps or
+3 Coast Guard of the United States or a reserve component thereof
+4 must first obtain a conditional release from his or her commander. A
+5 conditional release must be issued in accordance with this chapter
+6 and [Office] Department regulations, and must include certification
+7 that the officer is properly cleared of his or her responsibility for all
+8 state and United States property and public money, and that he or
+9 she is not indebted to the State or to the organization to which the
+10 officer belongs. An officer so released shall be deemed to have
+11 resigned upon presentation of evidence that the officer has accepted
+12 an appointment or enlisted in the force to which released, and the
+13 resignation must be announced in orders.
+14 3. No officer is entitled to resign his or her commission who is
+15 under arrest, suspension or who is under orders to be returned to any
+16 military court for delinquency.
+17 Sec. 33. NRS 412.178 is hereby amended to read as follows:
+18 412.178 Efficiency and medical examining boards appointed
+19 by the Governor hereby are vested with the powers of courts of
+20 inquiry and courts-martial. Such boards shall follow the practice and
+21 procedure prescribed by applicable federal laws and regulations and
+22 [Office] Department regulations. Any officer ordered to appear
+23 before such a board is entitled to appear in person or by counsel, to
+24 cross-examine witnesses and to call witnesses on his or her behalf.
+25 He or she is entitled at all stages of the proceeding to full access to
+26 records pertinent to his or her case and to be furnished copies of
+27 such records. Failure to appear before such examining board is
+28 sufficient ground for a finding by such board that the officer ordered
+29 to appear be discharged from the service of the State. If the findings
+30 of such board are unfavorable to an officer and are approved as
+31 provided by applicable laws of the United States or this chapter,
+32 the Governor shall relieve the officer from duty and shall give the
+33 officer a discharge in such form as may be appropriate. If the
+34 discharge of an officer is recommended solely because of physical
+35 inability to perform active service, such officer may be transferred
+36 to the retired reserve if eligible.
+37 Sec. 34. NRS 412.188 is hereby amended to read as follows:
+38 412.188 1. The qualifications for enlistment and
+39 reenlistment, the periods of enlistment, reenlistment and voluntary
+40 extension of enlistment, the period of service, the form of oath to be
+41 taken and the manner and form of transfer and discharge of enlisted
+42 personnel of the Nevada National Guard must be those prescribed
+43 by applicable federal laws and regulations and [Office] Department
+44 regulations.
+-
+*SB27*
+
+– 15 –
+1 2. The Governor is authorized to extend the period of any
+2 enlistment, reenlistment, voluntary extension of enlistment or the
+3 period of service of enlisted personnel serving as reservists of the
+4 Nevada National Guard or volunteer military organizations licensed
+5 by the Governor for a period not to exceed 6 months after the
+6 termination of an emergency declared by the Governor, the
+7 Legislature, the President or Congress.
+8 3. Whenever the period of enlistment, reenlistment, voluntary
+9 extension of enlistment, and the period of service of enlisted
+10 personnel of the reserve components of the Armed Forces of the
+11 United States are extended, the Governor shall extend the period of
+12 any enlistment, reenlistment, voluntary extension of enlistment or
+13 the period of service of enlisted personnel in the corresponding
+14 component of the Nevada National Guard for the same period.
+15 Sec. 35. NRS 412.192 is hereby amended to read as follows:
+16 412.192 All noncommissioned officers of the Nevada National
+17 Guard must be appointed in the discretion of the appointing officer
+18 upon the nomination of the officer under whose immediate
+19 command they are to serve. Appointing officers must be designated
+20 in [Office] Department regulations. The appointment of a
+21 noncommissioned officer may be terminated as prescribed by those
+22 regulations.
+23 Sec. 36. NRS 412.194 is hereby amended to read as follows:
+24 412.194 When an enlisted person of the Nevada National
+25 Guard absents himself or herself without leave and there is reason to
+26 believe that he or she does not intend to return, he or she may be
+27 discharged in accordance with [Office] Department regulations.
+28 Sec. 37. NRS 412.266 is hereby amended to read as follows:
+29 412.266 1. Any person authorized by this Code, or by
+30 [Office] Department regulations issued pursuant thereto, to
+31 apprehend persons subject to this Code, any marshal of a court-
+32 martial appointed pursuant to the provisions of this Code and any
+33 peace officer authorized to do so by law may do so upon reasonable
+34 belief that an offense has been committed and that the person
+35 apprehended committed it.
+36 2. Commissioned officers, warrant officers and
+37 noncommissioned officers have authority to quell quarrels, frays and
+38 disorders among persons subject to this Code and to apprehend
+39 persons subject to this Code who take part therein.
+40 Sec. 38. NRS 412.2675 is hereby amended to read as follows:
+41 412.2675 1. Warrants of arrest issued pursuant to NRS
+42 412.267 must be in substantially the following form:
+-
+*SB27*
+
+– 16 –
+1 State of Nevada }
+2 }ss.
+3 County of ............................... }
+4
+5 To the (Sheriff) (Constable) (Chief of Police) of ................
+6 (County) (Township and County) (City and County):
+7 ................................................................................................. ,
+8 (Name of person to be arrested, rank, serial number)
+9 a member of .............................. (Unit designation) Nevada
+10 National Guard, having failed or refused to report to his or
+11 her appointed place of duty at ................................, you are
+12 therefore commanded forthwith to arrest the above-named
+13 .............................. and bring him or her before me at
+14 ................ The arrest may be made either during the day or at
+15 night.
+16 Dated at .....................……………........ this ….….............
+17 day of the month of ………. of the year ……
+18
+19 /s/ .............................................................................
+20 (Name, rank, branch, organization,
+21 and designation as commanding officer)
+22
+23 2. Fees and mileage allowed for the service of warrants must
+24 be the same as are provided by law for the service of criminal
+25 process and must be paid out of money appropriated to the [Office]
+26 Department of the Military, upon proper application therefor.
+27 Sec. 39. NRS 412.284 is hereby amended to read as follows:
+28 412.284 1. Under such [Office] Department regulations as
+29 may be prescribed under this chapter, a person on active state duty
+30 subject to this Code who is accused of an offense against civil
+31 authority may be delivered, upon request, to the civil authority for
+32 trial.
+33 2. When delivery under this section is made to any civil
+34 authority of a person undergoing sentence of a court-martial, the
+35 delivery, if followed by conviction in a civil tribunal, interrupts the
+36 execution of the sentence of the court-martial, and the offender after
+37 having answered to the civil authorities for his or her offense must,
+38 upon the request of competent military authority, be returned to
+39 military custody for the completion of his or her sentence.
+40 Sec. 40. NRS 412.286 is hereby amended to read as follows:
+41 412.286 1. Under [Office] Department regulations,
+42 limitations may be placed on the powers granted by NRS 412.286 to
+43 412.302, inclusive, with respect to the kind and amount of
+44 punishment authorized and the categories of commanding officers
+45 and warrant officers exercising command authorized to exercise
+-
+*SB27*
+
+– 17 –
+1 those powers. Under [Office] Department regulations, rules may be
+2 prescribed with respect to the suspension of punishments authorized
+3 hereunder. If authorized by [Office] Department regulations, a
+4 commanding officer exercising general court-martial jurisdiction or
+5 an officer of general rank in command may delegate his or her
+6 powers under NRS 412.286 to 412.302, inclusive, to a principal
+7 assistant.
+8 2. When nonjudicial punishment has been imposed for an
+9 offense, nonjudicial punishment may not again be imposed for the
+10 same offense. Administrative action can be taken for the same
+11 offense and will not be considered double punishment under the
+12 Code. For the purposes of this subsection, “same offense” means an
+13 offense that was part of a single incident or course of conduct.
+14 3. After nonjudicial punishment has been imposed, it may not
+15 be increased, upon appeal or otherwise, unless the punishment
+16 imposed was not provided for in the Code.
+17 4. When a commanding officer determines that nonjudicial
+18 punishment is appropriate for a particular serviceman or
+19 servicewoman, all known offenses determined to be appropriate for
+20 disposition by nonjudicial punishment and ready to be considered at
+21 that time, including, without limitation, all such offenses arising
+22 from a single incident or course of conduct, must ordinarily be
+23 considered together, rather than being made the basis for multiple
+24 punishment.
+25 5. Nonjudicial punishment may not be imposed for any offense
+26 which was committed more than 3 years before the date of
+27 imposition of punishment, unless such 3-year limitation is waived
+28 by the accused in writing or unless the accused has filed an appeal
+29 under this Code.
+30 6. Nothing in subsection 2 or 4 precludes a commanding
+31 officer from imposing, at one time, more than one punishment
+32 nonjudicially for the offense or offenses arising from a single
+33 incident or course of conduct authorized in the Code.
+34 Sec. 41. NRS 412.302 is hereby amended to read as follows:
+35 412.302 The Adjutant General may, by [Office] Department
+36 regulation, prescribe the form of records to be kept of proceedings
+37 under NRS 412.286 to 412.302, inclusive, and may also prescribe
+38 that certain categories of those proceedings must be in writing.
+39 Sec. 42. NRS 412.306 is hereby amended to read as follows:
+40 412.306 The ground force and the air force of the Nevada
+41 National Guard has court-martial jurisdiction over all persons
+42 subject to this Code. The exercise of jurisdiction by one force over
+43 personnel of another force must be in accordance with [Office]
+44 Department regulations.
+-
+*SB27*
+
+– 18 –
+1 Sec. 43. NRS 412.338 is hereby amended to read as follows:
+2 412.338 Under [Office] Department regulations, the convening
+3 authority of a general or special court-martial or court of inquiry
+4 shall detail or employ qualified court reporters, who shall record the
+5 proceedings of and testimony taken before that court. Under like
+6 regulations the convening authority of a military court may detail or
+7 employ interpreters who shall interpret for the court.
+8 Sec. 44. NRS 412.384 is hereby amended to read as follows:
+9 412.384 1. The trial counsel, the defense counsel and the
+10 court-martial must have equal opportunity to obtain witnesses, both
+11 civilian and military and other evidence in accordance with [Office]
+12 Department regulations.
+13 2. The military judge or a summary court officer may:
+14 (a) Issue a warrant for the arrest of any accused person who,
+15 having been served with a warrant and a copy of the charges,
+16 disobeys a written order by the convening authority to appear before
+17 the court;
+18 (b) Issue subpoenas duces tecum and other subpoenas;
+19 (c) Enforce by attachment the attendance of witnesses and the
+20 production of books and papers; and
+21 (d) Sentence for refusal to be sworn or to answer, as provided in
+22 actions before civil courts of the State.
+23 3. Process issued in court-martial cases to compel witnesses to
+24 appear and testify and to compel the production of other evidence
+25 may run to any part of the State and may be executed by military
+26 personnel designated by the court-martial, or by civil officers as
+27 prescribed by the laws of the State of Nevada.
+28 Sec. 45. NRS 412.404 is hereby amended to read as follows:
+29 412.404 1. Each general and special court-martial must keep
+30 a separate record of the proceedings of the trial of each case brought
+31 before it and the record must be authenticated by the signatures of
+32 the president and the military judge. If the record cannot be
+33 authenticated by either the president or the military judge, by reason
+34 of his or her absence, it must be signed by a member in lieu of him
+35 or her. If both the president and the military judge are unavailable,
+36 the record must be authenticated by two members. In a court-martial
+37 consisting of only a military judge, the court reporter shall
+38 authenticate the record under the same conditions which would
+39 impose such a duty on a member pursuant to this subsection.
+40 2. A complete verbatim record of the proceedings and
+41 testimony must be prepared in each general and special court-
+42 martial case resulting in a conviction. In all other court-martial
+43 cases, the record must contain such matters as may be prescribed by
+44 regulations.
+-
+*SB27*
+
+– 19 –
+1 3. Each summary court-martial must keep a separate record of
+2 the proceedings in each case, and the record must be authenticated
+3 in the manner as may be prescribed by regulations.
+4 4. A copy of the record of the proceedings of each general and
+5 special court-martial must be given to the accused as soon as it is
+6 authenticated. If a verbatim record of trial by general court-martial
+7 is not required by subsection 2, the accused may buy such a record
+8 in accordance with [Office] Department regulations.
+9 Sec. 46. NRS 412.412 is hereby amended to read as follows:
+10 412.412 1. Whenever a sentence of a court-martial as
+11 lawfully adjudged and approved includes a forfeiture of pay or
+12 allowances in addition to confinement not suspended, the forfeiture
+13 may apply to pay or allowances becoming due on or after the date
+14 the sentence is approved by the convening authority. No forfeiture
+15 may extend to any pay or allowances accrued before that date.
+16 2. Any period of confinement included in a sentence of a court-
+17 martial begins to run from the date the sentence is adjudged by the
+18 court-martial but periods during which the sentence to confinement
+19 is suspended must be excluded in computing the service of the term
+20 of confinement. [Office] Department regulations may provide that
+21 sentences of confinement may not be executed until approved by
+22 designated officers.
+23 3. All other sentences of courts-martial are effective on the date
+24 ordered executed.
+25 Sec. 47. NRS 412.416 is hereby amended to read as follows:
+26 412.416 1. Unless otherwise provided in [Office]
+27 Department regulations, a court-martial sentence of an enlisted
+28 member in a pay grade above E-1, as approved by the convening
+29 authority, that includes:
+30 (a) A dishonorable or bad-conduct discharge; or
+31 (b) Confinement,
+32  reduces that member to pay grade E-1, effective on the date of
+33 that approval.
+34 2. If the sentence of a member who is reduced in pay grade
+35 under subsection 1 is set aside or disapproved, or, as finally
+36 approved, does not include punishment named in subsection 1, the
+37 rights and privileges of which the member was deprived because of
+38 that reduction must be restored to him or her and he or she is
+39 entitled to the pay and allowances to which he or she would have
+40 been entitled, for the period the reduction was in effect, had the
+41 member not been so reduced.
+42 Sec. 48. NRS 412.432 is hereby amended to read as follows:
+43 412.432 1. Except as otherwise required by this section, all
+44 records of trial and related documents must be transmitted and
+45 disposed of as prescribed by regulation and provided by law.
+-
+*SB27*
+
+– 20 –
+1 2. If the convening authority is the Governor, his or her action
+2 on the review of any record of trial is final.
+3 3. In all other cases not covered by subsection 2, if the sentence
+4 of a special court-martial as approved by the convening authority
+5 includes a bad-conduct discharge, whether or not suspended, the
+6 entire record must be sent to the appropriate staff judge advocate or
+7 legal officer of the state force concerned to be reviewed in the same
+8 manner as a record of trial by general court-martial. The record and
+9 the opinion of the staff judge advocate or legal officer must then be
+10 sent to the State Judge Advocate for review.
+11 4. All other special and summary court-martial records must be
+12 sent to the law specialist or legal officer of the appropriate force of
+13 the Nevada National Guard and must be acted upon, transmitted and
+14 disposed of as may be prescribed by [Office] Department
+15 regulations.
+16 5. The State Judge Advocate shall review the record of trial in
+17 each case sent to him or her for review as provided under subsection
+18 4. If the final action of the court-martial has resulted in an acquittal
+19 of all charges and specifications, the opinion of the State Judge
+20 Advocate must be limited to questions of jurisdiction.
+21 6. The State Judge Advocate shall take final action in any case
+22 reviewable by him or her.
+23 7. In a case reviewable by the State Judge Advocate under this
+24 section, the State Judge Advocate may act only with respect to the
+25 findings and sentence as approved by the convening authority. The
+26 State Judge Advocate may affirm only such findings of guilty, and
+27 the sentence or such part or amount of the sentence, as he or she
+28 finds correct in law and fact and determines, on the basis of the
+29 entire record, should be approved. In considering the record he or
+30 she may weigh the evidence, judge the credibility of witnesses and
+31 determine controverted questions of fact, recognizing that the trial
+32 court saw and heard the witnesses. If the State Judge Advocate sets
+33 aside the findings and sentence, he or she may, except where the
+34 setting aside is based on lack of sufficient evidence in the record to
+35 support the findings, order a rehearing. If the State Judge Advocate
+36 sets aside the findings and sentence and does not order a rehearing,
+37 he or she shall order that the charges be dismissed.
+38 8. In a case reviewable by the State Judge Advocate under this
+39 section, he or she shall instruct the convening authority to act in
+40 accordance with his or her decision on the review. If the State Judge
+41 Advocate has ordered a rehearing but the convening authority finds
+42 a rehearing impracticable, he or she may dismiss the charges.
+43 9. The State Judge Advocate may order one or more boards of
+44 review each composed of not less than three commissioned officers
+45 of the Nevada National Guard, each of whom must be a member of
+-
+*SB27*
+
+– 21 –
+1 the State Bar of Nevada. Each board of review shall review the
+2 record of any trial by special court-martial, including a sentence to a
+3 bad-conduct discharge, referred to it by the State Judge Advocate.
+4 Boards of review have the same authority on review as the State
+5 Judge Advocate has under this section.
+6 Sec. 49. NRS 412.446 is hereby amended to read as follows:
+7 412.446 1. Under [Office] Department regulations, all rights,
+8 privileges and property affected by an executed part of a court-
+9 martial sentence which has been set aside or disapproved, except an
+10 executed dismissal or discharge, must be restored unless a new trial
+11 or rehearing is ordered and such executed part is included in a
+12 sentence imposed upon the new trial or rehearing.
+13 2. If a previously executed sentence of dishonorable or bad-
+14 conduct discharge is not imposed on a new trial, the Governor shall
+15 substitute therefor a form of discharge authorized for administrative
+16 issuance unless the accused is to serve out the remainder of his or
+17 her enlistment.
+18 3. If a previously executed sentence of dismissal is not
+19 imposed on a new trial, the Governor shall substitute therefor a form
+20 of discharge authorized for administrative issue, and the
+21 commissioned officer dismissed by that sentence may be
+22 reappointed by the Governor alone to such commissioned grade and
+23 with such rank as in the opinion of the Governor that former officer
+24 would have attained had he or she not been dismissed. The
+25 reappointment of such former officer may be made if a position
+26 vacancy is available under applicable tables of organization. All
+27 time between the dismissal and the reappointment must be
+28 considered as service for all purposes.
+29 Sec. 50. NRS 412.566 is hereby amended to read as follows:
+30 412.566 1. This section and NRS 412.254, 412.2545,
+31 412.256, 412.263, 412.266 to 412.302, inclusive, 412.332, 412.336,
+32 412.362, 412.406, 412.452 to 412.556, inclusive, 412.568 and
+33 412.572 must be carefully explained to every enlisted member:
+34 (a) At the time of his or her enlistment or transfer or induction
+35 into any of the state military forces or within 30 days thereafter; and
+36 (b) At the time of his or her being ordered to duty in or with any
+37 of the state military forces or within 30 days thereafter.
+38 2. The sections set forth in subsection 1 must also be explained
+39 annually to each unit of the state military forces.
+40 3. A complete text of this Code and [Office] Department
+41 regulations thereunder must be made available to any member of the
+42 militia, upon his or her request, for his or her personal examination.
+43 Sec. 51. NRS 412.572 is hereby amended to read as follows:
+44 412.572 1. Whenever complaint is made to any commanding
+45 officer that willful damage has been done to the property of any
+-
+*SB27*
+
+– 22 –
+1 person or that his or her property has been wrongfully taken by
+2 members of the Nevada National Guard, he or she may, subject to
+3 [Office] Department regulations, convene a board to investigate the
+4 complaint. The board must consist of from one to three officers and,
+5 for the purpose of that investigation, it has power to summon
+6 witnesses and examine them upon oath or affirmation, to receive
+7 depositions or other documentary evidence, and to assess the
+8 damages sustained against the responsible parties. The assessment
+9 of damages made by the board is subject to the approval of the
+10 commanding officer, and in the amount approved by him or her
+11 must be charged against the pay of the offenders. The order of the
+12 commanding officer directing charges herein authorized is
+13 conclusive, except as provided in subsection 3, on any disbursing
+14 officer for the payment by him or her to the injured parties of the
+15 damages so assessed and approved.
+16 2. If the offenders cannot be ascertained, but the organization
+17 or detachment to which they belong is known, charges totaling
+18 the amount of damages assessed and approved may be paid to the
+19 injured parties from the military fund of the unit or units of the
+20 Nevada National Guard to which such offenders belong.
+21 3. Any person subject to this Code who is accused of causing
+22 willful damage to property has the right to be represented by
+23 counsel, to summon witnesses in his or her behalf and to cross-
+24 examine those appearing against him or her. He or she has the right
+25 to appeal to the next higher commander.
+26 Sec. 52. NRS 233B.039 is hereby amended to read as follows:
+27 233B.039 1. The following agencies are entirely exempted
+28 from the requirements of this chapter:
+29 (a) The Governor.
+30 (b) Except as otherwise provided in subsection 7 and NRS
+31 209.221 and 209.2473, the Department of Corrections.
+32 (c) The Nevada System of Higher Education.
+33 (d) The [Office] Department of the Military.
+34 (e) The Nevada Gaming Control Board.
+35 (f) Except as otherwise provided in NRS 368A.140 and 463.765,
+36 the Nevada Gaming Commission.
+37 (g) Except as otherwise provided in NRS 425.620, the Division
+38 of Social Services of the Department of Human Services.
+39 (h) Except as otherwise provided in NRS 533.365, the Office of
+40 the State Engineer.
+41 (i) The Division of Industrial Relations of the Department of
+42 Business and Industry acting to enforce the provisions of
+43 NRS 618.375.
+44 (j) The Administrator of the Division of Industrial Relations of
+45 the Department of Business and Industry in establishing and
+-
+*SB27*
+
+– 23 –
+1 adjusting the schedule of fees and charges for accident benefits
+2 pursuant to subsection 2 of NRS 616C.260.
+3 (k) The Board to Review Claims in adopting resolutions to carry
+4 out its duties pursuant to NRS 445C.310.
+5 (l) The Silver State Health Insurance Exchange.
+6 (m) The Administrator of the Housing Division of the
+7 Department of Business and Industry in adopting the allocation plan
+8 pursuant to NRS 319.745.
+9 2. Except as otherwise provided in subsection 5 and NRS
+10 391.323, the Department of Education, the Board of the Public
+11 Employees’ Benefits Program and the Commission on Professional
+12 Standards in Education are subject to the provisions of this chapter
+13 for the purpose of adopting regulations but not with respect to any
+14 contested case.
+15 3. The special provisions of:
+16 (a) Chapter 612 of NRS for the adoption of an emergency
+17 regulation or the distribution of regulations by and the judicial
+18 review of decisions of the Employment Security Division of the
+19 Department of Employment, Training and Rehabilitation;
+20 (b) Chapters 616A to 617, inclusive, of NRS for the
+21 determination of contested claims;
+22 (c) Chapter 91 of NRS for the judicial review of decisions of the
+23 Administrator of the Securities Division of the Office of the
+24 Secretary of State; and
+25 (d) NRS 90.800 for the use of summary orders in contested
+26 cases,
+27  prevail over the general provisions of this chapter.
+28 4. The provisions of NRS 233B.122, 233B.124, 233B.125 and
+29 233B.126 do not apply to the Nevada Health Authority in the
+30 adjudication of contested cases involving the issuance of letters of
+31 approval for health facilities and agencies.
+32 5. The provisions of this chapter do not apply to:
+33 (a) Any order for immediate action, including, but not limited
+34 to, quarantine and the treatment or cleansing of infected or infested
+35 animals, objects or premises, made under the authority of the State
+36 Board of Agriculture, the State Board of Health, or any other agency
+37 of this State in the discharge of a responsibility for the preservation
+38 of human or animal health or for insect or pest control;
+39 (b) An extraordinary regulation of the State Board of Pharmacy
+40 adopted pursuant to NRS 453.2184;
+41 (c) A regulation adopted by the State Board of Education
+42 pursuant to NRS 388.255 or 394.1694;
+43 (d) The judicial review of decisions of the Public Utilities
+44 Commission of Nevada;
+-
+*SB27*
+
+– 24 –
+1 (e) The adoption, amendment or repeal of policies by the
+2 Rehabilitation Division of the Department of Employment, Training
+3 and Rehabilitation pursuant to NRS 426.561 or 615.178;
+4 (f) The adoption or amendment of a rule or regulation to be
+5 included in the State Plan for Services for Victims of Crime by the
+6 Department of Human Services pursuant to NRS 217.130;
+7 (g) The adoption, amendment or repeal of rules governing the
+8 conduct of contests and exhibitions of unarmed combat by the
+9 Nevada Athletic Commission pursuant to NRS 467.075;
+10 (h) The adoption, amendment or repeal of the statewide plan to
+11 allocate money from the Fund for a Resilient Nevada created by
+12 NRS 433.732 established by the Department of Human Services
+13 pursuant to paragraph (b) of subsection 1 of NRS 433.734;
+14 (i) The adoption or amendment of a data request by the
+15 Commissioner of Insurance pursuant to NRS 687B.404;
+16 (j) The adoption, amendment or repeal of any rule or policy
+17 governing the Public Option established pursuant to chapter 695K of
+18 NRS;
+19 (k) An order issued by the Commissioner of Financial
+20 Institutions pursuant to subsection 3 of NRS 672.250; or
+21 (l) Except as otherwise provided in NRS 422.390, the adoption
+22 of any regulation by the Nevada Health Authority or the Director or
+23 Medicaid Division thereof pursuant to chapter 422 of NRS.
+24 6. The State Board of Parole Commissioners is subject to the
+25 provisions of this chapter for the purpose of adopting regulations but
+26 not with respect to any contested case.
+27 7. The Department of Corrections is subject to the provisions
+28 of this chapter for the purpose of adopting regulations relating to
+29 fiscal policy, correspondence with inmates and visitation with
+30 inmates of the Department of Corrections.
+31 Sec. 53. NRS 388D.305 is hereby amended to read as follows:
+32 388D.305 “Challenge school” means a public high school that:
+33 1. Is administered by the [Office] Department of the Military;
+34 2. Is established through an agreement between the [Office]
+35 Department of the Military, the Superintendent of Public Instruction
+36 and the board of trustees of a school district; and
+37 3. Provides a full-time alternative program of education in
+38 accordance with the Nevada National Guard Youth Challenge
+39 Program created by NRS 388D.320.
+40 Sec. 54. NRS 388D.310 is hereby amended to read as follows:
+41 388D.310 “Participant” means a person who has been
+42 approved by the [Office] Department of the Military to participate
+43 in the Program. The term includes:
+44 1. A pupil enrolled in a challenge school; and
+-
+*SB27*
+
+– 25 –
+1 2. A person participating in the nonresidential component of
+2 the Program.
+3 Sec. 55. NRS 388D.320 is hereby amended to read as follows:
+4 388D.320 1. The Nevada National Guard Youth Challenge
+5 Program is hereby created for the purposes of educating, training
+6 and mentoring youth who have dropped out of high school or who
+7 are at risk of dropping out of high school so that they may become
+8 productive, employed and law-abiding citizens.
+9 2. The [Office] Department of the Military shall administer the
+10 Program. The Program must include:
+11 (a) The establishment of a challenge school located within a
+12 school district in this State.
+13 (b) A residential component lasting at least 22 weeks.
+14 (c) Courses of study provided during the residential component
+15 described in paragraph (b) that include, without limitation:
+16 (1) Courses focusing on academic excellence, life coping
+17 skills, employment skills, health and hygiene, responsible
+18 citizenship, service to the community, leadership and followership
+19 skills and physical fitness; and
+20 (2) Courses that allow a participant to receive credit in
+21 accordance with the agreement entered into pursuant to
+22 NRS 388D.330.
+23 (d) A nonresidential component lasting at least 12 months
+24 following the completion of the residential component.
+25 (e) One-on-one mentoring with a participant during the
+26 nonresidential component described in paragraph (d).
+27 (f) Monitoring of the participant by a case manager during the
+28 nonresidential component described in paragraph (d).
+29 3. A person who wishes to apply to participate in the Program
+30 must submit an application on a form prescribed by the [Office]
+31 Department of the Military. The [Office] Department of the
+32 Military shall establish guidelines for the submission and review of
+33 applications to participate in the Program. Such guidelines must
+34 give special consideration to an eligible child of a military family, as
+35 defined in NRS 388F.010.
+36 4. The [Office] Department of the Military shall establish
+37 criteria governing eligibility for a person to participate in the
+38 Program. Such criteria must:
+39 (a) Require a person to be a Nevada resident to participate in the
+40 Program.
+41 (b) Provide that a child in foster care or going through the
+42 process of adoption is eligible to participate in the Program.
+43 5. The [Office] Department of the Military shall adopt
+44 regulations necessary to establish and administer the Program
+-
+*SB27*
+
+– 26 –
+1 created pursuant to this section. The regulations must be consistent
+2 with 32 U.S.C. § 509 and the regulations adopted pursuant thereto.
+3 Sec. 56. NRS 388D.325 is hereby amended to read as follows:
+4 388D.325 1. The Nevada National Guard Youth Challenge
+5 Program Account is hereby created in the State General Fund.
+6 2. The [Office] Department of the Military shall administer the
+7 Account. The money in the Account must be expended only to carry
+8 out the provisions of NRS 388D.300 to 388D.370, inclusive.
+9 3. The [Office] Department of the Military may apply for and
+10 accept any gift, donation, bequest, grant, transfer from the State or a
+11 school district or other source of money for deposit in the Account.
+12 4. The interest and income earned on the money in the
+13 Account, after deducting applicable charges, must be credited to the
+14 Account.
+15 5. The money in the Account must remain in the Account and
+16 does not revert to the State General Fund at the end of any fiscal
+17 year.
+18 Sec. 57. NRS 388D.330 is hereby amended to read as follows:
+19 388D.330 1. The [Office] Department of the Military shall
+20 enter into an agreement with the Superintendent of Public
+21 Instruction and the board of trustees of a school district to establish
+22 a challenge school. The agreement must:
+23 (a) Specify the physical location of the facilities of the challenge
+24 school.
+25 (b) Set forth the method in which the Superintendent of Public
+26 Instruction will count enrollment and calculate the average daily
+27 attendance of pupils enrolled at a challenge school for the purposes
+28 of apportionments and allowances from the State Education Fund
+29 pursuant to NRS 387.121 to 387.12468, inclusive. The method must
+30 count a pupil enrolled in a challenge school as a full-time pupil
+31 notwithstanding the schedule for the program of instruction
+32 provided by the challenge school.
+33 (c) Set forth the schedule for the program of instruction the
+34 challenge school will provide. Such a schedule may include:
+35 (1) A shorter school day or an opportunity for participants to
+36 attend a longer day than regularly provided in the school district.
+37 (2) An opportunity for participants to attend courses of
+38 instruction during any part of the calendar year.
+39 (d) Prescribe the courses of study provided by the challenge
+40 school for which credits may be received pursuant to NRS
+41 388D.345 and the amount of credit allowed for the completion of
+42 those courses of study.
+43 (e) Set forth the provisions of this title that the Superintendent of
+44 Public Instruction agrees to waive with respect to the challenge
+45 school pursuant to NRS 388D.335.
+-
+*SB27*
+
+– 27 –
+1 (f) Set forth any other provisions the parties deem necessary to
+2 carry out the provisions of NRS 388D.300 to 388D.370, inclusive.
+3 2. Upon the execution of an agreement pursuant to subsection
+4 1, a challenge school shall be deemed a public school pursuant to
+5 NRS 385.007 located within the school district that is a party to the
+6 agreement and is entitled to receive money from the State.
+7 Sec. 58. NRS 388D.345 is hereby amended to read as follows:
+8 388D.345 1. The [Office] Department of the Military shall
+9 develop a curriculum to be used by a challenge school based upon
+10 the individual needs of participants in the Program and establish
+11 standards of content and performance for the courses of study
+12 offered by a challenge school.
+13 2. A pupil enrolled in high school, including, without
+14 limitation, a pupil enrolled in grade 9, 10, 11 or 12 in a charter
+15 school or a pupil enrolled in a program designed to meet the
+16 requirements of an adult standard diploma, who successfully
+17 completes a course of study offered by a challenge school must be
+18 allowed to apply the credit received for the course completed to the
+19 total number of credits required for graduation from the high school
+20 or the charter school in which the pupil is enrolled or the credits
+21 required for receipt of an adult standard diploma, as applicable.
+22 Sec. 59. NRS 388D.355 is hereby amended to read as follows:
+23 388D.355 1. The [Office] Department of the Military shall
+24 adopt:
+25 (a) Written rules of behavior for pupils enrolled in a challenge
+26 school, including, without limitation, prohibited acts; and
+27 (b) Appropriate punishments for violations of the rules.
+28 2. Except as otherwise provided in subsection 3, if suspension
+29 or expulsion of a pupil is used as a punishment for a violation of the
+30 rules, the challenge school shall ensure that, before the suspension
+31 or expulsion, the pupil has been given notice of the charges against
+32 him or her, an explanation of the evidence and an opportunity to be
+33 heard and rebut the evidence.
+34 3. A pupil may be removed from a challenge school
+35 immediately upon being given an explanation of the reasons for the
+36 removal of the pupil and pending proceedings, which must be
+37 conducted as soon as practicable after the removal, for his or her
+38 suspension or expulsion, if the pupil:
+39 (a) Poses a continuing danger to persons or property;
+40 (b) Poses an ongoing threat of disrupting the academic process;
+41 (c) Sells or distributes any controlled substance; or
+42 (d) Is found to be in possession of a dangerous weapon as
+43 provided in NRS 392.466.
+44 4. A copy of the rules of behavior, prescribed punishments and
+45 procedures to be followed in imposing punishments must be:
+-
+*SB27*
+
+– 28 –
+1 (a) Distributed to each new pupil who enrolls in a challenge
+2 school; and
+3 (b) Available for public inspection at a challenge school.
+4 5. The [Office] Department of the Military may adopt rules
+5 relating to the truancy of pupils who are enrolled at a challenge
+6 school if the rules are at least as restrictive as the provisions
+7 governing truancy set forth in NRS 392.130 to 392.220, inclusive. If
+8 the [Office] Department of the Military adopts rules governing
+9 truancy, the [Office] Department of the Military shall include the
+10 rules in the written rules adopted pursuant to subsection 1.
+11 Sec. 60. NRS 388D.370 is hereby amended to read as follows:
+12 388D.370 For each challenge school:
+13 1. The [Office] Department of the Military shall designate a
+14 person to draw all orders for the payment of money belonging to the
+15 challenge school. The orders must be listed on cumulative voucher
+16 sheets.
+17 2. The [Office] Department of the Military shall prescribe the
+18 procedures by which the orders must be approved and the
+19 cumulative voucher sheets signed.
+20 3. An action may not be maintained against the [Office]
+21 Department of the Military or against a challenge school to collect
+22 upon a bill not presented for payment to the [Office] Department of
+23 the Military within 6 months after the bill was incurred.
+24 Sec. 61. The Legislative Counsel shall, in preparing
+25 supplements to the Nevada Administrative Code, appropriately
+26 change any references to an officer, agency or other entity whose
+27 name is changed or whose responsibilities are transferred pursuant
+28 to the provisions of this act to refer to the appropriate officer,
+29 agency or other entity.
+30 Sec. 62. 1. Any administrative regulations adopted by an
+31 officer or an agency whose name has been changed or whose
+32 responsibilities have been transferred pursuant to the provisions of
+33 this act to another officer or agency remain in force until amended
+34 by the officer or agency to which the responsibility for the adoption
+35 of the regulations has been transferred.
+36 2. Any contracts or other agreements entered into by an officer
+37 or agency whose name has been changed or whose responsibilities
+38 have been transferred pursuant to the provisions of this act to
+39 another officer or agency are binding upon the officer or agency to
+40 which the responsibility for the administration of the provisions of
+41 the contract or other agreement has been transferred. Such contracts
+42 and other agreements may be enforced by the officer or agency to
+43 which the responsibility for the enforcement of the provisions of the
+44 contract or other agreement has been transferred.
+-
+*SB27*
+
+– 29 –
+1 3. Any action taken by an officer or agency whose name has
+2 been changed or whose responsibilities have been transferred
+3 pursuant to the provisions of this act to another officer or agency
+4 remains in effect as if taken by the officer or agency to which the
+5 responsibility for the enforcement of such actions has been
+6 transferred.
+7 Sec. 63. This act becomes effective on July 1, 2027.
+H
+-
+*SB27*

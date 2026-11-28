@@ -1,0 +1,501 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 86
+ASSEMBLY BILL NO. 86–COMMITTEE ON WAYS AND MEANS
+(ON BEHALF OF THE WASHOE COUNTY SCHOOL DISTRICT)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Ways and Means
+SUMMARY—Revises provisions relating to education.
+(BDR 34-538)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to education; requiring the State Board of
+Education to adopt regulations authorizing pupils enrolled
+in grade 12 in a public high school to enroll in a career
+readiness program under which such a pupil may attend
+courses and participate in work activities outside the
+normal classroom setting; authorizing each board of
+trustees of a school district and each governing body of a
+charter school or university school for profoundly gifted
+pupils to provide a career readiness program in
+accordance with regulations adopted by the State Board;
+requiring a pupil enrolled in a career readiness program to
+be included in the count of enrollment for the purposes of
+apportionment from the State Education Fund and
+deemed to be in attendance at school under certain
+circumstances; prohibiting the use of the grade received
+by a pupil for a dual credit course that is not a core
+academic subject in calculating the grade point average
+for the pupil; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law establishes the courses and units of credit in which a pupil
+2 enrolled in a public high school is required to enroll. Existing law additionally
+3 requires a pupil enrolled in a public high school to enroll in the courses and credits
+-
+*AB86*
+
+– 2 –
+4 required by the State Board of Education to receive: (1) a college and career ready
+5 high school diploma; or (2) a diploma offered by a school district that is equivalent
+6 to or more rigorous than a college and career ready high school diploma. Under
+7 existing law, a pupil enrolled in a public high school is not required to enroll in
+8 required courses and credits: (1) under certain circumstances where an agreement is
+9 reached for a modified course of study for the pupil after the pupil’s ninth grade
+10 year that satisfies at least the requirements for a standard high school diploma, an
+11 adjusted diploma or an alternative diploma; or (2) if the pupil is a pupil with a
+12 disability and is exempted from the requirement to do so in accordance with the
+13 pupil’s individualized education program or a plan developed in accordance with
+14 section 504 of the Rehabilitation Act of 1973, 29 U.S.C. § 794. (NRS 389.018)
+15 Sections 3 and 5 of this act additionally authorize a pupil enrolled in grade 12
+16 in a public school to be exempted from required courses and credits if the pupil
+17 enrolls in a career readiness program under which the pupil enrolls in courses and
+18 participates in work activities outside the normal classroom setting. Section 3
+19 authorizes the State Board to adopt regulations to establish a career readiness
+20 program for pupils enrolled in grade 12 in a public school, and the board of trustees
+21 of a school district, the governing body of a charter school or the governing body of
+22 a university school for profoundly gifted pupils to provide a career readiness
+23 program to such pupils in accordance with those regulations. Under section 3, the
+24 regulations adopted by the State Board must require the pupil, the parent or legal
+25 guardian of the pupil and an administrator or a counselor at the school in which the
+26 pupil is enrolled to mutually agree to a career readiness plan for the pupil that
+27 satisfies at least the requirements for a standard high school diploma, an adjusted
+28 diploma or an alternative diploma, and may include, without limitation, enrollment
+29 of the pupil in dual credit courses and the participation of the pupil in work-based
+30 learning programs or internships. Section 3 additionally requires the regulations
+31 adopted by the State Board to: (1) provide that a pupil enrolled in a career readiness
+32 program must be counted as enrolled for the purposes of apportionments from the
+33 State Education Fund; and (2) establish the circumstances under which a pupil
+34 enrolled in a career readiness program will be deemed to be in attendance at school
+35 while attending courses or participating in work activities outside of the normal
+36 school setting. Sections 1 and 2 of this bill provide that a pupil enrolled in a career
+37 readiness program established pursuant to section 3 must be included in the count
+38 of pupils for the purposes of apportionments from the State Education Fund.
+39 Section 6 of this bill requires a pupil enrolled in a career readiness program to be
+40 deemed to be in attendance at school if the pupil is attending courses or
+41 participating in work activities in accordance with the career readiness plan
+42 established for the pupil and regulations adopted by the State Board.
+43 Existing law requires the State Board to adopt regulations that provide a
+44 uniform grading scale for all public high schools, including, without limitation, a
+45 grading scale for advanced placement courses, honors courses, dual credit courses
+46 and international baccalaureate courses. (NRS 389.007) Existing law additionally
+47 designates English language arts, mathematics, science and social studies as core
+48 academic subjects that must be taught in all public schools. (NRS 389.018) Section
+49 4 of this bill provides that if a pupil completes a dual credit course: (1) the pupil
+50 must receive credit for the completion of the course; and (2) a public high school is
+51 prohibited from using the grade the pupil received for the course in calculating the
+52 grade point average of the pupil unless the dual credit course is in a core academic
+53 subject. Section 7 of this bill provides that the provisions of section 4 do not apply
+54 to a pupil enrolled in a high school for a school year commencing before July 1,
+55 2028, thereby applying the changes to the calculation of the grade point average of
+56 a pupil made by section 4 only to pupils entering high school on or after July 1,
+57 2028.
+-
+*AB86*
+
+– 3 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 387.1211 is hereby amended to read as
+2 follows:
+3 387.1211 As used in NRS 387.121 to 387.12468, inclusive:
+4 1. “At-risk pupil” means a pupil who is within the quintile of
+5 pupils determined to be most in need of additional services and
+6 assistance to graduate based on one or more measures prescribed by
+7 the State Board, which may include, without limitation,
+8 consideration of whether a pupil:
+9 (a) Is economically disadvantaged;
+10 (b) Is at risk of dropping out of high school; or
+11 (c) Fails to meet minimum standards of academic proficiency.
+12 2. “Average daily attendance” means the total number of pupils
+13 attending a particular school each day during a period of reporting
+14 divided by the number of days school is in session during that
+15 period.
+16 3. “Average daily enrollment” means the total number of
+17 pupils enrolled in and scheduled to attend a public school in a
+18 specific school district during a period of reporting divided by the
+19 number of days school is in session during that period.
+20 4. “Commission” means the Commission on School Funding
+21 created by NRS 387.1246.
+22 5. “Enrollment” means the count of pupils enrolled in and
+23 scheduled to attend programs of instruction of a school district,
+24 charter school or university school for profoundly gifted pupils ,
+25 including, without limitation, a career readiness program
+26 established pursuant to section 3 of this act, at a specified time
+27 during the school year.
+28 Sec. 2. NRS 387.123 is hereby amended to read as follows:
+29 387.123 1. The count of pupils for apportionment purposes
+30 includes all pupils who are enrolled in programs of instruction of the
+31 school district, including, without limitation, a program of distance
+32 education provided by the school district [,] or a career readiness
+33 program established pursuant to section 3 of this act, pupils who
+34 reside in the county in which the school district is located and are
+35 enrolled in any charter school, including, without limitation, a
+36 program of distance education provided by a charter school, pupils
+37 who are enrolled in a university school for profoundly gifted pupils
+38 located in the county and pupils who are enrolled in a challenge
+39 school located in the county, for:
+40 (a) Pupils in the kindergarten department.
+41 (b) Pupils in grades 1 to 12, inclusive.
+-
+*AB86*
+
+– 4 –
+1 (c) Pupils not included under paragraph (a) or (b) who are
+2 receiving special education pursuant to the provisions of NRS
+3 388.417 to 388.469, inclusive, and 388.5251 to 388.5267, inclusive.
+4 (d) Pupils who reside in the county and are enrolled part-time in
+5 a program of distance education provided pursuant to NRS 388.820
+6 to 388.874, inclusive.
+7 (e) Children detained in facilities for the detention of children,
+8 alternative programs and juvenile forestry camps receiving
+9 instruction pursuant to the provisions of NRS 388.550, 388.560 and
+10 388.570.
+11 (f) Pupils who are enrolled in classes pursuant to subsection 1 of
+12 NRS 388A.471 and pupils who are enrolled in classes pursuant to
+13 subsection 1 of NRS 388A.474.
+14 (g) Pupils who are enrolled in classes pursuant to subsection 1
+15 of NRS 392.074.
+16 (h) Pupils who are enrolled in classes and taking courses
+17 necessary to receive a high school diploma, excluding those pupils
+18 who are included in paragraphs (d), (f) and (g).
+19 (i) Pupils who are enrolled in a challenge school.
+20 2. The State Board shall establish uniform regulations for
+21 counting enrollment and calculating the average daily enrollment of
+22 pupils. Except as otherwise provided in this subsection, in
+23 establishing such regulations for the public schools, the State Board:
+24 (a) May divide the pupils in grades 1 to 12, inclusive, into
+25 categories composed respectively of those enrolled in elementary
+26 schools and those enrolled in secondary schools.
+27 (b) Shall prohibit the counting of any pupil specified in
+28 subsection 1 more than once.
+29 (c) Except as otherwise provided in this paragraph, shall prohibit
+30 the counting of a pupil enrolled in grade 12 as a full-time pupil if the
+31 pupil is not prepared for college and career success, as defined by
+32 the Department. Such a pupil may be counted as a full-time pupil if
+33 [he] :
+34 (1) He or she is enrolled in a minimum of six courses or the
+35 equivalent of six periods per day or [the] , if the pupil is enrolled in
+36 a career readiness program established pursuant to section 3 of
+37 this act, the pupil is enrolled in the minimum number of courses
+38 required by the career readiness plan established for the pupil and
+39 is participating in work activities set forth in that career readiness
+40 plan; or
+41 (2) The superintendent of the school district has approved
+42 enrollment in fewer courses for good cause.
+-
+*AB86*
+
+– 5 –
+1 Sec. 3. Chapter 389 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. The State Board, by regulation, shall establish a program
+4 by which a pupil enrolled in grade 12 in a public school may
+5 receive credits toward the credits required for graduation from
+6 high school by completing a career readiness program pursuant to
+7 which the pupil completes course work or work activities outside
+8 of the normal classroom setting.
+9 2. The regulations:
+10 (a) Must require the pupil, the parent or legal guardian of the
+11 pupil and an administrator or a counselor at the school in which
+12 the pupil is enrolled to mutually agree to a career readiness plan
+13 for the pupil;
+14 (b) Must require a career readiness plan to establish the
+15 courses in which the pupil will be enrolled during grade 12, which
+16 may include, without limitation, dual credit courses, and the work
+17 activities for which the pupil will receive credit, which may
+18 include, without limitation, a work-based learning program
+19 pursuant to NRS 389.167 or an internship;
+20 (c) May authorize a pupil to not enroll in a required course of
+21 study required by subsection 1 of NRS 389.018 and instead enroll
+22 in a modified course of study for the pupil that satisfies at least the
+23 requirements for a standard high school diploma, an adjusted
+24 diploma or an alternative diploma, as applicable;
+25 (d) Must provide that the enrollment of the pupil in the career
+26 readiness program must be counted for purposes of
+27 apportionment; and
+28 (e) Must establish the circumstances under which the pupil
+29 will be deemed to be in attendance at school while attending
+30 courses or participating in work activities outside of the normal
+31 school setting pursuant to the career readiness plan established
+32 for the pupil.
+33 3. The board of trustees of a school district, the governing
+34 body of a charter school or the governing body of a university
+35 school for profoundly gifted pupils may, in accordance with the
+36 regulations adopted pursuant to subsections 1 and 2, provide for a
+37 career readiness program for the pupils described in subsection 1.
+38 Sec. 4. NRS 389.007 is hereby amended to read as follows:
+39 389.007 1. The State Board shall adopt regulations that
+40 prescribe a uniform grading scale for all public high schools,
+41 including, without limitation, a uniform grading scale for dual credit
+42 courses, international baccalaureate courses, advanced placement
+43 courses and honors courses. [The] Except as otherwise provided in
+44 subsection 3, the regulations adopted pursuant to this section must
+45 assign the same weight to dual credit courses and international
+-
+*AB86*
+
+– 6 –
+1 baccalaureate courses as the weight assigned to advanced placement
+2 courses if the dual credit course or international baccalaureate
+3 course is a core academic subject designated pursuant to NRS
+4 389.018 or a subject for which an advanced placement course is
+5 offered.
+6 2. The board of trustees of each school district and the
+7 governing body of each charter school that operates as a high school
+8 shall comply with the uniform grading scale.
+9 3. If a pupil enrolled in a high school, including, without
+10 limitation, a charter school that operates as a high school,
+11 completes a dual credit course that is not in a core academic
+12 subject designated pursuant to NRS 389.018:
+13 (a) The pupil must receive credit for the course.
+14 (b) The grade received by the pupil for the course pursuant to
+15 the uniform grading scale must not be used in the calculation of
+16 his or her grade point average.
+17 Sec. 5. NRS 389.018 is hereby amended to read as follows:
+18 389.018 1. The following subjects are designated as the core
+19 academic subjects that must be taught, as applicable for grade
+20 levels, in all public schools, the Caliente Youth Center, the Nevada
+21 Youth Training Center and any other state facility for the detention
+22 of children that is operated pursuant to title 5 of NRS:
+23 (a) English language arts;
+24 (b) Mathematics;
+25 (c) Science; and
+26 (d) Social studies, which includes only the subjects of history,
+27 geography, economics, civics, financial literacy and multicultural
+28 education.
+29 2. Except as otherwise provided in this subsection, a pupil
+30 enrolled in a public high school must enroll in a minimum of:
+31 (a) Four units of credit in English language arts;
+32 (b) Four units of credit in mathematics, including, without
+33 limitation, Algebra I and geometry, or an equivalent course of study
+34 that integrates Algebra I and geometry;
+35 (c) Three units of credit in science, including two laboratory
+36 courses; and
+37 (d) Three units of credit in social studies, including, without
+38 limitation:
+39 (1) One-half unit of credit in American government;
+40 (2) Two units of credit in American history, world history or
+41 geography; and
+42 (3) One-half unit of credit in economics.
+43  A pupil is not required to enroll in the courses of study and
+44 credits required by this subsection if the pupil, the parent or legal
+45 guardian of the pupil and an administrator or a counselor at the
+-
+*AB86*
+
+– 7 –
+1 school in which the pupil is enrolled mutually agree to a modified
+2 course of study for the pupil , including, without limitation, a
+3 modified course of study included in a career readiness plan
+4 established for a pupil enrolled in a career readiness program
+5 pursuant to section 3 of this act, and that modified course of study
+6 satisfies at least the requirements for a standard high school
+7 diploma, an adjusted diploma or an alternative diploma, as
+8 applicable. A school district may authorize one or more public high
+9 schools in the school district to offer a combined course in
+10 American government and economics for one unit of credit which
+11 satisfies the requirements of subparagraphs (1) and (3) if the
+12 curriculum of an advanced placement course is used for American
+13 government in the combined course.
+14 3. Except as otherwise provided in this subsection, in addition
+15 to the core academic subjects, the following subjects must be taught
+16 as applicable for grade levels and to the extent practicable in all
+17 public schools, the Caliente Youth Center, the Nevada Youth
+18 Training Center and any other state facility for the detention of
+19 children that is operated pursuant to title 5 of NRS:
+20 (a) The arts;
+21 (b) Computer education and technology;
+22 (c) Health; and
+23 (d) Physical education.
+24  If the State Board requires the completion of course work in a
+25 subject area set forth in this subsection for graduation from high
+26 school or promotion to the next grade, a public school shall offer the
+27 required course work. Except as otherwise provided for a course of
+28 study in health prescribed by subsection 1 of NRS 389.021 and the
+29 instruction prescribed by subsection 1 of NRS 389.064, unless a
+30 subject is required for graduation from high school or promotion to
+31 the next grade, a charter school is not required to comply with this
+32 subsection.
+33 4. Instruction in health and physical education provided
+34 pursuant to subsection 3 must include, without limitation,
+35 instruction concerning the importance of annual physical
+36 examinations by a provider of health care and the appropriate
+37 response to unusual aches and pains.
+38 5. Except as otherwise provided in subsection 6, in addition to
+39 the courses of study and credits required by subsection 2, a pupil
+40 enrolled in a public high school must enroll in:
+41 (a) Any additional courses of study and credits required by the
+42 State Board to receive a college and career ready high school
+43 diploma, including, without limitation, the courses of study and
+44 credits required to receive one of the endorsements described in
+45 subsection 3 of NRS 390.605; or
+-
+*AB86*
+
+– 8 –
+1 (b) Any additional courses of study and credits required to
+2 receive a diploma that is awarded by a school district and is
+3 equivalent to or more rigorous than a college and career ready high
+4 school diploma.
+5 6. A pupil is not required to enroll in the courses of study and
+6 credits required by subsection 5 if:
+7 (a) After the pupil’s ninth grade year, the pupil and, to the extent
+8 practicable, the parent or legal guardian of the pupil consult with a
+9 counselor and, to the extent practicable, an administrator, at the
+10 school in which the pupil is enrolled and the pupil, counselor and, if
+11 applicable, the parent or legal guardian and administrator, mutually
+12 agree to a modified course of study for the pupil and that modified
+13 course of study satisfies at least the requirements for a standard high
+14 school diploma, an adjusted diploma or an alternative diploma, as
+15 applicable; [or]
+16 (b) The pupil is enrolled in a career readiness program
+17 established pursuant to section 3 of this act and is enrolled in
+18 courses and participating in work activities in accordance with the
+19 career readiness plan established for the pupil; or
+20 (c) The pupil is a pupil with a disability and, in accordance with
+21 his or her individualized education program or a plan developed in
+22 accordance with section 504 of the Rehabilitation Act of 1973, 29
+23 U.S.C. § 794, is exempted from the requirement to enroll in the
+24 courses of study and credits required by this subsection.
+25 7. As used in this section, “individualized education program”
+26 has the meaning ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+27 Sec. 6. NRS 392.040 is hereby amended to read as follows:
+28 392.040 1. Except as otherwise provided by law, each parent,
+29 custodial parent, guardian or other person in the State of Nevada
+30 having control or charge of any child between the ages of 6 and 18
+31 years shall enroll the child in a public school and send the child to
+32 the public school for the full school day during all the time the
+33 public school is in session in the school district in which the child
+34 resides unless the child has graduated from high school.
+35 2. A child who is 5 years of age on or before August 1 of the
+36 school year, or if August 1 does not occur during the school year, on
+37 or before August 1 preceding the school year, may be admitted to
+38 kindergarten at the beginning of that school year, and the child’s
+39 enrollment must be counted for purposes of apportionment. If a
+40 child is not 5 years of age on or before August 1 of the school year,
+41 or if August 1 does not occur during a school year, on or before
+42 August 1 preceding the school year, the child must not be admitted
+43 to kindergarten.
+44 3. Except as otherwise provided in subsection 4, a child who is
+45 6 years of age on or before August 1 of the school year, or if
+-
+*AB86*
+
+– 9 –
+1 August 1 does not occur during a school year, on or before August 1
+2 preceding the school year must:
+3 (a) If the child has not completed kindergarten, be admitted to
+4 kindergarten at the beginning of that school year; or
+5 (b) If the child has completed kindergarten, be admitted to the
+6 first grade at the beginning of that school year,
+7  and the child’s enrollment must be counted for purposes of
+8 apportionment. If a child is not 6 years of age on or before August 1
+9 of the school year, or if August 1 does not occur during a school
+10 year, on or before August 1 preceding the school year, the child
+11 must not be admitted to the first grade until the beginning of the
+12 school year following the child’s sixth birthday.
+13 4. The parents, custodial parent, guardian or other person
+14 within the State of Nevada having control or charge of a child who
+15 is 5 years of age on or before August 1 of the school year, or if
+16 August 1 does not occur during a school year, on or before August 1
+17 preceding the school year may elect for the child not to enroll in and
+18 attend kindergarten during that year. The parents, custodial parent,
+19 guardian or other person who makes such an election shall file with
+20 the board of trustees of the appropriate school district a waiver in a
+21 form prescribed by the board.
+22 5. Whenever a child who is 6 years of age is enrolled in a
+23 public school, each parent, custodial parent, guardian or other
+24 person in the State of Nevada having control or charge of the child
+25 shall send the child to the public school for the full school day
+26 during all the time the school is in session. If the board of trustees of
+27 a school district has adopted a policy prescribing a minimum
+28 number of days of attendance for pupils enrolled in kindergarten or
+29 first grade pursuant to NRS 392.122, the school district shall
+30 provide to each parent and legal guardian of a pupil who elects to
+31 enroll his or her child in kindergarten or first grade a written
+32 document containing a copy of that policy and a copy of the policy
+33 of the school district concerning the withdrawal of pupils from
+34 kindergarten or first grade. Before the child’s first day of attendance
+35 at a school, the parent or legal guardian shall sign a statement on a
+36 form provided by the school district acknowledging or acknowledge
+37 via registration on an Internet website maintained by the school
+38 district that he or she has read and understands the policy
+39 concerning attendance, the child understands the policy concerning
+40 attendance and the parent or legal guardian, as applicable, has read
+41 and understands the policy concerning withdrawal of pupils from
+42 kindergarten or first grade. The parent or legal guardian shall
+43 comply with the applicable requirements for attendance. This
+44 requirement for attendance does not apply to any child under the age
+-
+*AB86*
+
+– 10 –
+1 of 6 years who has not yet been enrolled or has been formally
+2 withdrawn from enrollment in public school.
+3 6. A pupil who receives services outside of a public school
+4 pursuant to an individualized education program or a plan developed
+5 in accordance with section 504 of the Rehabilitation Act of 1973, 29
+6 U.S.C. § 794, shall be deemed to be in attendance at the public
+7 school and in compliance with the requirements for attendance set
+8 forth in this section during the time the pupil is receiving the
+9 services and is being transported to and from the public school to
+10 receive those services.
+11 7. A pupil who is enrolled in grade 12 in a public school and
+12 who is enrolled in a career readiness program established
+13 pursuant to section 3 of this act shall be deemed to be in
+14 attendance at the public school and in compliance with the
+15 requirements for attendance set forth in this section during the
+16 time the pupil is attending courses or participating in work
+17 activities outside of the normal school setting if the pupil is
+18 attending such courses or participating in such work activity in
+19 accordance with the career readiness plan established for the
+20 pupil and the regulations adopted by the State Board pursuant to
+21 section 3 of this act.
+22 8. Except as otherwise provided in subsection [8,] 9, a child
+23 who becomes a resident of this State after completing kindergarten
+24 or beginning first grade in another state in accordance with the laws
+25 of that state may be admitted to the grade the child was attending or
+26 would be attending had he or she remained a resident of the other
+27 state regardless of his or her age, unless the board of trustees of the
+28 school district determines that the requirements of this section are
+29 being deliberately circumvented.
+30 [8.] 9. Pursuant to the provisions of NRS 388F.010, a child
+31 who transfers to a school in this State from a school outside this
+32 State because of the military transfer of the parent or legal guardian
+33 of the child must be admitted to:
+34 (a) The grade, other than kindergarten, the child was attending
+35 or would be attending had he or she remained a resident of the other
+36 state, regardless of the child’s age.
+37 (b) Kindergarten, if the child was enrolled in kindergarten in
+38 another state in accordance with the laws of that state, regardless of
+39 the child’s age.
+40 [9.] 10. As used in this section, “kindergarten” includes:
+41 (a) A kindergarten established by the board of trustees of a
+42 school district pursuant to NRS 388.060;
+43 (b) A kindergarten established by the governing body of a
+44 charter school; and
+-
+*AB86*
+
+– 11 –
+1 (c) An authorized program of instruction for kindergarten
+2 offered in a child’s home pursuant to NRS 388.060.
+3 Sec. 7. The amendatory provisions of section 4 of this act do
+4 not apply to the calculation of the grade point average of a pupil
+5 enrolled in a public high school, including, without limitation, a
+6 charter school that operates as a high school, for a school year
+7 commencing before July 1, 2028.
+H
+-
+*AB86*

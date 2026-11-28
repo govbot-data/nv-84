@@ -1,0 +1,381 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 61
+SENATE BILL NO. 61–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF CHURCHILL COUNTY)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to fees applicable to
+public utilities. (BDR 31-577)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public utilities; authorizing cities and counties
+to impose fees on public utilities that are derived from
+revenue that is attributable to facilities for the generation
+of electricity located in their jurisdiction; revising
+provisions governing the public utilities upon which a city
+or county is authorized to impose fees; revising the
+information which a public utility that provides electric
+energy is required to submit to a city or county under
+certain circumstances; authorizing a county or city to
+impose or increase certain fees during the term of a
+current franchise agreement; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law regulates the fees which a city or county is authorized to impose
+2 upon a public utility for a business license, franchise or right-of-way over streets or
+3 other public areas. (NRS 354.59881-354.59889) Existing law prohibits a city or
+4 county from adopting an ordinance imposing or increasing a fee upon a public
+5 utility that: (1) applies to a public utility that does not derive revenue from
+6 customers located within the jurisdiction of city or county; or (2) is based upon any
+7 revenue of the public utility other than revenue from customers located within the
+8 jurisdiction of the city or county. With certain exceptions, existing law also
+9 prohibits a city or county from adopting an ordinance imposing or increasing a fee
+10 if, after adoption of the ordinance, the total cumulative amount of all fees the city or
+11 county imposes on a public utility to which the ordinance applies will exceed 5
+12 percent of the utility’s gross revenue from customers located within the jurisdiction
+-
+*SB61*
+
+– 2 –
+13 of the city or county. (NRS 354.59883) Section 3 of this bill excludes public
+14 utilities that provide electric energy from this existing limit on fees and instead
+15 prohibits a city or county from adopting an ordinance imposing or increasing a fee
+16 on a public utility that provides electric energy if, after adoption of the ordinance,
+17 the total cumulative amount of all fees the city or county imposes upon the utility
+18 will exceed the greater of: (1) five percent of the utility’s gross revenue from
+19 customers located within the city or county; or (2) the combined total of 2.5 percent
+20 of the utility’s gross revenue from customers located within the city or county and
+21 2.5 percent of the utility’s gross revenue that is attributable to facilities for the
+22 generation of electricity located in the city or county. Section 3 authorizes a city or
+23 county to impose or increase a fee which applies to a public utility which derives
+24 revenue which is attributable to facilities for the generation of electricity located
+25 within the city or county, regardless of whether the public utility derives revenue
+26 from customers located within the city or county. Section 3 prescribes the method
+27 for calculating the amount of gross revenue of a public utility that is attributable to
+28 facilities for the generation of electricity located in a city or county. Section 1 of
+29 this bill defines a term which is relevant to this calculation and sections 2 and 7 of
+30 this bill make that term applicable to the provisions of law regulating the fees
+31 which a city or county is authorized to impose upon a public utility. Sections 5 and
+32 6 of this bill limit the applicability of certain existing provisions to fees which are
+33 based on revenue derived from customers.
+34 Existing law requires a public utility to which an ordinance imposing or
+35 increasing a fee applies, or which intends to derive revenue from customers located
+36 within the county or city, to provide certain information to the city or county with
+37 respect to the utility’s operations. Existing law additionally requires each public
+38 utility to which an ordinance imposing or increasing a fee applies to provide to the
+39 city or county a quarterly statement regarding the revenue derived during that
+40 calendar quarter from customers located within the city or county. (NRS
+41 354.59885) Section 4 of this bill requires a public utility which intends to derive
+42 revenue from facilities for the generation of electricity in a city or county to provide
+43 the same information regarding its operations that would be required if the utility
+44 intended to derive revenue from customers in the city or county. Section 4 requires
+45 a public utility that provides electric energy to include in its quarterly statement to
+46 the city or county the percentage of the total electricity generated in this State
+47 during the calendar quarter which was generated within the city or county.
+48 Existing law prohibits a city or county from adopting an ordinance imposing or
+49 increasing a fee if that ordinance would alter the terms of any existing franchise
+50 agreement between the city or county and a public utility. (NRS 354.59883)
+51 Section 8 of this bill nonetheless authorizes a city or county to impose or increase a
+52 fee on a public utility that provides electric energy in accordance with the
+53 provisions of this bill governing fees derived from gross revenue that is attributable
+54 to facilities for the generation of electricity during the term of a franchise
+55 agreement which is in effect on July 1, 2027.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 354 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 “Total electricity generated in this State” means the total
+4 supply of electricity of a public utility that provides electric energy
+5 which was generated in this State, regardless of whether the
+-
+*SB61*
+
+– 3 –
+1 electricity was generated by the public utility or purchased from
+2 another person.
+3 Sec. 2. NRS 354.59881 is hereby amended to read as follows:
+4 354.59881 As used in NRS 354.59881 to 354.59889, inclusive,
+5 and section 1 of this act, unless the context otherwise requires, the
+6 words and terms defined in NRS 354.598812 to 354.598818,
+7 inclusive, and section 1 of this act have the meanings ascribed to
+8 them in those sections.
+9 Sec. 3. NRS 354.59883 is hereby amended to read as follows:
+10 354.59883 1. A city or county shall not adopt an ordinance
+11 imposing or increasing a fee:
+12 [1.] (a) If that ordinance would alter the terms of any existing
+13 franchise agreement between the city or county and a public utility.
+14 [2.] (b) That applies to any public utility which does not derive
+15 [revenue] :
+16 (1) Revenue from customers located within the jurisdiction
+17 of the city or county [.] ; or
+18 (2) If the public utility provides electric energy, revenue
+19 which is attributable to facilities for the generation of electricity
+20 located within the jurisdiction of the city or county.
+21 [3.] (c) If, after the adoption of the ordinance:
+22 [(a)] (1) Any part of a fee to which the ordinance applies will be
+23 based upon any revenue of a public utility other than [its] :
+24 (I) Its revenue from customers located within the
+25 jurisdiction of the city or county [.] ; or
+26 (II) If the public utility provides electric energy, its
+27 revenue that is attributable to facilities for the generation of
+28 electricity located within the jurisdiction of the city or county.
+29 [(b)] (2) The total cumulative amount of all fees the city or
+30 county imposes upon a public utility , other than a public utility
+31 described in paragraph (d) or (e), to which the ordinance applies
+32 will exceed:
+33 [(1)] (I) Except as otherwise provided in [subparagraph (2),]
+34 sub-subparagraph (II), 5 percent of the utility’s gross revenue from
+35 customers located within the jurisdiction of the city or county.
+36 [(2)] (II) For a public utility that sells or resells personal
+37 wireless services, 5 percent of its gross revenue from the first $15
+38 charged monthly for each line of access for each of its customers
+39 whose place of primary use is located within the jurisdiction of the
+40 city or county.
+41 (d) Except as otherwise provided in paragraph (e), the total
+42 cumulative amount of all fees the city or county imposes upon a
+43 public utility that provides electric energy will exceed:
+44 (1) Five percent of the utility’s gross revenue from
+45 customers located within the jurisdiction of the city or county; or
+-
+*SB61*
+
+– 4 –
+1 (2) The combination of 2.5 percent of the utility’s gross
+2 revenue from customers located within the jurisdiction of the city
+3 or county and 2.5 percent of the utility’s gross revenue that is
+4 attributable to facilities for the generation of electricity located
+5 within the jurisdiction of the city or county.
+6 (e) If the total cumulative amount of all fees the city or county
+7 imposes upon a public utility that provides electric energy or gas to
+8 customers located within the jurisdiction of the city or county will
+9 exceed:
+10 (1) Five percent of the utility’s gross revenue from the
+11 provision of gas service to customers located within the
+12 jurisdiction of the city or county; and
+13 (2) The greater of:
+14 (I) Five percent of the utility’s gross revenue from the
+15 provision of electric energy to customers located within the
+16 jurisdiction of the city or county; or
+17 (II) The combination of 2.5 percent of the utility’s gross
+18 revenue from the provision of electric energy to customers located
+19 within the jurisdiction of the city or county and 2.5 percent of the
+20 utility’s gross revenue that is attributable to facilities for the
+21 generation of electricity located within the jurisdiction of the city
+22 or county.
+23 2. For the purposes of paragraphs (d) and (e) of subsection 1,
+24 the amount of gross revenue of a public utility that is attributable
+25 to facilities for the generation of electricity located within the
+26 jurisdiction of a city or county is the product of the total gross
+27 revenue of the utility from electric customers located within this
+28 State multiplied by the percentage of the total electricity generated
+29 in this State which is generated within the jurisdiction of the city
+30 or county.
+31 Sec. 4. NRS 354.59885 is hereby amended to read as follows:
+32 354.59885 If a city or county adopts an ordinance imposing or
+33 increasing a fee:
+34 1. Each public utility to which the ordinance applies or which
+35 intends to derive revenue from customers or facilities for the
+36 generation of electricity located within the jurisdiction of the city or
+37 county shall, not later than 60 calendar days after the effective date
+38 of the ordinance or 30 calendar days before the public utility begins
+39 to provide electric energy, gas or a telecommunication service to
+40 those customers [,] or generate or purchase electricity generated at
+41 such a facility, whichever occurs later, provide to the city or county:
+42 (a) An acknowledgment that the public utility is operating or
+43 intends to operate within the jurisdiction of that city or county; and
+-
+*SB61*
+
+– 5 –
+1 (b) The date when the public utility began or intends to begin to
+2 derive revenue from customers or facilities for the generation of
+3 electricity located within the jurisdiction of the city or county.
+4 2. In addition to the requirements of subsection 1, each public
+5 utility to which the ordinance applies shall, not later than 30
+6 calendar days after the end of each calendar quarter, provide to the
+7 city or county a statement of [the] :
+8 (a) The amount of revenue the public utility derived during that
+9 calendar quarter from the sale of electric energy, gas or a
+10 telecommunication service to each of its customers located within
+11 the jurisdiction of that city or county [.] ; and
+12 (b) If the public utility provides electric energy, the percentage
+13 of the total electricity generated in this State during that calendar
+14 quarter which was generated within the jurisdiction of that city or
+15 county.
+16 3. The city or county shall, at no charge, provide to each public
+17 utility to which the ordinance applies any information that is
+18 necessary to identify each customer that is affected by the fee
+19 imposed or increased by the city or county, including the address of
+20 each customer. If the public utility requests the city or county to
+21 provide the information in a specific form, the city or county may
+22 charge a fee for the cost of providing the information in that form.
+23 4. Upon receipt of the information that the city or county is
+24 required to provide pursuant to the provisions of subsection 3, the
+25 public utility may indicate on the bills that it sends to its customers
+26 the fee that is imposed or increased by the city or county.
+27 5. A public utility that indicates the fee on the bills it sends to
+28 its customers pursuant to the provisions of subsection 4:
+29 (a) Shall be deemed to have complied with the provisions of this
+30 section and NRS 354.59887; and
+31 (b) Is not liable to the city or county for any damages for the
+32 failure to comply with the provisions of this section and
+33 NRS 354.59887,
+34  if it reasonably relies upon the information that it receives from
+35 the city or county pursuant to the provisions of subsection 3.
+36 Sec. 5. NRS 354.59887 is hereby amended to read as follows:
+37 354.59887 If a city or county adopts an ordinance imposing or
+38 increasing a fee:
+39 1. The entire amount of any fee to which the ordinance applies
+40 must be:
+41 (a) Imposed at the same rate upon each public utility that
+42 provides similar services within the jurisdiction of the city or
+43 county; and
+-
+*SB61*
+
+– 6 –
+1 (b) Paid by the public utility to the city or county in legal tender
+2 of the United States or in a check, draft or note that is payable in
+3 legal tender of the United States.
+4 2. The city or county:
+5 (a) Shall require each public utility to which the ordinance
+6 applies to pay quarterly the fees imposed upon it that it has collected
+7 from its customers.
+8 (b) May, to the extent it determines that it is impracticable to
+9 collect from a public utility to which the ordinance applies any of
+10 the fees imposed upon the public utility [,] which are based on
+11 revenue derived from customers, collect any of those fees directly
+12 from the customers of the public utility located within the
+13 jurisdiction of the city or county in proportion to the amount of
+14 revenue the public utility derives from each of those customers.
+15 (c) May, except as otherwise provided in this paragraph, assess
+16 combined penalties and interest of not more than 2 percent per
+17 month of the delinquent amount of any fee to which the ordinance
+18 applies. If a city annexes any land, it may not assess any penalties or
+19 interest pursuant to this paragraph regarding any fee imposed for the
+20 operation of a public utility within the annexed land during any
+21 period:
+22 (1) Before the effective date of the annexation; or
+23 (2) More than 30 days before the city provides the public
+24 utility with notice of the annexation,
+25  whichever occurs later.
+26 (d) May provide, by ordinance, that the fees imposed upon the
+27 public utility which are based on revenue derived from customers
+28 may be collected from a governmental entity of the State if that
+29 entity is a customer of the public utility.
+30 3. A public utility to which the ordinance applies shall, except
+31 for any fees collected by the city or county pursuant to paragraph (b)
+32 of subsection 2, collect the aggregate of all its fees imposed by the
+33 city or county which are based on revenue derived from customers
+34 directly from its customers located within the jurisdiction of the city
+35 or county in proportion to the amount of revenue the public utility
+36 derives from each of those customers. The fees may be shown on a
+37 customer’s bill individually or collectively.
+38 4. A public utility to which the ordinance applies shall not
+39 collect from a customer any penalties or interest assessed pursuant
+40 to paragraph (c) of subsection 2.
+41 Sec. 6. NRS 354.59889 is hereby amended to read as follows:
+42 354.59889 1. A city or county shall not change any of its
+43 fees which are based on revenue derived from customers except
+44 through the adoption of an ordinance which provides that the
+45 change does not become effective until at least 90 days after the city
+-
+*SB61*
+
+– 7 –
+1 or county complies with the provisions of subsection 3 of
+2 NRS 354.59885.
+3 2. The cumulative amount of any increases in fees imposed by
+4 a city or county which are based on revenue derived from
+5 customers during any period of 24 months must not exceed 1
+6 percent of the gross revenue of any public utility to which the
+7 increase applies from customers located within the jurisdiction of
+8 that city or county.
+9 Sec. 7. NRS 455.125 is hereby amended to read as follows:
+10 455.125 If an operator of a sewer main receives notice through
+11 an association for operators pursuant to paragraph (a) of subsection
+12 1 of NRS 455.110:
+13 1. For a proposed excavation or demolition, the operator of the
+14 sewer main shall provide the person responsible for the excavation
+15 or demolition with the operator’s best available information
+16 regarding the location of the connection of the sewer service lateral
+17 to the sewer main. The operator shall convey the information to the
+18 person responsible for the excavation or demolition in such manner
+19 as is determined by the operator which may include any one or more
+20 of the following methods, without limitation:
+21 (a) Identification of the location of the connection of the sewer
+22 service lateral to the sewer main;
+23 (b) Providing copies of documents relating to the location of the
+24 sewer service lateral within 2 working days; or
+25 (c) Placement of a triangular green marking along the sewer
+26 main or the edge of the public right-of-way, pointing toward the real
+27 property serviced by the sewer service lateral to indicate that the
+28 location of the sewer service lateral is unknown.
+29 2. The operator of a sewer main shall make its best efforts to
+30 comply with paragraph (a) or (c) of subsection 1 within 2 working
+31 days. If an operator of a sewer main cannot complete the
+32 requirements of paragraph (a) or (c) of subsection 1 within 2
+33 working days, then the operator and the person responsible for the
+34 excavation or demolition must mutually agree upon a reasonable
+35 amount of time within which the operator must comply.
+36 3. A government, governmental agency or political subdivision
+37 of a government that operates a sewer main:
+38 (a) Except as otherwise provided in subsection 4, in a county
+39 with a population of 52,000 or more may not charge a person
+40 responsible for excavation or demolition in a public right-of-way for
+41 complying with this section.
+42 (b) In a county with a population of less than 52,000 may charge
+43 a person responsible for excavation or demolition in a public right-
+44 of-way for complying with this section in an amount that does not
+45 exceed the actual costs for the operator for compliance with this
+-
+*SB61*
+
+– 8 –
+1 section. Costs assessed pursuant to this paragraph are not subject to
+2 the provisions of NRS 354.59881 to 354.59889, inclusive [.] , and
+3 section 1 of this act.
+4 4. A government, governmental agency or political subdivision
+5 that operates a sewer main in a county with a population of 52,000
+6 or more may charge a person responsible for excavation or
+7 demolition in a public right-of-way for complying with this section
+8 in an amount that does not exceed the actual costs for the operator
+9 for compliance with this section if:
+10 (a) The sewer system of the operator services not more than 260
+11 accounts; and
+12 (b) There is no natural gas pipeline located within the service
+13 area of the operator of the sewer main.
+14  Costs assessed pursuant to this subsection are not subject to the
+15 provisions of NRS 354.59881 to 354.59889, inclusive [.] , and
+16 section 1 of this act.
+17 5. If the operator of a sewer main has received the information
+18 required pursuant to NRS 455.131 or has otherwise identified the
+19 location of the sewer service lateral in the public right-of-way, then
+20 the operator of the sewer main shall be responsible thereafter to
+21 identify the location of the sewer service lateral from that
+22 information.
+23 Sec. 8. 1. Notwithstanding the provisions of subsection 1 of
+24 NRS 354.59883, a city or county may adopt or amend an ordinance
+25 imposing or increasing a fee imposed on a public utility that
+26 provides electric energy in accordance with the amendatory
+27 provisions of section 3 of this act during the term of a franchise
+28 agreement which is in effect on July 1, 2027.
+29 2. As used in this section:
+30 (a) “Fee” has the meaning ascribed to it in NRS 354.598814.
+31 (b) “Public utility” has the meaning ascribed to it in
+32 NRS 354.598817.
+33 Sec. 9. This act becomes effective on July 1, 2027.
+H
+-
+*SB61*

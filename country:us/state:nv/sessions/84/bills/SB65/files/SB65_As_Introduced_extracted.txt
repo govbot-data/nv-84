@@ -1,0 +1,1436 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE
+(§§ 3, 6, 8, 10, 17, 25, 26, 28, 29)
+S.B. 65
+SENATE BILL NO. 65–COMMITTEE ON NATURAL RESOURCES
+(ON BEHALF OF THE DEPARTMENT OF WILDLIFE)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Natural Resources
+SUMMARY—Revises provisions relating to the regulation of
+boating and wildlife activities. (BDR 45-166)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to governmental administration; revising
+provisions relating to the deferral of the use of a tag to
+hunt a big game mammal under certain circumstances;
+revising provisions relating to the fee for the issuance of
+duplicate licenses relating to wildlife; revising provisions
+relating to replacement tags for certain infected animals;
+revising the purposes for which the Department of
+Wildlife is authorized to use money received from fees
+for processing applications for tags; revising provisions
+relating to the fees charged for certain licenses, permits
+and tags relating to wildlife and for the ownership and
+operation of vessels; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the Board of Wildlife Commissioners (hereinafter
+2 “Commission”) to adopt regulations establishing a program through which, in part,
+3 a person who holds a tag to hunt a big game mammal in this State and who has
+4 proven that he or she qualifies under certain circumstances is authorized to defer
+5 use of his or her tag to the next applicable open season. (NRS 502.103) Section 2
+6 of this bill changes the relevant season to which such a tag may be deferred to the
+7 next open season which is determined by the Commission to be most similar to the
+8 season for which the tag was issued.
+9 Existing law requires the Commission to adopt regulations providing for the
+10 issuance of a duplicate license to replace an unexpired license that has been lost,
+11 stolen or destroyed and requires such regulations to specify a fee, which must not
+-
+*SB65*
+
+– 2 –
+12 exceed $10, for the issuance of a duplicate license. (NRS 502.110) Section 3 of this
+13 bill removes the limitation on the amount of the fee.
+14 Existing law requires a person who possesses a tag to hunt a big game mammal
+15 and kills an animal that is believed to be diseased and unfit for human consumption
+16 to follow certain procedures, including a requirement to provide the whole carcass
+17 of the big game mammal for inspection by certain persons. With certain exceptions,
+18 if the carcass is determined to be diseased and unfit for human consumption,
+19 existing law entitles the holder of the tag who provides the carcass to receive a
+20 replacement tag at no charge. (NRS 502.215) Section 7 of this bill denies
+21 entitlement to such a replacement tag in the circumstances in which a person
+22 provides for inspection the carcass of a mule deer, elk or moose which is infected
+23 with chronic wasting disease.
+24 Existing law requires the Department of Wildlife to issue a resident and
+25 nonresident 1-day permit to fish and a nonresident 1-day combination permit to fish
+26 and hunt upland game birds and migratory game birds and add consecutive days on
+27 such 1-day permits upon the payment of a fee for the 1-day permit and the payment
+28 of a fee for each consecutive day added to the permit. (NRS 502.240) Existing law
+29 also authorizes the Commission to adopt regulations setting forth the term of a
+30 permit. (NRS 502.030) Section 8 of this bill changes these 1-day permits to limited
+31 permits which consist of 1 or more consecutive calendar days in accordance with
+32 the term of the permit established by the regulations adopted by the Commission.
+33 Existing law requires the Department to account separately for the money
+34 received from fees for processing applications for tags and, with certain exceptions,
+35 to use that money only for the Department’s direct and indirect costs associated
+36 with: (1) the system of applications and drawings for tags; (2) the Department’s
+37 automated program for licensing and registration and titling of vessels; and (3) the
+38 issuance of licenses, permits and tags. (NRS 502.255) Section 12 of this bill adds to
+39 the list of authorized uses for such money: (1) conducting surveys of wildlife; (2)
+40 any quotas for a hunt; and (3) certain enforcement activities.
+41 With certain exceptions, existing law sets forth fees for certain licenses, permits
+42 and tags issued by the Department. (NRS 502.148, 502.240, 502.250, 502.370)
+43 Existing law additionally sets forth certain fees to be collected by the Department
+44 relating to the ownership of vessels and operation of vessels on the waters of this
+45 State. (NRS 488.075, 488.1795, 488.536) Sections 6, 8, 10, 17, 25, 28 and 29 of
+46 this bill remove the amounts for such fees from the existing statutes. Sections 8, 10,
+47 17, 25, 28 and 29 require the Commission to instead establish those fees by
+48 regulation and authorize the Commission, by regulation, to adjust those fees for
+49 inflation based on a prescribed formula. Section 30 of this bill requires the
+50 Commission, as soon as practicable on or after July 1, 2027, to establish by
+51 regulation initial fees that are required to be equal to the corresponding fees that
+52 existed in statute and regulation on June 30, 2027. Section 30 also provides
+53 temporary exceptions to the formula for inflationary adjustments for: (1) with
+54 certain exceptions, the first adjustment of such initial fees; and (2) the first three
+55 adjustments of certain initial fees that are applicable only to residents of this State.
+56 Sections 1, 4, 5, 9, 11, 13-16, 18-23, 26 and 27 of this bill make conforming
+57 changes to reflect the removal of the amounts of such fees from existing statute and
+58 section 24 of this bill makes a conforming change to refer to provisions that have
+59 been renumbered in section 25. Section 10 also includes additional tags in statute
+60 for which the fees are established in existing regulations.
+61 Section 31 of this bill provides that any fees that existed in statute or regulation
+62 on June 30, 2027, and are required to have initial fees established by regulations
+63 adopted by the Commission pursuant to section 30: (1) remain in effect, if in statute
+64 on that date, until the Commission has established such fees by regulation; or (2)
+65 are deemed to be the initial fees, if in regulation on that date, and remain in effect
+-
+*SB65*
+
+– 3 –
+66 until the Commission has adjusted such fees for inflation under the prescribed
+67 formula.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 502.072 is hereby amended to read as follows:
+2 502.072 The Department shall issue any license authorized
+3 under the provisions of this chapter, upon payment of the applicable
+4 fee established by regulation and collected pursuant to NRS
+5 502.240 and satisfactory proof, subject to the provisions of NRS
+6 417.0187, of the requisite facts to any bona fide resident of the State
+7 of Nevada who has incurred a service-connected disability which is
+8 considered to be 50 percent or more by the Department of Veterans
+9 Affairs and has received upon severance from service an honorable
+10 discharge or certificate of satisfactory service from the Armed
+11 Forces of the United States.
+12 Sec. 2. NRS 502.103 is hereby amended to read as follows:
+13 502.103 1. The Commission may adopt regulations
+14 establishing:
+15 (a) Conditions or events which are extenuating circumstances;
+16 (b) A process through which a big game hunter who claims an
+17 extenuating circumstance may provide documentation to the
+18 Department which shows that his or her condition or event qualifies
+19 as an extenuating circumstance;
+20 (c) A program through which a big game hunter who has proven
+21 that he or she qualifies for an extenuating circumstance pursuant to
+22 paragraph (b) may:
+23 (1) Transfer his or her tag to another person who is otherwise
+24 eligible to hunt a big game mammal in this State;
+25 (2) Defer his or her [use of the] tag to the next [applicable]
+26 open season [;] which is determined by the Commission to be most
+27 similar to the season for which the tag was issued; or
+28 (3) Return his or her tag to the Department for restoration by
+29 the Department of any bonus points that he or she used to obtain the
+30 tag that is being returned; and
+31 (d) A process through which a family member of a deceased big
+32 game hunter may provide documentation to the Department of the
+33 death of the big game hunter and transfer the tag of the deceased big
+34 game hunter to another person who is otherwise eligible to hunt a
+35 big game mammal in this State.
+36 2. If a big game hunter transfers his or her tag to another
+37 person pursuant to subparagraph (1) of paragraph (c) of subsection
+38 1, the big game hunter may not charge a fee or receive any
+39 compensation for such a transfer.
+-
+*SB65*
+
+– 4 –
+1 3. As used in this section:
+2 (a) “Big game hunter” means a person who holds a tag.
+3 (b) “Extenuating circumstance” means any injury, illness or
+4 other condition or event, as determined by the Commission, of a big
+5 game hunter or a family member of a big game hunter that causes
+6 the big game hunter to be unable to use his or her tag. The term
+7 includes, without limitation, the death of the big game hunter.
+8 (c) “Family member” means:
+9 (1) A spouse of the big game hunter;
+10 (2) A person who is related to the big game hunter within the
+11 first degree of consanguinity; or
+12 (3) A stepchild of the big game hunter.
+13 (d) “Tag” means a tag to hunt a big game mammal in this State.
+14 Sec. 3. NRS 502.110 is hereby amended to read as follows:
+15 502.110 1. Except as otherwise provided in subsection 2,
+16 [no] not more than one license of each class may be issued to any
+17 one person during each licensing period.
+18 2. The Commission shall adopt regulations providing for the
+19 issuance of a duplicate license to replace an unexpired license that
+20 has been lost, stolen or destroyed. The regulations must specify a fee
+21 [, which must not exceed $10,] for the issuance of a duplicate
+22 license. A duplicate license has the same effect, and is subject to the
+23 same conditions and restrictions, as the license it replaces.
+24 Sec. 4. NRS 502.142 is hereby amended to read as follows:
+25 502.142 1. The Commission shall adopt regulations to
+26 establish a program pursuant to which the Department will issue
+27 special incentive elk tags. The regulations must:
+28 (a) Set forth the application and annual review processes for the
+29 issuance of special incentive elk tags.
+30 (b) Require that an application for a special incentive elk tag
+31 must be accompanied by:
+32 (1) The fee [charged] for an elk tag established by regulation
+33 and collected pursuant to NRS 502.250; and
+34 (2) Any administrative fee charged in connection with the
+35 issuance of an elk tag pursuant to this chapter.
+36 (c) Provide for the issuance of a special incentive elk tag only to
+37 a person who:
+38 (1) Lawfully owns, leases or manages private land within an
+39 actual elk use area; and
+40 (2) If that private land blocks reasonable access to adjacent
+41 public land, provides reasonable access through the private land to
+42 allow a person or hunting party possessing a valid elk tag to hunt elk
+43 on the adjacent public land.
+44 (d) Establish criteria for the issuance of special incentive elk
+45 tags based upon:
+-
+*SB65*
+
+– 5 –
+1 (1) The number of elk using private land controlled by the
+2 applicant;
+3 (2) The number of days the elk use private lands of the
+4 applicant in a calendar year;
+5 (3) The total number of elk; and
+6 (4) Limiting the number of special incentive elk tags issued
+7 in each calendar year to not more than one-half of the bull elk tags
+8 issued in that calendar year,
+9  within the actual elk use area in the unit or units of the
+10 management area or areas in which the private land is located.
+11 (e) Provide that special incentive elk tags are valid for both
+12 sexes of elk.
+13 (f) Prohibit a person who has, within a particular calendar year,
+14 applied for or received compensation pursuant to NRS 504.165 as
+15 reimbursement for damage caused by elk to private land from
+16 applying, within the same calendar year, for a special incentive elk
+17 tag for the same private land.
+18 (g) Allow a group of owners, lessees and managers of private
+19 land to qualify for a special incentive elk tag for their combined
+20 lands.
+21 (h) Ensure that the issuance of special incentive elk tags will not
+22 result in the number of bull elk tags issued in any year being
+23 reduced to a number below the quota for bull elk tags established by
+24 the Commission for 1997.
+25 (i) Provide that a person to whom a special incentive elk tag is
+26 issued by the Commission pursuant to this section may:
+27 (1) If the person holds a valid hunting license issued by this
+28 State, use the special incentive elk tag himself or herself; or
+29 (2) Sell the special incentive elk tag to another person who
+30 holds a valid hunting license issued by this State at any price upon
+31 which the parties mutually agree.
+32 (j) Require that a person who is issued a special incentive elk tag
+33 must hunt:
+34 (1) During the open season for elk.
+35 (2) In the unit or units within the management area or areas
+36 in which the private land is located.
+37 (k) Provide for the appointment of an arbitration panel to resolve
+38 disputes between persons who apply for special incentive elk tags
+39 and the Department regarding the issuance of such tags.
+40 2. As used in this section, “actual elk use area” means an area
+41 in which elk live, as identified and designated by the Department.
+42 Sec. 5. NRS 502.145 is hereby amended to read as follows:
+43 502.145 1. An owner, lessee or manager of private land in
+44 this State may apply to the Department for the issuance to him or
+45 her of one or more deer or antelope tags as provided in this section.
+-
+*SB65*
+
+– 6 –
+1 The tags must be issued as compensation for damage caused by deer
+2 or antelope to the private land or to any improvements thereon.
+3 2. An application made pursuant to this section must:
+4 (a) Be made in the form prescribed by the Department;
+5 (b) Establish to the satisfaction of the Department that the
+6 applicant has sustained damage of the kind described in subsection
+7 1; and
+8 (c) Be accompanied by the fee [charged] established by
+9 regulation and collected for the tags pursuant to NRS 502.250 and
+10 any fee charged for administrative costs.
+11 3. The Department shall review the application, may conduct
+12 any investigation it deems appropriate and, if it approves the
+13 application, shall issue to the applicant not more than one tag for
+14 each 50 animals present on the private land owned, leased or
+15 managed by the applicant. Both deer and antelope tags may be
+16 issued to an applicant.
+17 4. A tag issued as compensation for damage pursuant to this
+18 section:
+19 (a) May be used by the owner, lessee or manager of the private
+20 land if the owner, lessee or manager holds a valid Nevada hunting
+21 license, or may be sold by that person to any holder of a valid
+22 Nevada hunting license at any price mutually agreed upon;
+23 (b) Except as otherwise provided in subparagraph (2) of
+24 paragraph (c), must be used on the private land or in the unit or units
+25 within the management area or areas in which the private land is
+26 located; and
+27 (c) May only be used during:
+28 (1) The open season for the species for which the tag is
+29 issued; or
+30 (2) A season prescribed by regulation of the Commission for
+31 the use of such tags only on the private land.
+32 5. As a condition of receiving a tag from the Department
+33 pursuant to this section, an owner, lessee or manager who is
+34 lawfully in control of private land that blocks access to adjacent
+35 public land must provide access to the public land during the
+36 hunting season to a person or hunting party with a tag for the
+37 purpose of hunting on the public land.
+38 6. Insofar as they are consistent with this section, the
+39 provisions of this title and of the regulations adopted by the
+40 Commission apply to the issuance and use of tags pursuant to this
+41 section. The Commission:
+42 (a) Shall by regulation establish the maximum number of tags
+43 which may be issued annually by the Department pursuant to this
+44 section, which must not exceed 2.5 percent of the total number of
+-
+*SB65*
+
+– 7 –
+1 deer and antelope tags which are authorized for issuance annually
+2 throughout the State; and
+3 (b) May adopt any other regulations it deems necessary to carry
+4 out the provisions of this section.
+5 Sec. 6. NRS 502.148 is hereby amended to read as follows:
+6 502.148 1. Except as otherwise provided in this subsection,
+7 any person who wishes to apply for a restricted nonresident deer tag
+8 pursuant to NRS 502.147 must complete an application on a form
+9 prescribed and furnished by the Department. A licensed master
+10 guide may complete the application for an applicant. The
+11 application must be signed by the applicant and the master guide
+12 who will be responsible for conducting the restricted nonresident
+13 deer hunt.
+14 2. The application must be accompanied by [a] the fee [for the
+15 tag of $300,] established by regulation pursuant to NRS 502.250
+16 plus any other fees which the Department may require. The
+17 Commission shall establish the time limits and acceptable methods
+18 for submitting such applications to the Department.
+19 3. Any application for a restricted nonresident deer tag which
+20 contains an error or omission must be rejected and the fee for the tag
+21 returned to the applicant.
+22 4. A person who is issued a restricted nonresident deer tag is
+23 not eligible to apply for any other deer tag issued in this State for the
+24 same hunting season as that restricted nonresident deer hunt.
+25 5. All fees collected pursuant to this section must be deposited
+26 with the State Treasurer for credit to the Wildlife Account in the
+27 State General Fund.
+28 Sec. 7. NRS 502.215 is hereby amended to read as follows:
+29 502.215 1. If any person who possesses a tag to hunt a big
+30 game mammal kills an animal that is believed to be diseased and
+31 unfit for human consumption, the person shall place his or her tag
+32 on the carcass or validate the tag in accordance with NRS 502.150
+33 and any regulations adopted by the Commission pursuant to NRS
+34 502.160 and provide the whole carcass for inspection by an
+35 authorized representative of the Department or, at the person’s own
+36 expense, by a veterinarian licensed to practice in Nevada. Except as
+37 otherwise provided in this subsection [,] or subsection 2, the holder
+38 of the tag who provides the carcass for such an inspection is entitled,
+39 if the carcass is diseased and unfit for human consumption, to
+40 receive at no charge another tag as a replacement for the carcass
+41 determined to be diseased and unfit for consumption. The holder
+42 shall choose whether the replacement tag is to be issued for the
+43 current hunting season or for the next similar season in the
+44 following year. If the holder chooses to retain the head, antlers,
+45 carcass, horns or hide of the animal, and the authorized
+-
+*SB65*
+
+– 8 –
+1 representative of the Department approves the retention, the holder
+2 shall be deemed to waive any claim the holder may have had for the
+3 issuance of a replacement tag.
+4 2. A person who provides the carcass of a mule deer, elk or
+5 moose which is infected with chronic wasting disease for
+6 inspection is not entitled to a replacement tag issued pursuant to
+7 subsection 1.
+8 3. A replacement tag issued pursuant to subsection 1 for the
+9 current hunting season is valid for:
+10 (a) The entire remaining portion of the season for which the
+11 original tag was issued; or
+12 (b) If the original tag was issued for a period of a split season,
+13 the entire remaining portion of the period for which the original tag
+14 was issued or the entire following period, if any.
+15 [3.] 4. A replacement tag issued pursuant to subsection 1 must
+16 be:
+17 (a) Issued for the same unit for which the original tag was
+18 issued.
+19 (b) Used in the same manner as or pursuant to the same
+20 conditions or restrictions applicable to the original tag.
+21 [4.] 5. The Commission shall adopt by regulation:
+22 (a) A procedure for the inspection and verification of the
+23 condition of such a carcass;
+24 (b) Requirements for the disposal of such a carcass if it is
+25 determined to be diseased and unfit for human consumption;
+26 (c) Requirements for the disposition of the hide and the antlers
+27 or horns of the animal; and
+28 (d) Except as otherwise provided in subsection [2,] 3, a
+29 procedure for the issuance of a replacement tag pursuant to this
+30 section.
+31 [5.] 6. For the purposes of this section, “split season” means a
+32 season which is divided into two or more periods.
+33 Sec. 8. NRS 502.240 is hereby amended to read as follows:
+34 502.240 1. The Department shall issue:
+35 (a) Resident licenses and limited permits pursuant to this section
+36 to any person who is a resident of this State pursuant to
+37 NRS 502.015.
+38 (b) Nonresident licenses and limited permits pursuant to this
+39 section to any person who does not qualify as a resident of this State
+40 pursuant to NRS 502.015.
+41 2. A limited permit issued pursuant to this section must be for
+42 1 or more consecutive calendar days in accordance with the term
+43 of the permit established by the regulations adopted by the
+44 Commission pursuant to NRS 502.030.
+-
+*SB65*
+
+– 9 –
+1 3. Except as otherwise provided in NRS 504.390, the
+2 Department shall issue [a license] the following licenses or [permit]
+3 limited permits to any person who is 18 years or older upon the
+4 payment of the [following] applicable fee established by
+5 regulations adopted by the Commission for:
+6 (a) A resident annual fishing license . [ ................................. $40]
+7 (b) A resident [1-day] limited permit to fish . [ .......................... 9
+8 Each consecutive day added to a resident 1-day
+9 permit to fish ......................................................................... 3]
+10 (c) A resident annual hunting license . [ .................................. 38]
+11 (d) A resident annual combination hunting and
+12 fishing license . [ ............................................................................ 75]
+13 (e) A resident trapping license . [ ............................................. 40]
+14 (f) A resident fur dealer’s license . [ ........................................ 63]
+15 (g) A resident master guide’s license . [ ................................ 750]
+16 (h) A resident subguide’s license . [ ...................................... 125]
+17 (i) A nonresident annual fishing license . [ .............................. 80]
+18 (j) A nonresident annual license to fish solely in the
+19 reciprocal waters of the Colorado River, Lake Mead,
+20 Lake Mojave, Lake Tahoe and Topaz Lake . [ .............................. 30]
+21 (k) A nonresident [1-day] limited permit to fish . [ .................. 18
+22 Each consecutive day added to a nonresident 1-
+23 day permit to fish ................................................................... 7]
+24 (l) A nonresident annual combination hunting and
+25 fishing license . [ .......................................................................... 155]
+26 (m) A nonresident trapping license . [ ................................... 188]
+27 (n) A nonresident fur dealer’s license . [ ............................... 125]
+28 (o) A nonresident master guide’s license . [ ....................... 1,500]
+29 (p) A nonresident subguide’s license . [ ................................ 250]
+30 (q) A nonresident [1-day] limited combination
+31 permit to fish and hunt upland game birds and
+32 migratory game birds . [ .................................................................. 23
+33 Each consecutive day added to a nonresident 1-
+34 day combination permit to fish and hunt upland
+35 game birds and migratory game birds .................................... 8
+36 3.] 4. The Department shall issue [a license] the following
+37 licenses to any person who is at least 12 years of age but less than
+38 18 years of age upon payment of the [following] applicable fee
+39 established by regulations adopted by the Commission for:
+40 (a) A resident youth combination hunting and
+41 fishing license . [ .......................................................................... $15]
+42 (b) A resident youth trapping license . [ .................................. 15]
+43 (c) A nonresident youth combination hunting and
+44 fishing license . [ ............................................................................. 15
+-
+*SB65*
+
+– 10 –
+1 4.] 5. Except as otherwise provided in subsection [5,] 6, the
+2 Department shall issue an annual resident specialty combination
+3 hunting and fishing license pursuant to this chapter upon satisfactory
+4 proof of the requisite facts and the payment of a fee [of $15]
+5 established by regulations adopted by the Commission to:
+6 (a) Any person who has been considered to be a resident of this
+7 State pursuant to NRS 502.015 immediately preceding the date of
+8 application for the license and is 65 years of age or older.
+9 (b) Any person who is a resident of this State pursuant to NRS
+10 502.015 and who has a severe physical disability.
+11 (c) Any person who is a resident of this State pursuant to NRS
+12 502.015 and who has incurred a service-connected disability
+13 specified in NRS 502.072.
+14 [5.] 6. The Department shall issue an annual resident specialty
+15 combination hunting and fishing license pursuant to this chapter
+16 upon satisfactory proof of the requisite facts and the payment of a
+17 fee [of $10] established by regulations adopted by the Commission
+18 to any resident Native American of this State pursuant to
+19 NRS 502.280.
+20 [6.] 7. The Department shall issue to any person, without
+21 regard to residence, upon the payment of [a] the applicable fee [of:
+22 For a] established by regulations adopted by the Commission:
+23 (a) A noncommercial license for the possession of
+24 live wildlife . [ ............................................................................... $15
+25 For a]
+26 (b) A commercial or private shooting preserve [ .................... 125
+27 For a] license.
+28 (c) A commercial license for the possession of live
+29 wildlife . [ ...................................................................................... 500
+30 For a]
+31 (d) A live bait dealer’s permit . [............................................... 44
+32 For a]
+33 (e) A competitive field trials permit . [ ..................................... 31
+34 For a]
+35 (f) A permit to train dogs or falcons . [ ..................................... 15
+36 For a]
+37 (g) A 1-year falconry license . [ ................................................ 38
+38 For a]
+39 (h) A 3-year falconry license . [ ................................................ 94
+40 For an]
+41 (i) An importation permit . [ ..................................................... 15
+42 For an]
+43 (j) An import eligibility permit . [ ............................................. 31
+44 For an]
+45 (k) An exportation permit . [ ..................................................... 15
+-
+*SB65*
+
+– 11 –
+1 For any]
+2 (l) Any other special permit . [issued by the Department, a fee
+3 not to exceed the highest fee established for any other special permit
+4 set by the Commission.
+5 7.] 8. The Commission may only increase or decrease by
+6 regulation a fee established by regulation pursuant to this section
+7 in an amount rounded to the nearest whole dollar that is not less
+8 than 90 percent and not more than 125 percent of the amount
+9 calculated by adding the current amount of the fee in regulation to
+10 the product of the current amount of the fee multiplied by the
+11 percentage increase or decrease in the annual average consumer
+12 price inflation index between:
+13 (a) The calendar year immediately preceding the calendar year
+14 in which the current amount of the fee was established; and
+15 (b) The calendar year immediately preceding the calendar year
+16 in which the increase or decrease to the current amount of the fee
+17 is proposed to be made.
+18 9. As used in this section [, “severe] :
+19 (a) “Consumer price inflation index” means the Consumer
+20 Price Index for All Urban Consumers, West Region (All Items) as
+21 published by the United States Department of Labor or, if that
+22 index ceases to be published by the United States Department of
+23 Labor, the published index selected by the Department of Taxation
+24 pursuant to subsection 11 of NRS 361.091.
+25 (b) “Severe physical disability” means a physical disability
+26 which materially limits a person’s ability to engage in gainful
+27 employment.
+28 Sec. 9. NRS 502.242 is hereby amended to read as follows:
+29 502.242 1. On or before August 30 of each year, an amount
+30 of money which is equal to 5.25 percent of the fees [charged]
+31 established by regulation and collected pursuant to NRS 502.240
+32 during the immediately preceding fiscal year for hunting, trapping,
+33 fishing or combination hunting and fishing licenses or limited
+34 permits [pursuant to NRS 502.240] must be accounted for
+35 separately, deposited with the State Treasurer for credit to the
+36 Wildlife Account and, except as otherwise provided in this
+37 subsection and NRS 502.294 and 502.310, used by the Department
+38 for the purposes of wildlife habitat rehabilitation and restoration.
+39 Each year, not more than 18 percent of the money credited to the
+40 Wildlife Account from any revenue received pursuant to this
+41 subsection may be used to monitor wildlife and its habitat for those
+42 purposes.
+43 2. The money in the Wildlife Account credited pursuant to this
+44 section remains in the Account and does not revert to the State
+45 General Fund at the end of any fiscal year.
+-
+*SB65*
+
+– 12 –
+1 Sec. 10. NRS 502.250 is hereby amended to read as follows:
+2 502.250 1. The [amount of the fee that must be charged]
+3 Commission shall establish by regulation fees to be collected for
+4 the following tags [is:] :
+5 (a) Resident deer tag . [.......................................................... $30]
+6 (b) Resident antelope with horns shorter than its
+7 ears tag . [ ...................................................................................... 60]
+8 (c) Resident antelope with horns longer than its ears tag.
+9 (d) Resident antlered elk tag . [ ............................................. 120]
+10 (e) Resident antlerless elk tag.
+11 (f) Resident spike tag.
+12 (g) Resident ewe bighorn sheep tag . [ ................................... 120]
+13 (h) Resident ram bighorn sheep tag.
+14 (i) Resident mountain goat tag . [ .......................................... 120]
+15 (j) Resident mountain lion tag . [ ............................................. 25]
+16 (k) Resident turkey tag.
+17 (l) Nonresident deer tag . [ ..................................................... 240]
+18 (m) Restricted nonresident deer tag.
+19 (n) Nonresident antelope with horns shorter than
+20 its ears tag . [................................................................................ 300]
+21 (o) Nonresident antelope with horns longer than its ears tag.
+22 (p) Nonresident antlered elk tag . [ ..................................... 1,200]
+23 (q) Nonresident antlerless elk tag . [ ...................................... 500]
+24 (r) Nonresident ewe bighorn sheep tag . [ ........................... 1,200]
+25 (s) Nonresident ram bighorn sheep tag.
+26 (t) Nonresident mountain goat tag . [ .................................. 1,200]
+27 (u) Nonresident mountain lion tag . [ .................................... 100]
+28 (v) Nonresident turkey tag.
+29 2. The [amount of the fee for other resident or nonresident big
+30 game tags must not exceed the highest fee for a resident or
+31 nonresident big game tag established pursuant to this section.
+32 3. The amount of the fee for a tag determined to be necessary
+33 by the] Commission [for other species pursuant to NRS 502.130
+34 must not exceed the highest fee] shall establish by regulation fees
+35 to be collected for [a resident or nonresident tag established
+36 pursuant to this section.
+37 4. A fee not to exceed $10 may be charged for] processing an
+38 application for [a] :
+39 (a) A game species or permit other than an application for an
+40 elk. [A fee of not less than $5 but not more than $15 must be
+41 charged for processing an application for an] ; and
+42 (b) An elk, $5 of which must be deposited with the State
+43 Treasurer for credit to the Wildlife Account in the State General
+44 Fund and used for the prevention and mitigation of damage caused
+45 by elk or game mammals not native to this State.
+-
+*SB65*
+
+– 13 –
+1 3. The Commission may only increase or decrease by
+2 regulation a fee established by regulation pursuant to this section
+3 in an amount rounded to the nearest whole dollar that is not less
+4 than 90 percent and not more than 125 percent of the amount
+5 calculated by adding the current amount of the fee in regulation to
+6 the product of the current amount of the fee multiplied by the
+7 percentage increase or decrease in the annual average consumer
+8 price inflation index between:
+9 (a) The calendar year immediately preceding the calendar year
+10 in which the current amount of the fee was established; and
+11 (b) The calendar year immediately preceding the calendar year
+12 in which the increase or decrease to the current amount of the fee
+13 is proposed to be made.
+14 4. A fee of not less than $15 and not more than $50 must be
+15 charged for processing an application for a Silver State Tag.
+16 5. The Commission may accept sealed bids for, or award
+17 through an auction or a Silver State Tag Drawing, or any
+18 combination thereof, not more than 15 big game tags and not more
+19 than 5 wild turkey tags each year. To reimburse the Department for
+20 the cost of managing wildlife and administering and conducting the
+21 bid, auction or Silver State Tag Drawing, not more than 18 percent
+22 of the total amount of money received from the bid, auction or
+23 Silver State Tag Drawing may be deposited with the State Treasurer
+24 for credit to the Wildlife Account in the State General Fund. Any
+25 amount of money received from the bid, auction or Silver State Tag
+26 Drawing that is not so deposited must be deposited with the State
+27 Treasurer for credit to the Wildlife Heritage Account in the State
+28 General Fund in accordance with the provisions of NRS 501.3575.
+29 6. The Commission may by regulation establish an additional
+30 drawing for big game tags, which may be entitled the Partnership in
+31 Wildlife Drawing. To reimburse the Department for the cost of
+32 managing wildlife and administering and conducting the drawing,
+33 not more than 18 percent of the total amount of money received
+34 from the drawing may be deposited with the State Treasurer for
+35 credit to the Wildlife Account in the State General Fund. Except as
+36 otherwise provided by regulations adopted by the Commission
+37 pursuant to subsection 7, the money received by the Department
+38 from applicants in the drawing who are not awarded big game tags
+39 must be deposited with the State Treasurer for credit to the Wildlife
+40 Heritage Account in accordance with the provisions of
+41 NRS 501.3575.
+42 7. The Commission may adopt regulations which authorize the
+43 return of all or a portion of any fee collected from a person pursuant
+44 to the provisions of this section.
+45 8. As used in this section:
+-
+*SB65*
+
+– 14 –
+1 (a) “Antelope with horns longer than its ears” means any
+2 pronghorn antelope having at least one horn that is longer than
+3 either ear of the antelope.
+4 (b) “Antelope with horns shorter than its ears” means any
+5 pronghorn antelope without horns or with both horns that are
+6 shorter than its ears.
+7 (c) “Consumer price inflation index” has the meaning
+8 ascribed to it in NRS 502.240.
+9 Sec. 11. NRS 502.253 is hereby amended to read as follows:
+10 502.253 1. In addition to any fee [charged] established by
+11 regulation and collected pursuant to NRS 502.250, a fee of $3 must
+12 be charged for processing each application for a game tag, the
+13 revenue from which must be accounted for separately, deposited
+14 with the State Treasurer for credit to the Wildlife Account in the
+15 State General Fund and used by the Department, at the direction of
+16 the applicant, for costs related to:
+17 (a) Developing and implementing an annual program for the
+18 lethal removal of predatory wildlife; or
+19 (b) Developing and implementing an annual program for the
+20 improvement of wildlife habitat and research or management
+21 activities beneficial to nonpredatory game species.
+22 2. The Department of Wildlife is hereby authorized to expend a
+23 portion of the money collected pursuant to subsection 1 to enable
+24 the State Department of Agriculture to develop and carry out the
+25 programs described in subsection 1.
+26 3. Any program developed or wildlife management activity or
+27 research conducted pursuant to this section must be developed or
+28 conducted under the guidance of the Commission in accordance
+29 with the provisions of subsection 4 and the policies adopted by the
+30 Commission pursuant to NRS 501.181.
+31 4. The Department, in adopting any program for the lethal
+32 removal of predatory wildlife developed pursuant to this section,
+33 shall first consider the recommendations of the Commission and the
+34 State Predatory Animal and Rodent Committee created by
+35 NRS 567.020.
+36 5. The money in the Wildlife Account credited pursuant to this
+37 section remains in the Account and does not revert to the State
+38 General Fund at the end of any fiscal year.
+39 Sec. 12. NRS 502.255 is hereby amended to read as follows:
+40 502.255 The Department shall account separately for the
+41 money received from fees for processing applications for tags and,
+42 except as otherwise provided in NRS 502.253, use that money only
+43 for the Department’s direct and indirect costs associated with:
+44 1. [The system of applications] Applications and drawings for
+45 tags;
+-
+*SB65*
+
+– 15 –
+1 2. The [Department’s automated program for] licensing and
+2 registration and titling of vessels; [and]
+3 3. The issuance of licenses, permits and tags [.] ;
+4 4. Conducting surveys of wildlife;
+5 5. Any quotas for a hunt established by the Commission; and
+6 6. The enforcement of any provisions of law relating to the
+7 activities described in subsections 1 to 5, inclusive.
+8 Sec. 13. NRS 502.280 is hereby amended to read as follows:
+9 502.280 1. Any resident Native American of the State of
+10 Nevada may apply for a specialty combination fishing and hunting
+11 license. When applying for a specialty combination fishing and
+12 hunting license, the resident Native American [shall] must exhibit a
+13 document issued in this State by the chair of a tribal council or chief
+14 of a Native American tribe, or an officer of a reservation, colony or
+15 educational institution, stating that the bearer is a resident Native
+16 American of the State of Nevada.
+17 2. The Department shall issue a specialty combination fishing
+18 and hunting license to a resident Native American pursuant to
+19 subsection [5] 6 of NRS 502.240 pursuant to the same methods as
+20 the Department issues a specialty combination fishing and hunting
+21 license to a person pursuant to subsection [4] 5 of NRS 502.240.
+22 3. Before hunting for deer or big game off an Indian
+23 reservation in this State, all Native Americans must secure resident
+24 deer tags or other resident big game tags and pay the fee [provided
+25 therefor in] established by regulation and collected pursuant to
+26 NRS 502.250.
+27 4. If the Department is considering whether to make any
+28 recommendations for proposed legislation relating to any fishing
+29 and hunting rights of a resident Native American or any Native
+30 American tribe in this State, the Department shall, in accordance
+31 with regulations adopted by the Commission:
+32 (a) Provide notice of the proposed action to each of those tribes
+33 or any other person specified in those regulations; and
+34 (b) Consult with each of those tribes and persons concerning the
+35 proposed action.
+36 5. Upon request by the Department, the Department of Native
+37 American Affairs may provide information or assistance to the
+38 Department in carrying out the provisions of this section.
+39 6. The Commission shall adopt regulations to carry out the
+40 provisions of this section.
+41 Sec. 14. NRS 502.294 is hereby amended to read as follows:
+42 502.294 On or before August 30 of each year, an amount of
+43 money which is equal to 3.5 percent of the fees [charged]
+44 established by regulation and collected pursuant to NRS 502.240
+45 during the immediately preceding fiscal year for hunting, fishing or
+-
+*SB65*
+
+– 16 –
+1 combination hunting and fishing licenses or limited permits
+2 [pursuant to NRS 502.240] must be deposited with the State
+3 Treasurer for credit to the Wildlife Account in the State General
+4 Fund. The Department shall maintain separate accounting records
+5 for the receipt and expenditure of that money. An amount not to
+6 exceed 10 percent of that money may be used to reimburse the
+7 Department for the cost of administering any project approved
+8 pursuant to NRS 502.296. This amount is in addition to
+9 compensation allowed persons authorized to issue and sell licenses.
+10 Sec. 15. NRS 502.310 is hereby amended to read as follows:
+11 502.310 On or before August 30 of each year, an amount of
+12 money which is equal to 1 percent of the fees [charged] established
+13 by regulation and collected pursuant to NRS 502.240 during the
+14 immediately preceding fiscal year for hunting, fishing or
+15 combination hunting and fishing licenses or limited permits
+16 [pursuant to NRS 502.240] must be deposited with the State
+17 Treasurer for credit to the Wildlife Account in the State General
+18 Fund. The Department shall maintain separate accounting records
+19 for the receipt and expenditure of that money. An amount not to
+20 exceed 10 percent of that money may be used to reimburse the
+21 Department for the cost of administering any projects for waterfowl
+22 approved pursuant to NRS 502.322. This amount is in addition to
+23 compensation allowed persons authorized to issue and sell licenses.
+24 Sec. 16. NRS 502.3262 is hereby amended to read as follows:
+25 502.3262 On or before August 30 of each year, an amount of
+26 money which is equal to 8.5 percent of the fees [charged]
+27 established by regulation and collected pursuant to NRS 502.240
+28 during the immediately preceding fiscal year for hunting, fishing or
+29 combination hunting and fishing licenses or limited permits
+30 [pursuant to NRS 502.240] must be deposited with the State
+31 Treasurer for credit to the Wildlife Account in the State General
+32 Fund. The Department shall maintain separate accounting records
+33 for the receipt and expenditure of that money. An amount not to
+34 exceed 10 percent of that money may be used to reimburse the
+35 Department for the cost of administering the trout program and any
+36 purpose specified in NRS 502.3264. This amount is in addition to
+37 the compensation allowed persons authorized to issue and sell
+38 licenses.
+39 Sec. 17. NRS 502.370 is hereby amended to read as follows:
+40 502.370 1. [A] Except as otherwise provided in subsection
+41 8, a license to practice taxidermy is required before any person may
+42 perform taxidermal services for others on any wildlife or their parts,
+43 nests or eggs.
+-
+*SB65*
+
+– 17 –
+1 2. Annual licenses must be issued by the Department to
+2 applicants who satisfy the requirements established by the
+3 Department and pay [a] the applicable fee [of:
+4 Fee] established by regulations adopted by the Commission to
+5 practice [commercial] :
+6 (a) Commercial taxidermy . [ ................................................. $44
+7 Fee to practice noncommercial]
+8 (b) Noncommercial taxidermy . [ ............................................ 20]
+9 3. Any person who wishes to obtain a license to practice
+10 taxidermy must apply for the license on an application form
+11 provided by the Department. The applicant must provide such
+12 information on the form as the Commission may require by
+13 regulation.
+14 4. The Commission may only increase or decrease by
+15 regulation a fee established by regulation pursuant to this section
+16 in an amount rounded to the nearest whole dollar that is not less
+17 than 90 percent and not more than 125 percent of the amount
+18 calculated by adding the current amount of the fee in regulation to
+19 the product of the current amount of the fee multiplied by the
+20 percentage increase or decrease in the annual average consumer
+21 price inflation index between:
+22 (a) The calendar year immediately preceding the calendar year
+23 in which the current amount of the fee was established; and
+24 (b) The calendar year immediately preceding the calendar year
+25 in which the increase or decrease to the current amount of the fee
+26 is proposed to be made.
+27 5. The Commission may adopt regulations governing the
+28 licensing of taxidermists and the practice of taxidermy, including:
+29 (a) The receipt, possession, transportation, identification,
+30 purchase and sale of wildlife or parts thereof to be or which have
+31 been processed by a taxidermist;
+32 (b) The maintenance and submission of written records; and
+33 (c) Any other matter concerning the practice, conduct and
+34 operating procedures of taxidermists as the Commission may deem
+35 necessary.
+36 [5.] 6. A person who is authorized to enforce the provisions of
+37 this title may enter the facilities of a licensee at any reasonable hour
+38 and inspect the licensee’s operations and records.
+39 [6.] 7. If a licensee is convicted of a violation of any provision
+40 of this title or the regulations adopted by the Commission, the
+41 Commission may revoke his or her license and may refuse to issue
+42 another license to him or her for a period not to exceed 5 years.
+43 [7.] 8. The provisions of this section do not apply to
+44 institutions of learning of this State or of the United States, or to
+-
+*SB65*
+
+– 18 –
+1 research activities conducted exclusively for scientific purposes, or
+2 for the advancement of agriculture, biology or any of the sciences.
+3 9. As used in this section, “consumer price inflation index”
+4 has the meaning ascribed to it in NRS 502.240.
+5 Sec. 18. NRS 502.400 is hereby amended to read as follows:
+6 502.400 1. Except as otherwise provided in subsection 2, it is
+7 unlawful for any person to hunt in the Carson Lake Wildlife
+8 Management Area unless, at the time of entry and while hunting, the
+9 person carries upon his or her person:
+10 (a) An unexpired permit issued for that purpose on a form
+11 specified by the Department; or
+12 (b) Any other documentation specified by the Department as
+13 proof that the person has paid to the Department, for the period of
+14 licensing that includes the time the person is hunting, a fee that is
+15 equal to the amount of the fee required pursuant to subsection 4 for
+16 a seasonal permit or daily permit, as appropriate.
+17 2. The provisions of subsection 1 do not apply to a person
+18 under 16 years of age who is accompanied by a person who is
+19 carrying upon his or her person the permit or documentation
+20 required pursuant to subsection 1.
+21 3. A permit issued pursuant to subsection 1 may be sold only
+22 by the Department or a person designated by the Department.
+23 4. The Department shall charge and collect the following fees
+24 for issuing a permit pursuant to subsection 1:
+25 (a) Sixty dollars for a seasonal permit, the effective dates of
+26 which must, as determined by the Department, coincide with the
+27 license to hunt of the person purchasing the permit.
+28 (b) Fifteen dollars for a daily permit. The Department shall not
+29 make a daily permit specified in this paragraph available for
+30 purchase before the second Monday of the open season for ducks.
+31 5. The fee required pursuant to subsection 4 is in addition to
+32 any fee required for a license or permit to hunt which is established
+33 by regulation and collected pursuant to NRS 502.240.
+34 Sec. 19. NRS 503.200 is hereby amended to read as follows:
+35 503.200 1. The Department is empowered to authorize, under
+36 permit and for such fee as may be [provided in] established by
+37 regulation and collected pursuant to NRS 502.240, competitive
+38 field trials for hunting dogs or competitive field trials for falconry.
+39 The Commission shall prescribe the rules and regulations to be
+40 followed by those in charge of such trials insofar as conduct of the
+41 field trials has any effect or bearing upon wildlife and the laws of
+42 this State respecting closed and open seasons.
+43 2. For the purpose of permitting such field trials, the
+44 Department may authorize shooting of legally acquired upland game
+-
+*SB65*
+
+– 19 –
+1 birds during any closed season on the species of bird or birds to be
+2 hunted.
+3 3. All legally acquired upland game birds used in a field trial or
+4 for the purpose of training hunting dogs and for falconry training
+5 must be banded with legbands by the person in charge of such field
+6 trial or training. Such birds may only be released in an area first
+7 approved by the Department, after which the Department shall
+8 authorize, under permit and under such rules and regulations as the
+9 Commission may prescribe, the releasing of such legally acquired
+10 upland game birds for the foregoing purposes.
+11 4. All birds killed under the provisions of this section must be
+12 accompanied by a receipt, giving the permit number, the date, the
+13 name of the person in possession, and signed by the permit holder.
+14 Birds killed and accompanied by a receipt under the provisions of
+15 this section may be legally possessed.
+16 Sec. 20. NRS 503.310 is hereby amended to read as follows:
+17 503.310 1. The Commission may regulate or prohibit the use
+18 of live bait in fishing so that no undesirable species are introduced
+19 into the public waters of this State.
+20 2. Any person engaged in the sale of live bait must first obtain
+21 a permit from the Department for the fee [provided in] established
+22 by regulation and collected NRS 502.240. The permit may be
+23 revoked for any violation of regulations.
+24 3. The Commission may prescribe the species which may be
+25 held or sold by the permittee.
+26 Sec. 21. NRS 503.583 is hereby amended to read as follows:
+27 503.583 1. Except as otherwise provided in this section, any
+28 person who practices falconry or trains birds of prey must obtain a
+29 falconry license from the Department upon payment of a license fee
+30 [as provided in] established by regulation and collected pursuant
+31 to NRS 502.240.
+32 2. The licensee, under permit, may obtain from the wild only
+33 two birds per year. All such birds of prey must be banded in
+34 accordance with regulations adopted by the Commission.
+35 3. Birds of prey may not be taken, captured or disturbed during
+36 the months in which they breed.
+37 4. This section does not prohibit the capture or killing of a
+38 hawk or an owl by holders of scientific collecting permits.
+39 5. The Commission may adopt regulations authorizing a person
+40 to practice falconry or train birds of prey without obtaining a
+41 falconry license pursuant to the provisions of subsection 1.
+42 Sec. 22. NRS 504.310 is hereby amended to read as follows:
+43 504.310 1. Before being entitled to the benefits of any
+44 commercial or private shooting preserve, the owner or proprietor
+-
+*SB65*
+
+– 20 –
+1 thereof must make application to the Department. The application
+2 must set forth:
+3 (a) The name and location of the shooting preserve.
+4 (b) A legal description of the area included in the preserve.
+5 (c) A statement whether the preserve is to be a commercial or
+6 private preserve.
+7 (d) If the application is for a commercial shooting preserve, a
+8 statement of fees that are to be collected for the privilege of
+9 shooting on the preserve.
+10 2. If, after investigation, the Department is satisfied that the
+11 tract is suitable for the purpose, and that the establishment of such a
+12 preserve will not conflict with the public interest, the Department
+13 may issue a commercial or private shooting preserve license upon
+14 the payment of a license fee [as provided in] established by
+15 regulation and collected pursuant to NRS 502.240.
+16 Sec. 23. NRS 504.390 is hereby amended to read as follows:
+17 504.390 1. As used in this section, unless the context
+18 otherwise requires:
+19 (a) “Compensation” means any remuneration given in exchange
+20 for providing guide service which is predicated on a business
+21 relationship between the parties. The term does not include any
+22 reimbursement for shared trip expenses, including, without
+23 limitation, expenses for gasoline, food or any other costs that are
+24 generally associated with persons who are engaging in recreational
+25 hunting or fishing together.
+26 (b) “Guide” means to assist another person for compensation in
+27 hunting wild mammals or wild birds and fishing and includes the
+28 transporting of another person or the person’s equipment to hunting
+29 and fishing locations within a general hunting and fishing area
+30 whether or not the guide determines the destination or course of
+31 travel.
+32 2. Each person who provides guide service for compensation or
+33 provides guide service as an incidental service to customers of any
+34 commercial enterprise, whether a direct fee is charged for the guide
+35 service or not, must obtain a master guide license from the
+36 Department. Such a license must not be issued to any person who
+37 has not reached 21 years of age.
+38 3. Except as otherwise provided in this subsection, each person
+39 who assists a person who is required to have a master guide license
+40 and acts as a guide in the course of that activity must obtain a
+41 subguide license from the Department. Such a license must not be
+42 issued to any person who has not reached 18 years of age. The
+43 provisions of this subsection do not apply to a person who:
+44 (a) Is employed by or assists a person who holds a master guide
+45 license solely for the purpose of cooking, cutting wood, caring for,
+-
+*SB65*
+
+– 21 –
+1 grooming or saddling livestock, or transporting a person by motor
+2 vehicle to or from a public facility for transportation, including,
+3 without limitation, a public airport.
+4 (b) Holds a master guide license which authorizes the person to
+5 provide services for the same species and in the same areas as the
+6 guide who employs him or her or requests the person’s assistance
+7 and has submitted to the Department a notarized statement which
+8 indicates that the person is employed by or provides assistance to
+9 the guide. The statement must be signed by both guides.
+10 4. Fees for master guide and subguide licenses must be [as
+11 provided in] established by regulation and collected pursuant to
+12 NRS 502.240.
+13 5. Any person who desires a master guide license must apply
+14 for the license on a form prescribed and furnished by the
+15 Department. The application must contain the social security
+16 number of the applicant and such other information as the
+17 Commission may require by regulation. If that person was not
+18 licensed as a master guide during the previous licensing year, the
+19 person’s application must be accompanied by a nonrefundable fee of
+20 $1,500.
+21 6. Any person who desires a subguide license must apply for
+22 the license on a form prescribed and furnished by the Department. If
+23 that person was not licensed as a subguide during the previous
+24 licensing year, the person’s application must be accompanied by a
+25 nonrefundable fee of $50.
+26 7. It is unlawful for the holder of a master guide license to
+27 operate in any area where a special use permit is required without
+28 first obtaining a permit unless the holder is employed by or
+29 providing assistance to a guide pursuant to subsection 3.
+30 8. The holder of a master guide license shall maintain records
+31 of the number of hunters and anglers served, and any other
+32 information which the Department may require concerning fish and
+33 game taken by such persons. The information must be furnished to
+34 the Department on request.
+35 9. If any licensee under this section, or person served by a
+36 licensee, is convicted of a violation of any provision of this title or
+37 chapter 488 of NRS, the Commission may revoke the license of the
+38 licensee and may refuse issuance of another license to the licensee
+39 for a period not to exceed 5 years.
+40 10. The Commission may adopt regulations covering the
+41 conduct and operation of a guide service.
+42 11. The Department may issue master guide and subguide
+43 licenses that are valid only in certain management areas,
+44 management units or administrative regions in such a manner as
+45 may be determined by the regulations of the Commission.
+-
+*SB65*
+
+– 22 –
+1 Sec. 24. NRS 387.1212 is hereby amended to read as follows:
+2 387.1212 1. The State Education Fund is hereby created as a
+3 special revenue fund to be administered by the Superintendent of
+4 Public Instruction for the purpose of supporting the operation of the
+5 public schools in this State. The interest and income earned on the
+6 money in the Fund, excluding the direct legislative appropriation
+7 from the State General Fund required by subsection 3, must, after
+8 deducting any applicable charges, be credited to the Fund.
+9 2. Money which must be deposited for credit to the State
+10 Education Fund includes, without limitation:
+11 (a) All money derived from interest on the State Permanent
+12 School Fund, as provided in NRS 387.030;
+13 (b) The proceeds of the tax imposed pursuant to NRS 244.33561
+14 and any applicable penalty or interest, less any amount retained by
+15 the county treasurer for the actual cost of collecting and
+16 administering the tax;
+17 (c) The proceeds of the tax imposed pursuant to subsection 1 of
+18 NRS 387.195;
+19 (d) The money identified in subsection 9 of NRS 120A.610;
+20 (e) The portion of the money in each special account created
+21 pursuant to subsection 1 of NRS 179.1187 which is identified in
+22 paragraph (d) of subsection 2 of NRS 179.1187;
+23 (f) The money identified in paragraph (d) of subsection 6 of
+24 NRS 278C.250;
+25 (g) The money identified in subsection 1 of NRS 328.450;
+26 (h) The money identified in subsection 1 of NRS 328.460;
+27 (i) The money identified in paragraph (a) of subsection 2 of
+28 NRS 360.850;
+29 (j) The money identified in paragraph (a) of subsection 2 of
+30 NRS 360.855;
+31 (k) The money required to be transferred to the State Education
+32 Fund pursuant to NRS 362.100;
+33 (l) The money required to be deposited to the credit of the State
+34 Education Fund pursuant to subsection 4 of NRS 362.170;
+35 (m) The portion of the proceeds of the tax imposed pursuant to
+36 subsection 1 of NRS 372A.290 identified in paragraph (b) of
+37 subsection 4 of NRS 372A.290;
+38 (n) The proceeds of the tax imposed pursuant to subsection 3 of
+39 NRS 372A.290;
+40 (o) The proceeds of the fees, taxes, interest and penalties
+41 imposed pursuant to chapter 374 of NRS, as transferred pursuant to
+42 subsection 3 of NRS 374.785;
+43 (p) The money identified in subsection 5 of NRS 445B.640;
+44 (q) The money identified in paragraph (b) of subsection 7 of
+45 NRS 678B.390;
+-
+*SB65*
+
+– 23 –
+1 (r) The portion of the proceeds of the excise tax imposed
+2 pursuant to subsection 1 of NRS 463.385 identified in paragraph (c)
+3 of subsection 5 of NRS 463.385;
+4 (s) The money required to be distributed to the State Education
+5 Fund pursuant to subsection 3 of NRS 482.181;
+6 (t) The portion of the proceeds of the fee imposed pursuant to
+7 NRS 488.075 identified in subsection [2] 3 of NRS 488.075;
+8 (u) The portion of the net profits of the grantee of a franchise,
+9 right or privilege identified in NRS 709.110;
+10 (v) The portion of the net profits of the grantee of a franchise
+11 identified in NRS 709.230;
+12 (w) The portion of the net profits of the grantee of a franchise
+13 identified in NRS 709.270;
+14 (x) The money required to be distributed to the State Education
+15 Fund pursuant to NRS 363D.290;
+16 (y) The amount of any fines required to be remitted to the State
+17 Treasurer for deposit to the credit of the State Education Fund
+18 pursuant to subsection 1 of NRS 555.470;
+19 (z) The amount of any claim, together with any dividend,
+20 interest or other increment required to be transferred to the State
+21 Education Fund pursuant to subsection 2 of NRS 120A.645;
+22 (aa) The portion of the proceeds of the tax imposed pursuant to
+23 subsection 2 of NRS 372A.290 identified in paragraph (b) of
+24 subsection 5 of NRS 372A.290; and
+25 (bb) The direct legislative appropriation from the State General
+26 Fund required by subsection 3.
+27 3. In addition to money from any other source provided by law,
+28 support for the State Education Fund must be provided by direct
+29 legislative appropriation from the State General Fund in an amount
+30 determined by the Legislature to be sufficient to fund the operation
+31 of the public schools in this State for kindergarten through grade 12
+32 for the next ensuing biennium for the population reasonably
+33 estimated for that biennium. Money in the State Education Fund
+34 does not revert to the State General Fund at the end of a fiscal year,
+35 and the balance in the State Education Fund must be carried forward
+36 to the next fiscal year.
+37 4. Money in the Fund must be paid out on claims as other
+38 claims against the State are paid.
+39 Sec. 25. NRS 488.075 is hereby amended to read as follows:
+40 488.075 1. The owner of each power-driven vessel requiring
+41 numbering by this State shall file an application for a number and
+42 for a certificate of ownership with the Department on forms
+43 approved by it accompanied by:
+44 (a) Proof of payment of Nevada sales or use tax as evidenced by
+45 proof of sale by a Nevada dealer or by a certificate of use tax paid
+-
+*SB65*
+
+– 24 –
+1 issued by the Department of Taxation, or by proof of exemption
+2 from those taxes as provided in NRS 372.320.
+3 (b) Such evidence of ownership as the Department may require.
+4  The Department shall not issue a number, a certificate of number
+5 or a certificate of ownership until this evidence is presented to it.
+6 2. The application must be signed by the owner of the power-
+7 driven vessel and must be accompanied by:
+8 (a) [A] The fee [of $20] for the certificate of ownership [;]
+9 established by regulations adopted by the Commission; and
+10 (b) Except as otherwise provided in subsection 2 of NRS
+11 488.125, [an] the applicable annual fee [according to the following
+12 schedule as determined] established by regulations adopted by the
+13 [straight line length which is measured from the tip of the bow to the
+14 back of the transom of the power-driven vessel:
+15 Less than 13 feet ................................................................. $20
+16 13 feet or more but less than 18 feet ..................................... 25
+17 18 feet or more but less than 22 feet ..................................... 40
+18 22 feet or more but less than 26 feet ..................................... 55
+19 26 feet or more but less than 31 feet ..................................... 75
+20 31 feet or more ........................................... 100] Commission.
+21 3. Except as otherwise provided in this subsection, all fees
+22 received by the Department under the provisions of this chapter
+23 must be deposited in the Wildlife Account in the State General Fund
+24 and, except as otherwise provided in NRS 488.536, may be
+25 expended only for projects to increase education concerning and
+26 access to boating and the administration and enforcement of the
+27 provisions of this chapter [.] and the provisions of title 45 of NRS.
+28 On or before [December] July 31 of each year, the Department shall
+29 deposit with the State Education Fund 50 percent of each fee
+30 collected according to the length of the power-driven vessel for
+31 every power-driven vessel registered [.] with the Department in the
+32 previous fiscal year under the provisions of this section. Upon
+33 receipt of the application in approved form, the Department shall
+34 enter the application upon the records of its office and issue to the
+35 applicant a certificate of number stating the number awarded to the
+36 power-driven vessel, a certificate of ownership stating the same
+37 information and the name and address of the registered owner and
+38 the legal owner.
+39 [3.] 4. The Commission shall adopt regulations [providing]
+40 establishing fees for the [renewal] purchase of a certificate of
+41 ownership, issuance of a certificate of number and renewal of the
+42 certificate by the purchase of a validation decal. The [fee for a
+43 validation decal is determined by] fees established pursuant to this
+44 section for the issuance of a certificate of number or purchase of a
+45 validation decal must:
+-
+*SB65*
+
+– 25 –
+1 (a) Be based on the straight line length of the power-driven
+2 vessel [and] which is [equivalent] measured from the tip of the bow
+3 to the [fee set forth in the schedule provided in paragraph (b) of
+4 subsection 2. The amount] back of the transom of the power-driven
+5 vessel.
+6 (b) Include, without limitation, fees for any power-driven
+7 vessel which has a straight line length of:
+8 (1) Less than 13 feet.
+9 (2) Thirteen feet or more but less than 18 feet.
+10 (3) Eighteen feet or more but less than 22 feet.
+11 (4) Twenty-two feet or more but less than 26 feet.
+12 (5) Twenty-six feet or more but less than 31 feet.
+13 (6) Thirty-one feet or more.
+14 (c) Be the same for the issuance of a certificate of number and
+15 renewal of the certificate.
+16 (d) Include a fee for [issuing] the purchase of a duplicate
+17 validation decal . [is $20.
+18 4.] 5. The Commission may only increase or decrease by
+19 regulation a fee established by regulation pursuant to this section
+20 in an amount rounded to the nearest whole dollar that is not less
+21 than 90 percent and not more than 125 percent of the amount
+22 calculated by adding the current amount of the fee in regulation to
+23 the product of the current amount of the fee multiplied by the
+24 percentage increase or decrease in the annual average consumer
+25 price inflation index between:
+26 (a) The calendar year immediately preceding the calendar year
+27 in which the current amount of the fee was established; and
+28 (b) The calendar year immediately preceding the calendar year
+29 in which the increase or decrease to the current amount of the fee
+30 is proposed to be made.
+31 6. The owner shall paint on or attach to each side of the bow of
+32 the power-driven vessel the identification number in such manner as
+33 may be prescribed by regulations of the Commission in order that
+34 the number may be clearly visible. The number must be maintained
+35 in legible condition.
+36 [5.] 7. The certificate of number must be available at all times
+37 for inspection on the power-driven vessel for which issued,
+38 whenever the power-driven vessel is in operation.
+39 [6.] 8. The Commission shall provide by regulation for the
+40 issuance of numbers to manufacturers and dealers which may be
+41 used interchangeably upon power-driven vessels operated by the
+42 manufacturers and dealers in connection with the demonstration,
+43 sale or exchange of those power-driven vessels. The amount of the
+44 fee for each such a number is $20.
+-
+*SB65*
+
+– 26 –
+1 9. As used in this section, “consumer price inflation index”
+2 has the meaning ascribed to it in NRS 502.240.
+3 Sec. 26. NRS 488.125 is hereby amended to read as follows:
+4 488.125 1. Every certificate of number awarded pursuant to
+5 the provisions of this chapter shall continue in full force and effect
+6 for a period of 1 year, or 2 years if allowed by regulations adopted
+7 by the Commission, unless sooner terminated or discontinued in
+8 accordance with the provisions of this chapter.
+9 2. The fee for the issuance or renewal of a certificate of number
+10 for 2 years, if allowed, is an amount which is equal to twice the
+11 annual fee for the vessel set forth in [paragraph (b) of] regulations
+12 adopted by the Commission pursuant to subsection [2] 4 of
+13 NRS 488.075.
+14 3. Certificates of number may be renewed by the owner in
+15 accordance with regulations adopted pursuant to subsection [3] 4 of
+16 NRS 488.075.
+17 Sec. 27. NRS 488.1793 is hereby amended to read as follows:
+18 488.1793 Except as otherwise provided for the creation or
+19 transfer of a security interest or the transfer on death of a certificate
+20 of ownership pursuant to NRS 488.1794, no transfer of title to or
+21 any interest in any power-driven vessel required to be numbered
+22 under this chapter is effective until one of the following conditions
+23 is fulfilled:
+24 1. The transferor has properly endorsed and delivered the
+25 certificate of ownership and has delivered the certificate of number
+26 to the transferee as provided in this chapter, and the transferee has,
+27 within the prescribed time, delivered the documents to the
+28 Department or placed them in the United States mail addressed to
+29 the Department with the [transfer] fee [.] established by the
+30 regulations adopted by the Commission pursuant to
+31 NRS 488.1795.
+32 2. The transferor has delivered to the Department or placed in
+33 the United States mail addressed to the Department the appropriate
+34 documents for the transfer of ownership pursuant to the sale or
+35 transfer.
+36 Sec. 28. NRS 488.1795 is hereby amended to read as follows:
+37 488.1795 [Upon] 1. The Commission shall adopt
+38 regulations establishing a fee for the transfer of title of a power-
+39 driven vessel.
+40 2. Within 10 days after receipt of a properly endorsed
+41 certificate of ownership and the certificate of number of any power-
+42 driven vessel, the transferee shall [within 10 days] file with the
+43 Department the certificates, accompanied by [a] the fee [of $20,
+44 with the Department] established by the regulations adopted by the
+45 Commission pursuant to subsection 1, and thereby make
+-
+*SB65*
+
+– 27 –
+1 application for a new certificate of ownership and, when required, a
+2 new certificate of number.
+3 3. The Commission may only increase or decrease by
+4 regulation the fee established by regulations adopted pursuant to
+5 subsection 1 in an amount rounded to the nearest whole dollar
+6 that is not less than 90 percent and not more than 125 percent of
+7 the amount calculated by adding the current amount of the fee in
+8 regulation to the product of the current amount of the fee
+9 multiplied by the percentage increase or decrease in the annual
+10 average consumer price inflation index between:
+11 (a) The calendar year immediately preceding the calendar year
+12 in which the current amount of the fee was established; and
+13 (b) The calendar year immediately preceding the calendar year
+14 in which the increase or decrease to the current amount of the fee
+15 is proposed to be made.
+16 4. As used in this section, “consumer price inflation index”
+17 has the meaning ascribed to it in NRS 502.240.
+18 Sec. 29. NRS 488.536 is hereby amended to read as follows:
+19 488.536 1. Except as otherwise provided in subsection 7, a
+20 person shall not operate a vessel on the waters of this State unless
+21 the person has:
+22 (a) Paid to the Department the aquatic invasive species fee
+23 established by regulation pursuant to subsection 4; and
+24 (b) Attached the aquatic invasive species decal issued pursuant
+25 to subsection 2 to the port side transom of the vessel so that the
+26 decal is distinctly visible.
+27 2. The Department shall issue to a person who pays the fee
+28 established by regulation pursuant to subsection 4 an aquatic
+29 invasive species decal as evidence of the payment of the aquatic
+30 invasive species fee.
+31 3. The Department shall fix a day and month of the year on
+32 which an aquatic invasive species decal expires. Only a valid decal
+33 may be displayed on a vessel.
+34 4. The Commission shall establish by regulation an annual
+35 aquatic invasive species fee [, which:] for:
+36 (a) [For a] A power-driven vessel which is owned by a person in
+37 this State or operated by a person on the waters of this State ; [,
+38 must not exceed $12;] and
+39 (b) [For a] A vessel, other than a power-driven vessel, which is
+40 owned by a person in this State or operated by a person on the
+41 waters of this State . [, must not exceed $5.]
+42 5. The Commission may only increase or decrease by
+43 regulation a fee established by regulation pursuant to this section
+44 in an amount rounded to the nearest whole dollar that is not less
+45 than 90 percent and not more than 125 percent of the amount
+-
+*SB65*
+
+– 28 –
+1 calculated by adding the current amount of the fee in regulation to
+2 the product of the current amount of the fee multiplied by the
+3 percentage increase or decrease in the annual average consumer
+4 price inflation index between:
+5 (a) The calendar year immediately preceding the calendar year
+6 in which the current amount of the fee was established; and
+7 (b) The calendar year immediately preceding the calendar year
+8 in which the increase or decrease to the current amount of the fee
+9 is proposed to be made.
+10 6. Each aquatic invasive species decal is valid for 1 year, or 2
+11 years if allowed by regulations adopted by the Commission. The
+12 Commission may adopt regulations for the renewal of an aquatic
+13 invasive species decal. The fee for the issuance or renewal of the
+14 decal for 2 years, if allowed, is an amount which is equal to twice
+15 the annual fee [set forth in] established by the regulations adopted
+16 by the Commission pursuant to subsection 4. The fee for the
+17 issuance or renewal of an aquatic invasive species decal must be
+18 deposited in the Wildlife Account in the State General Fund and
+19 used by the Department for enforcement of this section and NRS
+20 488.530, 488.533 and 503.597 and for education about and
+21 management of aquatic invasive species.
+22 [6.] 7. The provisions of this section do not apply to a person
+23 who operates a vessel on the waters of:
+24 (a) The Colorado River, Lake Mead or Lake Mohave if, as
+25 determined by the Department, the vessel is registered in Arizona
+26 and Arizona has a program in effect for the management of aquatic
+27 invasive species; or
+28 (b) Lake Tahoe or Topaz Lake if, as determined by the
+29 Department, the vessel is registered in California and California has
+30 a program in effect for the management of aquatic invasive species.
+31 8. As used in this section, “consumer price inflation index”
+32 has the meaning ascribed to it in NRS 502.240.
+33 Sec. 30. 1. As soon as practicable on or after July 1, 2027,
+34 the Board of Wildlife Commissioners shall establish by regulation
+35 initial fees for the fees that are required to be adopted by regulation
+36 pursuant to NRS 488.075, 488.1795, 488.536, 502.148, 502.240,
+37 502.250 and 502.370, as amended by sections 25, 28, 29, 6, 8, 10
+38 and 17 of this act, respectively. Such initial fees must be equal to the
+39 fees that were established for the same purpose in those sections or
+40 by regulation, as applicable, and that existed on June 30, 2027.
+41 2. Notwithstanding the amendatory provisions of this act and
+42 except as otherwise provided in subsection 3, the Board of Wildlife
+43 Commissioners may adjust an initial fee for the first time after its
+44 establishment by regulation pursuant to subsection 1 in an amount
+45 rounded to the nearest whole dollar, that is not less than 90 percent
+-
+*SB65*
+
+– 29 –
+1 and not more than 125 percent of the amount calculated by adding
+2 the initial fee to the product of the initial fee multiplied by the
+3 percentage increase or decrease in the annual average consumer
+4 price inflation index between the calendar year in which the fee was
+5 initially established in statute or by regulation, as applicable, before
+6 June 30, 2027, and the calendar year immediately preceding the
+7 calendar year in which the first inflationary adjustment to the initial
+8 fee is proposed to be made.
+9 3. Notwithstanding the amendatory provisions of NRS 502.240
+10 and 502.250, as amended by sections 8 and 10 of this act, for any
+11 initial fee established by the Board of Wildlife Commissioners by
+12 regulation pursuant to subsection 1 that is applicable only to
+13 residents of this State, the Commission may not increase or decrease
+14 such an initial fee:
+15 (a) For the first adjustment of the initial fee after its
+16 establishment by regulation pursuant to subsection 1, in an amount
+17 more than 33 percent of the amount calculated by adding the initial
+18 fee to the product of the initial fee multiplied by the percentage
+19 increase or decrease in the annual consumer price inflation index
+20 from the calendar year in which the fee was initially established in
+21 statute or regulation, as applicable, before July 1, 2027.
+22 (b) For the second and third adjustments of the initial fee after
+23 its establishment by regulation pursuant to subsection 1, the
+24 calendar year immediately preceding the calendar year in which the
+25 immediately preceding adjustment was made and the calendar year
+26 immediately preceding the calendar year in which the current
+27 adjustment is proposed to be made.
+28 4. As used in this section, “consumer price inflation index”
+29 means the Consumer Price Index for All Urban Consumers, West
+30 Region (All Items), as published by the United States Department of
+31 Labor or, if that index ceases to be published by the United States
+32 Department of Labor, the published index selected by the
+33 Department of Taxation pursuant to subsection 11 of NRS 361.091.
+34 Sec. 31. 1. Notwithstanding the amendatory provisions of
+35 this act, the fees set forth in NRS 488.075, 488.1795, 488.536,
+36 502.148, 502.240, 502.250 and 502.370, as those sections existed on
+37 June 30, 2027, remain in effect until the regulations establishing
+38 initial fees pursuant to subsection 1 of section 30 of this act are
+39 adopted by the Board of Wildlife Commissioners and filed with the
+40 Secretary of State.
+41 2. Notwithstanding the amendatory provisions of this act, any
+42 fees in regulations adopted by the Board of Wildlife Commissioners
+43 pursuant to the provisions of NRS 488.075, 488.536 and 502.250
+44 that are in effect on June 30, 2027:
+-
+*SB65*
+
+– 30 –
+1 (a) Shall be deemed to be the initial fees required to be
+2 established pursuant to subsection 1 of section 30 of this act; and
+3 (b) Remain in effect until the Commission adjusts such fees for
+4 the first time pursuant to NRS 488.075, 488.536 and 502.250, as
+5 amended by sections 25, 29 and 10 of this act, respectively.
+6 Sec. 32. 1. This section becomes effective upon passage and
+7 approval.
+8 2. Sections 1 to 31, inclusive, of this act become effective:
+9 (a) Upon passage and approval for the purpose of adopting any
+10 regulations and performing any other preparatory administrative
+11 tasks that are necessary to carry out the provisions of this act; and
+12 (b) On July 1, 2027, for all other purposes.
+H
+-
+*SB65*

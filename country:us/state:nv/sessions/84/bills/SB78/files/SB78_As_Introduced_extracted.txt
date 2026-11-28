@@ -1,0 +1,1549 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 78
+SENATE BILL NO. 78–COMMITTEE ON
+GROWTH AND INFRASTRUCTURE
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Growth and Infrastructure
+SUMMARY—Establishes provisions relating to consumers of large
+amounts of energy. (BDR 58-546)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to electric utilities; prohibiting the Public Utilities
+Commission of Nevada and certain electric utilities from
+taking certain actions relating to certain costs; requiring
+certain electric utilities to establish a high energy use
+tariff governing the provision of electric service to high
+energy use customers; setting forth the required terms of a
+high energy use tariff; establishing the required contents
+of a service agreement required under certain
+circumstances to be executed between a high energy use
+customer and certain electric utilities; establishing certain
+financial security requirements; requiring certain electric
+utilities to establish certain processes, maintain certain
+records and submit certain reports; establishing various
+other requirements concerning the provision of electric
+service to high energy use customers; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides for the regulation of electric utilities by the Public
+2 Utilities Commission of Nevada and authorizes the Commission to fix and regulate
+3 the rates charged by electric utilities for electric service. (NRS 703.150, 703.151,
+4 704.061-704.130, 704.210) Section 22 of this bill requires certain electric utilities
+5 to establish: (1) a separate rate class for high energy use customers; and (2) a high
+6 energy use tariff setting forth the rates, charges, rules and terms and conditions
+-
+*SB78*
+
+– 2 –
+7 concerning the provision of electric service to high energy use customers. Section
+8 15 of this bill defines a “high energy use customer” as a fully bundled
+9 nonresidential customer of an electric utility whose aggregated demand at a
+10 qualifying service location is 25 megawatts or greater. Sections 4-21 of this bill
+11 define certain other terms relating to the provision of electric service to high energy
+12 use customers. Section 22 establishes the general requirements of each high energy
+13 use tariff established by an electric utility, including requirements that each such
+14 tariff include: (1) rates and charges sufficient for the electric utility to recover
+15 certain costs from each high energy use customer of the electric utility and receive
+16 revenues from all high energy use customers in an amount reflective of certain
+17 measures of the total costs associated with providing electric service to high energy
+18 use customers; (2) a statement of rates; (3) provisions to ensure that the electric
+19 utility does not duplicate its recovery of certain costs; and (4) provisions
+20 establishing certain methods for calculating certain components of a minimum
+21 monthly bill required to be charged to each high energy use customer.
+22 Existing law sets forth certain provisions governing the application of a public
+23 utility, in proceedings before the Commission, to establish a new rate schedule or
+24 make changes in any existing schedule. (NRS 704.100, 704.110) Section 32 of this
+25 bill makes these provisions and procedures applicable to the application of an
+26 electric utility to establish a high energy use tariff or make changes in a high energy
+27 use tariff established in accordance with section 22, including the provisions
+28 providing that an electric utility has the burden of proving that certain costs
+29 included in an application were prudently incurred. (NRS 704.102)
+30 Section 2 of this bill prohibits an electric utility from applying to the
+31 Commission to make changes in any schedule or establish any rate, and prohibits
+32 the Commission from approving any such application or authorizing the imposition
+33 of any such rate, if the application or authorization would have the effect of
+34 enabling the electric utility to: (1) shift certain costs attributable to high energy use
+35 customers to customers who are not high energy use customers; (2) provide a
+36 discount or rate to high energy use customers that is subsidized by customers who
+37 are not high energy use customers; (3) recover from a high energy use customer a
+38 high energy use customer cost that is not attributable to the particular high energy
+39 use customer from whom recovery is sought; and (4) recover from any customer
+40 certain costs incurred by the electric utility based solely on long-term planning
+41 assumptions or forecasts or speculative increases in the capacity needed in the
+42 future to provide electric service to prospective high energy use customers. Section
+43 31 of this bill establishes the applicability of certain definitions applicable to other
+44 proceedings governing the establishment of rates and schedules to the provisions of
+45 section 2.
+46 Section 23 of this bill requires an electric utility to require each high energy use
+47 customer of the electric utility to execute a service agreement with the electric
+48 utility before the high energy use customer may receive electric service under the
+49 high energy use tariff established by the electric utility. Section 23 additionally
+50 establishes the required content of and provisions governing each such service
+51 agreement, including a requirement that each service agreement: (1) be for a term
+52 of not less than 15 years and not more than 20 years; and (2) have incorporated into
+53 the service agreement a contract demand schedule and a cost schedule meeting
+54 certain requirements. Section 23 further requires that each proposed service
+55 agreement and each proposed amendment to a service agreement, including each
+56 material change in or amendment to any schedule required to be incorporated into
+57 the service agreement, be filed with the Commission for approval.
+58 Section 24 of this bill requires that an electric utility require each high energy
+59 use customer to provide, with certain exceptions, financial security equal to the net
+60 present value of the contracted exposure of the high energy use customer. Section
+61 24 establishes the forms of financial security required to be accepted by an electric
+-
+*SB78*
+
+– 3 –
+62 utility as well as the manner for calculating and recalculating the amount of
+63 financial security required to be provided by a high energy use customer and
+64 maintained by the electric utility at all times during the term of a service agreement.
+65 Section 25 of this bill requires that each high energy use tariff and service
+66 agreement established or executed by an electric utility include certain provisions
+67 governing the obligations of the electric utility and each of its high energy use
+68 customers in the event of a grid emergency declared by the electric utility. Section
+69 25 also requires an electric utility to submit a report to the Commission not later
+70 than 30 days after the expiration of a grid emergency declared by the electric utility.
+71 Section 26 of this bill requires an electric utility to establish a true-up process,
+72 whereby the electric utility will annually reconcile the difference between: (1) for
+73 each high energy use customer of the electric utility, the customer-specific costs
+74 recovered from or assessed against the high energy use customer and the customer-
+75 specific costs actually incurred by the electric utility; and (2) for the entire rate
+76 class of high energy use customers collectively, the high energy use class costs
+77 recovered from all high energy use customers and the high energy use class costs
+78 actually incurred by the electric utility which are not, at the time that the costs are
+79 reconciled, attributable to any particular high energy use customer. Section 26
+80 requires an electric utility, based on the difference in the amounts reconciled, to
+81 either assess a deficiency charge against or issue a credit to each high energy use
+82 customer in the amount of the applicable deficiency or surcharge, as applicable, for:
+83 (1) customer-specific costs attributable to the high energy use customer; and (2)
+84 high energy use class costs allocated to the high energy use customer in accordance
+85 with the methodology of the electric utility required by section 26 to be established
+86 for this purpose.
+87 Section 27 of this bill requires that each high energy use tariff established by an
+88 electric utility include provisions for the assessment of an exit fee against each high
+89 energy use customer who requests or otherwise causes the termination of a service
+90 agreement or who requests that a service agreement not be renewed at the
+91 expiration of the term of the service agreement. Section 27 establishes the
+92 methodology required to be utilized by an electric utility to calculate the amount of
+93 the exit fee required to be assessed against a high energy use customer.
+94 Section 28 of this bill: (1) requires an electric utility to maintain certain
+95 accounting records applicable to the provision of electric service to high energy use
+96 customers; and (2) authorizes the Commission to examine or request an
+97 independent audit of an electric utility with respect to the provision of electric
+98 service to high energy use customers. Section 28 also requires an electric utility to
+99 annually submit to the Commission: (1) a public report that contains certain
+100 aggregated information with respect to high energy use customers; and (2) a
+101 confidential supplement to that report containing certain customer-specific
+102 information.
+103 Existing law recognizes the impact that the jurisdiction of the Federal Energy
+104 Regulatory Commission in its regulation of the transmission of energy into and out
+105 of this State has on the cost of energy into this State and, to that end, authorizes the
+106 Commission to bring an action, file a petition or intervene before the Federal
+107 Energy Regulatory Commission or in any court on behalf of public utilities in this
+108 State and their customers in any matter which affects the development,
+109 transmission, use or cost of energy in Nevada. (NRS 703.152) Section 29 of this
+110 bill: (1) requires that the provisions of sections 3-30 of this bill be construed so as
+111 not to conflict with the jurisdiction of the Federal Energy Regulatory Commission
+112 or to affect the requirements of any tariff or obligation under the jurisdiction of the
+113 Federal Energy Regulatory Commission; and (2) requires the Commission to take
+114 any action before the Federal Energy Regulatory Commission necessary to ensure
+115 that any costs under the jurisdiction of the Federal Energy Regulatory Commission
+116 associated with providing electric service to high energy use customers are directly
+-
+*SB78*
+
+– 4 –
+117 assigned or otherwise recovered from the high energy use customers to which they
+118 are attributable.
+119 Section 30 requires the Commission to adopt any regulations or take any other
+120 actions necessary to carry out and administer the provisions of sections 3-30.
+121 Section 33 of this bill establishes, for the purposes of the Nevada Public
+122 Records Act (Chapter 239 of NRS), the confidentiality of certain information in the
+123 books and records of the Commission declared by sections 23 and 28 to be
+124 confidential.
+125 Section 34 of this bill authorizes, upon passage and approval of this bill: (1) an
+126 electric utility to immediately establish and file with the Commission for approval a
+127 high energy use tariff; and (2) the Commission to take action on an application filed
+128 by an electric utility for the approval of a high energy use tariff. Section 34 also
+129 provides that: (1) the provisions of sections 2-33 are not to be construed to require
+130 the impairment of any contract between an electric utility and a customer of an
+131 electric utility entered into or renewed before July 1, 2027, which is the effective
+132 date of this bill; and (2) notwithstanding the requirements of section 22, an existing
+133 customer of an electric utility who would otherwise be required to receive electric
+134 service under the terms of the high energy use tariff established by the electric
+135 utility is not required to receive such service under the terms of the high energy use
+136 tariff and the applicable provisions of sections 3-33 if a contractual agreement
+137 entered into or renewed before July 1, 2027, obligates the electric utility to continue
+138 servicing the existing electric demand of the customer under the terms of a different
+139 rate schedule established by the electric utility. Section 34 additionally prohibits an
+140 electric utility from renewing or materially amending such a contractual agreement
+141 on or after July 1, 2027.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 704 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 30, inclusive, of this
+3 act.
+4 Sec. 2. 1. An electric utility shall not make changes in any
+5 schedule or impose any rate, and the Commission shall not
+6 approve an application to make changes in any schedule or
+7 authorize the imposition of any rate by an electric utility, that
+8 would have the effect of enabling an electric utility to:
+9 (a) Shift a high energy use customer cost to any customer of
+10 the electric utility who is not a high energy use customer;
+11 (b) Provide a discount to or otherwise establish a rate
+12 applicable to high energy use customers that is in any way
+13 subsidized by rates and other charges paid by customers of the
+14 electric utility who are not high energy use customers;
+15 (c) Except as otherwise provided in subsection 6 or 7 of section
+16 23 of this act or with respect to mitigation efforts undertaken by an
+17 electric utility in accordance with subsection 3 of section 27 of this
+18 act, recover in any manner a high energy use customer cost from
+19 a customer of the electric utility other than the high energy use
+-
+*SB78*
+
+– 5 –
+1 customer of the electric utility to which the high energy use
+2 customer cost is attributable; or
+3 (d) Incur or recover from any customer of the electric utility
+4 any cost that is:
+5 (1) Solely attributable to long-term planning assumptions
+6 or forecasts made by the electric utility with respect to providing
+7 electric service to high energy use customers in the future; or
+8 (2) Based on a speculative increase to the capacity needed
+9 to serve high energy use customers and which is not supported by
+10 the existing obligations of the electric utility under service
+11 agreements executed with existing high energy use customers.
+12 2. In any proceeding before the Commission in which an
+13 electric utility seeks to recover a cost which is potentially a high
+14 energy use customer cost from a customer who is not a high
+15 energy use customer or from a class of customers belonging to a
+16 rate class other than the rate class established by the electric utility
+17 for high energy use customers, the electric utility has the burden
+18 of proving that:
+19 (a) The cost would have been incurred by the electric utility
+20 regardless of its obligation to provide electric service to high
+21 energy use customers;
+22 (b) The benefit of incurring the cost will be realized by all
+23 customers of the electric utility independently of the benefit that
+24 may be realized by high energy use customers of the electric utility
+25 specifically;
+26 (c) The benefit realized from incurring the cost is direct and
+27 quantifiable;
+28 (d) The benefit realized from incurring the cost is durable over
+29 the expected life of the particular asset, investment, obligation or
+30 other object for which the cost was incurred; and
+31 (e) The cost can be reasonably and proportionately allocated
+32 among customers in rate classes other than the rate class
+33 established for high energy use customers.
+34 3. As used in this section:
+35 (a) “High energy use customer” means a customer of an
+36 electric utility belonging to the rate class established by the electric
+37 utility for high energy use customers in accordance with section
+38 22 of this act.
+39 (b) “High energy use customer cost” has the meaning ascribed
+40 to “incremental cost” in section 17 of this act.
+41 Sec. 3. As used in sections 3 to 30, inclusive, of this act, the
+42 words and terms defined in sections 4 to 21, inclusive, of this act
+43 have the meanings ascribed to them in those sections.
+-
+*SB78*
+
+– 6 –
+1 Sec. 4. “Affiliate” means a person who, directly or indirectly
+2 through one or more intermediaries, controls, is controlled by or is
+3 under common control with a person.
+4 Sec. 5. “Contract demand schedule” means the binding
+5 schedule of contracted demand required by section 23 of this act to
+6 be incorporated into a service agreement executed between a high
+7 energy use customer and an electric utility.
+8 Sec. 6. “Contracted demand” means the peak demand,
+9 measured in megawatts, that an electric utility is obligated to
+10 provide to a high energy use customer in a given month, as agreed
+11 upon by the high energy use customer and electric utility and set
+12 forth in the contract demand schedule incorporated into the
+13 service agreement executed between the high energy use customer
+14 and electric utility.
+15 Sec. 7. “Contracted exposure” means the total monetary
+16 obligations of a high energy use customer under the terms of a
+17 service agreement executed between the high energy use customer
+18 and an electric utility that remain outstanding at a given time,
+19 including, without limitation, the total of all minimum monthly
+20 bill amounts that remain outstanding and the total of all
+21 unrecovered customer-specific costs attributable to the high
+22 energy use customer, to the extent that such costs are not reflected
+23 in the minimum monthly bill amounts that remain outstanding.
+24 Sec. 8. “Control” means the direct or indirect:
+25 1. Ownership, control or possession of 50 percent or more of
+26 the equity ownership of a person; or
+27 2. Possession of the power to direct or cause the direction of
+28 the management and policies of a person, whether through the
+29 ownership of voting securities, by contract or through other
+30 means.
+31 Sec. 9. “Customer-specific cost”:
+32 1. Means any incremental cost that would not have been
+33 incurred, directly or indirectly, by an electric utility but for the
+34 obligation of the electric utility to provide electric service to a
+35 particular high energy use customer under the terms of a service
+36 agreement executed between the high energy use customer and the
+37 electric utility.
+38 2. Includes the amount of any deficiency charge assessed
+39 against a high energy use customer.
+40 3. Does not include:
+41 (a) Any obligation of a high energy use customer or cost
+42 incurred by an electric utility which is exclusively governed by a
+43 schedule, tariff or contractual agreement other than the high
+44 energy use tariff established by the electric utility or a service
+45 agreement executed between a high energy use customer and an
+-
+*SB78*
+
+– 7 –
+1 electric utility, including, without limitation, a line-extension
+2 agreement that was executed between the high energy use
+3 customer and electric utility before the date on which the high
+4 energy use customer received electric service from the electric
+5 utility subject to the terms of the high energy use tariff established
+6 by the electric utility; or
+7 (b) Any amounts described in sub-subparagraphs (I) and (II)
+8 of subparagraph (3) of paragraph (e) of subsection 2 of section 22
+9 of this act comprising the required components of a minimum
+10 monthly bill of a high energy use customer.
+11 Sec. 10. “Deficiency charge” means any deficiency charge
+12 assessed by an electric utility against a high energy use customer
+13 in accordance with the provisions of paragraph (c) or paragraph
+14 (d) of subsection 1 of section 26 of this act and the provisions
+15 governing the annual true-up process of the electric utility
+16 required by paragraph (g) of subsection 2 of section 22 of this act
+17 to be included in the high energy use tariff established by the
+18 electric utility.
+19 Sec. 11. “Electric utility” has the meaning ascribed to it in
+20 NRS 704.187.
+21 Sec. 12. “Exit fee” means a fee that an electric utility is
+22 required to impose against a high energy use customer in
+23 accordance with section 27 of this act if the high energy use
+24 customer requests or otherwise causes the termination of a service
+25 agreement executed with the electric utility or allows such a
+26 service agreement to expire at the end of the term of the service
+27 agreement.
+28 Sec. 13. “Grid emergency” means a documented and
+29 particularized condition affecting the electrical grid which is in
+30 the nature of an emergency or which substantially affects the
+31 ability of an electric utility to:
+32 1. Reliably supply the quantity of energy necessary to service
+33 the commitments of the electric utility and the aggregate energy
+34 needs of all customers of the electric utility;
+35 2. Comply with any applicable reliability condition, order or
+36 standard established by the North American Electric Reliability
+37 Corporation or the Federal Energy Regulatory Commission with
+38 which the electric utility is obligated to comply; or
+39 3. Prevent or mitigate a transmission, distribution, generation
+40 or other resource limitation affecting the electrical grid.
+41 Sec. 14. “High energy use class cost” means any incremental
+42 cost that cannot reasonably be attributed to any particular high
+43 energy use customer. The term does not include any cost or charge
+44 attributable to a particular current or former high energy use
+45 customer of an electric utility that the electric utility is unable to
+-
+*SB78*
+
+– 8 –
+1 recover from the high energy use customer to which the cost or
+2 charge pertains.
+3 Sec. 15. “High energy use customer” means a fully bundled
+4 nonresidential customer of an electric utility whose aggregated
+5 demand at a qualifying service location within the service territory
+6 of the electric utility is 25 megawatts or greater.
+7 Sec. 16. “High energy use tariff” means the tariff required to
+8 be established by an electric utility pursuant to section 22 of this
+9 act that sets forth the rates, charges, rules and terms and
+10 conditions of the electric utility concerning the provision of
+11 electric service to high energy use customers served by the electric
+12 utility.
+13 Sec. 17. “Incremental cost” means any cost, expense,
+14 investment or other binding obligation of an electric utility that
+15 would not have been incurred, undertaken or otherwise borne by
+16 an electric utility but for the obligation of the electric utility to
+17 provide electric service to and service the contracted demand of
+18 high energy use customers subject to the terms of the high energy
+19 use tariff established by the electric utility. The term includes,
+20 without limitation, capital costs and capital investments, including
+21 the costs of constructing, financing, upgrading and improving
+22 infrastructure and facilities, operations and maintenance costs,
+23 carrying costs, costs for the inspection, repair, replacement or
+24 refurbishment of equipment, finance costs, costs arising from
+25 ensuring the compliance of or examining or auditing electric
+26 utilities, including the costs incurred by an electric utility for
+27 ordering an independent audit of an electric utility pursuant to
+28 section 28 of this act, costs for ancillary services, costs for
+29 performing interconnection studies, costs for dedicated or
+30 incremental generation and storage, service costs, costs for
+31 transporting fuel and natural gas, costs for purchased electricity
+32 and all other costs, expenses, investments and other binding
+33 obligations of an electric utility necessary for an electric utility to
+34 satisfy its contractual obligations under service agreements
+35 executed with high energy use customers.
+36 Sec. 18. “Minimum monthly bill amount” means the amount
+37 of a minimum monthly bill of a high energy use customer,
+38 calculated in accordance with paragraph (e) of subsection 2 of
+39 section 22 of this act, that an electric utility is required to bill to
+40 and recover from the high energy use customer on a monthly
+41 basis, regardless of the actual metered demand or energy
+42 consumption of the high energy use customer during that month.
+43 Sec. 19. “Qualifying service location” means:
+44 1. Any single premises at which a person receives or requests
+45 to receive electric service from an electric utility, inclusive of all
+-
+*SB78*
+
+– 9 –
+1 meters and points of delivery on the premises that are serviced or
+2 will be serviced by the electric utility; or
+3 2. Any two or more premises at which a person receives or
+4 requests to receive electric service from an electric utility that are
+5 owned or operated by the person, an affiliate of the person or any
+6 combination thereof, and which are contiguous or adjacent, are
+7 part of a common development or phased development project, or
+8 which share or are anticipated to share electric infrastructure or
+9 which are included in a coordinated request for electric service,
+10 regardless of any attempts or actions of a person or the affiliates
+11 of any person to structure the ownership of any such premises or
+12 structure any requests for electric service submitted to an electric
+13 utility that are deliberately undertaken with the aim of avoiding
+14 the classification of a person as a high energy use customer for
+15 the purposes of sections 3 to 30, inclusive, of this act.
+16 Sec. 20. “Service agreement” means an agreement required
+17 by section 23 of this act to be executed between a high energy use
+18 customer and an electric utility and approved by the Commission
+19 before a high energy use customer may receive electric service
+20 from the electric utility under the terms of the high energy use
+21 tariff established by the electric utility.
+22 Sec. 21. “Unrecovered customer-specific costs” means, with
+23 respect to a particular high energy use customer at a given time,
+24 the total amount of all outstanding customer-specific costs known
+25 to an electric utility and for which a high energy use customer
+26 remains obligated to pay or reimburse the electric utility under the
+27 terms of a service agreement. The term:
+28 1. Includes, without limitation, any customer-specific cost
+29 that has not been recovered by the electric utility through rates
+30 and charges billed to the high energy use customer or through
+31 contributions in aid of construction, customer advances or other
+32 payments provided by the high energy use customer.
+33 2. Does not include any customer-specific cost that has been
+34 reflected in minimum monthly bill amounts that remain
+35 outstanding under the terms of a service agreement.
+36 Sec. 22. 1. An electric utility shall:
+37 (a) Establish a rate class for high energy use customers, which
+38 must be separate and distinct from any rate classes established by
+39 the electric utility for customers who are not high energy use
+40 customers;
+41 (b) Establish and file with the Commission an application for
+42 the approval of a high energy use tariff setting forth the rates,
+43 charges, rules and terms and conditions of the electric utility
+44 concerning the provision of electric service to the high energy use
+45 customers of the electric utility; and
+-
+*SB78*
+
+– 10 –
+1 (c) Require each high energy use customer of the electric
+2 utility to receive, at each qualifying service location with an
+3 aggregated demand of 25 megawatts or greater, electric service
+4 provided by or requested to be provided by the electric utility
+5 subject to:
+6 (1) The terms of the high energy use tariff established by
+7 the electric utility and approved by the Commission; and
+8 (2) All applicable provisions of sections 3 to 30, inclusive,
+9 of this act.
+10 2. Any proposed high energy use tariff filed by an electric
+11 utility with the Commission for approval pursuant to paragraph
+12 (b) of subsection 1 must, without limitation, and in addition to any
+13 other requirement prescribed by sections 3 to 30, inclusive, of this
+14 act:
+15 (a) Include rates, charges, rules and other terms and
+16 conditions sufficient to ensure that the electric utility recovers
+17 from the rate class established for high energy use customers the
+18 full costs associated with providing electric service to such high
+19 energy use customers and to prevent the shifting of such costs to
+20 other customers of the electric utility. For this purpose, the
+21 proposed high energy use tariff must include such rates, charges,
+22 rules and other terms and conditions as necessary to:
+23 (1) Recover from each high energy use customer of the
+24 electric utility:
+25 (I) All costs for the consumption of electricity, fuel and
+26 other resources provided to the high energy use customer;
+27 (II) Otherwise applicable transmission costs,
+28 distribution costs, costs for ancillary services and other applicable
+29 costs and fees associated with providing electric service to the high
+30 energy use customer;
+31 (III) All other customer-specific costs attributable to the
+32 high energy use customer; and
+33 (IV) In the form of a deficiency charge, the share of
+34 high energy use class costs incurred by the electric utility that are
+35 allocated to the high energy use customer in accordance with
+36 section 26 of this act.
+37 (2) Produce overall revenues for the electric utility that are
+38 not less than the greater of:
+39 (I) The fully embedded cost of providing electric service
+40 to all high energy use customers of the electric utility; or
+41 (II) The long-run incremental cost of providing electric
+42 service to all high energy use customers of the electric utility,
+43 using a methodology determined by the Commission.
+44 (b) Include a statement of rates, which must include:
+-
+*SB78*
+
+– 11 –
+1 (1) A detailed schedule of the numerical rates and charges
+2 established under the proposed high energy use tariff; and
+3 (2) Illustrative calculations demonstrating the practical
+4 application and calculation of the rates and charges set forth in
+5 the high energy use tariff, including, without limitation, the
+6 calculation of minimum billing demand values, minimum billing
+7 energy values, minimum monthly bill amounts, contracted
+8 exposure, exit fees and the assessment of deficiency charges.
+9 (c) Include provisions to ensure that any incremental cost is
+10 not recovered more than once by the electric utility, including any
+11 incremental cost that is recovered through rates and charges for
+12 energy use, minimum monthly bill amounts, deficiency charges,
+13 exit fees, contributions in aid of construction, customer advances
+14 and any other type of rate or charge included in the high energy
+15 use tariff.
+16 (d) Include a requirement that, as a condition of receiving
+17 electric service under the terms of the high energy use tariff, each
+18 high energy use customer, before the commencement of such
+19 electric service:
+20 (1) Execute with the electric utility a service agreement in
+21 accordance with the requirements of section 23 of this act; and
+22 (2) Except as otherwise provided in subsection 2 of section
+23 24 of this act, provide the electric utility with financial security in
+24 accordance with the requirements of subsection 1 of section 24 of
+25 this act.
+26 (e) Require to be established for each month of a service
+27 agreement executed between a high energy use customer and the
+28 electric utility:
+29 (1) A minimum billing demand value, measured in
+30 megawatts, for the purpose of calculating the minimum billing
+31 energy value described in subparagraph (2). The minimum billing
+32 demand value must equal:
+33 (I) During each of the first 12 months of the service
+34 agreement, 60 percent of the contracted demand applicable for the
+35 month for which the billing demand value is calculated.
+36 (II) During the 13th through the 24th month of the
+37 service agreement, 65 percent of the contracted demand applicable
+38 for the month for which the billing demand value is calculated.
+39 (III) During the 25th month through the 36th month of
+40 the service agreement, 70 percent of the contracted demand
+41 applicable for the month for which the billing demand value is
+42 calculated.
+43 (IV) During the 37th month through the 48th month of
+44 the service agreement, 75 percent of the contracted demand
+-
+*SB78*
+
+– 12 –
+1 applicable for the month for which the billing demand value is
+2 calculated.
+3 (V) During the 49th month through the 60th month of
+4 the service agreement, 80 percent of the contracted demand
+5 applicable for the month for which the billing demand value is
+6 calculated.
+7 (VI) For any other month occurring after the service
+8 agreement has been in effect for 60 months, including months
+9 occurring after the service agreement has been renewed, 85
+10 percent of the contracted demand applicable for the month for
+11 which the billing demand value is calculated.
+12 (2) A minimum billing energy value, measured in
+13 megawatt-hours, which must be, except where reduced in
+14 accordance with the methodology required by paragraph (b) of
+15 subsection 1 of section 25 of this act to be included in the high
+16 energy use tariff, an amount equal to 80 percent of the product of
+17 the applicable minimum billing demand value calculated in
+18 accordance with subparagraph (1) multiplied by the number of
+19 billing hours in the month for which the minimum billing energy
+20 value is calculated.
+21 (3) A minimum monthly bill for each high energy use
+22 customer, which must consist of, without limitation:
+23 (I) A minimum monthly energy consumption charge, the
+24 amount of which must be based on the rate for electric service
+25 established by the high energy use tariff multiplied by the
+26 minimum billing energy value for the applicable month, as
+27 calculated in accordance with subparagraph (2); and
+28 (II) The amount of any applicable basic service charge
+29 and any other flat fees included under the high energy use tariff
+30 and billed to all high energy use customers on a monthly basis.
+31 (f) Include the methodologies described in paragraph (b) of
+32 subsection 1 of section 25 of this act.
+33 (g) Include such provisions as are necessary to implement the
+34 annual true-up process required by section 26 of this act to be
+35 established by the electric utility.
+36 (h) Include the provisions described in section 27 of this act
+37 for calculating the amount of and recovering from each high
+38 energy use customer an exit fee upon the termination or
+39 expiration of a service agreement.
+40 Sec. 23. 1. An electric utility shall require each high energy
+41 use customer of the electric utility to execute a service agreement
+42 with the electric utility before receiving electric service from the
+43 electric utility under the terms of the high energy use tariff
+44 established by the electric utility. Each such service agreement
+45 must:
+-
+*SB78*
+
+– 13 –
+1 (a) Specify the duration of the service agreement, which must
+2 be for not less than 15 years and not more than 20 years, inclusive
+3 of any load ramp period as may be designated by a high energy
+4 use customer in accordance with paragraph (b).
+5 (b) Enable a high energy use customer to designate a load
+6 ramp period which, if designated, must commence upon the first
+7 day on which the service agreement becomes effective and expire
+8 not later than 5 years after the date on which the service
+9 agreement became effective.
+10 (c) Require a high energy use customer who does not wish to
+11 renew the service agreement at the end of the term of the service
+12 agreement to provide notice of that fact to the electric utility not
+13 later than 36 months before the last day on which the term of the
+14 service agreement remains effective.
+15 (d) Identify the service location or service locations to which
+16 the service agreement is applicable and, for each such service
+17 location, identify each point of delivery serviced by the electric
+18 utility at the location.
+19 (e) State the amount and form of the financial security that
+20 has been or will be provided by the high energy use customer in
+21 accordance with section 24 of this act, as applicable, and include
+22 all other terms pertaining to the obligations of the parties with
+23 respect to such financial security.
+24 (f) Incorporate into the service agreement a contract demand
+25 schedule setting forth the contracted demand agreed upon by the
+26 parties and obligated to be provided to the high energy use
+27 customer during each month of the service agreement.
+28 (g) Include provisions authorizing a high energy use customer
+29 to prospectively request an increase to or reduction of its
+30 contracted demand for one or more months. The provisions must:
+31 (1) Require the high energy use customer to submit such a
+32 request to the electric utility not later than 36 months before the
+33 first month for which the increase to or reduction of the
+34 contracted demand is requested;
+35 (2) Provide that the electric utility will not honor:
+36 (I) A request to reduce the contracted demand agreed
+37 upon by the parties for any one month by more than 10 percent for
+38 that month; or
+39 (II) More than one total request to reduce the contracted
+40 demand agreed upon by the parties, regardless of the number of
+41 months covered by the request, during a term of the service
+42 agreement, unless the electric utility determines that the request is
+43 reasonable and demonstrates to the satisfaction of the Commission
+44 in a request to make changes in the contract demand schedule
+45 pursuant to subsection 2 that the requested reduction would not
+-
+*SB78*
+
+– 14 –
+1 shift to any other customer of the electric utility any customer-
+2 specific cost initially incurred in reliance upon the total contracted
+3 demand originally agreed upon by the parties; and
+4 (3) Provide that any increase to or reduction of the
+5 contracted demand of the high energy use customer agreed upon
+6 by the high energy use customer and electric utility is subject to
+7 final approval by the Commission pursuant to subsection 2.
+8 (h) Incorporate into the service agreement a cost schedule that
+9 identifies all known customer-specific costs attributable to the
+10 high energy use customer, all other monetary obligations of the
+11 high energy use customer under the terms of the service
+12 agreement and the period of recovery for each such cost or
+13 obligation. Each cost schedule must satisfy the requirements of
+14 subsections 4 and 5.
+15 (i) Not contain any term or provision that is inconsistent with
+16 or not authorized by the high energy use tariff established by the
+17 electric utility, including, without limitation, any term or provision
+18 waiving or altering on a customer-specific basis any generally
+19 applicable provision or requirement of the high energy use tariff.
+20 2. An electric utility shall submit to the Commission for
+21 approval each proposed:
+22 (a) Service agreement to be executed between the electric
+23 utility and a high energy use customer, including the contract
+24 demand schedule and cost schedule required to be incorporated
+25 into the service agreement; and
+26 (b) Amendment to any previously approved service agreement,
+27 including any material change in or amendment to a contract
+28 demand schedule or cost schedule incorporated into the service
+29 agreement.
+30 3. An electric utility shall, before the Commission may
+31 approve a proposed service agreement or a proposed amendment
+32 to a previously approved service agreement, file with the
+33 Commission a copy of the proposed service agreement or amended
+34 service agreement, as applicable. The copy of any such proposed
+35 service agreement, amended service agreement, any schedule
+36 incorporated into a service agreement and any information
+37 contained within any such document that is specific to the high
+38 energy use customer to which the information pertains:
+39 (a) Shall not be disclosed by the Commission except to the
+40 Regulatory Operations Staff of the Commission, the Bureau of
+41 Consumer Protection in the Office of the Attorney General or the
+42 staff of the Bureau of Consumer Protection in the Office of the
+43 Attorney General for the purposes of carrying out the provisions
+44 of sections 3 to 30, inclusive, of this act; and
+-
+*SB78*
+
+– 15 –
+1 (b) Is confidential for all other purposes, and the Commission
+2 shall take such actions as are necessary to protect the
+3 confidentiality of such information.
+4 4. The cost schedule required by paragraph (h) of subsection
+5 1 to be incorporated into a service agreement must specifically
+6 identify each customer-specific cost that is a capital expenditure or
+7 investment and, for each such capital expenditure or investment
+8 identified, specifically state:
+9 (a) The expected useful life of the capital expenditure or
+10 investment;
+11 (b) The period of recovery, subject to the requirements of
+12 subsection 5, over which the electric utility will recover the cost
+13 attributable to the high energy use customer for the capital
+14 expenditure or investment; and
+15 (c) The residual value, if any and subject to the requirements
+16 of paragraph (c) of subsection 5, of the capital expenditure or
+17 investment that the electric utility has credited or will credit
+18 against the amount of the total cost of the capital expenditure or
+19 investment that will be recovered from the high energy use
+20 customer.
+21 5. For the purpose of recovering from a high energy use
+22 customer the cost of a capital expenditure or investment identified
+23 in a cost schedule as described in subsection 4:
+24 (a) The period of recovery for the cost must not exceed the
+25 shorter of:
+26 (1) The expected useful life of the capital expenditure or
+27 investment; or
+28 (2) The remaining term of the service agreement under
+29 which the electric utility will recover the cost from the high energy
+30 use customer.
+31 (b) An electric utility shall, to the extent practicable, structure
+32 the period of recovery described in this subsection and subsection
+33 4 in such a manner whereby the costs for the capital expenditure
+34 or investment attributable to a high energy use customer are
+35 assessed evenly across the term of the service agreement under
+36 which the electric utility will recover such costs, rather than
+37 intentionally deferred for the purpose of recovering such costs
+38 through an exit fee.
+39 (c) An electric utility shall not credit against any such cost the
+40 amount of any residual value of the capital expenditure or
+41 investment unless the electric utility demonstrates to the
+42 satisfaction of the Commission that the residual value is
+43 commensurate with the direct and quantifiable benefit reasonably
+44 expected to be realized by other customers of the electric utility
+45 over the period of time beginning after the date on which the
+-
+*SB78*
+
+– 16 –
+1 obligations of the high energy use customer and electric utility
+2 owing to each other under the service agreement are extinguished.
+3 6. A service agreement executed between a high energy use
+4 customer and an electric utility may not be assigned by either
+5 party without prior approval from the Commission. If a high
+6 energy use customer assigns a service agreement with Commission
+7 approval pursuant to this subsection or subsection 7, the assignee
+8 approved by the Commission must:
+9 (a) Except as otherwise provided in subsection 7, assume all of
+10 the remaining rights and obligations of the high energy use
+11 customer under the service agreement existing on the date on
+12 which the assignment is to become effective; and
+13 (b) Provide to the electric utility financial security in
+14 accordance with the requirements of section 24 of this act, as
+15 applicable, not later than the date on which the assignment is to
+16 become effective.
+17 7. The Commission shall require a high energy use customer
+18 who is the owner, operator or developer of a business or industrial
+19 park, campus or other development that is intended to be occupied
+20 after the completion of development by one or more occupants
+21 who are not the high energy use customer to execute a service
+22 agreement with the electric utility covering the entirety of the
+23 demand of the development, if such demand is 25 megawatts or
+24 greater. Upon the completion of the development, the high energy
+25 use customer may assign a portion of the contracted demand
+26 under the service agreement applicable to the development, and
+27 the rights and obligations of the high energy use customer
+28 attributable to the assigned contracted demand, to one or more
+29 occupants of the completed development. If the Commission
+30 approves an assignment described in this subsection:
+31 (a) The high energy use customer must remain secondarily
+32 liable for all obligations assumed by the assignee under the service
+33 agreement for 24 months after the date on which the assignment
+34 becomes effective; and
+35 (b) The electric utility shall not release the amount of financial
+36 security provided by the assignor and attributable to the
+37 obligations assumed by the assignee unless:
+38 (1) The 24-month period described in paragraph (a) has
+39 expired; and
+40 (2) On the date on which the 24-month period described in
+41 paragraph (a) expired:
+42 (I) The assignee is in compliance with all applicable
+43 financial security requirements specified in the service agreement;
+44 (II) The assignee is not in material breach of any other
+45 term of the service agreement;
+-
+*SB78*
+
+– 17 –
+1 (III) There is no uncured defect owing to the actions of
+2 the assignee under the service agreement; and
+3 (IV) There are no delinquent monetary obligations owed
+4 by the assignee to the electric utility under the terms of the service
+5 agreement.
+6 Sec. 24. 1. Except as otherwise provided in subsection 2, an
+7 electric utility shall require each high energy use customer with
+8 which it has executed or will execute a service agreement to
+9 provide financial security for the entire duration of the term of the
+10 service agreement in an amount equal to the net present value of
+11 the contracted exposure of the high energy use customer. For the
+12 purposes of this section, the net present value of the amount of the
+13 contracted exposure of a high energy use customer must be:
+14 (a) Initially calculated before the commencement of the term
+15 of the service agreement and recalculated:
+16 (1) Promptly after each material amendment to the service
+17 agreement or material change in circumstance that has the effect
+18 of substantially increasing or decreasing the amount of remaining
+19 contracted exposure of the high energy use customer, which may
+20 include, without limitation, a significant customer advance or
+21 contribution in aid of construction furnished by a high energy use
+22 customer; and
+23 (2) Otherwise, not less than once per year.
+24 (b) Determined using a discount value that is equal to the
+25 weighted average cost of capital of the electric utility approved by
+26 the Commission and in effect on the date on which the net present
+27 value of the contracted exposure of the high energy use customer
+28 is calculated or recalculated, as applicable.
+29 2. An electric utility shall not require a high energy use
+30 customer to provide financial security in accordance with
+31 subsection 1 if:
+32 (a) The high energy use customer maintains for the duration
+33 of the term of the service agreement executed with the electric
+34 utility:
+35 (1) A senior unsecured credit rating of at least “A-” from
+36 Standard and Poor’s Global Rating Services and at least “A3”
+37 from Moody’s Investors Services, Inc.; and
+38 (2) Cash or cash equivalents held by the high energy use
+39 customer and documented on a balance sheet prepared in
+40 accordance with generally accepted accounting principles in an
+41 amount greater than or equal to ten times the net present value of
+42 the contracted exposure of the high energy use customer; or
+43 (b) The controlling affiliate of the high energy use customer
+44 satisfies the criteria described in paragraph (a) and additionally
+45 provides the electric utility with an unconditional, irrevocable
+-
+*SB78*
+
+– 18 –
+1 guaranty equal to 100 percent of the net present value of the
+2 contracted exposure of the high energy use customer.
+3 3. An electric utility shall accept the following forms of
+4 financial security for the purposes of this section:
+5 (a) Cash;
+6 (b) A standby irrevocable letter of credit issued by a financial
+7 institution that bears a rating of “A” or higher issued by Standard
+8 and Poor’s Global Rating Services or Moody’s Investors Services,
+9 Inc.; or
+10 (c) Any other form of financial security acceptable to the
+11 electric utility that is specified in the high energy use tariff of the
+12 electric utility.
+13 4. As used in this section, “controlling affiliate” means, with
+14 respect to a high energy use customer that is controlled by an
+15 affiliate, the affiliate of the high energy use customer that controls
+16 the high energy use customer.
+17 Sec. 25. 1. An electric utility shall include:
+18 (a) Provisions in each service agreement executed between a
+19 high energy use customer and the electric utility that:
+20 (1) Detail the demand response obligations of the high
+21 energy use customer and the emergency response obligations of
+22 the electric utility, which must require the high energy use
+23 customer to take reasonable steps to reduce its impact on the
+24 electrical grid in the event of a grid emergency declared by the
+25 electric utility.
+26 (2) Establish the maximum demand of the high energy use
+27 customer that may be curtailed by the electric utility in the event of
+28 a grid emergency declared by the electric utility, which may be up
+29 to 100 percent of the contracted demand of the high energy use
+30 customer applicable at the time at which the grid emergency is
+31 declared.
+32 (3) Provide that, in the event of a grid emergency declared
+33 by the electric utility, the electric utility has the right to curtail the
+34 maximum curtailable demand of the high energy use customer
+35 established in accordance with subparagraph (2) or require the
+36 high energy use customer to take action to reduce up to 100
+37 percent of its load.
+38 (4) Detail the notice that the electric utility is required to
+39 provide a high energy use customer before taking any action
+40 described in subparagraph (3).
+41 (b) In the high energy use tariff established by the electric
+42 utility, methodologies for:
+43 (1) Determining the extent to which the electric utility may
+44 curtail the demand of a high energy use customer or require a
+-
+*SB78*
+
+– 19 –
+1 high energy use customer to reduce its load in the event of a grid
+2 emergency declared by the electric utility.
+3 (2) Reducing the minimum monthly energy value for the
+4 purpose of reducing the minimum monthly bill amount of a high
+5 energy use customer applicable for any month during which the
+6 demand or load of the high energy use customer is curtailed or
+7 required to be reduced in the event of a grid emergency declared
+8 by the electric utility.
+9 2. If an electric utility declares a grid emergency that results
+10 in the mandatory demand curtailment or load reduction of one or
+11 more high energy use customers of the electric utility, the electric
+12 utility shall, not later than 30 days after the expiration of the grid
+13 emergency, submit to the Commission and make available to the
+14 public a report that:
+15 (a) Identifies and briefly describes the nature of the particular
+16 grid emergency necessitating the mandatory load curtailment or
+17 load reduction;
+18 (b) Specifies the duration of the grid emergency, including the
+19 date and time in which the grid emergency took effect and the date
+20 and time in which the grid emergency concluded, as determined by
+21 the electric utility;
+22 (c) Identifies the aggregated capacity, measured in megawatts,
+23 that was curtailed by or required to be reduced at the direction of
+24 the electric utility during the grid emergency; and
+25 (d) Identifies the aggregate amount by which the minimum
+26 monthly bill amounts of high energy use customers was reduced
+27 by the electric utility as a result of the grid emergency.
+28 3. As used in this section, “minimum monthly energy value”
+29 means the value calculated in accordance with subparagraph (2)
+30 of paragraph (e) of subsection 2 of section 22 of this act and used
+31 for the purpose of calculating the minimum monthly energy
+32 consumption charge component of the minimum monthly bill
+33 required applicable to a high energy use customer for a given
+34 month.
+35 Sec. 26. 1. An electric utility shall establish a true-up
+36 process, whereby the electric utility will, on an annual basis:
+37 (a) For each high energy use customer of the electric utility,
+38 reconcile the difference between the amount of customer-specific
+39 costs recovered from or assessed against the high energy use
+40 customer and the customer-specific costs actually incurred by the
+41 electric utility and attributable to the high energy use customer.
+42 (b) For the entire rate class established by the electric utility
+43 for high energy use customers, reconcile the difference between
+44 the high energy use class costs recovered from high energy use
+45 customers and the high energy use class costs actually incurred by
+-
+*SB78*
+
+– 20 –
+1 the electric utility and which cannot be, at the time the costs are
+2 reconciled, reasonably attributed to one or more particular high
+3 energy use customers.
+4 (c) Based on the difference between the amount of the costs
+5 reconciled pursuant to paragraph (a):
+6 (1) If the amount reconciled results in a deficiency in the
+7 amount of customer-specific costs recovered from or assessed
+8 against the applicable high energy use customer, assess against
+9 and recover from the high energy use customer a deficiency
+10 charge in an amount equal to the amount of the deficiency; or
+11 (2) If the amount reconciled results in a surplus in the
+12 amount of customer-specific costs recovered from or assessed
+13 against the applicable high energy use customer, issue the high
+14 energy use customer a credit in an amount equal to the amount of
+15 the surplus, if the electric utility determines that the amount of any
+16 such surplus is not likely to be subject to future recovery from the
+17 high energy use customer.
+18 (d) Based on the difference between the amounts reconciled
+19 pursuant to paragraph (b), apportion among each of the high
+20 energy use customers of the electric utility the amount of any
+21 applicable deficiency or surcharge in the amounts reconciled by
+22 using a methodology required by subsection 4 to be included in the
+23 high energy tariff established by the utility and:
+24 (1) If the amount reconciled results in a deficiency in the
+25 amount of high energy use class costs recovered from high energy
+26 use customers, assess as a deficiency charge against each high
+27 energy use customer of the electric utility in the amount of the
+28 deficiency apportioned to each particular high energy use
+29 customer in accordance with the methodology described in this
+30 paragraph; or
+31 (2) If the amount reconciled results in a surplus in the
+32 amount of high energy use class costs recovered from high energy
+33 use customers, issue a credit to each high energy use customer of
+34 the electric utility equal to the amount of the surplus apportioned
+35 to each particular high energy use customer in accordance with
+36 the methodology described in this paragraph.
+37 2. For the purposes of subsection 1:
+38 (a) A customer-specific cost is assessed against a high energy
+39 use customer if the cost is included in a cost schedule incorporated
+40 into a service agreement executed between the high energy use
+41 customer and the electric utility or is otherwise accounted for by
+42 the electric utility as an unrecovered customer-specific cost
+43 attributable to and payable by the high energy use customer under
+44 the terms of the service agreement.
+-
+*SB78*
+
+– 21 –
+1 (b) A high energy use class cost is recovered from high energy
+2 use customers if the electric utility has assessed the cost against
+3 high energy use customers in accordance with the process set
+4 forth in paragraph (d) of subsection 1 or has recovered the cost in
+5 any other manner.
+6 3. The amount of any credit issued to a high energy use
+7 customer in accordance with paragraph (c) or (d) of subsection 1,
+8 as applicable:
+9 (a) Must be credited against the amount of unrecovered
+10 customer-specific costs attributable to the high energy use
+11 customer; and
+12 (b) May only be issued as a direct refund to the high energy
+13 use customer in the manner and under the circumstances
+14 prescribed in the high energy use tariff established by the electric
+15 utility.
+16 4. An electric utility shall include in the high energy use tariff
+17 established by the electric utility the methodologies that the
+18 electric utility will use to carry out the annual true-up process
+19 established in accordance with subsection 1, including, without
+20 limitation, the methodology that will be used by the electric utility
+21 to:
+22 (a) Calculate the difference in the amounts described in
+23 paragraphs (a) and (b) of subsection 1, including the specific costs
+24 that will be included in or excluded from each such calculation
+25 described in those paragraphs; and
+26 (b) Allocate the amount of any deficiency or surplus in the
+27 amounts of high energy use class costs described in paragraph (b)
+28 of subsection 1 among all of the high energy use customers of the
+29 electric utility as described in paragraph (d) of subsection 1.
+30 Sec. 27. 1. An electric utility shall include in the high
+31 energy use tariff established by the electric utility provisions that
+32 provide for the imposition and recovery of an exit fee in the event
+33 that a high energy use customer of the electric utility requests or
+34 otherwise causes the termination of a service agreement executed
+35 with the electric utility or requests that such a service agreement
+36 not be renewed at the end of the term of the service agreement.
+37 The amount of any such exit fee must be equal to:
+38 (a) If the high energy use customer requested or otherwise
+39 caused the termination of the service agreement before the
+40 expiration of the term of the service agreement, the net present
+41 value of the sum of the following amounts minus any amounts
+42 credited to the high energy use customer for any mitigation
+43 measures undertaken by the electric utility in accordance with
+44 subsection 3:
+-
+*SB78*
+
+– 22 –
+1 (1) The amount of all minimum monthly bill amounts that
+2 remain outstanding as of the date on which the service agreement
+3 is terminated;
+4 (2) The amount of all unrecovered customer-specific costs
+5 remaining on the date on which the service agreement is
+6 terminated; and
+7 (3) An amount equal to all incremental costs which, in the
+8 determination of the electric utility, will be unavoidably incurred
+9 by the electric utility as a direct result of the termination and
+10 which were reasonably foreseeable at the time of termination.
+11 (b) If the service agreement is allowed to expire at the end of
+12 the term of the service agreement at the request of the high energy
+13 use customer, the net present value of the sum of the following
+14 amounts minus any amounts credited to the high energy use
+15 customer for any mitigation measures undertaken by the electric
+16 utility in accordance with subsection 3:
+17 (1) The amount of all unrecovered customer-specific costs
+18 remaining on the date on which the service agreement expired;
+19 and
+20 (2) An amount equal to all incremental costs which will be
+21 unavoidably incurred by the electric utility as a direct result of the
+22 nonrenewal of the service agreement and which were reasonably
+23 foreseeable at the time at which the high energy use customer
+24 requested that the service agreement not be renewed for an
+25 additional term.
+26 2. If a service agreement executed between a high energy use
+27 customer and an electric utility is terminated at the election of the
+28 high energy use customer due to an uncured material default of
+29 the service agreement by the electric utility:
+30 (a) The termination will not be considered to be requested or
+31 caused by the high energy use customer for the purposes of
+32 paragraph (a) of subsection 1;
+33 (b) The electric utility shall not assess against the high energy
+34 use customer an exit fee calculated in accordance with paragraph
+35 (a) of subsection 1;
+36 (c) The electric utility shall recover from the high energy use
+37 customer the net present value of all unrecovered customer-
+38 specific costs remaining on the date on which the service
+39 agreement was terminated; and
+40 (d) The electric utility shall not attempt to recover from the
+41 high energy use customer or from any other customer of the
+42 electric utility any remaining minimum monthly bill amounts that
+43 remain outstanding as of the date on which the service agreement
+44 was terminated at the election of the high energy use customer.
+-
+*SB78*
+
+– 23 –
+1 3. An electric utility shall include in the high energy use tariff
+2 established by the electric utility provisions:
+3 (a) Obligating the electric utility, for 36 consecutive months
+4 after the date on which a service agreement between the electric
+5 utility and a high energy use customer is terminated or is allowed
+6 to expire under the circumstances described in subsection 1, to use
+7 commercially reasonable efforts to mitigate the amount of the exit
+8 fee that must be imposed against and recovered from a high
+9 energy use customer pursuant to subsection 1;
+10 (b) Specifying that the mitigation efforts required to be
+11 undertaken by the electric utility in accordance with paragraph (a)
+12 may include, without limitation, assigning the contracted demand
+13 of the high energy use customer to other high energy use
+14 customers, repurposing the infrastructure and facilities used to
+15 service the contracted demand of the high energy use customer to
+16 serve other high energy use customers of the electric utility and
+17 otherwise securing revenues from other sources to offset the
+18 revenues that were reasonably expected to be realized by the
+19 electric utility for providing electric service to the high energy use
+20 customer; and
+21 (c) Providing that any amounts realized through the mitigation
+22 efforts undertaken by the electric utility in accordance with this
+23 subsection will be:
+24 (1) If known by the electric utility before the exit fee
+25 described in this section is billed to or recovered from the high
+26 energy use customer, applied as a credit to the exit fee that will be
+27 assessed against or recovered from the applicable high energy use
+28 customer; or
+29 (2) If any such amounts are realized by the electric utility
+30 after the electric utility has recovered the exit fee from the
+31 applicable high energy use customer, and there are no other
+32 amounts owed to the electric utility by the high energy use
+33 customer, directly refunded to the applicable high energy use
+34 customer.
+35 4. An electric utility shall, for the purpose of calculating the
+36 net present value of any amount described in subsection 1, use a
+37 discount value that is equal to the weighted average cost of capital
+38 of the electric utility approved by the Commission and in effect on
+39 the date on which the net present value of the amount is calculated
+40 by the electric utility.
+41 Sec. 28. 1. An electric utility shall maintain and make
+42 available to the Commission for inspection, upon the request of
+43 the Commission, accounting records specifically applicable to the
+44 electric service provided to high energy use customers subject to
+-
+*SB78*
+
+– 24 –
+1 the terms of the high energy use tariff established by the electric
+2 utility as necessary for the Commission to ensure:
+3 (a) The compliance of the Commission and the electric utility
+4 with the provisions of section 2 of this act;
+5 (b) The compliance of the electric utility with the provisions of
+6 sections 3 to 30, inclusive, of this act;
+7 (c) That the amount of financial security on hand with the
+8 electric utility is sufficient to cover the aggregated contracted
+9 exposure of the high energy use customers required by subsection
+10 1 of section 24 of this act to provide such financial security; and
+11 (d) The soundness and accuracy of the results of the annual
+12 true-up process established by the electric utility in accordance
+13 with section 26 of this act.
+14 2. The Commission may examine the accounting records of
+15 an electric utility or order an independent audit of an electric
+16 utility by certified public accountants as necessary for the
+17 Commission to conduct the activities described in paragraphs (a)
+18 to (d), inclusive, of subsection 1.
+19 3. Each electric utility shall annually submit to the
+20 Commission, in a manner and at the times prescribed by the
+21 Commission:
+22 (a) A report, which the Commission shall make available to
+23 the public, that contains the following information for the
+24 immediately preceding year:
+25 (1) The total number of high energy use customers served
+26 by the electric utility;
+27 (2) The total revenue derived from providing electric
+28 service to all high energy use customers of the electric utility;
+29 (3) The aggregated total of customer-specific costs incurred
+30 by the electric utility;
+31 (4) The total amount of high energy use class costs
+32 incurred by the electric utility;
+33 (5) The aggregated contracted exposure of all high energy
+34 use customers of the electric utility;
+35 (6) The aggregated amount of financial security held by the
+36 electric utility;
+37 (7) The aggregated results of the annual true-up process
+38 established by the electric utility in accordance with section 26 of
+39 this act with respect to:
+40 (I) All customer-specific costs reconciled in accordance
+41 with paragraph (a) of subsection 1 of section 26 of this act; and
+42 (II) All high energy use class costs reconciled in
+43 accordance with paragraph (b) of subsection 1 of section 26 of this
+44 act; and
+-
+*SB78*
+
+– 25 –
+1 (8) The number of high energy use customers who, as of
+2 the date on which the report is submitted to the Commission, are
+3 delinquent in payment or who are out of compliance with any
+4 applicable financial security requirement or any other monetary
+5 obligation under the terms of the service agreement executed
+6 between the high energy use customer and electric utility.
+7 (b) A non-public supplement to the report described in
+8 paragraph (a) that contains:
+9 (1) The information described in subparagraph (2),
+10 subparagraph (3) and subparagraphs (5) to (8), inclusive, of
+11 paragraph (a) for the immediately preceding year that is
+12 applicable to and disaggregated for each high energy use
+13 customer of the electric utility; and
+14 (2) Such other information as prescribed by the
+15 Commission, which may include, without limitation, information
+16 necessary for the Commission to ensure:
+17 (I) The compliance of the Commission and the electric
+18 utility with the provisions of section 2 of this act;
+19 (II) The compliance of the electric utility with the
+20 provisions of sections 3 to 30, inclusive, of this act;
+21 (III) That the electric utility is accurately recovering
+22 from high energy use customers minimum monthly bill amounts
+23 that are not less than the amounts required to be recovered from
+24 each applicable high energy use customer in accordance with the
+25 provisions of paragraph (e) of subsection 2 of section 22 of this
+26 act;
+27 (IV) That the amount of financial security on hand with
+28 the electric utility is sufficient to cover the contracted exposure of
+29 each high energy use customer of the electric utility required by
+30 subsection 1 of section 24 of this act to provide financial security;
+31 and
+32 (V) The soundness and accuracy of the results of the
+33 annual true-up process established by the electric utility in
+34 accordance with the requirements of section 26 of this act,
+35 including the reconciliation of customer-specific amounts
+36 attributable to and deficiency charges assessed against each
+37 particular high energy use customer of the electric utility in
+38 accordance with paragraphs (a) and (c) of subsection 1 of section
+39 26 of this act.
+40 4. Any non-public supplement described in paragraph (b) of
+41 subsection 3 that is submitted to the Commission by an electric
+42 utility, and any information contained within any such supplement
+43 pertaining to a particular high energy use customer of the electric
+44 utility:
+-
+*SB78*
+
+– 26 –
+1 (a) Shall not be disclosed by the Commission except to the
+2 Regulatory Operations Staff of the Commission, the Bureau of
+3 Consumer Protection in the Office of the Attorney General or the
+4 staff of the Bureau of Consumer Protection in the Office of the
+5 Attorney General; and
+6 (b) Is confidential for all other purposes, and the Commission
+7 shall take such actions as are necessary to protect the
+8 confidentiality of such information.
+9 Sec. 29. 1. Nothing in sections 3 to 30, inclusive, of this act
+10 shall be construed to conflict with or preempt the jurisdiction of
+11 the Federal Energy Regulatory Commission or to require an
+12 electric utility to take any action inconsistent with or prohibited by
+13 any applicable rule, order, tariff or other obligation established or
+14 approved by or otherwise under the jurisdiction of the Federal
+15 Energy Regulatory Commission.
+16 2. The Commission shall, to the extent authorized by federal
+17 law, establish any mechanism, adopt any regulations or take any
+18 other action necessary to ensure that any cost allocated or
+19 assigned to an electric utility under a tariff approved by the
+20 Federal Energy Regulatory Commission and associated with
+21 transmission facilities, network upgrades, capacity obligations or
+22 other costs specifically attributable to the cost of providing energy
+23 to high energy use customers is appropriately recovered by the
+24 electric utility and does not, to the extent practicable, result in
+25 additional costs to customers served by the electric utility who are
+26 not high energy use customers.
+27 3. The Commission shall take any action described in
+28 subsection 2 of NRS 703.152 as necessary or advisable to carry out
+29 its obligations under this section and sections 3 to 30, inclusive, of
+30 this act and to pursue, to the maximum extent possible, the direct
+31 assignment of all costs arising under the terms of any tariff or rule
+32 established or approved by or otherwise under the jurisdiction of
+33 the Federal Energy Regulatory Commission attributable to
+34 providing energy to high energy use customers located within this
+35 State to the high energy use customer to whom each such cost is
+36 attributable.
+37 Sec. 30. The Commission shall adopt any regulations and
+38 take any other action necessary to carry out the provisions of
+39 sections 3 to 30, inclusive, of this act. Such regulations may
+40 include, without limitation, regulations:
+41 1. Prescribing the form and substance of a high energy use
+42 tariff or establishing a model high energy use tariff, which must
+43 satisfy all applicable requirements of sections 3 to 30, inclusive, of
+44 this act.
+-
+*SB78*
+
+– 27 –
+1 2. Prescribing the form and substance of a service agreement
+2 or establishing a model service agreement, which must satisfy all
+3 applicable requirements of sections 3 to 30, inclusive, of this act.
+4 3. Establishing processes and procedures for reviewing and
+5 making determinations on proposed service agreements and
+6 proposed amendments to previously approved service agreements
+7 submitted to the Commission for approval in accordance with
+8 section 23 of this act.
+9 4. Establishing procedures and requirements concerning the
+10 examination and auditing of the accounting records required
+11 pursuant to subsection 1 of section 28 of this act to be maintained
+12 by each electric utility.
+13 5. Establishing uniform methodologies and other terms
+14 required to be included in each proposed high energy use tariff for
+15 which Commission approval is sought pursuant to section 22 of
+16 this act.
+17 Sec. 31. NRS 704.061 is hereby amended to read as follows:
+18 704.061 As used in NRS 704.061 to 704.110, inclusive, and
+19 section 2 of this act, unless the context otherwise requires, the
+20 words and terms defined in NRS 704.062, 704.065 and 704.066
+21 have the meanings ascribed to them in those sections.
+22 Sec. 32. NRS 704.066 is hereby amended to read as follows:
+23 704.066 “Schedule” means any schedule that establishes or
+24 otherwise sets the rates for a public utility and any individual or
+25 joint rule, regulation, practice, classification or measurement that in
+26 any manner affects those rates. The term includes a high energy
+27 use tariff established by an electric utility in accordance with
+28 sections 3 to 30, inclusive, of this regulation.
+29 Sec. 33. NRS 239.010 is hereby amended to read as follows:
+30 239.010 1. Except as otherwise provided in this section and
+31 NRS 1.4683, 1.4687, 1A.110, 3.2203, 41.0397, 41.071, 49.095,
+32 49.293, 62D.420, 62D.440, 62E.516, 62E.620, 62H.025, 62H.030,
+33 62H.170, 62H.220, 62H.320, 75A.100, 75A.150, 76.160, 78.152,
+34 80.113, 81.850, 82.183, 86.246, 86.54615, 87.515, 87.5413,
+35 87A.200, 87A.580, 87A.640, 88.3355, 88.5927, 88.6067, 88A.345,
+36 88A.7345, 89.045, 89.251, 90.703, 90.730, 91.160, 116.757,
+37 116A.270, 116B.880, 118B.026, 119.260, 119.265, 119.267,
+38 119.280, 119A.280, 119A.653, 119A.677, 119B.370, 119B.382,
+39 120A.640, 120A.690, 125.130, 125B.140, 126.141, 126.161,
+40 126.163, 126.730, 127A.160, 127A.230, 127B.370, 127B.750,
+41 127C.420, 127C.870, 127E.120, 128.090, 130.312, 130.712,
+42 136.050, 159.044, 159A.044, 164.041, 172.075, 172.245,
+43 176.01334, 176.01385, 176.015, 176.0625, 176.09129, 176.156,
+44 176A.630, 178.4715, 178.5691, 178.5717, 179.495, 179A.070,
+45 179A.165, 179D.160, 180.600, 200.3771, 200.3772, 200.5095,
+-
+*SB78*
+
+– 28 –
+1 200.604, 202.3662, 205.4651, 209.392, 209.3923, 209.3925,
+2 209.419, 209.429, 209.521, 211A.140, 213.010, 213.040, 213.095,
+3 213.131, 217.105, 217.110, 217.464, 217.475, 218A.350, 218F.150,
+4 218G.130, 218G.240, 218G.350, 218G.615, 223.250, 226.462,
+5 226.796, 228.270, 228.380, 228.450, 228.495, 228.570, 231.069,
+6 231.1285, 231.1473, 232.1369, 232.49925, 233.190, 237.300,
+7 239.0105, 239.0113, 239.014, 239B.026, 239B.027, 239B.030,
+8 239B.040, 239B.050, 239C.140, 239C.210, 239C.230, 239C.250,
+9 239C.270, 239C.420, 240.007, 240A.260, 241.020, 241.029,
+10 241.030, 241.039, 242.105, 242.1289, 242.129, 244.264, 244.335,
+11 244.3635, 247.540, 247.545, 247.550, 247.560, 250.087, 250.130,
+12 250.140, 250.145, 250.150, 268.095, 268.0978, 268.490, 268.910,
+13 269.174, 271A.105, 281.195, 281.805, 281A.350, 281A.680,
+14 281A.685, 281A.750, 281A.755, 281A.780, 284.4068, 284.4086,
+15 286.110, 286.118, 287.0438, 289.025, 289.080, 289.387, 289.830,
+16 293.4855, 293.5002, 293.503, 293.504, 293.558, 293.57697,
+17 293.870, 293.906, 293.908, 293.909, 293.910, 293B.135, 293D.510,
+18 331.110, 332.061, 332.351, 333.333, 333.335, 338.070, 338.1379,
+19 338.1571, 338.1593, 338.1725, 338.1727, 348.420, 349.597,
+20 349.775, 353.205, 353A.049, 353A.085, 353A.100, 353C.240,
+21 353D.250, 360.240, 360.247, 360.255, 360.755, 360.889, 360.890,
+22 360.945, 360.950, 361.044, 361.2242, 361.610, 365.138, 366.160,
+23 368A.180, 370.257, 370.327, 372A.080, 378.290, 378.300,
+24 379.0075, 379.008, 379.1495, 385A.830, 385B.100, 387.626,
+25 387.631, 388.1455, 388.259, 388.501, 388.503, 388.513, 388.750,
+26 388A.247, 388A.249, 391.033, 391.035, 391.0365, 391.120,
+27 391.925, 392.029, 392.147, 392.264, 392.271, 392.315, 392.317,
+28 392.325, 392.327, 392.335, 392.850, 393.045, 394.167, 394.16975,
+29 394.1698, 394.447, 394.460, 394.465, 396.1415, 396.1425, 396.143,
+30 396.159, 396.3295, 396.405, 396.525, 396.535, 396.9685, 398.310,
+31 398A.115, 408.3885, 408.3886, 408.3888, 408.5484, 412.153,
+32 414.280, 416.070, 422.2749, 422.305, 422A.342, 422A.350,
+33 422A.6772, 422A.609, 425.400, 427A.1236, 427A.872, 427A.940,
+34 432.028, 432.205, 432B.175, 432B.280, 432B.290, 432B.4018,
+35 432B.407, 432B.430, 432B.560, 432B.5902, 432C.140, 432C.150,
+36 433.534, 433A.360, 439.4941, 439.4988, 439.5282, 439.840,
+37 439.914, 439A.116, 439A.124, 439B.2839, 439B.420, 439B.754,
+38 439B.760, 439B.845, 440.170, 441A.195, 441A.220, 441A.230,
+39 442.330, 442.395, 442.735, 442.774, 445A.665, 445B.570,
+40 445B.7773, 449.209, 449.245, 449A.112, 449B.180, 449B.480,
+41 449B.580, 450.140, 450B.188, 450B.805, 453.164, 453.720,
+42 458.055, 458.280, 459.050, 459.3866, 459.555, 459.7056, 459.846,
+43 463.120, 463.15993, 463.240, 463.3403, 463.3407, 463.790,
+44 467.1005, 480.535, 480.545, 481.063, 481.091, 481.093, 482.170,
+45 482.368, 482.5536, 483.340, 483.363, 483.575, 483.659, 483.800,
+-
+*SB78*
+
+– 29 –
+1 484A.469, 484B.830, 484B.833, 484E.070, 485.316, 489.431,
+2 501.344, 503.452, 522.040, 534A.031, 561.285, 571.160, 584.655,
+3 587.877, 598.0964, 598.098, 598A.110, 598A.420, 599B.090,
+4 603.070, 603A.210, 604A.303, 604A.710, 604D.500, 604D.600,
+5 612.265, 616B.012, 616B.015, 616B.315, 616B.350, 618.341,
+6 618.425, 622.238, 622.310, 623.131, 623A.137, 624.110, 624.265,
+7 624.327, 625.425, 625A.185, 628.418, 628B.230, 628B.760,
+8 629.043, 629.047, 629.069, 630.133, 630.2671, 630.2672, 630.2673,
+9 630.2687, 630.30665, 630.336, 630A.327, 630A.555, 631.332,
+10 631.368, 632.121, 632.125, 632.3415, 632.3423, 632.405, 633.283,
+11 633.301, 633.427, 633.4715, 633.4716, 633.4717, 633.524, 634.055,
+12 634.1303, 634.214, 634A.169, 634A.185, 634B.730, 635.111,
+13 635.158, 636.262, 636.342, 637.085, 637.145, 637B.192, 637B.248,
+14 637B.288, 638.087, 638.089, 639.183, 639.2485, 639.570, 640.075,
+15 640.152, 640.154, 640A.185, 640A.220, 640B.405, 640B.730,
+16 640C.580, 640C.600, 640C.620, 640C.745, 640C.760, 640D.135,
+17 640D.190, 640E.225, 640E.340, 641.090, 641.221, 641.2215,
+18 641A.191, 641A.217, 641A.262, 641A.305, 641B.170, 641B.281,
+19 641B.282, 641C.455, 641C.760, 641D.260, 641D.320, 642.524,
+20 643.189, 644A.870, 645.180, 645.625, 645A.050, 645A.082,
+21 645B.060, 645B.092, 645C.220, 645C.225, 645D.130, 645D.135,
+22 645G.510, 645H.320, 645H.330, 647.0945, 647.0947, 648.033,
+23 648.197, 649.065, 649.067, 652.126, 652.228, 653.900, 654.110,
+24 656.105, 657A.510, 661.115, 665.130, 665.133, 669.275, 669.285,
+25 669A.310, 670B.680, 671.365, 671.415, 673.450, 673.480, 675.380,
+26 676A.340, 676A.370, 677.243, 678A.470, 678C.800, 679B.122,
+27 679B.124, 679B.152, 679B.159, 679B.190, 679B.285, 679B.480,
+28 679B.690, 680A.270, 681A.440, 681B.260, 681B.410, 681B.540,
+29 683A.0873, 685A.077, 686A.289, 686B.170, 686C.306, 687A.060,
+30 687A.115, 687B.404, 687C.010, 688C.230, 688C.480, 688C.490,
+31 689A.696, 692A.117, 692C.190, 692C.3507, 692C.3536,
+32 692C.3538, 692C.354, 692C.420, 693A.480, 693A.615, 696B.550,
+33 696C.120, 703.196, 704B.325, 706.1725, 706A.230, 710.159,
+34 711.600, and sections 23 and 28 of this act, sections 35, 38 and 41
+35 of chapter 478, Statutes of Nevada 2011 and section 2 of chapter
+36 391, Statutes of Nevada 2013 and unless otherwise declared by law
+37 to be confidential, all public books and public records of a
+38 governmental entity must be open at all times during office hours to
+39 inspection by any person, and may be fully copied or an abstract or
+40 memorandum may be prepared from those public books and public
+41 records. Any such copies, abstracts or memoranda may be used to
+42 supply the general public with copies, abstracts or memoranda of the
+43 records or may be used in any other way to the advantage of the
+44 governmental entity or of the general public. This section does not
+45 supersede or in any manner affect the federal laws governing
+-
+*SB78*
+
+– 30 –
+1 copyrights or enlarge, diminish or affect in any other manner the
+2 rights of a person in any written book or record which is
+3 copyrighted pursuant to federal law.
+4 2. A governmental entity may not reject a book or record
+5 which is copyrighted solely because it is copyrighted.
+6 3. A governmental entity that has legal custody or control of a
+7 public book or record shall not deny a request made pursuant to
+8 subsection 1 to inspect or copy or receive a copy of a public book or
+9 record on the basis that the requested public book or record contains
+10 information that is confidential if the governmental entity can
+11 redact, delete, conceal or separate, including, without limitation,
+12 electronically, the confidential information from the information
+13 included in the public book or record that is not otherwise
+14 confidential.
+15 4. If requested, a governmental entity shall provide a copy of a
+16 public record in an electronic format by means of an electronic
+17 medium. Nothing in this subsection requires a governmental entity
+18 to provide a copy of a public record in an electronic format or by
+19 means of an electronic medium if:
+20 (a) The public record:
+21 (1) Was not created or prepared in an electronic format; and
+22 (2) Is not available in an electronic format; or
+23 (b) Providing the public record in an electronic format or by
+24 means of an electronic medium would:
+25 (1) Give access to proprietary software; or
+26 (2) Require the production of information that is confidential
+27 and that cannot be redacted, deleted, concealed or separated from
+28 information that is not otherwise confidential.
+29 5. An officer, employee or agent of a governmental entity who
+30 has legal custody or control of a public record:
+31 (a) Shall not refuse to provide a copy of that public record in the
+32 medium that is requested because the officer, employee or agent has
+33 already prepared or would prefer to provide the copy in a different
+34 medium.
+35 (b) Except as otherwise provided in NRS 239.030, shall, upon
+36 request, prepare the copy of the public record and shall not require
+37 the person who has requested the copy to prepare the copy himself
+38 or herself.
+39 Sec. 34. 1. Upon passage and approval of this act:
+40 (a) An electric utility may establish and file an application with
+41 the Public Utilities Commission of Nevada for the approval of a
+42 proposed high energy use tariff in accordance with the provisions of
+43 section 22 of this act.
+44 (b) The Public Utilities Commission of Nevada may take any
+45 action, in accordance with the requirements of NRS 704.061, as
+-
+*SB78*
+
+– 31 –
+1 amended by section 31 of this act, to 704.140, inclusive, and section
+2 2 of this act, and the provisions of sections 3 to 30, inclusive, of this
+3 act, to review and make a determination on each application for the
+4 approval of a high energy use tariff filed with the Commission
+5 pursuant to this section.
+6 2. The provisions of this act shall be not be construed by the
+7 Public Utilities Commission of Nevada to require the Commission
+8 or an electric utility to take any action which would have the result
+9 of impairing any contractual obligation of an electric utility or any
+10 customer of an electric utility arising from a contract executed
+11 between the customer and the electric utility entered into or renewed
+12 before July 1, 2027.
+13 3. Notwithstanding the provisions of paragraph (c) of
+14 subsection 1 of section 22 of this act, an electric utility shall not
+15 require a customer of the electric utility who satisfies the criteria set
+16 forth in section 15 of this act to receive, on or after July 1, 2027,
+17 electric service from the electric utility under the terms of the high
+18 energy use tariff established by the electric utility if the customer
+19 receives electric service subject to the terms of a different schedule
+20 of the electric utility that was in effect before July 1, 2027, and a
+21 contractual agreement executed between the customer and electric
+22 utility before July 1, 2027, obligates the electric utility to service the
+23 existing demand of the customer in accordance with that schedule.
+24 If, on or after July 1, 2027, such a customer requests to expand his
+25 or her aggregated demand at a qualifying service location by 25
+26 megawatts or more, the electric utility shall, to the extent
+27 practicable, require the customer to receive that expanded portion of
+28 electric service from the electric utility subject to the terms of the
+29 high energy use tariff established by the electric utility and the
+30 applicable provisions of sections 3 to 30, inclusive, of this act with
+31 respect to the expanded portion of electric service subjected to the
+32 terms of the high energy use tariff established by the electric utility.
+33 For the purposes of section 2 of this act, the costs incurred by an
+34 electric utility to provide electric service to a customer described in
+35 this subsection under a schedule or tariff other than the high energy
+36 use tariff established by the electric utility shall not be considered a
+37 high energy use customer cost, as defined in section 2 of this act.
+38 4. An electric utility shall not, or after July 1, 2027:
+39 (a) Renew a contractual agreement described in subsection 3; or
+40 (b) Materially amend a contractual agreement described in
+41 subsection 3. For the purposes of this paragraph, a material
+42 amendment to a contractual agreement described in subsection 3
+43 includes, without limitation, an amendment that would extend the
+44 term of the agreement, increase or decrease the peak demand or load
+45 contracted for under the agreement, increase or decrease the amount
+-
+*SB78*
+
+– 32 –
+1 of or change methodology used to calculate any applicable
+2 minimum billing requirements provided for in the agreement or
+3 waive or change any applicable provision that requires the customer
+4 to provide financial security or which concerns the amount of
+5 financial security required to be provided.
+6 5. As used in this section:
+7 (a) “Electric utility” has the meaning ascribed to it in
+8 NRS 704.187.
+9 (b) “High energy use tariff” has the meaning ascribed to it in
+10 section 16 of this act.
+11 (c) “Qualifying service location” has the meaning ascribed to it
+12 in section 19 of this act.
+13 Sec. 35. 1. This section becomes effective upon passage and
+14 approval.
+15 2. Sections 1 to 34, inclusive, of this act become effective:
+16 (a) Upon passage and approval for the purpose of adopting any
+17 regulations and performing any other preparatory administrative
+18 tasks that are necessary to carry out the provisions of this act; and
+19 (b) On July 1, 2027, for all other purposes.
+H
+-
+*SB78*

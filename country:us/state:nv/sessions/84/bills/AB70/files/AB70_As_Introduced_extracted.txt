@@ -1,0 +1,329 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 70
+ASSEMBLY BILL NO. 70–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE STATE TREASURER)
+PREFILED NOVEMBER 17, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to unclaimed property.
+(BDR 10-562)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to unclaimed property; requiring a certain amount
+of money to be retained in the Abandoned Property Trust
+Account at the end of each fiscal year and carried forward
+to the next fiscal year; increasing the amount of the
+transfer from the Abandoned Property Trust Account to
+the Grant Matching Account; authorizing confidential
+records and files of the Department of Taxation to be
+disclosed in confidence to an agency of this or any other
+state that administers or enforces laws relating to
+unclaimed property; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Under existing law, abandoned property, such as money in bank accounts or
+2 money held by insurance companies that has not been claimed by the owner within
+3 a certain period of time, is required to be turned over to the State Treasurer, who is
+4 the Administrator of Unclaimed Property in this State. (NRS 120A.025, 120A.500-
+5 120A.525, 120A.560, 120A.570) The revenues received by the State Treasurer
+6 from unclaimed property must be deposited in the Abandoned Property Trust
+7 Account, and money in the Account must be used to pay certain costs associated
+8 with unclaimed property and valid claims to the unclaimed property. At the end of
+9 each fiscal year, money must be transferred from the Abandoned Property Trust
+10 Account to certain other governmental accounts and funds, including, without
+11 limitation, the State General Fund. (NRS 120.620) Thus, money must be transferred
+12 from the State General Fund to cover valid claims to unclaimed property until
+13 holders of unclaimed property file reports and pay or deliver unclaimed property to
+-
+*AB70*
+
+– 2 –
+14 the State during the next fiscal year. (NRS 120A.560, 120A.570, 120A.620) When
+15 holders of unclaimed property file those reports and pay or deliver such unclaimed
+16 property to the State, the amount of money transferred from the State General Fund
+17 is then repaid from the Abandoned Property Trust Account to the State General
+18 Fund. (NRS 120A.620)
+19 Section 1 of this bill requires the first $50,000,000 of the balance in the
+20 Abandoned Property Trust Account, excluding certain proceeds of expired gift
+21 certificates that are required to be accounted for separately in the Account and
+22 transferred to the State Education Fund, to be retained in the Account and carried
+23 forward to the next fiscal year, thereby making such money available to pay valid
+24 claims to unclaimed property. (NRS 120A.610) Section 1 also increases from
+25 $1,000,000 to $6,000,000 the amount of money transferred at the end of a fiscal
+26 year from the Abandoned Property Trust Account to the Grant Matching Account,
+27 provided that the balance in the Abandoned Property Trust Account is sufficient to
+28 make the transfer. Under existing law, money in the Grant Matching Account is
+29 used to make grants to state agencies, local governments, tribal governments and
+30 nonprofit organizations for the purpose of satisfying a matching requirement for a
+31 federal or nongovernmental organization grant. (NRS 223.488-232.498) Section 3
+32 of this bill applies the provisions of section 1 to each fiscal year beginning with the
+33 fiscal year ending on June 30, 2027.
+34 Under existing law, with certain exceptions, the records and files of the
+35 Department of Taxation concerning the administration or collection of any tax, fee,
+36 assessment or other amount required by law to be collected or the imposition of
+37 disciplinary action are confidential and privileged. However, existing law
+38 authorizes disclosures of such records and files in confidence to an agency of this
+39 or any other state which is charged with the administration or enforcement of laws
+40 relating to workers’ compensation, unemployment compensation, public assistance,
+41 taxation, labor or gaming. (NRS 360.255) Section 2 of this bill additionally
+42 authorizes the disclosure of such records and files in confidence to an agency of
+43 this State or any other state which is charged with the administration or
+44 enforcement of laws relating to unclaimed property.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 120A.620 is hereby amended to read as
+2 follows:
+3 120A.620 1. There is hereby created in the State General
+4 Fund the Abandoned Property Trust Account.
+5 2. All money received by the Administrator under this chapter,
+6 including the proceeds from the sale of abandoned property, must be
+7 deposited by the Administrator in the State General Fund for credit
+8 to the Account.
+9 3. Before making a deposit, the Administrator shall record the
+10 name and last known address of each person appearing from the
+11 holders’ reports to be entitled to the abandoned property and
+12 the name and last known address of each insured person or
+13 annuitant, and with respect to each policy or contract listed in the
+14 report of an insurance company, its number, the name of the
+-
+*AB70*
+
+– 3 –
+1 company and the amount due. The record must be available for
+2 public inspection at all reasonable business hours.
+3 4. The Administrator may pay from money available in the
+4 Account:
+5 (a) Any costs in connection with the sale of abandoned property.
+6 (b) Any costs of mailing and publication in connection with any
+7 abandoned property.
+8 (c) Reasonable service charges.
+9 (d) Any costs incurred in examining the records of a holder and
+10 in collecting the abandoned property.
+11 (e) Any valid claims filed pursuant to this chapter.
+12 5. Except as otherwise provided in NRS 120A.610, by the end
+13 of each fiscal year, the first $50,000,000 of the balance in the
+14 Account each fiscal year, excluding any balance in the subaccount
+15 created pursuant to subsection 9 of NRS 120A.610, must be
+16 retained in the Account and carried forward to the next fiscal
+17 year. The remainder of the balance in the Account must be
+18 transferred as follows:
+19 (a) The [first] next $7,600,000 each year must be transferred to
+20 the Millennium Scholarship Trust Fund created by NRS 396.926.
+21 (b) The next [$1,000,000] $6,000,000 each year must be
+22 transferred to the Grant Matching Account created by NRS 223.492.
+23 (c) The next $2,500,000 each year must be transferred to the
+24 Account for Student Loan Repayment for Providers of Health Care
+25 and Public Health Professionals in Underserved Communities
+26 created by NRS 226.466.
+27 (d) If the Nevada Health Service Corps is established pursuant
+28 to NRS 396.900, the next $250,000 each year must be transferred to
+29 the University of Nevada School of Medicine for the purpose of
+30 obtaining matching money for the Corps from the Federal
+31 Government pursuant to subsection 1 of NRS 396.902.
+32 (e) The remainder must be transferred to the State General Fund,
+33 but remains subject to the valid claims of holders pursuant to NRS
+34 120A.590 and owners pursuant to NRS 120A.640 and any claims
+35 approved for payment by the Administrator pursuant to NRS
+36 120A.525. No such claim may be satisfied from money in the
+37 Millennium Scholarship Trust Fund, the Grant Matching Account or
+38 the Account for Student Loan Repayment for Providers of Health
+39 Care and Public Health Professionals in Underserved Communities.
+40 6. If there is an insufficient amount of money in the Account to
+41 pay any cost or charge pursuant to subsection 4 or NRS 120A.525,
+42 the State Board of Examiners may, upon the application of the
+43 Administrator, authorize a temporary transfer from the State General
+44 Fund to the Account of an amount necessary to pay those costs or
+-
+*AB70*
+
+– 4 –
+1 charges. The Administrator shall repay the amount of the transfer as
+2 soon as sufficient money is available in the Account.
+3 Sec. 2. NRS 360.255 is hereby amended to read as follows:
+4 360.255 1. Except as otherwise provided in this section and
+5 NRS 239.0115, 360.250 and 607.217, the records and files of the
+6 Department concerning the administration or collection of any tax,
+7 fee, assessment or other amount required by law to be collected or
+8 the imposition of disciplinary action are confidential and privileged.
+9 The Department, an employee of the Department and any other
+10 person engaged in the administration or collection of any tax, fee,
+11 assessment or other amount required by law to be collected or the
+12 imposition of disciplinary action or charged with the custody of any
+13 such records or files:
+14 (a) Shall not disclose any information obtained from those
+15 records or files; and
+16 (b) May not be required to produce any of the records or files for
+17 the inspection of any person or governmental entity or for use in any
+18 action or proceeding.
+19 2. The records and files of the Department concerning the
+20 administration and collection of any tax, fee, assessment or other
+21 amount required by law to be collected or the imposition of
+22 disciplinary action are not confidential and privileged in the
+23 following cases:
+24 (a) Testimony by a member or employee of the Department and
+25 production of records, files and information on behalf of
+26 the Department or a person in any action or proceeding before the
+27 Nevada Tax Commission, the State Board of Equalization, the
+28 Department, a grand jury or any court in this State if that testimony
+29 or the records, files or information, or the facts shown thereby, are
+30 directly involved in the action or proceeding.
+31 (b) Delivery to a person or his or her authorized representative
+32 of a copy of any document filed by the person pursuant to the
+33 provisions of any law of this State.
+34 (c) Publication of statistics so classified as to prevent the
+35 identification of a particular business or document.
+36 (d) Exchanges of information with the Internal Revenue Service
+37 in accordance with compacts made and provided for in such cases,
+38 or disclosure to any federal agency, state or local law enforcement
+39 agency, including, without limitation, the Cannabis Compliance
+40 Board, or local regulatory agency that requests the information for
+41 the use of the agency in a federal, state or local prosecution or
+42 criminal, civil or regulatory investigation.
+43 (e) Disclosure in confidence to:
+44 (1) The Governor or his or her agent in the exercise of the
+45 Governor’s general supervisory powers;
+-
+*AB70*
+
+– 5 –
+1 (2) The Budget Division of the Office of Finance for use in
+2 the projection of revenue;
+3 (3) Any person authorized to audit the accounts of the
+4 Department in pursuance of an audit;
+5 (4) The Attorney General or other legal representative of the
+6 State in connection with an action or proceeding relating to a
+7 taxpayer or licensee; or
+8 (5) Any agency of this or any other state charged with the
+9 administration or enforcement of laws relating to workers’
+10 compensation, unemployment compensation, public assistance,
+11 taxation, labor , unclaimed property or gaming.
+12 (f) Exchanges of information pursuant to an agreement between
+13 the Nevada Tax Commission and any county fair and recreation
+14 board or the governing body of any county, city or town.
+15 (g) Upon written request made by a public officer of a local
+16 government, disclosure of the name and address of a taxpayer or
+17 licensee who must file a return with the Department. The request
+18 must set forth the social security number of the taxpayer or licensee
+19 about which the request is made and contain a statement signed by
+20 the proper authority of the local government certifying that the
+21 request is made to allow the proper authority to enforce a law to
+22 recover a debt or obligation owed to the local government. Except
+23 as otherwise provided in NRS 239.0115, the information obtained
+24 by the local government is confidential and privileged and may not
+25 be used or disclosed for any purpose other than the collection of a
+26 debt or obligation owed to that local government. The Executive
+27 Director may charge a reasonable fee for the cost of providing the
+28 requested information.
+29 (h) Disclosure of information as to amounts of any unpaid tax or
+30 amounts of tax required to be collected, interest and penalties to
+31 successors, receivers, trustees, executors, administrators, assignees
+32 and guarantors, if directly interested.
+33 (i) Disclosure of relevant information as evidence in an appeal
+34 by the taxpayer from a determination of tax due if the Nevada Tax
+35 Commission has determined the information is not proprietary or
+36 confidential in a hearing conducted pursuant to NRS 360.247.
+37 (j) Disclosure of the identity of a person and the amount of tax
+38 assessed and penalties imposed against the person at any time after a
+39 determination, decision or order of the Executive Director or other
+40 officer of the Department imposing upon the person a penalty for
+41 fraud or intent to evade a tax imposed by law becomes final or is
+42 affirmed by the Nevada Tax Commission.
+43 (k) Disclosure of the identity of a licensee against whom
+44 disciplinary action has been taken and the type of disciplinary action
+45 imposed against the licensee at any time after a determination,
+-
+*AB70*
+
+– 6 –
+1 decision or order of the Executive Director or other officer of the
+2 Department imposing upon the licensee disciplinary action becomes
+3 final or is affirmed by the Nevada Tax Commission.
+4 (l) Disclosure of information pursuant to subsection 2 of
+5 NRS 370.257.
+6 (m) With respect to an application for a registration certificate to
+7 operate a medical marijuana establishment pursuant to chapter 453A
+8 of NRS, as that chapter existed on June 30, 2020, or a license to
+9 operate a marijuana establishment pursuant to chapter 453D of
+10 NRS, as that chapter existed on June 30, 2020, which was submitted
+11 on or after May 1, 2017, and on or before June 30, 2020, and
+12 regardless of whether the application was ultimately approved,
+13 disclosure of the following information:
+14 (1) The identity of an applicant, including, without
+15 limitation, any owner, officer or board member of an applicant;
+16 (2) The contents of any tool used by the Department to
+17 evaluate an applicant;
+18 (3) The methodology used by the Department to score and
+19 rank applicants and any documentation or other evidence showing
+20 how that methodology was applied; and
+21 (4) The final ranking and scores of an applicant, including,
+22 without limitation, the score assigned to each criterion in the
+23 application that composes a part of the total score of an applicant.
+24 (n) Disclosure of the name of a licensee and the jurisdiction of
+25 that licensee pursuant to chapter 453A or 453D of NRS, as those
+26 chapters existed on June 30, 2020, and any regulations adopted
+27 pursuant thereto.
+28 (o) Disclosure of information related to the computation by the
+29 Department of the gross yield and net proceeds for all minerals
+30 extracted in this State as provided in NRS 362.120.
+31 3. The Executive Director shall periodically, as he or she
+32 deems appropriate, but not less often than annually, transmit to the
+33 Administrator of the Division of Industrial Relations of the
+34 Department of Business and Industry a list of the businesses of
+35 which the Executive Director has a record. The list must include the
+36 mailing address of the business as reported to the Department.
+37 4. The Executive Director may request from any other
+38 governmental agency or officer such information as the Executive
+39 Director deems necessary to carry out his or her duties with respect
+40 to the administration or collection of any tax, fee, assessment or
+41 other amount required by law to be collected or the imposition of
+42 disciplinary action. If the Executive Director obtains any
+43 confidential information pursuant to such a request, he or she shall
+44 maintain the confidentiality of that information in the same manner
+-
+*AB70*
+
+– 7 –
+1 and to the same extent as provided by law for the agency or officer
+2 from whom the information was obtained.
+3 5. As used in this section:
+4 (a) “Applicant” means any person listed on the application for a
+5 registration certificate to operate a medical marijuana establishment
+6 pursuant to chapter 453A of NRS, as that chapter existed on
+7 June 30, 2020, or a license to operate a marijuana establishment
+8 pursuant to chapter 453D of NRS, as that chapter existed on
+9 June 30, 2020.
+10 (b) “Disciplinary action” means any suspension or revocation of
+11 a license, registration, permit or certificate issued by the Department
+12 pursuant to this title or chapter 453A or 453D of NRS, as those
+13 chapters existed on June 30, 2020, or any other disciplinary action
+14 against the holder of such a license, registration, permit or
+15 certificate.
+16 (c) “Licensee” means a person to whom the Department has
+17 issued a license, registration, permit or certificate pursuant to this
+18 title or chapter 453A or 453D of NRS, as those chapters existed on
+19 June 30, 2020. The term includes, without limitation, any owner,
+20 officer or board member of an entity to whom the Department has
+21 issued a license.
+22 (d) “Records” or “files” means any records and files related to
+23 an investigation or audit or a disciplinary action, financial
+24 information, correspondence, advisory opinions, decisions of a
+25 hearing officer in an administrative hearing and any other
+26 information specifically related to a taxpayer or licensee.
+27 (e) “Taxpayer” means a person who pays any tax, fee,
+28 assessment or other amount required by law to the Department.
+29 Sec. 3. 1. This section and section 1 of this act become
+30 effective upon passage and approval.
+31 2. Section 2 of this act becomes effective on July 1, 2027.
+H
+-
+*AB70*

@@ -1,0 +1,267 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 5
+ASSEMBLY BILL NO. 5–COMMITTEE ON NATURAL RESOURCES
+(ON BEHALF OF THE COMMISSION ON MINERAL RESOURCES)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Natural Resources
+SUMMARY—Revises provisions relating to certain mining claims,
+mill sites and tunnel rights. (BDR 46-157)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§§ 2-6)
+(NOT REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to maps; requiring a county recorder to submit to
+the Division of Minerals of the Commission on Mineral
+Resources an electronic version of certain maps filed with
+the county recorder during the calendar quarter; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires a locator of certain claims, rights or locations to prepare
+2 and file two copies of a map of the claim with the county recorder of the county in
+3 which the claim or location is situated or located together with a filing fee. (NRS
+4 517.040, 517.100, 517.140, 517.170) Existing law additionally sets forth certain
+5 requirements for the relocation of an abandoned lode claim, including a
+6 requirement for the preparation of two copies of a map of the claim and filing of
+7 such copies of the claim map with duplicate certificates of location with the county
+8 recorder of the county in which the claim is situated. (NRS 517.080) Sections 2-6
+9 of this bill require a county recorder to, not later than the end of each calendar
+10 quarter, submit an electronic version of such a map to the Division of Minerals of
+11 the Commission on Mineral Resources. To meet this requirement, sections 2-6
+12 require the county clerk to: (1) if an electronic version of the map has been
+13 provided to the county recorder, submit the electronic version of the map to the
+14 Division; or (2) if an electronic version of the map has not been provided to the
+15 county recorder, create an electronic version of the map and submit the electronic
+16 version of the map to the Division. Section 8 of this bill provides the provisions set
+17 forth in sections 2-6 requiring a county recorder to submit an electronic version of
+18 certain maps to the Division do not: (1) apply to copies of such maps filed with the
+-
+*AB5*
+
+– 2 –
+19 county recorder before October 1, 2027; and (2) constitute a copy of a record or
+20 document for the purposes of certain fees required to be charged by a county
+21 recorder. (NRS 247.305) Section 1 of this bill makes a conforming change to refer
+22 to provisions renumbered by section 4.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 513.075 is hereby amended to read as follows:
+2 513.075 The Division shall:
+3 1. Prescribe a suggested form for each certificate or other
+4 document required to be recorded to locate or maintain a mining
+5 claim, mill site or tunnel right.
+6 2. Adopt regulations to ensure that all maps established and
+7 maintained pursuant to subsection 3 of NRS 517.040 and paragraph
+8 (b) of subsection [2] 1 of NRS 517.100 are prepared in a similar
+9 manner.
+10 Sec. 2. NRS 517.040 is hereby amended to read as follows:
+11 517.040 1. Within 90 days after posting the notice of
+12 location, the locator of a lode mining claim shall prepare two copies
+13 of a map of the claim on a scale of not less than 500 feet to the inch,
+14 which sets forth the position of the monuments in relation to each
+15 other and establishes numbers of the boundary monuments. If the
+16 land has been surveyed by the United States, the description must be
+17 connected by courses and distances to an official corner of the
+18 public land survey. If the land has not been surveyed by the United
+19 States or if official corners cannot be found through the exercise of
+20 due diligence, the description must be tied by courses and distance
+21 to a natural landmark or a readily identifiable artificial landmark
+22 which is customarily shown on a map, including, without limitation,
+23 a bench mark or the point at which two roads intersect. The
+24 description must also state the township and range, and if the lands
+25 are surveyed lands, the quarter section and section in which the
+26 landmark and the mining claim are situated. The locator is not
+27 required to employ a professional surveyor or engineer, but each
+28 locator shall prepare a map which is in accordance with the locator’s
+29 abilities to map and properly set forth the boundaries and location of
+30 the locator’s claim. The size of each sheet must be 8 1/2 by 14
+31 inches or 24 by 36 inches. Any 8 1/2- by 14-inch sheet must be
+32 capable of being photocopied. Any 24- by 36-inch sheet must be a
+33 mylar print or other material capable of being reproduced by
+34 standard means.
+35 2. Within 90 days after the posting of the notice of location, the
+36 locator shall file both copies of the map with the county recorder in
+37 the county in which the claim is located together with a filing fee of
+-
+*AB5*
+
+– 3 –
+1 $15 for each claim whose boundaries and location are set forth on
+2 the map.
+3 3. Using the proceeds of these filing fees, the county:
+4 (a) Shall establish and maintain, in accordance with the
+5 regulations of the Division, a map of the mining claims in the
+6 county that must accurately record the location of all mining claims
+7 filed after July 1, 1971;
+8 (b) Shall purchase and maintain the necessary equipment used in
+9 establishing, maintaining and duplicating the map; and
+10 (c) May use any remaining money for any purpose determined
+11 by the county recorder.
+12  The map is a public record.
+13 4. The county recorder shall not refuse to accept a map
+14 submitted by a locator unless the county recorder can affirmatively
+15 show that the map submitted does not accurately reflect the location
+16 of all the claims.
+17 5. The county recorder shall :
+18 (a) As soon as practicable after its receipt, send one copy of the
+19 locator’s map and one copy of the certificate of location to the
+20 county surveyor . [as soon as practicable after its receipt.]
+21 (b) Not later than the end of each calendar quarter, submit to
+22 the Division an electronic version of each map filed with the
+23 county recorder during the applicable calendar quarter pursuant
+24 to subsection 2. To meet the requirements of this paragraph, if the
+25 locator:
+26 (1) Has provided an electronic version of the map to the
+27 county recorder, the county recorder shall submit the electronic
+28 version of the map filed pursuant to subsection 2 to the Division.
+29 (2) Has not provided an electronic version of the map to the
+30 county recorder, the county recorder shall create an electronic
+31 version of the map filed pursuant to subsection 2 and submit the
+32 electronic version of the map to the Division.
+33 Sec. 3. NRS 517.080 is hereby amended to read as follows:
+34 517.080 1. The relocation of an abandoned lode claim must
+35 be made by preparing two copies of a map of the claim as provided
+36 by NRS 517.040, and erecting new boundaries or adopting the old
+37 boundaries by renewing the monuments if they have been removed
+38 or destroyed. In either case, a new monument of location must be
+39 erected.
+40 2. Two copies of the claim map must be filed with duplicate
+41 certificates of location with the county recorder of the county in
+42 which the claim is situated, accompanied by a filing fee as
+43 prescribed in NRS 517.040.
+44 3. The county recorder shall, not later than the end of each
+45 calendar quarter, submit to the Division an electronic version of
+-
+*AB5*
+
+– 4 –
+1 each claim map filed with the county recorder during the
+2 applicable calendar quarter pursuant to subsection 2. To meet
+3 the requirements of this subsection, if an electronic version of the
+4 claim map:
+5 (a) Has been provided to the county recorder, the county
+6 recorder shall submit the electronic version of the claim map filed
+7 pursuant to subsection 2 to the Division.
+8 (b) Has not been provided to the county recorder, the county
+9 recorder shall create an electronic version of the claim map filed
+10 pursuant to subsection 2 and submit the electronic version of the
+11 claim map to the Division.
+12 Sec. 4. NRS 517.100 is hereby amended to read as follows:
+13 517.100 1. Within 90 days after posting the notice of location
+14 of a placer claim, the locator shall:
+15 [1.] (a) Prepare two copies of a map of the claim which must be
+16 of a scale of not less than 500 feet to the inch. If the United States
+17 survey has been extended over the land embraced in the location,
+18 the claim may be taken and described on the map by legal
+19 subdivisions as provided in NRS 517.090. If the land has not been
+20 surveyed by the United States or if official corners cannot be found
+21 through the exercise of due diligence, the map must set forth the
+22 position of the monuments in relation to each other and establish
+23 numbers of monuments, and the descriptions must be tied to a
+24 natural landmark or a readily identifiable artificial landmark as
+25 provided in NRS 517.040.
+26 [2.] (b) File the maps with the county recorder in the county in
+27 which the claim is located together with a filing fee of $1 per acre.
+28 One-half of the filing fee must be used by the county to establish
+29 and maintain, in accordance with the regulations of the Division, a
+30 map of the mining claims in the county that must accurately record
+31 the location of all mining claims filed after July 1, 1971, which is a
+32 public record. The remaining part of the fee may be used for the
+33 same purposes as any other general revenue of the county.
+34 2. The county recorder shall, not later than the end of each
+35 calendar quarter, submit to the Division an electronic version of
+36 each map filed with the county recorder during the applicable
+37 calendar quarter pursuant to subsection 1. To meet the
+38 requirements of this subsection, if the locator:
+39 (a) Has provided an electronic version of the map to the
+40 county recorder, the county recorder shall submit the electronic
+41 version of the map filed pursuant to subsection 1 to the Division.
+42 (b) Has not provided an electronic version of the map to the
+43 county recorder, the county recorder shall create an electronic
+44 version of the map filed pursuant to subsection 1 and submit the
+45 electronic version of the map to the Division.
+-
+*AB5*
+
+– 5 –
+1 Sec. 5. NRS 517.140 is hereby amended to read as follows:
+2 517.140 1. Within 90 days after the date of his or her
+3 location, the locator of a claim or location of a mill site shall record
+4 his or her location with the county recorder of the county in which
+5 the location is situated, by duplicate certificates of location.
+6 2. When the locator records his or her certificates of location
+7 the locator shall file two copies of a map not to exceed 3 feet by 4
+8 feet and pay the filing fees which comply with the requirements set
+9 forth in NRS 517.040 and 517.050.
+10 3. The county recorder shall, not later than the end of each
+11 calendar quarter, submit to the Division an electronic version of
+12 each map filed with the county recorder during the applicable
+13 calendar quarter pursuant to subsection 2. To meet the
+14 requirements of this subsection, if the locator:
+15 (a) Has provided an electronic version of the map to the
+16 county recorder, the county recorder shall submit the electronic
+17 version of the map filed pursuant to subsection 2 to the Division.
+18 (b) Has not provided an electronic version of the map to the
+19 county recorder, the county recorder shall create an electronic
+20 version of the map filed pursuant to subsection 2 and submit the
+21 electronic version of the map to the Division.
+22 4. Any record of a location of a mill site which does not
+23 contain the name of the locator, the name of the mine or mining
+24 claim of which the locator is the proprietor, or the name of the mill
+25 or reduction works of which the locator is the owner, the number of
+26 feet or acres claimed, and a description which identifies the claim
+27 with reasonable certainty is void.
+28 Sec. 6. NRS 517.170 is hereby amended to read as follows:
+29 517.170 1. Within 90 days from the date of the location, the
+30 locator of a tunnel right or location shall record his or her location
+31 with the county recorder of the county in which the location is
+32 situated.
+33 2. When the locator records his or her certificate of location the
+34 locator shall file two copies of a map that complies with the
+35 requirements set forth in NRS 517.040.
+36 3. The county recorder shall, not later than the end of each
+37 calendar quarter, submit to the Division an electronic version of
+38 each map filed with the county recorder during the applicable
+39 calendar quarter pursuant to subsection 2. To meet the
+40 requirements of this subsection, if the locator:
+41 (a) Has provided an electronic version of the map to the
+42 county recorder, the county recorder shall submit the electronic
+43 version of the map filed pursuant to subsection 2 to the Division.
+44 (b) Has not provided an electronic version of the map to the
+45 county recorder, the county recorder shall create an electronic
+-
+*AB5*
+
+– 6 –
+1 version of the map filed pursuant to subsection 2 and submit the
+2 electronic version of the map to the Division.
+3 4. Any record of a tunnel right or location which does not
+4 contain all the requirements named in [this section] subsections 1
+5 and 2 is void.
+6 Sec. 7. The provisions of NRS 354.599 do not apply to any
+7 additional expenses of a local government that are related to the
+8 provisions of this act.
+9 Sec. 8. The amendatory provisions of sections 2 to 6,
+10 inclusive, of this act requiring a county recorder to submit, not later
+11 than the end of each calendar quarter, to the Division of Minerals of
+12 the Commission on Mineral Resources an electronic version of a
+13 map filed with the county recorder during the applicable quarter
+14 pursuant to NRS 517.040, 517.080, 517.100, 517.140 or 517.170 do
+15 not:
+16 1. Apply to any copies of such maps filed with the county
+17 recorder before October 1, 2027.
+18 2. Constitute the act of copying a record or document for the
+19 purposes of NRS 247.305.
+H
+-
+*AB5*

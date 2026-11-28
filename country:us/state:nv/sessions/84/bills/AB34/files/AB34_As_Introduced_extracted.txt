@@ -1,0 +1,86 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 34
+ASSEMBLY BILL NO. 34–COMMITTEE
+ON COMMERCE AND LABOR
+(ON BEHALF OF THE JOINT INTERIM STANDING
+COMMITTEE ON COMMERCE AND LABOR)
+PREFILED NOVEMBER 4, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to insurance.
+(BDR 57-456)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to insurance; revising provisions relating to the
+cancellation of a policy of insurance; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law generally prohibits an insurer from canceling an insurance policy,
+2 except on certain grounds, before the expiration of the agreed upon term or 1 year
+3 from the effective date of the policy or renewal, whichever occurs first, if the policy
+4 has been in effect for at least 70 days or has been renewed. (NRS 687B.320)
+5 Section 1 of this bill reduces from 70 days to 30 days the period for which a policy
+6 of homeowners’ insurance must have been in effect before that prohibition applies.
+7 Section 2 of this bill provides that the amendatory provisions of this bill apply to a
+8 policy of homeowners’ insurance issued or renewed on or after October 1, 2027,
+9 which is the effective date of this bill.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 687B.320 is hereby amended to read as
+2 follows:
+3 687B.320 1. Except as otherwise provided in subsection 3,
+4 no insurance policy that has been in effect for at least 30 days for a
+5 policy of homeowners’ insurance or 70 days for any other policy
+-
+*AB34*
+
+– 2 –
+1 of insurance or that has been renewed may be cancelled by the
+2 insurer before the expiration of the agreed term or 1 year from the
+3 effective date of the policy or renewal, whichever occurs first,
+4 except on any one of the following grounds:
+5 (a) Failure to pay a premium when due;
+6 (b) Conviction of the insured of a crime arising out of acts
+7 increasing the hazard insured against;
+8 (c) Discovery of fraud or material misrepresentation in the
+9 obtaining of the policy or in the presentation of a claim thereunder;
+10 (d) Discovery of:
+11 (1) An act or omission; or
+12 (2) A violation of any condition of the policy,
+13  which occurred after the first effective date of the current policy
+14 and substantially and materially increases the hazard insured
+15 against;
+16 (e) A material change in the nature or extent of the risk,
+17 occurring after the first effective date of the current policy, which
+18 causes the risk of loss to be substantially and materially increased
+19 beyond that contemplated at the time the policy was issued or last
+20 renewed;
+21 (f) A determination by the Commissioner that continuation of
+22 the insurer’s present volume of premiums would jeopardize the
+23 insurer’s solvency or be hazardous to the interests of policyholders
+24 of the insurer, its creditors or the public; or
+25 (g) A determination by the Commissioner that the continuation
+26 of the policy would violate, or place the insurer in violation of, any
+27 provision of the Code.
+28 2. No cancellation under subsection 1 is effective until, in the
+29 case of paragraph (a) of subsection 1, at least 10 days and, in the
+30 case of any other paragraph of subsection 1, at least 30 days after
+31 the notice is delivered or mailed to the policyholder.
+32 3. The provisions of this section do not apply to a policy of
+33 industrial insurance.
+34 Sec. 2. The amendatory provisions of this act apply to a policy
+35 of homeowners’ insurance issued or renewed on or after October 1,
+36 2027.
+H
+-
+*AB34*

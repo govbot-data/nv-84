@@ -1,0 +1,211 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 93
+ASSEMBLY BILL NO. 93–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF NYE COUNTY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Establishes requirements for governing bodies of
+counties and cities relating to development
+agreements. (BDR 22-594)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§ 1)
+(REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to local governments; establishing requirements
+for the governing body of a county or city that plans to
+enter into certain development agreements to notify,
+consult and enter into an agreement with certain local
+governments; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the governing body of a county or city to enter into an
+2 agreement concerning the development of land with one or more persons who hold
+3 a legal or equitable interest in the land. (NRS 278.0201-278.0207) Existing law also
+4 authorizes the governing body of a county or city to negotiate, independently or in
+5 conjunction with an interlocal agreement for an area which is largely undeveloped
+6 land and which is likely to become developed, a master development agreement to
+7 carry out a plan for infrastructure in an area which is undeveloped land and which
+8 is likely to become developed. (NRS 278.02591, 278.02598) Section 1 of this bill
+9 requires the governing body of a county or city which plans to enter into an
+10 agreement concerning the development of land or a master development agreement
+11 to determine whether the agreement or master development agreement will have a
+12 significant impact on an adjoining county, city or town. If the governing body
+13 determines that there will be a significant impact, section 1 requires the governing
+14 body to: (1) notify the affected local government; (2) allow the affected local
+-
+*AB93*
+
+– 2 –
+15 government the opportunity to participate in the development of the agreement or
+16 master development agreement; (3) for a master development agreement, establish
+17 an analysis of the cost to construct infrastructure in conjunction with the affected
+18 local government; and (4) enter into an agreement with the affected local
+19 government to equitably allocate the costs of certain infrastructure and services and
+20 coordinate the management of impacts directly resulting from the agreement or
+21 master development agreement.
+22 Section 3 of this bill provides that the governing body of a county or city must
+23 comply with the requirements of section 1 before it may approve an agreement.
+24 Existing law authorizes the governing body of a county or city to establish,
+25 independently or in conjunction with another governing body, an analysis of the
+26 cost to construct infrastructure in an area which is undeveloped land and which is
+27 likely to become developed. (NRS 278.02591) Section 5 of this bill provides that
+28 the requirement in section 1 for a governing body to establish this analysis in
+29 conjunction with an affected local government is an exception to this authorization.
+30 Section 2 of this bill applies the definitions in existing law relating to planning
+31 and zoning to the provisions of section 1.
+32 Section 4 of this bill applies the provisions of existing law relating to actions
+33 and proceedings for judicial relief, or review from any final action, decision or
+34 order of any governing body, commission or board to the provisions of section 1.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 278 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Before a governing body may enter into an agreement
+4 concerning the development of land pursuant to NRS 278.0201 or
+5 a master development agreement pursuant to NRS 278.02598, the
+6 governing body shall determine whether the agreement or master
+7 development agreement may have significant impacts on an
+8 adjoining county, city or town.
+9 2. If the governing body determines that the agreement or
+10 master development agreement may have significant impacts on
+11 an adjacent county, city or town, the governing body must, before
+12 approving the agreement or master development agreement:
+13 (a) Notify the affected local government of the proposed
+14 agreement or master development agreement;
+15 (b) Allow the affected local government a meaningful
+16 opportunity to participate in the development of the agreement or
+17 master development agreement;
+18 (c) If the governing body is entering into a master development
+19 agreement, establish the analysis of the cost to construct
+20 infrastructure described in NRS 278.02591 in conjunction with
+21 the affected local government; and
+22 (d) Enter into an agreement with the affected local
+23 government to:
+-
+*AB93*
+
+– 3 –
+1 (1) Equitably allocate any costs for the development,
+2 creation, construction, expansion or improvement of any
+3 infrastructure or public services, including, without limitation,
+4 housing, transportation infrastructure and facilities, educational
+5 facilities, facilities for water and sewer services, facilities for flood
+6 control, facilities and services related to public safety, health and
+7 criminal justice and social services that the affected local
+8 government reasonably expects to incur as a direct result of the
+9 agreement or master development agreement; and
+10 (2) Coordinate the management of all impacts that the
+11 governing body and affected local government expect as a direct
+12 result of the agreement or master development agreement.
+13 3. As used in this section:
+14 (a) “Affected local government” means an adjoining county,
+15 city or town that a governing body determines will be significantly
+16 impacted by an agreement concerning the development of land or
+17 master development agreement.
+18 (b) “Master development agreement” has the meaning
+19 ascribed to it in NRS 278.02598.
+20 Sec. 2. NRS 278.010 is hereby amended to read as follows:
+21 278.010 As used in NRS 278.010 to 278.630, inclusive, and
+22 section 1 of this act, unless the context otherwise requires, the
+23 words and terms defined in NRS 278.0103 to 278.0195, inclusive,
+24 have the meanings ascribed to them in those sections.
+25 Sec. 3. NRS 278.0203 is hereby amended to read as follows:
+26 278.0203 1. The governing body may, if it finds that the
+27 provisions of the agreement are consistent with the master plan [,]
+28 and subject to the requirements of section 1 of this act, approve the
+29 agreement by ordinance.
+30 2. Within a reasonable time after approval of the agreement,
+31 the clerk of the governing body shall cause the original agreement to
+32 be recorded with the county recorder or the recorder of Carson City.
+33 Upon recordation, the agreement binds all parties and their
+34 successors in interest for the duration of the agreement.
+35 Sec. 4. NRS 278.0235 is hereby amended to read as follows:
+36 278.0235 1. No action or proceeding may be commenced for
+37 the purpose of seeking judicial relief or review from or with respect
+38 to any final action, decision or order of any governing body,
+39 commission or board authorized by NRS 278.010 to 278.630,
+40 inclusive, and section 1 of this act, unless the action or proceeding
+41 is commenced within 25 days after the date of filing of notice of the
+42 final action, decision or order with the clerk or secretary of the
+43 governing body, commission or board.
+-
+*AB93*
+
+– 4 –
+1 2. A petitioner or cross-petitioner who is seeking judicial
+2 review must serve and file a memorandum of points and authorities
+3 within 40 days after an action is commenced.
+4 3. The respondent or cross-petitioners shall serve and file a
+5 reply memorandum of points and authorities within 30 days after the
+6 service of the memorandum of points and authorities.
+7 4. The petition or cross-petitioner may serve and file a reply
+8 memorandum of points and authorities within 30 days after service
+9 of the reply memorandum.
+10 5. Within 7 days after the expiration of the time within which
+11 the petitioner is required to reply, any party may request a hearing.
+12 Unless a request for hearing has been filed, the matter shall be
+13 deemed submitted.
+14 6. All memoranda of points and authorities filed in proceedings
+15 involving petitions for judicial review must be in the form provided
+16 for appellate briefs in Rule 28 of the Nevada Rules of Appellate
+17 Procedure.
+18 7. The court, for good cause, may extend the times allowed in
+19 this section for filing memoranda.
+20 Sec. 5. NRS 278.02591 is hereby amended to read as follows:
+21 278.02591 1. [A] Except as otherwise provided in section 1
+22 of this act, a governing body may establish, independently or in
+23 conjunction with another governing body, an analysis of the cost to
+24 construct infrastructure in an area which is undeveloped land and
+25 which is likely to become developed.
+26 2. The analysis of the cost to construct infrastructure in an area
+27 that is undeveloped land must include, without limitation:
+28 (a) A precise description of the area, either in the form of a legal
+29 description or by reference to roadways, lakes and waterways,
+30 railroads or similar landmarks, and township, county or city
+31 boundaries;
+32 (b) An estimate of the expected total population of the area
+33 when the land becomes fully developed;
+34 (c) An assessment of the infrastructure that will be necessary to
+35 support the area when it becomes fully developed according to the
+36 master plan adopted by the governing body pursuant to NRS
+37 278.220; and
+38 (d) A plan for the development of the infrastructure which
+39 includes, without limitation:
+40 (1) Any minimum requirements for the development of
+41 infrastructure that have been determined by the regional planning
+42 coalition;
+43 (2) A plan to meet the anticipated needs of the area for police
+44 and fire protection, parks, roads, regional transportation and flood
+45 control facilities when the land becomes fully developed;
+-
+*AB93*
+
+– 5 –
+1 (3) An estimate of the date on which each phase of the
+2 development will occur;
+3 (4) The manner in which the plan for the development of the
+4 infrastructure will be implemented; and
+5 (5) An economic analysis of the cost to plan and develop
+6 fully the infrastructure for the area.
+7 3. The governing body may, if it finds that the analysis of the
+8 projected need for infrastructure is consistent with the master plan,
+9 approve the analysis by ordinance.
+10 Sec. 6. The provisions of NRS 354.599 do not apply to any
+11 additional expenses of a local government that are related to the
+12 provisions of this act.
+13 Sec. 7. This act becomes effective on July 1, 2027.
+H
+-
+*AB93*

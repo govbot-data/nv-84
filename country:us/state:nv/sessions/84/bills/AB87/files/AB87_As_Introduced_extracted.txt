@@ -1,0 +1,1245 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 87
+ASSEMBLY BILL NO. 87–COMMITTEE ON
+LEGISLATIVE OPERATIONS AND ELECTIONS
+(ON BEHALF OF THE SECRETARY OF STATE)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Legislative Operations and Elections
+SUMMARY—Revises provisions relating to ethics. (BDR 23-588)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to ethics; defining the term “business day” for the
+purposes of the Nevada Ethics in Government Law;
+removing from the Commission on Ethics jurisdiction
+over State Legislators; revising provisions governing
+proceedings for the filing, consideration and disposition
+of an ethics complaint; removing from the Commission
+the authority to initiate an ethics complaint on its own
+motion; revising provisions relating to the terms of
+members of the Commission; authorizing the Commission
+to remove the Executive Director of the Commission by a
+majority vote; providing that the Commission does not
+have jurisdiction over complaints concerning the filing of
+certain financial disclosure statements; requiring the
+Commission to submit an annual report concerning the
+filing, consideration and disposition of ethics complaints;
+revising provisions of the code of ethical standards
+concerning the use of governmental property, time,
+equipment and facilities; revising provisions relating to
+deferral agreements; and providing other matters properly
+relating thereto.
+-
+*AB87*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 Existing law sets forth the Nevada Ethics in Government Law (Ethics Law)
+2 which establishes statutory ethical standards to govern the conduct of public
+3 officers and employees. (Chapter 281A of NRS)
+4 Under existing law, the code of ethical standards, with certain exceptions,
+5 prohibits a public officer or employee other than a State Legislator from using
+6 governmental time, property, equipment or other facilities to benefit a significant or
+7 pecuniary interest of the public officer or employee or any person to whom the
+8 public officer or employee has a commitment in a private capacity. (NRS
+9 281A.400) Section 14 of this bill instead prohibits, with certain exceptions, a public
+10 officer or employee from knowingly using public resources for the primary purpose
+11 of benefitting such interests. Existing law additionally prohibits a State Legislator
+12 from using governmental time, property, equipment or other facilities for a
+13 nongovernmental purpose or for the private benefit of the State Legislator or any
+14 other person. (NRS 281A.400) Section 14 instead prohibits a State Legislator from
+15 knowingly using public resources for such purposes.
+16 Existing law creates the Commission on Ethics and sets forth the membership
+17 of the Commission, providing that the terms of members are 4 years and
+18 prohibiting a member from serving more than two consecutive terms. (NRS
+19 281A.200) Section 10 of this bill prohibits a member of the Commission from
+20 serving for more than 12 years and requires, if the service of the member meets this
+21 12-year limit during his or her term, his or her seat to be declared vacant and filled
+22 by the appropriate appointing authority for the unexpired term. Section 26 of this
+23 bill prohibits any time served as a member of the Commission before July 1, 2027,
+24 from being counted toward the 12-year limit imposed by section 10.
+25 Section 11 of this bill provides that the Executive Director appointed by the
+26 Commission serves at the pleasure of the Commission and authorizes the
+27 Commission to remove the Executive Director, with or without cause, by a majority
+28 vote. (NRS 281A.230)
+29 Existing law establishes procedures governing the filing, consideration and
+30 disposition of ethics complaints which may be filed with the Commission by
+31 certain persons and entities or initiated by the Commission on its own motion.
+32 (NRS 281A.710-281A.790) Sections 4, 5, 9, 12, 16-18 and 20-22 of this bill revise
+33 these procedures to: (1) reflect revisions made to the jurisdiction of the
+34 Commission relating to certain financial disclosure statements; (2) remove from the
+35 Commission the authority to file an ethics complaint on its own motion and render
+36 an opinion on ethics complaints filed by certain persons; (3) authorize a public
+37 officer or employee who is the subject of an ethics complaint to request the
+38 informal disposition of an ethics complaint by certain stipulated agreements; and
+39 (4) establish procedures for holding an adjudicatory hearing when the Commission
+40 or a review panel of the Commission rejects certain agreements proposed by a
+41 person who is the subject of an ethics complaint.
+42 Existing law requires the Commission to determine whether it has jurisdiction
+43 and whether an investigation into an ethics complaint is warranted within 45 days
+44 after receiving the complaint. (NRS 281A.715) Section 19 of this bill instead
+45 requires the Commission to make such determinations within 30 business days.
+46 Existing law authorizes the Executive Director and a public officer or employee
+47 who is the subject of an ethics complaint to develop a deferral agreement to defer
+48 further proceedings in the matter and requires such an agreement to be approved by
+49 a review panel. (NRS 281A.730, 281A.740) Section 23 of this bill also authorizes a
+50 public officer or employee to propose such a deferral agreement on his or her own
+51 behalf. If a review panel does not approve such a deferral agreement, sections 5
+52 and 22 require an adjudicatory hearing to be held.
+53 Section 13 of this bill requires the Commission to submit to the Governor and
+54 the Director of the Legislative Counsel Bureau for transmittal to the Legislature an
+-
+*AB87*
+
+– 3 –
+55 annual report concerning the filing, consideration and disposition of ethics
+56 complaints in the immediately preceding calendar year.
+57 Section 6 of Article 4 of the Nevada Constitution invests each House of the
+58 Legislature with plenary and exclusive constitutional powers to govern, control and
+59 regulate its membership and its internal organization, affairs and management. In
+60 2009, the Nevada Supreme Court held that disciplinary power over State
+61 Legislators for conduct that is a core legislative function, such as voting, is a
+62 function that is constitutionally committed to each House and cannot be delegated
+63 to another branch of Government, including the Commission on Ethics as part of
+64 the Executive Branch. (Commission on Ethics v. Hardy, 125 Nev. 285, 296 (2009))
+65 The Court also, however, provided that this prohibition only extended to core
+66 legislative functions and that the Legislature may delegate disciplinary powers with
+67 respect to noncore legislative functions. (Commission on Ethics v. Hardy, 125 Nev.
+68 285, 296 n.9 (2009)) In 2009, the Legislature enacted Senate Bill No. 160 which
+69 included amendments to the Ethics Law to reflect these constitutional principles by
+70 prohibiting the Commission from exercising jurisdiction or authority over or
+71 inquiring into, intruding upon or interfering with the functions of a State Legislator
+72 that are protected by legislative privilege and immunity pursuant to the Nevada
+73 Constitution or certain provisions of Nevada law which codify long-standing
+74 constitutional doctrines, including separation of powers and legislative privilege or
+75 immunity. (NRS 281A.020, 281A.420) Under existing law, therefore, the
+76 Commission maintains concurrent jurisdiction with each House to regulate,
+77 discipline and punish members for actions that fall outside the sphere of legitimate
+78 legislative activity and violate the Ethics Law. Under such circumstances, a
+79 member may be disciplined or punished by the member’s own House or the
+80 Commission on Ethics, or by both. (NRS 281A.020, 281A.280, 281A.785,
+81 281A.790)
+82 Sections 3, 6, 8, 12, 15 and 24 of this bill remove from the Commission such
+83 jurisdiction, delegating to each House the exclusive jurisdiction to regulate,
+84 discipline and punish members for all actions of State Legislators that fall outside
+85 the sphere of legitimate legislative activity and violate the Ethics Law. Section 3
+86 provides that the conduct of a former State Legislator who holds a new position,
+87 other than State Legislator, as a public officer or employee is subject to the
+88 jurisdiction of the Commission unless otherwise provided by law.
+89 Section 2 of this bill defines the term “business day” for purposes of the Ethics
+90 Law.
+91 Section 27 of this bill provides that: (1) the amendatory provisions of this bill
+92 limiting the jurisdiction of the Commission on Ethics apply to an ethics complaint
+93 or proceeding that is pending before the Commission on July 1, 2027; and (2) the
+94 amendatory provisions of this bill do not apply to any conduct occurring before
+95 July 1, 2027.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 281A of NRS is hereby amended by
+2 adding thereto the provisions set forth as sections 2 to 5, inclusive,
+3 of this act.
+4 Sec. 2. “Business day” means every day of the week except
+5 Saturday, Sunday, a legal holiday or a holiday proclaimed by the
+6 Governor.
+-
+*AB87*
+
+– 4 –
+1 Sec. 3. 1. A complaint which alleges a violation of this
+2 chapter by a State Legislator must be made in accordance with the
+3 Standing Rules of the Legislative Department of State Government
+4 which are adopted, administered and enforced exclusively by the
+5 appropriate bodies of the Legislative Department of State
+6 Government pursuant to Section 6 of Article 4 of the Nevada
+7 Constitution.
+8 2. The conduct of a former State Legislator who holds a new
+9 position, other than State Legislator, as a public officer or
+10 employee, is subject to the jurisdiction of the Commission unless
+11 otherwise provided by law. Nothing in this subsection shall be
+12 construed to provide the Commission with jurisdiction over
+13 conduct by the former legislator which occurred during the time
+14 that he or she served as a State Legislator.
+15 Sec. 4. 1. At any time during the proceedings of the review
+16 panel conducted pursuant to NRS 281A.730, the public officer or
+17 employee who is the subject of the ethics complaint may request
+18 the informal disposition of the ethics complaint by a stipulation,
+19 agreed settlement, consent order or default as authorized pursuant
+20 to NRS 233B.121 by presenting a proposed stipulated agreement to
+21 the Commission.
+22 2. At its discretion and with the agreement of the Executive
+23 Director and the public officer or employee who is the subject of
+24 the ethics complaint, the Commission may dispose of the ethics
+25 complaint by:
+26 (a) Approving the proposed stipulated agreement;
+27 (b) Approving the proposed stipulated agreement with
+28 modifications; or
+29 (c) Rejecting the proposed stipulated agreement.
+30 3. If the Commission disposes of the ethics complaint
+31 pursuant to this section, the disposition must be in writing or made
+32 by oral statement on the record.
+33 Sec. 5. 1. If the Commission rejects a stipulated agreement
+34 proposed pursuant to section 4 of this act or a review panel does
+35 not approve a deferral agreement proposed pursuant to NRS
+36 281A.730, an adjudicatory hearing must be held before a hearing
+37 officer pursuant to the provisions of this section.
+38 2. If an adjudicatory hearing is held pursuant to this section:
+39 (a) The Commission must notify the public officer or employee
+40 who is the subject of the ethics complaint of the date, time and
+41 place of the hearing;
+42 (b) No staff of the Commission, including, without limitation,
+43 the Executive Director or Commission Counsel, may present the
+44 case at the adjudicatory hearing and the Commission must request
+-
+*AB87*
+
+– 5 –
+1 or appoint outside counsel pursuant to NRS 281A.260 for such
+2 purposes;
+3 (c) Unless required for the disposition of ex parte matters
+4 authorized by law, staff of the Commission, including, without
+5 limitation, the Executive Director or Commission Counsel, may
+6 not communicate, directly or indirectly, in connection with any
+7 issue of fact or law related to an adjudicatory hearing held under
+8 this section, with the hearing officer;
+9 (d) The Executive Director, Commission Counsel and staff of
+10 the Commission may be called upon to testify as witnesses at the
+11 adjudicatory hearing;
+12 (e) The public officer or employee who is the subject of the
+13 ethics complaint must be allowed to:
+14 (1) Be represented by legal counsel; and
+15 (2) Hear any evidence presented to the hearing officer and
+16 respond to and present evidence on his or her own behalf; and
+17 (f) For good cause shown, the hearing officer may take
+18 testimony from a person by telephone or video conference at the
+19 adjudicatory hearing.
+20 3. Unless the public officer or employee agrees to a shorter
+21 time, an adjudicatory hearing may not be held pursuant to this
+22 section less than 10 days after the date on which the notice of the
+23 hearing is given to the public officer or employee.
+24 4. At the conclusion of an adjudicatory hearing held
+25 pursuant to this section, the hearing officer shall issue proposed
+26 findings of fact and conclusions of law. The members of the
+27 Commission who did not serve on the review panel which
+28 considered the recommendation of the Executive Director
+29 pursuant to NRS 281A.730 shall review the findings of fact and
+30 conclusions of law issued by the hearing officer for the purposes
+31 of rendering an opinion in the matter. The members may, subject
+32 to the provisions of NRS 281A.770:
+33 (a) Accept the findings of fact and conclusions of law;
+34 (b) Accept the findings of fact and conclusions of law with
+35 modifications; or
+36 (c) Reject the findings of fact and conclusions of law and issue
+37 a separate findings of fact and conclusions of law.
+38 5. If members of the Commission modify or reject the
+39 findings of fact and conclusions of law issued by the hearing
+40 officer pursuant to subsection 4, the reasons for the modification
+41 or rejection must be included in the record.
+42 6. The Commission must render an opinion or dispose of the
+43 matter not later than 60 days after the date on which the
+44 Commission rejected the stipulated agreement proposed pursuant
+45 to section 4 of this act, or the review panel did not approve the
+-
+*AB87*
+
+– 6 –
+1 deferral agreement proposed pursuant to NRS 281A.730, unless
+2 the public officer or employee who is the subject of the complaint
+3 waives this time limit.
+4 7. Any costs incurred for the selection or retention of a
+5 hearing officer and outside counsel pursuant to the provisions of
+6 this section must be paid by the Commission.
+7 8. As used in this section, “hearing officer” means a person,
+8 independent of the Commission, who presides over an
+9 adjudicatory hearing pursuant to this section that is requested by
+10 the Commission from the Hearings Division of the Department of
+11 Administration for such purposes.
+12 Sec. 6. NRS 281A.020 is hereby amended to read as follows:
+13 281A.020 1. It is hereby declared to be the public policy of
+14 this State that:
+15 (a) A public office is a public trust and shall be held for the sole
+16 benefit of the people.
+17 (b) A public officer or employee must commit himself or herself
+18 to avoid conflicts between the private interests of the public officer
+19 or employee and those of the general public whom the public officer
+20 or employee serves.
+21 2. The Legislature finds and declares that:
+22 (a) The increasing complexity of state and local government,
+23 more and more closely related to private life and enterprise, enlarges
+24 the potentiality for conflict of interests.
+25 (b) To enhance the people’s faith in the integrity and
+26 impartiality of public officers and employees, adequate guidelines
+27 are required to show the appropriate separation between the roles of
+28 persons who are both public servants and private citizens.
+29 (c) [In interpreting and applying the provisions of this chapter
+30 that are applicable to State Legislators, the Commission must give
+31 appropriate weight and proper deference to the public policy of this
+32 State under which State Legislators serve as “citizen Legislators”
+33 who have other occupations and business interests, who are
+34 expected to have particular philosophies and perspectives that are
+35 necessarily influenced by the life experiences of the Legislator,
+36 including, without limitation, professional, family and business
+37 experiences, and who are expected to contribute those philosophies
+38 and perspectives to the debate over issues with which the
+39 Legislature is confronted.
+40 (d)] The provisions of this chapter do not, under any
+41 circumstances, allow the Commission to exercise jurisdiction or
+42 authority over or inquire into, intrude upon or interfere with the
+43 functions of a State Legislator . [that are protected by legislative
+44 privilege and immunity pursuant to the Constitution of the State of
+45 Nevada or NRS 41.071.]
+-
+*AB87*
+
+– 7 –
+1 Sec. 7. NRS 281A.030 is hereby amended to read as follows:
+2 281A.030 As used in this chapter, unless the context otherwise
+3 requires, the words and terms defined in NRS 281A.032 to
+4 281A.170, inclusive, and section 2 of this act have the meanings
+5 ascribed to them in those sections.
+6 Sec. 8. NRS 281A.080 is hereby amended to read as follows:
+7 281A.080 [1.] The making of a “decision” is the exercise of
+8 governmental power to adopt laws, regulations or standards, render
+9 quasi-judicial decisions, establish executive policy or determine
+10 questions involving substantial discretion.
+11 [2.] The term does not include:
+12 [(a) The] the functions of the judiciary [.
+13 (b) The functions of] or a State Legislator . [that are protected
+14 by legislative privilege and immunity pursuant to the Constitution of
+15 the State of Nevada or NRS 41.071.]
+16 Sec. 9. NRS 281A.088 is hereby amended to read as follows:
+17 281A.088 “Ethics complaint” means a request for an opinion
+18 which is filed with the Commission [or initiated by the Commission
+19 on its own motion] pursuant to NRS 281A.710 regarding the
+20 propriety of the conduct of a public officer or employee under the
+21 statutory ethical standards set forth in this chapter.
+22 Sec. 10. NRS 281A.200 is hereby amended to read as follows:
+23 281A.200 1. The Commission on Ethics, consisting of eight
+24 members, is hereby created.
+25 2. The Legislative Commission shall appoint to the
+26 Commission four residents of the State, at least two of whom must
+27 be former public officers or employees, and at least one of whom
+28 must be an attorney licensed to practice law in this State.
+29 3. The Governor shall appoint to the Commission four
+30 residents of the State, at least two of whom must be former public
+31 officers or employees, and at least one of whom must be an attorney
+32 licensed to practice law in this State.
+33 4. Not more than four members of the Commission may be
+34 members of the same political party. Not more than four members
+35 of the Commission may be residents of the same county.
+36 5. None of the members of the Commission may, while the
+37 member is serving on the Commission:
+38 (a) Hold another public office;
+39 (b) Be actively involved in the work of any political party or
+40 political campaign; or
+41 (c) Communicate directly with a State Legislator or a member of
+42 a local legislative body on behalf of someone other than himself or
+43 herself or the Commission, for compensation, to influence:
+44 (1) The State Legislator with regard to introducing or voting
+45 upon any matter or taking other legislative action; or
+-
+*AB87*
+
+– 8 –
+1 (2) The member of the local legislative body with regard to
+2 introducing or voting upon any ordinance or resolution, taking other
+3 legislative action or voting upon:
+4 (I) The appropriation of public money;
+5 (II) The issuance of a license or permit; or
+6 (III) Any proposed subdivision of land or special
+7 exception or variance from zoning regulations.
+8 6. After the initial terms, the terms of the members are 4 years.
+9 Any vacancy in the membership must be filled by the appropriate
+10 appointing authority for the unexpired term. [Each member may
+11 serve no more than two consecutive full terms.]
+12 7. A member of the Commission shall not serve more than 12
+13 years. For the purposes of this subsection, any time served filling
+14 an unexpired term counts toward the limit prescribed by this
+15 subsection. If the years of service of a member meet the limit
+16 prescribed by this subsection during his or her term, the seat must
+17 be declared vacant and filled in accordance with subsection 6.
+18 Sec. 11. NRS 281A.230 is hereby amended to read as follows:
+19 281A.230 1. The Commission shall appoint, within the limits
+20 of legislative appropriation, an Executive Director who shall
+21 perform the duties set forth in this chapter and such other duties as
+22 may be prescribed by the Commission. The Executive Director
+23 serves at the pleasure of the Commission and may be removed,
+24 with or without cause, by the affirmative vote of a majority of the
+25 members of the Commission.
+26 2. The Executive Director must have experience in
+27 administration, investigations and law.
+28 3. The Executive Director is in the unclassified service of the
+29 State.
+30 4. The Executive Director shall devote the Executive Director’s
+31 entire time and attention to the business of the Commission and
+32 shall not pursue any other business or occupation or hold any other
+33 office of profit that detracts from the full and timely performance of
+34 the Executive Director’s duties.
+35 5. The Executive Director may not:
+36 (a) Be actively involved in the work of any political party or
+37 political campaign; or
+38 (b) Except in pursuit of the business of the Commission,
+39 communicate directly or indirectly with a State Legislator or a
+40 member of a local legislative body on behalf of someone other than
+41 the Executive Director to influence:
+42 (1) The State Legislator with regard to introducing or voting
+43 upon any matter or taking other legislative action; or
+-
+*AB87*
+
+– 9 –
+1 (2) The member of the local legislative body with regard to
+2 introducing or voting upon any ordinance or resolution, taking other
+3 legislative action or voting upon:
+4 (I) The appropriation of public money;
+5 (II) The issuance of a license or permit; or
+6 (III) Any proposed subdivision of land or special
+7 exception or variance from zoning regulations.
+8 Sec. 12. NRS 281A.280 is hereby amended to read as follows:
+9 281A.280 1. Except as otherwise provided in this section, the
+10 Commission has jurisdiction to investigate and take appropriate
+11 action regarding an alleged violation of this chapter by a public
+12 officer or employee or former public officer or employee in any
+13 proceeding commenced by an ethics complaint, which is filed with
+14 the Commission [or initiated by the Commission on its own
+15 motion,] within 2 years after the alleged violation or reasonable
+16 discovery of the alleged violation.
+17 2. The Commission does not have jurisdiction regarding
+18 alleged conduct by a public officer or employee or former public
+19 officer or employee [for] :
+20 (a) If the person who is alleged to have committed the violation
+21 is a State Legislator;
+22 (b) Which concerns the filing of a financial statement in
+23 accordance with the provisions of NRS 281.5555 to 281.581,
+24 inclusive; or
+25 (c) For which:
+26 [(a)] (1) A complaint may be filed or, if the applicable
+27 limitations period has expired, could have been filed with the United
+28 States Equal Employment Opportunity Commission or the Nevada
+29 Equal Rights Commission; or
+30 [(b)] (2) A complaint or employment-related grievance may be
+31 filed or, if the applicable limitations period has expired, could have
+32 been filed with another appropriate agency with jurisdiction to
+33 redress alleged discrimination or harassment, including, without
+34 limitation, a state or local employee-management relations board or
+35 similar state or local agency,
+36  but any bar on the Commission’s jurisdiction imposed by this
+37 [subsection] paragraph applies only to the extent that it pertains to
+38 the alleged discrimination or harassment, and this subsection does
+39 not deprive the Commission of jurisdiction regarding the alleged
+40 conduct if such conduct is sanctionable separately or concurrently
+41 under the provisions of this chapter, irrespective of the alleged
+42 discrimination or harassment.
+43 3. For the purposes of this section, a proceeding is commenced
+44 [:
+-
+*AB87*
+
+– 10 –
+1 (a) On] on the date on which an ethics complaint is filed in the
+2 proper form with the Commission in accordance with the
+3 regulations of the Commission . [; or
+4 (b) If the ethics complaint is initiated by the Commission on its
+5 own motion, on the date on which the Commission serves the public
+6 officer or employee or former public officer or employee with
+7 notice of the ethics complaint in accordance with the regulations of
+8 the Commission.]
+9 Sec. 13. NRS 281A.290 is hereby amended to read as follows:
+10 281A.290 The Commission shall:
+11 1. Adopt procedural regulations that are necessary and proper
+12 to carry out the provisions of this chapter, including, without
+13 limitation:
+14 (a) To facilitate the receipt of inquiries by the Commission;
+15 (b) For the filing of an ethics complaint or a request for an
+16 advisory opinion with the Commission;
+17 (c) For the withdrawal of an ethics complaint or a request for an
+18 advisory opinion by the person who filed the ethics complaint or
+19 request;
+20 (d) To facilitate the prompt rendition of opinions by the
+21 Commission; and
+22 (e) For proceedings concerning an ethics complaint, to facilitate
+23 written discovery requests submitted pursuant to NRS 281A.750
+24 and 281A.755 and the disclosure of evidence in the manner required
+25 by those sections, including, without limitation, the disclosure of
+26 evidence obtained by or on behalf of the Executive Director during
+27 the course of the investigation that affirmatively and substantively
+28 disproves any alleged violation of this chapter that is related to the
+29 ethics complaint and has been referred to the Commission for an
+30 adjudicatory hearing.
+31 2. Prescribe, by regulation, forms and procedures for the
+32 submission of statements of acknowledgment filed by public
+33 officers pursuant to NRS 281A.500, maintain files of such
+34 statements and make the statements available for public inspection.
+35 3. Cause the making of such investigations as are reasonable
+36 and necessary for the rendition of its opinions pursuant to this
+37 chapter.
+38 4. On or before January 31 of each year, prepare and submit
+39 to the Governor and to the Director of the Legislative Counsel
+40 Bureau for transmittal to the Legislature a report on the filing,
+41 consideration and disposition of ethics complaints in the
+42 immediately preceding calendar year. The report must include,
+43 without limitation, the following information, provided in the
+44 aggregate and without any personally identifiable information or
+-
+*AB87*
+
+– 11 –
+1 information declared confidential under the provisions of this
+2 chapter:
+3 (a) The number of ethics complaints filed with the
+4 Commission pursuant to NRS 281A.710;
+5 (b) The number of ethics complaints declined or dismissed by
+6 the Commission or a review panel pursuant to NRS 281A.710,
+7 281A.715 and 281A.730, which must separately identify the
+8 number of ethics complaints dismissed for:
+9 (1) A lack of jurisdiction;
+10 (2) A failure to submit necessary evidence; and
+11 (3) A determination by a review panel pursuant to NRS
+12 281A.730 that there was not just and sufficient cause for the
+13 Commission to render an opinion on the matter;
+14 (c) The number of ethics complaints that the Commission
+15 determined were sufficient to warrant an investigation pursuant to
+16 NRS 281A.715;
+17 (d) The number of ethics complaints resolved:
+18 (1) By stipulation, agreed settlement, consent order or
+19 default as authorized pursuant to NRS 233B.121 and section 4 of
+20 this act;
+21 (2) By a deferral agreement; and
+22 (3) With the issuance of a letter of caution or instruction.
+23 (e) The number of ethics complaints referred for an
+24 adjudicatory hearing, including, without limitation, the number of
+25 ethics complaints for which an adjudicatory hearing was
+26 conducted pursuant to section 5 of this act, and the outcomes of
+27 such hearings;
+28 (f) The number of ethics complaints pending as of December
+29 31 of the immediately preceding year;
+30 (g) If the Executive Director or the Commission failed to meet
+31 the deadlines imposed pursuant to subsection 5 of NRS 281A.710
+32 or subsection 1 of NRS 281A.715, the number of ethics complaints
+33 for which such deadlines were not met; and
+34 (h) The total number and value of civil penalties imposed by
+35 the Commission pursuant to NRS 281A.790.
+36 5. Inform the Attorney General or district attorney of all cases
+37 of noncompliance with the requirements of this chapter.
+38 [5.] 6. Recommend to the Legislature such further legislation
+39 as the Commission considers desirable or necessary to promote and
+40 maintain high standards of ethical conduct in government.
+41 [6.] 7. Publish a manual for the use of public officers and
+42 employees that explains the requirements of this chapter.
+43  The Legislative Counsel shall prepare annotations to this chapter
+44 for inclusion in the Nevada Revised Statutes based on the published
+45 opinions of the Commission.
+-
+*AB87*
+
+– 12 –
+1 Sec. 14. NRS 281A.400 is hereby amended to read as follows:
+2 281A.400 A code of ethical standards is hereby established to
+3 govern the conduct of public officers and employees:
+4 1. A public officer or employee shall not seek or accept any
+5 gift, service, favor, employment, engagement, emolument or
+6 economic opportunity, for the public officer or employee or any
+7 person to whom the public officer or employee has a commitment in
+8 a private capacity, which would tend improperly to influence a
+9 reasonable person in the public officer’s or employee’s position to
+10 depart from the faithful and impartial discharge of the public
+11 officer’s or employee’s public duties.
+12 2. A public officer or employee shall not use the public
+13 officer’s or employee’s position in government to secure or grant
+14 unwarranted privileges, preferences, exemptions or advantages for
+15 the public officer or employee, any business entity in which the
+16 public officer or employee has a significant pecuniary interest or
+17 any person to whom the public officer or employee has a
+18 commitment in a private capacity. As used in this subsection,
+19 “unwarranted” means without justification or adequate reason.
+20 3. A public officer or employee shall not participate as an agent
+21 of government in the negotiation or execution of a contract between
+22 the government and the public officer or employee, any business
+23 entity in which the public officer or employee has a significant
+24 pecuniary interest or any person to whom the public officer or
+25 employee has a commitment in a private capacity.
+26 4. A public officer or employee shall not accept any salary,
+27 retainer, augmentation, expense allowance or other compensation
+28 from any private source, for the public officer or employee or any
+29 person to whom the public officer or employee has a commitment in
+30 a private capacity, for the performance of the public officer’s or
+31 employee’s duties as a public officer or employee.
+32 5. If a public officer or employee acquires, through the public
+33 officer’s or employee’s public duties or relationships, any
+34 information which by law or practice is not at the time available to
+35 people generally, the public officer or employee shall not use the
+36 information to further a significant pecuniary interest of the public
+37 officer or employee or any other person or business entity.
+38 6. A public officer or employee shall not suppress any
+39 governmental report or other official document because it might
+40 tend to affect unfavorably a significant pecuniary interest of the
+41 public officer or employee or any person to whom the public officer
+42 or employee has a commitment in a private capacity.
+43 7. Except for State Legislators who are subject to the
+44 restrictions set forth in subsection 8, a public officer or employee
+45 shall not knowingly use [governmental time, property, equipment or
+-
+*AB87*
+
+– 13 –
+1 other facility to benefit] public resources for the primary purpose
+2 of benefitting a significant personal or pecuniary interest of the
+3 public officer or employee or any person to whom the public officer
+4 or employee has a commitment in a private capacity. This
+5 subsection does not prohibit:
+6 (a) A limited use of [governmental property, equipment or other
+7 facility] public resources for personal purposes if:
+8 (1) The public officer or employee who is responsible for
+9 and has authority to authorize the use of such [property, equipment
+10 or other facility] public resources has established a policy allowing
+11 the use or the use is necessary as a result of emergency
+12 circumstances;
+13 (2) The use does not interfere with the performance of the
+14 public officer’s or employee’s public duties;
+15 (3) The cost or value related to the use is nominal; and
+16 (4) The use does not create the appearance of impropriety;
+17 (b) The use of mailing lists, computer data or other information
+18 lawfully obtained from a governmental agency which is available to
+19 members of the general public for nongovernmental purposes; [or]
+20 (c) The use of telephones or other means of communication if
+21 there is not a special charge for that use [.] ; or
+22 (d) The use of public resources in the course of routine
+23 governance.
+24  If a governmental agency incurs a cost as a result of a use that is
+25 authorized pursuant to this subsection or would ordinarily charge a
+26 member of the general public for the use, the public officer or
+27 employee shall promptly reimburse the cost or pay the charge to the
+28 governmental agency.
+29 8. A State Legislator shall not:
+30 (a) [Use governmental time, property, equipment or other
+31 facility] Knowingly use public resources for a nongovernmental
+32 purpose or for the private benefit of the State Legislator or any other
+33 person. This paragraph does not prohibit:
+34 (1) A limited use of state property and resources for personal
+35 purposes if:
+36 (I) The use does not interfere with the performance of the
+37 State Legislator’s public duties;
+38 (II) The cost or value related to the use is nominal; and
+39 (III) The use does not create the appearance of
+40 impropriety;
+41 (2) The use of mailing lists, computer data or other
+42 information lawfully obtained from a governmental agency which is
+43 available to members of the general public for nongovernmental
+44 purposes; [or]
+-
+*AB87*
+
+– 14 –
+1 (3) The use of telephones or other means of communication
+2 if there is not a special charge for that use [.] ; or
+3 (4) The use of public resources in the course of routine
+4 governance.
+5 (b) Require or authorize a legislative employee, while on duty,
+6 to perform personal services or assist in a private activity, except:
+7 (1) In unusual and infrequent situations where the
+8 employee’s service is reasonably necessary to permit the State
+9 Legislator or legislative employee to perform that person’s official
+10 duties; or
+11 (2) Where such service has otherwise been established as
+12 legislative policy.
+13 9. A public officer or employee shall not attempt to benefit a
+14 significant personal or pecuniary interest of the public officer or
+15 employee or any person to whom the public officer or employee has
+16 a commitment in a private capacity through the influence of a
+17 subordinate.
+18 10. A public officer or employee shall not seek other
+19 employment or contracts for the public officer or employee or any
+20 person to whom the public officer or employee has a commitment in
+21 a private capacity through the use of the public officer’s or
+22 employee’s official position.
+23 11. As used in this section:
+24 (a) “Public resources” means any:
+25 (1) Money, including, without limitation, money used to pay
+26 for paid time off benefits;
+27 (2) Property, equipment or facility, including, without
+28 limitation, a vehicle;
+29 (3) Service;
+30 (4) Data; or
+31 (5) Personnel,
+32  that belongs to, is paid for by or under the control of the State
+33 or a political subdivision or any agency thereof, as applicable.
+34 (b) “Routine governance” means any actions taken within the
+35 lawful performance of the duties of a public officer or employee.
+36 The term does not include any activity for which the primary
+37 purpose is to support or oppose a ballot measure or to obtain a
+38 significant or pecuniary benefit for a public officer or employee or
+39 for a person to whom the public officer or employee has a
+40 commitment in a private capacity but may include, without
+41 limitation:
+42 (1) Preparing for, convening, conducting or attending
+43 meetings of a public body;
+-
+*AB87*
+
+– 15 –
+1 (2) Considering, adopting or voting on a policy, budget,
+2 ordinance, regulation or other matter within the jurisdiction of the
+3 public officer or agency of the public officer or employee;
+4 (3) Communicating with constituents, the media,
+5 governmental entities or the public on matters concerning official
+6 business or public policy, including, without limitation, the
+7 conveyance of information on an official Internet website or by an
+8 official newsletter or account on a social media platform;
+9 (4) Responding to requests for information or requests for
+10 assistance from constituents;
+11 (5) Attending or speaking at an official or ceremonial event
+12 in an official capacity; and
+13 (6) Any other activity authorized by statute, charter,
+14 ordinance or policy.
+15 Sec. 15. NRS 281A.420 is hereby amended to read as follows:
+16 281A.420 1. Except as otherwise provided in this section, a
+17 public officer or employee shall not approve, disapprove, vote,
+18 abstain from voting or otherwise act upon a matter:
+19 (a) Regarding which the public officer or employee has accepted
+20 a gift or loan;
+21 (b) In which the public officer or employee has a significant
+22 pecuniary interest;
+23 (c) Which would reasonably be affected by the public officer’s
+24 or employee’s commitment in a private capacity to the interests of
+25 another person; or
+26 (d) Which would reasonably be related to the nature of any
+27 representation or counseling that the public officer or employee
+28 provided to a private person for compensation before another
+29 agency within the immediately preceding year, provided such
+30 representation or counseling is permitted by NRS 281A.410,
+31  without disclosing information concerning the gift or loan, the
+32 significant pecuniary interest, the commitment in a private capacity
+33 to the interests of the other person or the nature of the representation
+34 or counseling of the private person that is sufficient to inform the
+35 public of the potential effect of the action or abstention upon the
+36 person who provided the gift or loan, upon the public officer’s or
+37 employee’s significant pecuniary interest, upon the person to whom
+38 the public officer or employee has a commitment in a private
+39 capacity or upon the private person who was represented or
+40 counseled by the public officer or employee. Such a disclosure must
+41 be made at the time the matter is considered. If the public officer or
+42 employee is a member of a body which makes decisions, the public
+43 officer or employee shall make the disclosure in public to the chair
+44 and other members of the body. If the public officer or employee is
+45 not a member of such a body and holds an appointive office, the
+-
+*AB87*
+
+– 16 –
+1 public officer or employee shall make the disclosure to the
+2 supervisory head of the public officer’s or employee’s organization
+3 or, if the public officer holds an elective office, to the general public
+4 in the area from which the public officer is elected.
+5 2. The provisions of subsection 1 do not require a public
+6 officer to disclose:
+7 (a) Any campaign contributions that the public officer reported
+8 in a timely manner pursuant to NRS 294A.120 or 294A.125; or
+9 (b) Any contributions to a legal defense fund that the public
+10 officer reported in a timely manner pursuant to NRS 294A.286.
+11 3. Except as otherwise provided in this section, in addition to
+12 the requirements of subsection 1, a public officer shall not vote upon
+13 or advocate the passage or failure of, but may otherwise participate
+14 in the consideration of, a matter with respect to which the
+15 independence of judgment of a reasonable person in the public
+16 officer’s situation would be materially affected by:
+17 (a) The public officer’s acceptance of a gift or loan;
+18 (b) The public officer’s significant pecuniary interest; or
+19 (c) The public officer’s commitment in a private capacity to the
+20 interests of another person.
+21 4. In interpreting and applying the provisions of subsection 3:
+22 (a) It must be presumed that the independence of judgment of a
+23 reasonable person in the public officer’s situation would not be
+24 materially affected by the public officer’s acceptance of a gift or
+25 loan, significant pecuniary interest or commitment in a private
+26 capacity to the interests of another person where the resulting
+27 benefit or detriment accruing to the public officer, or if the public
+28 officer has a commitment in a private capacity to the interests of
+29 another person, accruing to the other person, is not greater than that
+30 accruing to any other member of any general business, profession,
+31 occupation or group that is affected by the matter. The presumption
+32 set forth in this paragraph does not affect the applicability of the
+33 requirements set forth in subsection 1 relating to the duty of the
+34 public officer to make a proper disclosure at the time the matter is
+35 considered and in the manner required by subsection 1.
+36 (b) The Commission must give appropriate weight and proper
+37 deference to the public policy of this State which favors the right of
+38 a public officer to perform the duties for which the public officer
+39 was elected or appointed and to vote or otherwise act upon a matter,
+40 provided the public officer makes a proper disclosure at the time the
+41 matter is considered and in the manner required by subsection 1.
+42 Because abstention by a public officer disrupts the normal course of
+43 representative government and deprives the public and the public
+44 officer’s constituents of a voice in governmental affairs, the
+45 provisions of this section are intended to require abstention only in
+-
+*AB87*
+
+– 17 –
+1 clear cases where the independence of judgment of a reasonable
+2 person in the public officer’s situation would be materially affected
+3 by the public officer’s acceptance of a gift or loan, significant
+4 pecuniary interest or commitment in a private capacity to the
+5 interests of another person.
+6 5. If a public officer declares to the body or committee in
+7 which the vote is to be taken that the public officer will abstain from
+8 voting because of the requirements of this section, the necessary
+9 quorum to act upon and the number of votes necessary to act upon
+10 the matter, as fixed by any statute, ordinance or rule, is reduced as
+11 though the member abstaining were not a member of the body or
+12 committee.
+13 6. The provisions of this section do not, under any
+14 circumstances:
+15 (a) Prohibit a member of a local legislative body from
+16 requesting or introducing a legislative measure; or
+17 (b) Require a member of a local legislative body to take any
+18 particular action before or while requesting or introducing a
+19 legislative measure.
+20 7. The provisions of this section do not, under any
+21 circumstances, apply to State Legislators . [or allow the Commission
+22 to exercise jurisdiction or authority over State Legislators.] The
+23 responsibility of a State Legislator to make disclosures concerning
+24 gifts, loans, interests or commitments and the responsibility of a
+25 State Legislator to abstain from voting upon or advocating the
+26 passage or failure of a matter are governed by the Standing Rules of
+27 the Legislative Department of State Government which are adopted,
+28 administered and enforced exclusively by the appropriate bodies of
+29 the Legislative Department of State Government pursuant to Section
+30 6 of Article 4 of the Nevada Constitution.
+31 8. As used in this section, “public officer” and “public
+32 employee” do not include a State Legislator.
+33 Sec. 16. NRS 281A.705 is hereby amended to read as follows:
+34 281A.705 1. If an ethics complaint is filed with [or initiated
+35 by] the Commission concerning a present or former state officer or
+36 employee, unless the state officer or employee retains his or her
+37 legal counsel or the Attorney General tenders the defense of the
+38 state officer or employee to an insurer who, pursuant to a contract of
+39 insurance, is authorized to defend the state officer or employee, the
+40 Attorney General shall defend the state officer or employee or
+41 employ special counsel to defend the state officer or employee in
+42 any proceeding relating to the ethics complaint if:
+43 (a) The state officer or employee submits a written request for
+44 defense in the manner provided in NRS 41.0339; and
+-
+*AB87*
+
+– 18 –
+1 (b) Based on the facts and allegations known to the Attorney
+2 General, the Attorney General determines that the act or omission
+3 on which the alleged violation is based:
+4 (1) Appears to be within the course and scope of public duty
+5 or employment of the state officer or employee; and
+6 (2) Appears to have been performed or omitted in good faith.
+7 2. The Attorney General shall create a written record setting
+8 forth the basis for the Attorney General’s determination of whether
+9 to defend the state officer or employee pursuant to paragraph (b) of
+10 subsection 1. The written record is not admissible in evidence at
+11 trial or in any other judicial or administrative proceeding in which
+12 the state officer or employee is a party, except in connection with an
+13 application to withdraw as the attorney of record.
+14 Sec. 17. NRS 281A.700 is hereby amended to read as follows:
+15 281A.700 The provisions of NRS 281A.700 to 281A.790,
+16 inclusive, and sections 4 and 5 of this act, apply to proceedings
+17 concerning an ethics complaint.
+18 Sec. 18. NRS 281A.710 is hereby amended to read as follows:
+19 281A.710 1. Except as otherwise provided in this section and
+20 NRS 281A.280, the Commission may render an opinion that
+21 interprets the statutory ethical standards and applies those standards
+22 to a given set of facts and circumstances regarding the propriety of
+23 the conduct of a public officer or employee if an ethics complaint is:
+24 (a) Filed by a specialized or local ethics committee established
+25 pursuant to NRS 281A.350.
+26 (b) Filed by any person, except a person who is incarcerated in a
+27 correctional facility in this State or any other jurisdiction.
+28 [(c) Initiated by the Commission on its own motion, except the
+29 Commission shall not initiate such an ethics complaint based solely
+30 upon an anonymous complaint.]
+31 2. An ethics complaint filed by a person must : [be:]
+32 (a) [Verified] Be verified under oath and filed on a form
+33 prescribed by the Commission; [and]
+34 (b) [Submitted] Be submitted with sufficient evidence to support
+35 the allegations in order for the Commission to make a determination
+36 of whether it has jurisdiction in the matter and whether an
+37 investigation is warranted in the matter pursuant to NRS 281A.715
+38 and 281A.720 [.] ;
+39 (c) Include the name and contact information of the person
+40 who files the ethics complaint; and
+41 (d) Be signed by the person who files the ethics complaint.
+42 3. The Commission [may] :
+43 (a) Must decline to render an opinion if the ethics complaint
+44 filed:
+-
+*AB87*
+
+– 19 –
+1 (1) Is based upon the content of a financial disclosure
+2 statement filed in accordance with NRS 281.5555 to 281.581,
+3 inclusive; or
+4 (2) Is filed anonymously.
+5 (b) May decline to render an opinion if the person who files the
+6 ethics complaint does not submit all necessary evidence in the
+7 matter.
+8 4. No member or employee of the Commission, including,
+9 without limitation, the Executive Director, Commission Counsel
+10 or employee contracted by the Commission, may file or solicit
+11 another person to file an ethics complaint with the Commission
+12 pursuant to this section.
+13 5. The Executive Director shall, within 10 business days of
+14 receipt of an ethics complaint, provide written notice of the receipt
+15 of the ethics complaint to the person or entity who filed the ethics
+16 complaint pursuant to this section.
+17 Sec. 19. NRS 281A.715 is hereby amended to read as follows:
+18 281A.715 1. Based on the evidence submitted with an ethics
+19 complaint filed with the Commission pursuant to NRS 281A.710,
+20 the Commission shall determine whether it has jurisdiction in the
+21 matter and whether an investigation is warranted in the matter. The
+22 Commission shall make its determination and provide notice in
+23 accordance with subsection 5 within [45] 30 business days after
+24 receiving the ethics complaint, unless the public officer or employee
+25 who is the subject of the ethics complaint waives this time limit.
+26 2. If the Commission determines that it does not have
+27 jurisdiction in the matter, the Commission shall dismiss the matter.
+28 3. If the Commission determines that it has jurisdiction in the
+29 matter but the evidence submitted with the ethics complaint is not
+30 sufficient to warrant an investigation in the matter, the Commission
+31 shall dismiss the matter, with or without issuing a letter of caution
+32 or instruction to the public officer or employee pursuant to
+33 NRS 281A.780.
+34 4. If the Commission determines that it has jurisdiction in the
+35 matter and the evidence submitted with the ethics complaint is
+36 sufficient to warrant an investigation in the matter, the Commission
+37 may direct the Executive Director to investigate the ethics complaint
+38 pursuant to NRS 281A.720.
+39 5. The Executive Director shall provide notice to the person
+40 or entity who filed the ethics complaint concerning whether the
+41 complaint has been declined pursuant to NRS 281A.710 or
+42 dismissed pursuant to this section. The notice must include a
+43 general description of the reason for the declination or dismissal
+44 of the ethics complaint.
+-
+*AB87*
+
+– 20 –
+1 Sec. 20. NRS 281A.720 is hereby amended to read as follows:
+2 281A.720 1. If the Commission directs the Executive
+3 Director to investigate an ethics complaint pursuant to NRS
+4 281A.715 , [or if the Commission initiates an ethics complaint on its
+5 own motion pursuant to NRS 281A.710,] the Executive Director
+6 shall investigate the facts and circumstances relating to the ethics
+7 complaint to determine whether the Executive Director believes that
+8 there is just and sufficient cause for the Commission to render an
+9 opinion in the matter in order to present a written recommendation
+10 to the review panel pursuant to NRS 281A.725.
+11 2. The Executive Director shall provide notice of the
+12 investigation pursuant to this section to the public officer or
+13 employee who is the subject of the ethics complaint and provide the
+14 public officer or employee an opportunity to submit to the Executive
+15 Director a response to the allegations against the public officer or
+16 employee in the ethics complaint. The response must be submitted
+17 within 30 days after the date on which the public officer or
+18 employee receives the notice of the investigation pursuant to this
+19 section, unless the Executive Director grants an extension.
+20 3. The purpose of the response submitted pursuant to this
+21 section is to provide the Executive Director and the review panel
+22 with any information relevant to the ethics complaint which the
+23 public officer or employee believes may assist:
+24 (a) The Executive Director in performing his or her investigation
+25 and other functions pursuant to this section and NRS 281A.725; and
+26 (b) The review panel in performing its review and other
+27 functions pursuant to NRS 281A.730.
+28 4. The public officer or employee is not required in the
+29 response submitted pursuant to this section or in any proceedings
+30 before the review panel to assert, claim or raise any objection or
+31 defense, in law or fact, to the allegations against the public officer or
+32 employee, and no objection or defense, in law or fact, is waived,
+33 abandoned or barred by the failure to assert, claim or raise it in the
+34 response or in any proceedings before the review panel.
+35 Sec. 21. NRS 281A.725 is hereby amended to read as follows:
+36 281A.725 1. Except as otherwise provided in this subsection,
+37 the Executive Director shall complete the investigation required by
+38 NRS 281A.720 and present a written recommendation to the review
+39 panel within 70 days after the Commission directs the Executive
+40 Director to investigate the ethics complaint . [or after the
+41 Commission initiates the ethics complaint on its own motion, as
+42 applicable.] The public officer or employee who is the subject of the
+43 ethics complaint may waive this time limit.
+44 2. The recommendation must:
+45 (a) Set forth the factual and legal basis for the recommendation;
+-
+*AB87*
+
+– 21 –
+1 (b) State whether the Executive Director believes that there is
+2 just and sufficient cause for the Commission to render an opinion in
+3 the matter; and
+4 (c) If the Executive Director believes that a disposition of the
+5 matter without an adjudicatory hearing is appropriate under the facts
+6 and circumstances, state any suggested disposition that is consistent
+7 with the provisions of this chapter, including, without limitation,
+8 whether the Executive Director believes that the conduct at issue
+9 may be appropriately addressed through additional training or other
+10 corrective action under the terms and conditions of a deferral
+11 agreement.
+12 Sec. 22. NRS 281A.730 is hereby amended to read as follows:
+13 281A.730 1. Except as otherwise provided in this section, the
+14 review panel shall determine whether there is just and sufficient
+15 cause for the Commission to render an opinion in the matter within
+16 15 days after the Executive Director provides the review panel with
+17 the recommendation required by NRS 281A.725. The public officer
+18 or employee who is the subject of the ethics complaint may waive
+19 this time limit.
+20 2. The review panel shall cause a record of its proceedings to
+21 be kept.
+22 3. The review panel shall not determine that there is just and
+23 sufficient cause for the Commission to render an opinion in the
+24 matter unless the Executive Director has provided the public officer
+25 or employee an opportunity to respond to the allegations as required
+26 by NRS 281A.720.
+27 4. If the review panel determines that there is not just and
+28 sufficient cause for the Commission to render an opinion in the
+29 matter, it shall dismiss the matter, with or without prejudice, and
+30 with or without issuing a letter of caution or instruction to the public
+31 officer or employee pursuant to NRS 281A.780.
+32 5. If the review panel determines that there is just and
+33 sufficient cause for the Commission to render an opinion in the
+34 matter but reasonably believes that the conduct at issue may be
+35 appropriately addressed through additional training or other
+36 corrective action under the terms and conditions of a deferral
+37 agreement, the review panel may:
+38 (a) Approve a deferral agreement proposed by the public officer
+39 or employee or developed by the Executive Director and the public
+40 officer or employee instead of referring the ethics complaint to the
+41 Commission for further proceedings in the matter; or
+42 (b) Authorize the Executive Director and the public officer or
+43 employee to develop such a deferral agreement and may thereafter
+44 approve such a deferral agreement instead of referring the ethics
+45 complaint to the Commission for further proceedings in the matter.
+-
+*AB87*
+
+– 22 –
+1 6. If the review panel does not approve a deferral agreement
+2 pursuant to subsection 5 [or if] , the review panel shall refer the
+3 ethics complaint to the Commission for further proceedings in
+4 accordance with section 5 of this act. If the public officer or
+5 employee declines to enter into [such] a deferral agreement, the
+6 review panel shall refer the ethics complaint to the Commission for
+7 further proceedings in the matter.
+8 7. If the review panel determines that there is just and
+9 sufficient cause for the Commission to render an opinion in the
+10 matter and reasonably believes that the conduct at issue may not be
+11 appropriately addressed through additional training or other
+12 corrective action under the terms and conditions of a deferral
+13 agreement, the review panel shall refer the ethics complaint to the
+14 Commission for further proceedings in the matter.
+15 Sec. 23. NRS 281A.740 is hereby amended to read as follows:
+16 281A.740 1. In proceedings concerning an ethics complaint,
+17 [the Executive Director and] the public officer or employee who is
+18 the subject of the ethics complaint may propose or work with the
+19 Executive Director to develop a deferral agreement to defer further
+20 proceedings in the matter under the terms and conditions of the
+21 deferral agreement.
+22 2. A deferral agreement does not become effective unless
+23 approved by the review panel pursuant to NRS 281A.730. If the
+24 review panel approves a deferral agreement, the Commission shall
+25 enforce the terms and conditions of the deferral agreement.
+26 3. A deferral agreement must:
+27 (a) Specify the training or other corrective action to be
+28 completed by or imposed upon the public officer or employee;
+29 (b) Specify any other terms and conditions, consistent with the
+30 provisions of this chapter, to be imposed upon the public officer or
+31 employee; and
+32 (c) Provide that the Commission may vacate the deferral
+33 agreement and conduct further proceedings in the matter if the
+34 Commission finds that the public officer or employee has failed to
+35 comply with any terms and conditions of the deferral agreement.
+36 4. The imposition of training or other corrective action and the
+37 imposition of any other terms and conditions in a deferral agreement
+38 is without prejudice to any other disposition of the matter, consistent
+39 with this chapter, that may be ordered by the Commission if it
+40 vacates the deferral agreement and conducts further proceedings in
+41 the matter and finds that the public officer or employee has violated
+42 any provision of this chapter.
+43 5. The Executive Director shall monitor the compliance of the
+44 public officer or employee who is the subject of a deferral
+-
+*AB87*
+
+– 23 –
+1 agreement and may require the public officer or employee to
+2 document his or her compliance with the deferral agreement.
+3 6. The Executive Director shall:
+4 (a) Inform the Commission of any alleged failure of the public
+5 officer or employee to comply with the deferral agreement;
+6 (b) Give the public officer or employee written notice of any
+7 alleged failure to comply with the deferral agreement; and
+8 (c) Allow the public officer or employee not less than 15 days to
+9 respond to such a notice.
+10 7. Within 60 days after the date on which the public officer or
+11 employee responds or was entitled to respond to the written notice
+12 of any alleged failure to comply with the deferral agreement, the
+13 Commission shall determine whether the public officer or employee
+14 failed to comply with the deferral agreement, unless the public
+15 officer or employee waives this time limit.
+16 8. If the Commission determines that the public officer or
+17 employee failed to comply with the deferral agreement, the
+18 Commission may take any action it deems appropriate, consistent
+19 with the terms and conditions of the deferral agreement and the
+20 provisions of this chapter, including, without limitation, vacating the
+21 deferral agreement and conducting further proceedings in the matter.
+22 9. If the public officer or employee who is the subject of the
+23 deferral agreement complies in a satisfactory manner with the
+24 deferral agreement, the Commission shall dismiss the matter.
+25 Sec. 24. NRS 281A.790 is hereby amended to read as follows:
+26 281A.790 1. In addition to any other penalties provided by
+27 law and in accordance with the provisions of NRS 281A.775, the
+28 Commission may impose on a public officer or employee or former
+29 public officer or employee civil penalties:
+30 (a) Not to exceed $5,000 for a first willful violation of this
+31 chapter;
+32 (b) Not to exceed $10,000 for a separate act or event that
+33 constitutes a second willful violation of this chapter; and
+34 (c) Not to exceed $25,000 for a separate act or event that
+35 constitutes a third willful violation of this chapter.
+36 2. In addition to any other penalties provided by law, if any
+37 person prevents, interferes with or attempts to prevent or interfere
+38 with any investigation or proceedings pursuant to this chapter or the
+39 discovery of a violation of this chapter, the Commission may, upon
+40 its own motion or upon the motion of the current or former public
+41 officer or employee who is the subject of the investigation or
+42 proceedings:
+43 (a) Impose on the person committing such an act a civil penalty
+44 not to exceed $5,000; and
+-
+*AB87*
+
+– 24 –
+1 (b) If appropriate under the facts and circumstances, assess
+2 against the person committing such an act an amount equal to the
+3 amount of attorney’s fees and costs actually and reasonably incurred
+4 by the current or former public officer or employee as a result of the
+5 act.
+6 3. If the Commission finds that a violation of a provision of
+7 this chapter by a public officer or employee or former public officer
+8 or employee has resulted in the realization of a financial benefit by
+9 the current or former public officer or employee or another person,
+10 the Commission may, in addition to any other penalties provided by
+11 law, require the current or former public officer or employee to pay
+12 a civil penalty of not more than twice the amount so realized.
+13 4. In addition to any other penalties provided by law, if a
+14 proceeding results in an opinion that:
+15 (a) [One or more willful violations of this chapter have been
+16 committed by a State Legislator removable from office only through
+17 expulsion by the State Legislator’s own House pursuant to Section 6
+18 of Article 4 of the Nevada Constitution, the Commission shall:
+19 (1) If the State Legislator is a member of the Senate, submit
+20 the opinion to the Majority Leader of the Senate or, if the Majority
+21 Leader of the Senate is the subject of the opinion or the person who
+22 requested the opinion, to the President Pro Tempore of the Senate;
+23 or
+24 (2) If the State Legislator is a member of the Assembly,
+25 submit the opinion to the Speaker of the Assembly or, if the Speaker
+26 of the Assembly is the subject of the opinion or the person who
+27 requested the opinion, to the Speaker Pro Tempore of the Assembly.
+28 (b)] One or more willful violations of this chapter have been
+29 committed by a state officer removable from office only through
+30 impeachment pursuant to Article 7 of the Nevada Constitution, the
+31 Commission shall submit the opinion to the Speaker of the
+32 Assembly and the Majority Leader of the Senate or, if the Speaker
+33 of the Assembly or the Majority Leader of the Senate is the person
+34 who requested the opinion, to the Speaker Pro Tempore of the
+35 Assembly or the President Pro Tempore of the Senate, as
+36 appropriate.
+37 [(c)] (b) One or more willful violations of this chapter have
+38 been committed by a public officer other than a public officer
+39 described in [paragraphs] paragraph (a) , [and (b),] the willful
+40 violations shall be deemed to be malfeasance in office for the
+41 purposes of NRS 283.440 and the Commission:
+42 (1) May file a complaint in the appropriate court for removal
+43 of the public officer pursuant to NRS 283.440 when the public
+44 officer is found in the opinion to have committed fewer than three
+45 willful violations of this chapter.
+-
+*AB87*
+
+– 25 –
+1 (2) Shall file a complaint in the appropriate court for removal
+2 of the public officer pursuant to NRS 283.440 when the public
+3 officer is found in the opinion to have committed three or more
+4 willful violations of this chapter.
+5  This paragraph grants an exclusive right to the Commission, and
+6 no other person may file a complaint against the public officer
+7 pursuant to NRS 283.440 based on any violation found in the
+8 opinion.
+9 5. Notwithstanding any other provision of this chapter, any act
+10 or failure to act by a public officer or employee or former public
+11 officer or employee relating to this chapter is not a willful violation
+12 of this chapter if the public officer or employee establishes by
+13 sufficient evidence that:
+14 (a) The public officer or employee relied in good faith upon the
+15 advice of the legal counsel retained by his or her public body,
+16 agency or employer; and
+17 (b) The advice of the legal counsel was:
+18 (1) Provided to the public officer or employee before the
+19 public officer or employee acted or failed to act; and
+20 (2) Based on a reasonable legal determination by the legal
+21 counsel under the circumstances when the advice was given that the
+22 act or failure to act by the public officer or employee would not be
+23 contrary to the provisions of this chapter as interpreted by the
+24 Commission.
+25 6. In addition to any other penalties provided by law, if a
+26 public employee commits a willful violation of this chapter or fails
+27 to complete a period of compliance imposed by the Commission
+28 pursuant to NRS 281A.785 or by the review panel as part of the
+29 terms and conditions of a deferral agreement, the public employee is
+30 subject to disciplinary proceedings by the employer of the public
+31 employee and must be referred for action in accordance to the
+32 applicable provisions governing the employment of the public
+33 employee.
+34 7. The provisions of this chapter do not abrogate or decrease
+35 the effect of the provisions of the Nevada Revised Statutes which
+36 define crimes or prescribe punishments with respect to the conduct
+37 of public officers or employees. If the Commission finds that a
+38 public officer or employee has committed a willful violation of this
+39 chapter which it believes may also constitute a criminal offense, the
+40 Commission shall refer the matter to the Attorney General or the
+41 district attorney, as appropriate, for a determination of whether a
+42 crime has been committed that warrants prosecution.
+43 8. The imposition of a civil penalty pursuant to subsection 1, 2
+44 or 3 is a final decision for the purposes of judicial review pursuant
+45 to NRS 233B.130.
+-
+*AB87*
+
+– 26 –
+1 9. A finding by the Commission that a public officer or
+2 employee has violated any provision of this chapter must be
+3 supported by a preponderance of the evidence unless a greater
+4 burden is otherwise prescribed by law.
+5 Sec. 25. The provisions of NRS 218D.380 do not apply to any
+6 provision of this act which adds or revises a requirement to submit a
+7 report to the Legislature.
+8 Sec. 26. Any time served as a member of the Commission on
+9 Ethics by a person before July 1, 2027, must not be counted toward
+10 the limitation set forth in NRS 281A.200, as amended by section 10
+11 of this act. Any time served as a member of the Commission on or
+12 after July 1, 2027, must be counted toward the limitation set forth in
+13 NRS 281A.200, as amended by section 10 of this act.
+14 Sec. 27. 1. The amendatory provisions of this act limiting
+15 the jurisdiction of the Commission on Ethics apply to an ethics
+16 complaint or proceeding that is pending before the Commission on
+17 July 1, 2027.
+18 2. The amendatory provisions of this act do not apply to any
+19 conduct occurring before July 1, 2027.
+20 Sec. 28. This act becomes effective on July 1, 2027.
+H
+-
+*AB87*

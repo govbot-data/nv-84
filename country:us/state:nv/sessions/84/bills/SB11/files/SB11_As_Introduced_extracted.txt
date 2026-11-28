@@ -1,0 +1,127 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 11
+SENATE BILL NO. 11–COMMITTEE ON NATURAL RESOURCES
+(ON BEHALF OF THE DIVISION OF WATER RESOURCES
+OF THE STATE DEPARTMENT OF
+CONSERVATION AND NATURAL RESOURCES)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Natural Resources
+SUMMARY—Revises provisions relating to permits to appropriate
+water. (BDR 48-182)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to water; revising provisions relating to the
+cancellation of a permit to appropriate water; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Under existing law, any person who wishes to appropriate public waters, or to
+2 change the place of diversion, manner of use or place of use of water already
+3 appropriated, must apply to the State Engineer for a permit to do so. (NRS 533.325)
+4 If the State Engineer judges that the holder of any permit to appropriate public
+5 water is not proceeding in good faith and with reasonable diligence to perfect the
+6 appropriation, existing law requires the State Engineer to cancel the permit and
+7 authorizes the holder of a cancelled permit to file a written petition with the
+8 State Engineer to review the permit cancellation by way of a public hearing.
+9 (NRS 533.395)
+10 Section 1 of this bill provides that the State Engineer may rescind the
+11 cancellation of a permit without holding a public hearing and, in such a case, the
+12 effective date of the permit is not vacated.
+13 Existing law: (1) authorizes, after receiving and considering evidence, the State
+14 Engineer to affirm, modify or rescind the cancellation; and (2) provides that if the
+15 State Engineer modifies or rescinds the cancellation of the permit, the effective date
+16 of the appropriation under the permit is vacated and replaced by the date of the
+17 filing of the written petition with the State Engineer. (NRS 533.395) Section 1
+18 instead requires the State Engineer, when determining whether to vacate and
+19 replace the effective date of the appropriation under the permit, to consider: (1) the
+20 procedural history of the permit; (2) whether construction of the works of diversion
+21 commenced before cancellation or rescission of the permit; and (3) whether any or
+-
+*SB11*
+
+– 2 –
+22 all of the appropriation under the permit was placed to beneficial use before the
+23 notice of cancellation.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 533.395 is hereby amended to read as follows:
+2 533.395 1. If, at any time in the judgment of the State
+3 Engineer, the holder of any permit to appropriate the public water is
+4 not proceeding in good faith and with reasonable diligence to
+5 perfect the appropriation, the State Engineer shall require the
+6 submission of such proof and evidence as may be necessary to show
+7 a compliance with the law. If, in the judgment of the State Engineer,
+8 the holder of a permit is not proceeding in good faith and with
+9 reasonable diligence to perfect the appropriation, the State Engineer
+10 shall cancel the permit, and advise the holder of its cancellation. The
+11 failure to provide the proof and evidence required pursuant to this
+12 subsection is prima facie evidence that the holder is not proceeding
+13 in good faith and with reasonable diligence to perfect the
+14 appropriation.
+15 2. If any permit is cancelled under the provisions of this section
+16 or NRS 533.390 or 533.410, the holder of the permit may [within] ,
+17 not later than 60 days [of] after the date of the notice of
+18 cancellation of the permit , file a written petition with the State
+19 Engineer requesting a review of the cancellation by the State
+20 Engineer at a public hearing. [The] Except as otherwise provided in
+21 subsection 3, the State Engineer shall hold a public hearing and
+22 may, after receiving and considering evidence, affirm, modify or
+23 rescind the cancellation.
+24 3. [If] The State Engineer may, without holding a public
+25 hearing, rescind the cancellation of a permit. If the State Engineer
+26 rescinds the cancellation pursuant to this subsection, the effective
+27 date of the appropriation under the permit is not vacated.
+28 4. Except as otherwise provided in subsection 3, if the
+29 decision of the State Engineer modifies or rescinds the cancellation
+30 of a permit, the effective date of the appropriation under the permit
+31 [is] may be vacated and replaced by the date of the filing of the
+32 written petition with the State Engineer. In determining whether to
+33 vacate and replace the effective date of the appropriation under
+34 the permit, the State Engineer shall consider, without limitation:
+35 (a) The procedural history of the permit, including, without
+36 limitation, previous cancellations, rescissions of cancellations and
+37 extensions;
+38 (b) Whether construction of the works of diversion commenced
+39 before the cancellation or rescission of the permit; and
+-
+*SB11*
+
+– 3 –
+1 (c) Whether any or all of the appropriation under the permit
+2 was placed to beneficial use before the notice of cancellation.
+3 [4.] 5. The cancellation of a permit may not be reviewed or be
+4 the subject of any judicial proceedings unless a written petition for
+5 review has been filed and the cancellation has been affirmed,
+6 modified or rescinded pursuant to [subsection 2.] this section.
+7 [5.] 6. For the purposes of this section, the measure of
+8 reasonable diligence is the steady application of effort to perfect the
+9 appropriation in a reasonably expedient and efficient manner under
+10 all the facts and circumstances. When a project or integrated system
+11 is comprised of several features, work on one feature of the project
+12 or system may be considered in finding that reasonable diligence
+13 has been shown in the development of water rights for all features of
+14 the entire project or system.
+15 [6.] 7. The appropriation of water or the acquisition or lease of
+16 appropriated water from any:
+17 (a) Stream system as provided for in this chapter; or
+18 (b) Underground water as provided for in NRS 534.080,
+19  by a political subdivision of this State or a public utility, as
+20 defined in NRS 704.020, to serve the present or the reasonably
+21 anticipated future municipal, industrial or domestic needs of its
+22 customers for water, as determined in accordance with a master plan
+23 adopted pursuant to chapter 278 of NRS or a plan approved by the
+24 State Engineer, must be considered when reviewing an extension of
+25 time.
+H
+-
+*SB11*

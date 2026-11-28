@@ -1,0 +1,155 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 29
+SENATE BILL NO. 29–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE RECORDS, COMMUNICATIONS
+AND COMPLIANCE DIVISION OF THE
+DEPARTMENT OF PUBLIC SAFETY)
+PREFILED NOVEMBER 2, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to records of criminal
+history. (BDR 14-163)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to records of criminal history; establishing
+requirements for the submission of certain information to
+the Central Repository for Nevada Records of Criminal
+History; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires certain agencies to collect, maintain and submit certain
+2 information relating to records of criminal history to the Central Repository for
+3 Nevada Records of Criminal History. (NRS 179A.075) Section 1 of this bill
+4 requires a law enforcement agency to take and submit to the Central Repository the
+5 fingerprints of a person: (1) after an arrest and at the time of booking; (2) after a
+6 person is named in a criminal complaint and proceeded against by summons; or (3)
+7 after a person is arraigned or makes a first appearance before a court, if the
+8 fingerprints of the person have not been taken at that time.
+9 Existing law defines the term “record of criminal history” to include, in part,
+10 information contained in a record, maintained in written or electronic form, of a
+11 formal transaction between a person and an agency of criminal justice in this State,
+12 including, without limitation, the fingerprints and other biometric identifiers of a
+13 person who is arrested and taken into custody. (NRS 179A.070) Section 2 of this
+14 bill clarifies that a record of criminal history includes the fingerprints of a person
+15 who is named in a criminal complaint and proceeded against by summons.
+-
+*SB29*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 179A of NRS is hereby amended by
+2 adding thereto a new section to read as follows:
+3 1. If a law enforcement agency arrests a person for any
+4 crime, the law enforcement agency shall:
+5 (a) Take the fingerprints of the person, or arrange for the
+6 fingerprints of the person to be taken, at the time of booking; and
+7 (b) Within 48 hours after the fingerprints of the person are
+8 taken, submit the fingerprints of the person, or arrange for the
+9 submission of the fingerprints of the person, to the Central
+10 Repository in the manner or form required by the Central
+11 Repository.
+12 2. If a person who is named in a criminal complaint is
+13 proceeded against by summons, the court shall order the person to
+14 appear at the appropriate law enforcement agency, within 120
+15 hours after the time at which the order is entered, to have his or
+16 her fingerprints taken. The law enforcement agency that takes the
+17 fingerprints of the person pursuant to the order shall, within 48
+18 hours after taking the fingerprints of the person, submit the
+19 fingerprints to the Central Repository in the manner or form
+20 required by the Central Repository.
+21 3. If, for any reason, the fingerprints of a person who has
+22 been arrested have not been taken by the time that the person is
+23 arraigned or makes a first appearance before the court, the court
+24 shall order the person to appear at the appropriate law
+25 enforcement agency, within 24 hours after the time at which the
+26 order is entered, to have his or her fingerprints taken. The law
+27 enforcement agency that takes the fingerprints of the person
+28 pursuant to the order shall, within 48 hours after taking the
+29 fingerprints of the person, submit the fingerprints to the Central
+30 Repository in the manner or form required by the Central
+31 Repository.
+32 4. As used in this section, “law enforcement agency” means
+33 any state or local agency, office, bureau, department, unit or
+34 division created by any statute, ordinance or rule which:
+35 (a) Has a duty to enforce the law and the authority to make
+36 arrests; and
+37 (b) Employs any person upon whom some or all of the powers
+38 of a peace officer are conferred pursuant to NRS 289.150 to
+39 289.360, inclusive, to enforce the law and the authority to make
+40 arrests.
+-
+*SB29*
+
+– 3 –
+1 Sec. 2. NRS 179A.070 is hereby amended to read as follows:
+2 179A.070 1. “Record of criminal history” means information
+3 contained in records collected and maintained by agencies of
+4 criminal justice, the subject of which is a natural person, consisting
+5 of descriptions which identify the subject and notations of summons
+6 in a criminal action, warrants, arrests, citations for misdemeanors
+7 issued pursuant to NRS 171.1773, citations issued for violations of
+8 NRS 484C.110, 484C.120, 484C.130 and 484C.430, detentions,
+9 decisions of a prosecuting attorney or the Attorney General not to
+10 prosecute the subject, indictments, informations or other formal
+11 criminal charges and dispositions of charges, including, without
+12 limitation, dismissals, acquittals, convictions, sentences, information
+13 set forth in NRS 209.353 concerning an offender in prison, any
+14 postconviction relief, correctional supervision occurring in Nevada,
+15 information concerning the status of an offender on parole or
+16 probation, and information concerning a convicted person who has
+17 registered as such pursuant to chapter 179C of NRS. The term
+18 includes only information contained in a record, maintained in
+19 written or electronic form, of a formal transaction between a person
+20 and an agency of criminal justice in this State, including, without
+21 limitation, the fingerprints and other biometric identifiers of a
+22 person who is arrested and taken into custody or who is named in a
+23 criminal complaint and proceeded against by summons and of a
+24 person who is placed on parole or probation and supervised by the
+25 Division of Parole and Probation of the Department.
+26 2. “Record of criminal history” does not include:
+27 (a) Investigative or intelligence information, reports of crime or
+28 other information concerning specific persons collected in the
+29 course of the enforcement of criminal laws;
+30 (b) Information concerning juveniles;
+31 (c) Posters, announcements or lists intended to identify fugitives
+32 or wanted persons and aid in their apprehension;
+33 (d) Original records of entry maintained by agencies of criminal
+34 justice if the records are chronological and not cross-indexed;
+35 (e) Records of application for and issuance, suspension,
+36 revocation or renewal of occupational licenses, including, without
+37 limitation, permits to work in the gaming industry;
+38 (f) Except as otherwise provided in subsection 1, court indexes
+39 and records of public judicial proceedings, court decisions and
+40 opinions, and information disclosed during public judicial
+41 proceedings;
+42 (g) Except as otherwise provided in subsection 1, records of
+43 traffic violations constituting misdemeanors;
+-
+*SB29*
+
+– 4 –
+1 (h) Records of traffic offenses maintained by the Department to
+2 regulate the issuance, suspension, revocation or renewal of drivers’
+3 or other operators’ licenses;
+4 (i) Announcements of actions by the State Board of Pardons
+5 Commissioners and the State Board of Parole Commissioners,
+6 except information concerning the status of an offender on parole or
+7 probation; or
+8 (j) Except as otherwise provided in NRS 179A.325, records
+9 which originated in an agency other than an agency of criminal
+10 justice in this State.
+11 Sec. 3. This act becomes effective on July 1, 2027.
+H
+-
+*SB29*

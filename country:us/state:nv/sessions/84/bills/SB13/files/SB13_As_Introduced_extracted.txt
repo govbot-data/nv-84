@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 13
+SENATE BILL NO. 13–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF WHITE PINE COUNTY)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to county treasurers.
+(BDR 20-523)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to county treasurers; requiring quarterly reporting
+regarding the investment of county money; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the county treasurer of each county to submit to the board
+2 of county commissioners at any regular or special meeting a monthly statement of
+3 the source and amount of all receipts, apportionments to, payments from and
+4 balances in all funds of the county. (NRS 354.280) Existing law additionally
+5 prescribes general requirements relating to the investment of the money of a
+6 county. (NRS 355.165-355.177) Section 1 of this bill requires the county treasurer
+7 of each county to submit to the board of county commissioners by a prescribed
+8 deadline a report concerning the investment of the money of the county during each
+9 calendar quarter. By the same prescribed deadline, section 1 requires each such
+10 quarterly report to be: (1) presented by the county treasurer in person to the board
+11 of county commissioners at a regular or special meeting of the board; (2) filed with
+12 the county clerk for public examination; and (3) posted on an Internet website
+13 maintained by the county treasurer or county, as applicable.
+-
+*SB13*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 249 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 Within 45 days after the end of each calendar quarter, the
+4 county treasurer shall:
+5 1. Prepare and submit to the board of county commissioners
+6 a report concerning the investment of the money of the county
+7 during the immediately preceding calendar quarter. The report
+8 must include, without limitation:
+9 (a) For each account in which money of the county is invested,
+10 the following information, if applicable, regarding each type of
+11 asset held in the account:
+12 (1) The par value, market value and book value;
+13 (2) The maturity date, interest rate and yield; and
+14 (3) The credit quality and credit rating;
+15 (b) A detailed explanation of any material change, loss or risk
+16 to any investment of the money of the county since the
+17 immediately preceding calendar quarter; and
+18 (c) A certification by the county treasurer that the investments
+19 included in the report comply with the requirements provided by
+20 law for the investment of money of the county.
+21 2. Present the report required by subsection 1 in person to the
+22 board of county commissioners at a regular or special meeting of
+23 the board.
+24 3. File a copy of the report required by subsection 1 with the
+25 county clerk for examination by the public.
+26 4. Post a copy of the report required by subsection 1 on an
+27 Internet website that is maintained by the county treasurer or, if
+28 the county treasurer does not maintain an Internet website, on an
+29 Internet website maintained by the county.
+30 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*SB13*

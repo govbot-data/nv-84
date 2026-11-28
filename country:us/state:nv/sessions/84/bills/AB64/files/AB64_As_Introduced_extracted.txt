@@ -1,0 +1,204 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 64
+ASSEMBLY BILL NO. 64–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE DIVISION OF SOCIAL SERVICES
+OF THE DEPARTMENT OF HUMAN SERVICES)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to the program to provide
+Temporary Assistance for Needy Families.
+(BDR 38-233)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public assistance; revising provisions governing
+persons subject to work requirements as a condition to
+receipt of benefits under the program to provide
+Temporary Assistance for Needy Families; removing a
+period of ineligibility for such benefits to the extent
+authorized by federal law; clarifying the application of
+hardship exceptions to certain limitations on benefits
+under the program; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing federal law creates the Temporary Assistance for Needy Families
+2 program, which is a grant program that provides money to eligible states to provide
+3 financial assistance to needy families. (42 U.S.C. §§ 601 et seq.) Existing Nevada
+4 law requires the Division of Social Services of the Department of Human Services
+5 to work with the head of a household who is applying for benefits provided
+6 pursuant to the program to establish a written plan for personal responsibility for
+7 the household and an agreement of cooperation, which set forth the goals and
+8 obligations for individuals in the household relating to work, education, or both.
+9 (NRS 422A.535, 422A.540) If the Division determines that the head of household
+10 has not complied with the terms of the plan for personal responsibility or agreement
+11 of cooperation, existing law authorizes the Division, under certain circumstances, to
+12 reduce or terminate benefits. (NRS 422A.560)
+-
+*AB64*
+
+– 2 –
+13 Existing federal law requires a parent or caretaker who is receiving assistance
+14 under the program to work once the State determines the parent or caretaker is
+15 ready to engage in work or once the parent or caretaker has received assistance
+16 under the program for 24 months, whichever is earlier. (42 U.S.C. §
+17 602(a)(1)(A)(ii)) Section 1 of this bill clarifies Nevada law by applying this work
+18 requirement to a parent or caretaker receiving benefits under the program rather
+19 than to the head of the household. Under section 1, if a parent or caretaker does not
+20 comply with the work requirements, the head of household would be deemed not in
+21 compliance with the plan for personal responsibility and subject to reduction or
+22 termination of benefits. (NRS 422A.550, 422A.560)
+23 Existing federal law authorizes a family to receive benefits under the
+24 Temporary Assistance for Needy Families program for not more than 60 months,
+25 whether consecutive or cumulative, with certain exceptions. (42 U.S.C. § 608(a)(7))
+26 Existing Nevada law prohibits a household that receives benefits for 24 months
+27 from receiving additional benefits for 12 consecutive months, with certain
+28 exceptions. (NRS 422A.570) Section 2 of this bill removes this limitation from
+29 Nevada law, thereby authorizing a household to continuously receive benefits in
+30 accordance with the applicable federal time limitations. Section 2 maintains the
+31 existing hardship exceptions to the maximum time for eligibility for benefits, which
+32 are authorized under federal law.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 422A.550 is hereby amended to read as
+2 follows:
+3 422A.550 1. Subject to the provisions of 42 U.S.C. § 607(e),
+4 the Division shall require each [head of a household] parent or
+5 caretaker who is [not] receiving benefits, unless the parent or
+6 caretaker is suffering from a hardship described in subsection [7] 5
+7 of NRS 422A.570 , to perform work:
+8 (a) Within a reasonable time after the Division determines that
+9 the [head of the household] parent or caretaker is capable of
+10 finding and performing work; or
+11 (b) Not later than the date on which the [head of the household]
+12 parent or caretaker has received benefits for 24 months, regardless
+13 of whether those months are consecutive or cumulative,
+14  whichever occurs earlier.
+15 2. [A] If a parent or caretaker who is subject to the provisions
+16 of subsection 1 does not comply with the requirements of this
+17 section, the head of [a] the household : [who does not comply with
+18 the requirements of this section:]
+19 (a) Shall be deemed to have failed to comply with the terms of
+20 the plan for personal responsibility signed by the head of household
+21 pursuant to NRS 422A.535; and
+22 (b) Is subject to the penalties prescribed by the Division
+23 pursuant to NRS 422A.560 for the failure to comply with the terms
+24 of that plan.
+-
+*AB64*
+
+– 3 –
+1 3. The Administrator shall adopt regulations setting forth the
+2 activities that will constitute work for the purposes of this section.
+3 Sec. 2. NRS 422A.570 is hereby amended to read as follows:
+4 422A.570 1. [Except as otherwise provided in subsection 2, a
+5 household that receives benefits for 24 months, regardless of
+6 whether those months are consecutive or cumulative, is prohibited
+7 from receiving additional benefits for 12 consecutive months unless
+8 the head of the household is suffering from a hardship.
+9 2. The household may receive additional benefits for not more
+10 than 6 additional months, regardless of whether those months are
+11 consecutive or cumulative, if the Administrator determines that
+12 providing benefits to the household will significantly increase the
+13 likelihood that the head of the household will become self-sufficient
+14 and will not need to apply for benefits in the future. A household
+15 that receives any additional benefits pursuant to this subsection is
+16 prohibited from receiving benefits for 12 consecutive months after
+17 the additional benefits cease to be provided unless the head of the
+18 household is suffering from a hardship.
+19 3.] The Division [shall not provide benefits to a household if an
+20 adult member of that household has received benefits from this or
+21 any other state for 60 months, regardless of whether those months
+22 are consecutive or cumulative, unless the head of the household is
+23 suffering from a hardship.] :
+24 (a) Shall administer the program in accordance with the
+25 applicable federal limits set forth in 42 U.S.C. § 608(a)(7).
+26 (b) Shall not provide benefits to a household if an adult
+27 member of that household has reached the maximum period of
+28 eligibility set forth in 42 U.S.C. § 608(a)(7), whether that time
+29 period is consecutive or cumulative.
+30 [4.] 2. Except as otherwise provided in subsections [5] 3 and
+31 [6,] 4, a household that is receiving benefits beyond the period
+32 prescribed in subsection 1 [, 2 or 3] because [the head] an adult
+33 member of the household who is receiving benefits is suffering
+34 from a hardship may continue to receive benefits for as long as [the
+35 head] that adult member of the household suffers from the
+36 hardship. Once [the head] that adult member of the household no
+37 longer suffers from the hardship, the household is not eligible to
+38 receive benefits [:
+39 (a) For 12 consecutive months if the household has not received
+40 benefits from this or any other state for 60 months, regardless of
+41 whether those months are consecutive or cumulative; or
+42 (b) During the lifetime of the head of the household if the
+43 household has received benefits from this or any other state for 60
+44 months, regardless of whether those months are consecutive or
+-
+*AB64*
+
+– 4 –
+1 cumulative, unless the head of the household again suffers from a
+2 hardship.
+3 5.] if the household has reached the maximum period of
+4 eligibility set forth in 42 U.S.C. § 608(a)(7), whether that time
+5 period is consecutive or cumulative.
+6 3. A household that is receiving benefits pursuant to this
+7 section because [the head] an adult member of the household who
+8 is receiving benefits is suffering from a hardship described in
+9 paragraph (c) of subsection [7] 5 may not receive benefits pursuant
+10 to this section solely because of that hardship for more than 12
+11 months during the lifetime of [the head] that adult member of the
+12 household.
+13 [6.] 4. Notwithstanding any other provision of this section, if
+14 the Administrator determines that the denial or suspension of
+15 benefits provided to a household solely because [the head] an adult
+16 member of the household who is receiving benefits is deemed to be
+17 suffering from a hardship is necessary to ensure that this State does
+18 not exceed the limitation set forth in 42 U.S.C. § 608(a)(7)(C), the
+19 Administrator may deny or suspend such benefits. The
+20 Administrator shall send written notice to a household whose
+21 benefits will be denied or suspended pursuant to this subsection.
+22 [7.] 5. For the purposes of this section, [the head] an adult
+23 member of a household who is receiving benefits shall be deemed
+24 to be suffering from a hardship if the Division determines that the
+25 [head] adult member of the household:
+26 (a) Is ill or physically or mentally incapacitated;
+27 (b) Must care for an ill or incapacitated member of the
+28 household;
+29 (c) Is a single custodial parent of a child who is less than 1 year
+30 of age;
+31 (d) Is not a recipient of benefits but receives benefits on behalf
+32 of a member of the household who is a dependent;
+33 (e) Is an unmarried parent who:
+34 (1) Is less than 18 years of age; and
+35 (2) Complies with the requirements set forth in 42 U.S.C. §§
+36 608(a)(4) and 608(a)(5);
+37 (f) Is a person who is:
+38 (1) Sixty years of age or older;
+39 (2) The caretaker of a child; and
+40 (3) A relative, other than a parent, of that child; or
+41 (g) Is suffering from any other condition or circumstance that
+42 the Administrator deems to be a hardship.
+43 Sec. 3. 1. This section becomes effective upon passage and
+44 approval.
+45 2. Sections 1 and 2 of this act become effective:
+-
+*AB64*
+
+– 5 –
+1 (a) Upon passage and approval for the purpose of adopting any
+2 regulations and performing any other preparatory administrative
+3 tasks that are necessary to carry out the provisions of this act; and
+4 (b) On January 1, 2028, for all other purposes.
+H
+-
+*AB64*

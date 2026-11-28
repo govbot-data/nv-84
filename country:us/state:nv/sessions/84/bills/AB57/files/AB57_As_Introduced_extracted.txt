@@ -1,0 +1,355 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 57
+ASSEMBLY BILL NO. 57–COMMITTEE
+ON GOVERNMENT AFFAIRS
+ON BEHALF OF THE ATTORNEY GENERAL
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to certain state
+employees. (BDR 23-585)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to state employees; revising provisions governing
+certain hearings relating to the dismissal, involuntary
+demotion or suspension of certain state employees;
+revising provisions relating to the investigation of certain
+complaints by the Sex- or Gender-Based Harassment and
+Discrimination Investigation Unit; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides certain rights and protections to an employee in the
+2 classified service of the Executive Department of the State Government before the
+3 person or entity that appointed the employee to state service, known as
+4 the appointing authority, is authorized to dismiss, involuntarily demote or suspend
+5 such an employee. (NRS 284.385, 284.387, 284.390) Under existing law, an
+6 appointing authority is required to complete an internal administrative investigation
+7 and make a determination whether to dismiss, involuntarily demote or suspend an
+8 employee within 90 days after providing the employee with notice of the
+9 allegations, unless the appointing authority obtains certain approval for an
+10 extension of time. (NRS 284.387) Existing law requires the Administrator of the
+11 Division of Human Resource Management of the Department of Administration to
+12 adopt and maintain a policy concerning sex- or gender-based harassment, including
+13 a procedure for filing a complaint to report suspected harassment or discrimination
+14 based on sex or gender. (NRS 284.4082) Existing law requires that such complaints
+15 be investigated by the Sex- or Gender-Based Harassment and Discrimination
+16 Investigation Unit created within the Division. After the Unit completes such an
+17 investigation, existing law requires: (1) the Unit to transmit the investigation report
+-
+*AB57*
+
+– 2 –
+18 to the applicable appointing authority for its review and determination of the
+19 appropriate resolution of the complaint; and (2) the appointing authority to review
+20 the report and provide written notification to the Unit regarding the resolution of
+21 the complaint within 30 days after the resolution. (NRS 284.4086)
+22 Section 3 of this bill requires: (1) the Unit to promptly notify the applicable
+23 appointing authority upon the receipt of a complaint by the Unit; (2) the appointing
+24 authority, in consultation with the Unit, to prepare a plan to prevent continued
+25 harassment or discrimination during the investigation; and (3) the Unit to provide
+26 written notice of the allegations in the complaint to the employee who is the subject
+27 of the investigation within 30 days after receipt of the complaint. Section 3 also
+28 imposes a deadline for the completion of an investigation by the Unit that is similar
+29 to the deadline for an internal administrative investigation. Specifically, section 3:
+30 (1) requires the Unit to complete its investigation within 90 days after providing the
+31 employee with notice of the allegations, unless the Unit obtains certain approval for
+32 an extension of time; and (2) if the investigation is not completed within that time
+33 period, prohibits the appointing authority of the employee from taking certain
+34 disciplinary action against the employee based on the allegations in the complaint.
+35 Sections 1 and 3 of this bill revise the circumstances under which information
+36 relating to a complaint may be disclosed. Section 3 further requires the Human
+37 Resources Commission in the Division to adopt certain regulations relating to an
+38 investigation by the Unit, and section 4 of this bill requires that such regulations be
+39 adopted on or before January 1, 2028. Section 5 of this bill provides that the
+40 changes to existing law in section 3 do not apply to an investigation that is pending
+41 on the effective date of this bill.
+42 Under existing law, an appointing authority is required to promptly notify the
+43 Unit if the appointing authority receives a complaint filed by an employee alleging
+44 sex- or gender-based harassment or discrimination. (NRS 284.4084) Section 2 of
+45 this bill removes this notification requirement and instead requires the appointing
+46 authority, upon receipt of such a complaint, to inform the employee of the
+47 procedure for filing a complaint with the Unit. If, within 5 business days after
+48 providing the employee such information, the appointing authority does not receive
+49 notification from the Unit pursuant to section 3 that the Unit received a complaint
+50 from the employee, section 2 requires the appointing authority to file a complaint
+51 with the Unit on behalf of the employee.
+52 Under existing law, if an employee is dismissed, involuntarily demoted or
+53 suspended, the employee is authorized to request a hearing before a hearing officer
+54 appointed by the Commission. (NRS 284.385, 284.390) If the hearing officer
+55 determines the dismissal, demotion or suspension was without just cause, existing
+56 law requires that the action be set aside and the employee reinstated with full pay
+57 for the period of dismissal, demotion or suspension. (NRS 284.390) Section 1
+58 clarifies the amount of back pay that such a reinstated employee is entitled to
+59 receive for the period of dismissal, demotion or suspension, including requiring a
+60 reduction, in certain circumstances, if the employee earned compensation and
+61 benefits from any other employment during the period of the dismissal, demotion or
+62 suspension. Section 1 also prohibits a hearing officer from awarding any interest on
+63 such back pay.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 284.390 is hereby amended to read as follows:
+2 284.390 1. Within 10 working days after the effective date of
+3 an employee’s dismissal, demotion or suspension pursuant to
+-
+*AB57*
+
+– 3 –
+1 NRS 284.385, the employee who has been dismissed, demoted or
+2 suspended may request in writing a hearing before the hearing
+3 officer of the Commission to determine the reasonableness of the
+4 action. The request may be made by mail and shall be deemed
+5 timely if it is postmarked within 10 working days after the effective
+6 date of the employee’s dismissal, demotion or suspension.
+7 2. The hearing officer shall grant the employee a hearing
+8 within 20 working days after receipt of the employee’s written
+9 request unless the time limitation is waived, in writing, by the
+10 employee or there is a conflict with the hearing calendar of the
+11 hearing officer, in which case the hearing must be scheduled for
+12 the earliest possible date after the expiration of the 20 working days.
+13 3. Upon verification that a request for a hearing has been made
+14 pursuant to subsection 1, the appointing authority of [the] an
+15 employee who was the subject of [the] an internal administrative
+16 investigation or investigation pursuant to NRS 284.4086 that led to
+17 the disciplinary action against the employee pursuant to NRS
+18 284.385 shall, within 5 days after receiving a request by the
+19 employee or his or her representative, produce and allow the
+20 employee or his or her representative to inspect or receive a copy of
+21 any document concerning the [internal administrative] investigation,
+22 including, without limitation, any recordings, notes, transcripts of
+23 interviews or other documents or evidence related to the [internal
+24 administrative] investigation.
+25 4. The employee may represent himself or herself at the
+26 hearing or be represented by an attorney or other person of the
+27 employee’s own choosing.
+28 5. Technical rules of evidence do not apply at the hearing.
+29 6. After the hearing and consideration of the evidence, the
+30 hearing officer shall render a decision in writing, setting forth the
+31 reasons therefor.
+32 7. If the hearing officer determines that the dismissal, demotion
+33 or suspension was without just cause as provided in NRS 284.385,
+34 the action must be set aside and the employee must be reinstated,
+35 with [full] back pay for the period of dismissal, demotion or
+36 suspension. The hearing officer may not award any interest on
+37 such back pay.
+38 8. The decision of the hearing officer is binding on the parties.
+39 9. Any petition for judicial review of the decision of the
+40 hearing officer must be filed in accordance with the provisions of
+41 chapter 233B of NRS.
+42 10. As used in this section, “back pay” means the amount
+43 that is the difference between:
+44 (a) The compensation and benefits that the employee would
+45 have otherwise earned in his or her position in the classified
+-
+*AB57*
+
+– 4 –
+1 service during the period of dismissal, demotion or suspension if
+2 the employee had not been dismissed, demoted or suspended; and
+3 (b) Any compensation and benefits earned by the employee
+4 from any other employment during the period of the dismissal,
+5 demotion or suspension, except employment that was authorized
+6 by the appointing authority of the employee, in writing, before the
+7 period of dismissal, demotion or suspension.
+8 Sec. 2. NRS 284.4084 is hereby amended to read as follows:
+9 284.4084 [Upon receipt of a complaint filed by] If an
+10 employee [alleging] informs his or her appointing authority that
+11 he or she is being harassed or discriminated against based on his or
+12 her sex or gender or has witnessed an employee being harassed or
+13 discriminated against based on his or her sex or gender, [an] the
+14 appointing authority shall promptly [notify] provide the employee
+15 with information regarding the procedure for filing a complaint to
+16 report suspected harassment or discrimination based on sex or
+17 gender established in accordance with NRS 284.4082. If, within 5
+18 business days after providing the employee such information, the
+19 appointing authority does not receive notification pursuant to
+20 subsection 2 of NRS 284.4086 that the employee filed a complaint
+21 with the Sex- or Gender-Based Harassment and Discrimination
+22 Investigation Unit created by NRS 284.4086 [and:
+23 1. A person designated by the appointing authority to handle
+24 issues relating to sex- or gender-based harassment and
+25 discrimination; or
+26 2. The deputy attorney general or other counsel designated to
+27 act as an attorney for the agency.] , the appointing authority shall
+28 file a complaint on behalf of the employee pursuant to the
+29 procedure established in accordance with NRS 284.4082.
+30 Sec. 3. NRS 284.4086 is hereby amended to read as follows:
+31 284.4086 1. The Sex- or Gender-Based Harassment and
+32 Discrimination Investigation Unit is hereby created within the
+33 Division.
+34 2. [The Sex- or Gender-Based Harassment and Discrimination
+35 Investigation Unit shall promptly assign] Upon receipt of a
+36 complaint pursuant to the procedure established in accordance
+37 with NRS 284.4082, the Unit shall promptly:
+38 (a) Notify the appointing authority of the agency in which the
+39 complaint arose. Within 5 business days after receipt of such
+40 notification, the appointing authority, in consultation with the
+41 Unit, shall prepare a plan to prevent continued harassment or
+42 discrimination during the conduct of an investigation pursuant to
+43 paragraph (b).
+44 (b) Assign or appoint an investigator to investigate [any] the
+45 complaint . [regarding suspected harassment or discrimination based
+-
+*AB57*
+
+– 5 –
+1 on sex or gender filed by an employee pursuant to the procedure
+2 established in accordance with NRS 284.4082 or received pursuant
+3 to NRS 284.4084.] An investigator assigned or appointed pursuant
+4 to this [section] paragraph shall inform each person involved in
+5 such an investigation of the provisions of subsection [6.] 7. The
+6 investigation must be conducted as discreetly and with as minimal
+7 disruption to the workplace as possible.
+8 [3.] At the conclusion of the investigation, the investigator
+9 shall prepare a written report of his or her findings and submit the
+10 report to the [Sex- or Gender-Based Harassment and Discrimination
+11 Investigation] Unit . [for transmission to the appointing authority of
+12 the agency in which the complaint arose or a person designated by
+13 the appointing authority to handle issues relating to sex- or gender-
+14 based harassment and discrimination and the deputy attorney
+15 general or other counsel designated to act as an attorney for the
+16 agency.
+17 4. The Sex- or Gender-Based Harassment and Discrimination
+18 Investigation Unit shall notify a]
+19 3. Within 30 days after receipt of the complaint, the Unit
+20 shall provide notice, in writing, of the allegations in the complaint
+21 to the employee who is the subject of the investigation. The notice
+22 must be provided before the employee is questioned regarding the
+23 allegations. The employee who is the subject of the investigation
+24 must be afforded the right to have a lawyer or other representative
+25 of the employee’s choosing present with the employee at any time
+26 that the employee is questioned regarding those allegations. The
+27 employee must be given not less than 2 business days to obtain
+28 such representation, unless the employee waives the employee’s
+29 right to be represented.
+30 4. The conduct of the investigation and submission of the
+31 written report by the investigator to the Unit pursuant to
+32 subsection 2 must be completed within 90 days after the employee
+33 is provided notice of the allegations pursuant to subsection 3. If
+34 the Unit cannot complete the investigation within 90 days after the
+35 employee is provided notice of the allegations pursuant to
+36 subsection 3, the Unit may request an extension from the
+37 Administrator of not more than 60 days upon showing good cause
+38 for the delay. No further extension may be granted unless
+39 approved by the Governor. If the Unit cannot complete the
+40 investigation within 90 days after the employee is provided notice
+41 of the allegations or within any extended time period approved
+42 pursuant to this subsection, the appointing authority shall not take
+43 any disciplinary action against the employee pursuant to NRS
+44 284.385 which is based on those allegations.
+-
+*AB57*
+
+– 6 –
+1 5. Upon receipt of the written report submitted by the
+2 investigator pursuant to subsection 2 within the time period
+3 prescribed in subsection 4, the Unit shall promptly:
+4 (a) Transmit the report to the appointing authority of the
+5 agency in which the complaint arose.
+6 (b) Notify, in writing, the complainant when [a] the report has
+7 been [completed and forwarded] transmitted to the appointing
+8 authority [for review.
+9 5. Upon] pursuant to paragraph (a).
+10 6. Within 30 days after receipt of [a] the written report
+11 [prepared] transmitted pursuant to subsection [3,] 5, the appointing
+12 authority shall [review] :
+13 (a) Review the report and determine the appropriate resolution
+14 of the complaint [. The appointing authority shall:
+15 (a) Notify] , including, without limitation, disciplinary action
+16 pursuant to NRS 284.385.
+17 (b) Submit to the [Sex- or Gender-Based Harassment and
+18 Discrimination Investigation] Unit , in writing , [of] its
+19 [determination regarding the] resolution of the complaint . [within
+20 30 days after the date on which the resolution occurs; and
+21 (b) Retain a copy of the written report prepared pursuant to
+22 subsection 3 and the written notification of the resolution of the
+23 complaint described in paragraph (a).
+24 6.] 7. Except as otherwise provided in subsection [8,] 9, a
+25 complaint filed pursuant to the procedure established in
+26 accordance with NRS [284.4084] 284.4082 and any information
+27 relating to the complaint, including, without limitation, information
+28 that is:
+29 (a) Obtained by the investigator in the investigation of a
+30 complaint pursuant to subsection 2;
+31 (b) Contained in a written report of a complaint [retained]
+32 prepared by the investigator pursuant to subsection [5;] 2; or
+33 (c) Contained in a written resolution of a complaint [retained]
+34 submitted by the appointing authority pursuant to subsection [5,] 6,
+35  is confidential and must not be disclosed unless the complaint is
+36 required to be disclosed to the employee who is the subject of the
+37 investigation pursuant to NRS 284.390 or 289.080 or unless so
+38 ordered by the Administrator or his or her designee , in his or her
+39 discretion, or a court of competent jurisdiction. Such information
+40 that is required or ordered to be disclosed must not be disclosed
+41 until after the conclusion of the investigation.
+42 [7.] 8. If the Administrator or his or her designee , in his or
+43 her discretion, decides pursuant to subsection [6] 7 to order the
+44 disclosure of any information that may be used to identify a person
+45 who filed a complaint pursuant to the procedure established in
+-
+*AB57*
+
+– 7 –
+1 accordance with NRS [284.4084,] 284.4082, a person who is the
+2 subject of such a complaint or a person who claims to have
+3 witnessed an employee being harassed or discriminated against
+4 based on his or her sex or gender, the Administrator or his or her
+5 designee shall notify the person regarding the decision at least 10
+6 days before ordering the disclosure. A person who receives such
+7 notice may, within 10 days after receiving the notice, file a written
+8 appeal of the decision with the Commission. If such an appeal is
+9 filed, the Commission shall, in a closed hearing, consider the
+10 decision of the Administration for which the appeal is taken. If the
+11 Commission determines that the information must not be disclosed,
+12 the Commission shall keep the information confidential.
+13 [8.] 9. A person or governmental entity identified in a
+14 complaint filed pursuant to the procedure established in
+15 accordance with NRS [284.4084] 284.4082 may disclose the
+16 identity of any other person or entity identified in the complaint if
+17 such disclosure is necessary to file a claim authorized by law that is
+18 based on the same facts and circumstances as those identified in the
+19 complaint.
+20 [9.] 10. An appointing authority shall take any action
+21 necessary to protect a complainant whose identity is disclosed
+22 pursuant to subsection [6] 7 or [8] 9 from retaliation for filing the
+23 complaint.
+24 [10.] 11. In the event of a conflict between this section and the
+25 provisions of a collective bargaining agreement entered into
+26 pursuant to NRS 288.400 to 288.630, inclusive, the provisions of
+27 this section prevail.
+28 12. The Commission shall adopt regulations necessary to
+29 carry out the provisions of this section, including, without
+30 limitation, regulations prescribing:
+31 (a) Requirements for the consultation and plan required
+32 pursuant to subsection 2;
+33 (b) Requirements for the provision of notice pursuant to this
+34 section;
+35 (c) Requirements concerning the use of information disclosed
+36 pursuant to this section; and
+37 (d) Procedures for requesting an extension to complete an
+38 investigation pursuant to subsection 4.
+39 Sec. 4. On or before January 1, 2028, the Human Resources
+40 Commission created by NRS 284.030 shall adopt the regulations
+41 required by NRS 284.4086, as amended by section 3 of this act.
+42 Sec. 5. The provisions of NRS 284.4086, as amended by
+43 section 3 of this act, do not apply to any investigation conducted by
+44 the Sex- or Gender-Based Harassment and Discrimination
+-
+*AB57*
+
+– 8 –
+1 Investigation Unit created by NRS 284.4086 that is pending on the
+2 effective date of this act.
+3 Sec. 6. This act becomes effective upon passage and approval.
+H
+-
+*AB57*

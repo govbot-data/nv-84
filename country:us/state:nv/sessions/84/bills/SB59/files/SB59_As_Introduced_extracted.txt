@@ -1,0 +1,147 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 59
+SENATE BILL NO. 59–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE REGIONAL TRANSPORTATION
+COMMISSION OF SOUTHERN NEVADA)
+PREFILED NOVEMBER 13, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to regional transportation
+commissions. (BDR 22-472)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to regional transportation commissions; revising
+provisions governing the Nevada Yellow Dot Program;
+revising provisions governing certain grants awarded by a
+regional transportation commission; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires a regional transportation commission in a county whose
+2 population is 700,000 or more (currently Clark County) to establish and administer
+3 the Nevada Yellow Dot Program for the purpose of improving traffic safety.
+4 Existing law also imposes various requirements on a regional transportation
+5 commission relating to the administration of the Program. (NRS 277A.347) Section
+6 1 of this bill makes the establishment and administration of the Program and the
+7 performance of certain related duties by a regional transportation commission
+8 discretionary rather than mandatory. Existing law authorizes such a regional
+9 transportation commission to award grants of money to conduct research for and
+10 otherwise develop and implement certain transportation projects that promote
+11 innovative transportation and transit technology. (NRS 277A.410, 277A.430)
+12 Section 2 of this bill expands the types of transportation projects for which such
+13 grants may be awarded to include projects that promote emerging transportation
+14 and transit technologies.
+-
+*SB59*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 277A.347 is hereby amended to read as
+2 follows:
+3 277A.347 1. In a county whose population is 700,000 or
+4 more, the commission [shall] may establish and administer the
+5 Nevada Yellow Dot Program for the purpose of improving traffic
+6 safety.
+7 2. The commission specified in subsection 1 [shall] may
+8 coordinate with each commission in this State regarding the design,
+9 implementation and funding of the Program.
+10 3. The Program [must:] may:
+11 (a) Be available to any person in this State who wishes to
+12 participate in the Program by obtaining [the] materials [described in
+13 paragraphs (b) and (c):] for the Program:
+14 (1) At the main office or any branch office of each
+15 commission in this State;
+16 (2) At the main office or any branch office of the Nevada
+17 Highway Patrol, the Department of Transportation or other location
+18 designated by the commission in a county whose population is
+19 700,000 or more; or
+20 (3) By mail, upon request.
+21 (b) Provide to a participant a distinctive round yellow decal to
+22 be placed on a specified location of a vehicle in which the
+23 participant is regularly a driver or passenger, to notify first
+24 responders that important medical information concerning an
+25 occupant of the vehicle may be found in the glove compartment of
+26 the vehicle if the occupant is involved in a crash or other
+27 emergency.
+28 (c) Provide to a participant a brightly colored and distinctively
+29 marked envelope and information card to be completed by the
+30 participant and kept in the glove box of a vehicle upon which the
+31 decal described in paragraph (b) has been affixed. The information
+32 card must include, without limitation, spaces for the participant to
+33 include:
+34 (1) The participant’s name;
+35 (2) A recent photograph of the participant;
+36 (3) Emergency contact information;
+37 (4) Any allergies or medical conditions of the participant;
+38 (5) The name and contact information of the participant’s
+39 physician and a preferred hospital, if any; and
+40 (6) Information, if any, regarding the participant’s health
+41 insurance.
+-
+*SB59*
+
+– 3 –
+1 4. In designing materials for the Program, the commission in a
+2 county whose population is 700,000 or more [shall] may consider
+3 any materials used by similar programs in other states to ensure, to
+4 the extent practicable, uniformity with those materials.
+5 5. In a county whose population is 700,000 or more, the
+6 commission [shall] may establish and carry out a public information
+7 campaign to raise public awareness of the Program. In carrying out
+8 that campaign, that commission [shall] may disseminate information
+9 concerning the Program to public safety agencies in this State.
+10 6. In a county whose population is 700,000 or more, the
+11 commission may apply for and accept any gift, donation, bequest,
+12 grant or other source of money to carry out the Program, including,
+13 without limitation, any private or corporate sponsorship for the
+14 Program.
+15 7. A first responder is not liable for any civil damages as a
+16 result of any act or omission taken by the first responder relating to
+17 a crash or other emergency, not amounting to gross negligence,
+18 including, without limitation, failure to observe a decal, failure or
+19 inability to locate an information card, or reliance on incomplete,
+20 incorrect or outdated information on an information card.
+21 8. As used in this section, “first responder” means any police,
+22 fire or emergency medical personnel acting in the normal course of
+23 duty.
+24 Sec. 2. NRS 277A.430 is hereby amended to read as follows:
+25 277A.430 A commission may:
+26 1. Provide grants of money to conduct research for and
+27 otherwise develop and implement transportation projects that
+28 promote innovative and emerging transportation and transit
+29 [technology,] technologies, including, without limitation, automated
+30 driving systems as defined in NRS 482A.025.
+31 2. Enter into agreements in accordance with 49 U.S.C. § 5315
+32 and any guidelines adopted pursuant thereto.
+33 3. Operate, develop and maintain a high-capacity transit
+34 system, to the exclusion of any other publicly owned system of
+35 transportation within its area of jurisdiction.
+36 4. Construct high-capacity transit systems in the county or a
+37 city within the county which owns a public right-of-way if the
+38 county or city within the county approves of such construction.
+39 5. Adopt regulations regarding:
+40 (a) Unauthorized parking of vehicles at a transportation facility
+41 within the jurisdiction of the commission, including, without
+42 limitation, the imposition of a civil penalty for a violation of such
+43 regulations; and
+-
+*SB59*
+
+– 4 –
+1 (b) The imposition of fees for the use of the facilities or services
+2 of the commission and the use of such fees for the construction or
+3 operation of transportation facilities.
+4 Sec. 3. This act becomes effective on July 1, 2027.
+H
+-
+*SB59*

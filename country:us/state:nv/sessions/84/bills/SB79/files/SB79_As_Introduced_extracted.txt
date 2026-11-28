@@ -1,0 +1,123 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 79
+SENATE BILL NO. 79–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF LYON COUNTY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to child protective
+services. (BDR 38-494)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the protection of children; prescribing the
+manner for determining certain assessments for the
+provision of child protective services; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 In general, existing law requires each county whose population is less than
+2 100,000 (currently all counties except Clark and Washoe Counties) to pay an
+3 assessment to the Division of Child and Family Services of the Department of
+4 Human Services. (NRS 432B.326) Section 1 of this bill prescribes the manner in
+5 which the assessment owed by each such county is determined. Section 1
+6 additionally provides for a reduction in the assessment owed by a county that has a
+7 sustained reduction in the utilization of child protective services over two
+8 consecutive bienniums.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 432B.326 is hereby amended to read as
+2 follows:
+3 432B.326 1. Unless an exemption is approved pursuant to
+4 subsection [4,] 7, each county whose population is less than 100,000
+5 shall pay an assessment each fiscal year to the Division of Child and
+6 Family Services [in an amount which does not exceed the amount
+-
+*SB79*
+
+– 2 –
+1 authorized by the Legislature] for the provision of child protective
+2 services by the Division in the county during that year.
+3 2. [The] Except as otherwise provided in subsection 6, the
+4 total amount of the assessments required to be paid pursuant to
+5 subsection 1 must equal the amount authorized by the Legislature
+6 for the provision of child protective services by the Division in
+7 counties whose population is less than 100,000.
+8 3. Except as otherwise provided in subsection 6, the
+9 assessment owed by each assessed county equals the sum of:
+10 (a) Fifty percent of the total amount of the assessments
+11 prescribed by subsection 2, divided by the total number of pupils in
+12 all assessed counties in the immediately preceding school year and
+13 multiplied by the number of pupils in that school year in the
+14 county for which the assessment is being calculated; and
+15 (b) Fifty percent of the total amount of the assessments
+16 prescribed by subsection 2, divided by the average annual number
+17 of children in all assessed counties who were the subject of a
+18 report that was screened in during the immediately preceding 3
+19 fiscal years and multiplied by the average annual number of such
+20 children in the county for which the assessment is being
+21 calculated during those fiscal years.
+22 4. On or before May 1 of each year, the Division shall provide
+23 each assessed county [whose population is less than 100,000, on or
+24 before May 1 of each year,] with an estimate of the amount of the
+25 assessment. The estimate becomes the amount of the assessment
+26 unless the county is notified of a change within 2 weeks after the
+27 date on which the county contribution is approved by the
+28 Legislature. The county shall pay the assessment:
+29 (a) In full within 30 days after the amount of the assessment
+30 becomes final; or
+31 (b) In equal quarterly installments on or before the first day of
+32 July, October, January and April, respectively.
+33 [3.] 5. Money paid by a county pursuant to this section must be
+34 deposited by the Division with the State Treasurer, and the Division
+35 shall expend the money in accordance with the approved budget of
+36 the Division.
+37 [4.] 6. If an assessed county has a sustained reduction in the
+38 utilization of child protective services over two consecutive
+39 bienniums, the Division shall, in consultation with the county:
+40 (a) Determine the amount by which the operating costs
+41 attributable to the provision of child protective services by the
+42 Division in the county may be reduced as a result of the reduction
+43 in utilization. In making such a determination, the Division shall
+44 ensure that the reduction does not adversely affect compliance
+-
+*SB79*
+
+– 3 –
+1 with applicable federal law and the standards for child welfare
+2 services adopted pursuant to NRS 432B.190.
+3 (b) Reduce the assessment otherwise owed by the county
+4 pursuant to subsection 3 by the amount determined pursuant to
+5 paragraph (a).
+6 7. A county whose population is less than 100,000 may submit
+7 a proposal to the Governor for the county to carry out child
+8 protective services for the county. If the Governor approves the
+9 proposal, the Governor must submit a recommendation to
+10 the Interim Finance Committee to exempt the county from the
+11 assessment required pursuant to subsection 1. The Interim Finance
+12 Committee, upon receiving the recommendation from the Governor,
+13 shall consider the proposal and determine whether to approve the
+14 exemption. In considering whether to approve the exemption, the
+15 Interim Finance Committee shall consider, among other things,
+16 the best interests of the State, the effect of the exemption and the
+17 intent of the Legislature in requiring the assessment to be paid by
+18 the county.
+19 8. As used in this section, a report concerning the possible
+20 abuse or neglect of a child is “screened in” if the report requires
+21 an investigation pursuant to subsection 2 of NRS 432B.260 or an
+22 agency which provides child welfare services determines pursuant
+23 to subsection 3 of NRS 432B.260 that an investigation is
+24 warranted.
+25 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*SB79*

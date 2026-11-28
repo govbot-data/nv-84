@@ -1,0 +1,101 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE (§ 1)
+A.B. 50
+ASSEMBLY BILL NO. 50–ASSEMBLYMEMBER NGUYEN
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Ways and Means
+SUMMARY—Revises provisions relating to financial services.
+(BDR S-30)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to financial services; removing the prospective
+expiration of certain provisions relating to earned wage
+access services; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Senate Bill No. 290 of the 2023 Legislative Session (S.B. 290) established
+2 provisions relating to businesses that deliver to a person money that represents
+3 income that the person has earned but that has not yet been paid to the person,
+4 otherwise known as earned wage access services. (Chapter 400, Statutes of Nevada
+5 2023, at page 2393) S.B. 290 contained provisions: (1) requiring a person who
+6 provides earned wage access services to obtain a license from the Commissioner of
+7 Financial Institutions; (2) imposing certain requirements on such licensees; (3)
+8 setting forth certain procedures for disciplinary actions against a licensee or other
+9 person who violates the provisions of S.B. 290; and (4) authorizing the
+10 Commissioner to adopt regulations for the administration and enforcement of such
+11 provisions. (Chapter 400, Statutes of Nevada 2023, at page 2393) S.B. 290
+12 provided that a majority of provisions expire by limitation on December 31, 2029.
+13 (Section 37 of chapter 400, Statutes of Nevada 2023, at page 2413) This bill
+14 removes the prospective expiration date, thereby making the provisions permanent.
+15 Existing federal law requires each state to adopt procedures to ensure that
+16 applicants for certain licenses and certificates comply with child support
+17 obligations. (42 U.S.C. § 666) S.B. 290 provided that provisions of S.B. 290
+18 relating to such procedures expire by limitation on the earlier of December 31,
+19 2029, or the date on which the Congress of the United States repeals certain
+20 provisions of federal law. (Section 37 of chapter 400, Statutes of Nevada 2023, at
+21 page 2413) This bill revises the prospective expiration of such provisions of S.B.
+22 290 by removing the prospective expiration date of December 31, 2029, thereby
+-
+*AB50*
+
+– 2 –
+23 making such provisions permanent until the date on which the Congress of the
+24 United States repeals certain provisions of federal law.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Section 37 of chapter 400, Statutes of Nevada 2023,
+2 at page 2413, is hereby amended to read as follows:
+3 Sec. 37. 1. This section and section 36.4 of this act
+4 become effective upon passage and approval.
+5 2. Sections 1 to 10, inclusive, 10.2 to 13, inclusive, 14,
+6 15, 16, 17.1, 18 and 19 to 36.2, inclusive, of this act become
+7 effective:
+8 (a) Upon passage and approval for the purpose of
+9 adopting any regulations and performing any other
+10 preparatory administrative tasks that are necessary to carry
+11 out the provisions of this act; and
+12 (b) On July 1, 2024, for all other purposes.
+13 3. Sections 10.1, 13.1, 13.2, 13.3 and 18.1 of this act
+14 become effective on the date on which the Commissioner of
+15 Financial Institutions, pursuant to section 36.4 of this act,
+16 notifies the Governor and the Director of the Legislative
+17 Counsel Bureau that the Nationwide Multistate Licensing
+18 System and Registry, as defined in section 10.1 of this act,
+19 has sufficient capabilities to allow the Commissioner to
+20 carry out the provisions of sections 2 to 33.5, inclusive, of
+21 this act.
+22 4. Section 17 of this act becomes effective on January 1,
+23 2024.
+24 5. [Sections 1 to 13, inclusive, and 16 to 36, inclusive, of
+25 this act expire by limitation on December 31, 2029.
+26 6.] Sections 14 and 15 of this act expire by limitation on
+27 [the earlier of December 31, 2029, or] the date on which the
+28 provisions of 42 U.S.C. § 666 requiring each state to establish
+29 procedures under which the state has the authority to
+30 withhold or suspend, or to restrict the use of professional,
+31 occupational and recreational licenses of persons who:
+32 (a) Have failed to comply with a subpoena or warrant
+33 relating to a proceeding to determine the paternity of a child
+34 or to establish or enforce an obligation for the support of a
+35 child; or
+-
+*AB50*
+
+– 3 –
+1 (b) Are in arrears in the payment of the support of one or
+2 more children,
+3  are repealed by the Congress of the United States.
+H
+-
+*AB50*

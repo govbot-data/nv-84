@@ -1,0 +1,186 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 7
+ASSEMBLY BILL NO. 7–COMMITTEE
+ON COMMERCE AND LABOR
+(ON BEHALF OF THE EMPLOYMENT SECURITY
+DIVISION OF THE DEPARTMENT OF
+EMPLOYMENT, TRAINING AND REHABILITATION)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to employment.
+(BDR 53-170)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to employment; requiring certain information to
+be included in work records of an employing unit;
+revising provisions governing the funding of certain
+employment training programs and job training programs;
+authorizing certain pupils to receive training through
+certain employment training programs and job training
+programs; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires an employing unit to keep true and accurate work records
+2 containing information as prescribed by the Administrator of the Employment
+3 Security Division of the Department of Employment, Training and Rehabilitation.
+4 (NRS 612.260) Section 1 of this bill requires such work records to include certain
+5 specified information for each person who performs services for the employing
+6 unit.
+7 Existing law requires, with certain exceptions, each employer to make
+8 payments, at the rate of .05 percent of the wages the employer pays, into the
+9 Unemployment Compensation Administration Fund. (NRS 612.606) Existing law
+10 authorizes the Administrator to use the money collected from such payments for
+11 certain specified purposes, including: (1) establishing and administering an
+12 employment training program that provides training to unemployed persons; and
+13 (2) establishing or providing support for job training programs in the public and
+-
+*AB7*
+
+– 2 –
+14 private sectors for the training, retraining or improvement of the skills of persons
+15 employed in this State. (NRS 612.607) Sections 2 and 3 of this bill instead: (1)
+16 provide for the use of such payments for the employment and training of eligible
+17 pupils; and (2) authorize eligible pupils to receive training through either type of
+18 program. Section 3 defines “eligible pupil” to mean a person enrolled in grades 6 to
+19 12, inclusive, in a public or private school in this State.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 612.260 is hereby amended to read as follows:
+2 612.260 1. Each employing unit shall keep true and accurate
+3 work records [, containing such] for each person who performs
+4 services for the employing unit. The records must include, without
+5 limitation:
+6 (a) The name and social security number of the person;
+7 (b) The occupation or job title of the person;
+8 (c) The hours worked by the person;
+9 (d) The rate or rates of pay of the person;
+10 (e) The total wages paid to the person;
+11 (f) The amount of tips reported by the person to the employing
+12 unit; and
+13 (g) Any other information as prescribed by the Administrator .
+14 [may prescribe. Such records]
+15 2. The records required to be maintained by subsection 1
+16 must be open to inspection and may be copied by the Administrator
+17 or the Administrator’s authorized representatives or the Department
+18 of Taxation at any reasonable time and as often as may be
+19 necessary.
+20 [2.] 3. The Administrator, the Board of Review, or any Appeal
+21 Tribunal may require from any employing unit any sworn or
+22 unsworn reports, with respect to persons employed by it, which the
+23 Administrator or the Board of Review deems necessary for the
+24 effective administration of this chapter.
+25 [3.] 4. Except as limited by this subsection, the Administrator
+26 may:
+27 (a) Destroy any letter of the Division and any form, benefit
+28 determination or redetermination, ruling, employer’s status or
+29 contribution report, wage slip report, claim record, wage list or any
+30 auxiliary computer file related thereto at the expiration of 4 years
+31 after the record was originated or filed with the Division; or
+32 (b) Destroy such records at any time after having microfilmed
+33 them in the manner and on film or paper that complies with the
+34 minimum standards of quality approved for such microfilmed
+-
+*AB7*
+
+– 3 –
+1 records by the American National Standards Institute. The
+2 microfilmed records must be retained for not less than 4 years.
+3  This subsection does not apply to records pertaining to grants,
+4 accounts or expenditures for administration, or to the records of the
+5 Unemployment Compensation Administration Fund.
+6 Sec. 2. NRS 612.606 is hereby amended to read as follows:
+7 612.606 1. Except as otherwise provided in subsection 4, in
+8 addition to any other contribution required by this chapter, each
+9 employer shall make payments into the Unemployment
+10 Compensation Administration Fund for the program for the
+11 employment and training of unemployed persons , [and] persons
+12 employed in this State and eligible pupils, as defined in NRS
+13 612.607, at the rate of .05 percent of the wages the employer pays.
+14 2. The interest and forfeit provisions of NRS 612.620 and
+15 612.740, respectively, are inapplicable to the payments required by
+16 this section.
+17 3. In determining unemployment compensation contribution
+18 rates assigned to employers pursuant to this chapter, payments paid
+19 into the Unemployment Compensation Administration Fund for the
+20 program for the employment and training of unemployed persons ,
+21 [and] persons employed in this State and eligible pupils, as defined
+22 in NRS 612.607, pursuant to this section must remain separate from
+23 any other contribution paid pursuant to this chapter and must not be
+24 included in any manner in computing the contribution rates to be
+25 assigned to employers under NRS 612.550.
+26 4. The provisions of this section do not apply to an employer:
+27 (a) Who has been assigned a contribution rate of 5.4 percent
+28 pursuant to subsection 6 of NRS 612.550; or
+29 (b) Who has elected to make reimbursement in lieu of
+30 contributions pursuant to NRS 612.553.
+31 Sec. 3. NRS 612.607 is hereby amended to read as follows:
+32 612.607 1. All payments collected pursuant to NRS 612.606
+33 must be deposited in the Unemployment Compensation
+34 Administration Fund. At the end of each fiscal year, the State
+35 Controller shall transfer to the Clearing Account in the
+36 Unemployment Compensation Fund the amount by which
+37 the unencumbered balance of the money deposited in the
+38 Unemployment Compensation Administration Fund pursuant to this
+39 subsection exceeds the amount of that money which the Legislature
+40 has authorized for expenditure during the first 180 days of the
+41 succeeding fiscal year.
+42 2. Except for money transferred from the Unemployment
+43 Compensation Administration Fund pursuant to subsection 1, the
+44 Administrator may only expend the money collected for the
+-
+*AB7*
+
+– 4 –
+1 employment and training of unemployed persons , [and] persons
+2 employed in this State and eligible pupils to:
+3 (a) Establish and administer an employment training program
+4 which must foster job creation, minimize unemployment costs of
+5 employers and meet the needs of employers for skilled workers by
+6 providing training to unemployed persons [.] and eligible pupils.
+7 (b) Establish or provide support for job training programs in the
+8 public and private sectors for training, retraining or improving the
+9 skills of persons employed in this State [.] and eligible pupils.
+10 (c) Establish a program to provide grants of money to a
+11 nonprofit private entity to be used to make loans of money to
+12 veterans and senior citizens to start small businesses. The
+13 Administrator shall adopt regulations establishing criteria and
+14 standards relating to the eligibility for and use of any grants made
+15 pursuant to this paragraph.
+16 (d) Pay the costs of the collection of payments required pursuant
+17 to NRS 612.606.
+18 3. The money used for the program for the employment and
+19 training of unemployed persons , [and] persons employed in this
+20 State and eligible pupils must supplement and not displace money
+21 available through existing employment training programs conducted
+22 by any employer or public agency and must not replace, parallel,
+23 supplant, compete with or duplicate in any way existing
+24 apprenticeship programs approved by the State Apprenticeship
+25 Council.
+26 4. As used in this section:
+27 (a) “Eligible pupil” means a person enrolled in grades 6 to 12,
+28 inclusive, in a public or private school in this State.
+29 (b) “Private school” has the meaning ascribed to it in
+30 NRS 394.103.
+31 (c) “Public school” has the meaning ascribed to it in
+32 NRS 385.007.
+33 (d) “Senior citizen” means a person who is domiciled in this
+34 State and is 62 years of age or older.
+35 [(b)] (e) “Small business” means a business conducted for profit
+36 which:
+37 (1) Employs 50 or fewer full-time employees; and
+38 (2) Has gross annual sales of less than $5,000,000.
+39 Sec. 4. This act becomes effective on July 1, 2027.
+H
+-
+*AB7*

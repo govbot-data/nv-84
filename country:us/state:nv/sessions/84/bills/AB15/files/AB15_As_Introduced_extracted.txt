@@ -1,0 +1,78 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 15
+ASSEMBLY BILL NO. 15–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE DEPARTMENT OF
+INDIGENT DEFENSE SERVICES)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to appointed defense
+counsel in criminal proceedings. (BDR 1-141)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to criminal defense; revising provisions relating to
+claims for compensation and expenses made by appointed
+defense counsel in criminal proceedings; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides that an attorney, other than a public defender, who is
+2 appointed to represent or defend a person during any stage of a criminal proceeding
+3 is entitled to receive compensation for court appearances and other time reasonably
+4 spent on the matter. (NRS 7.125) Additionally, existing law authorizes
+5 reimbursement for any necessary expenses reasonably incurred by such an attorney
+6 during such representation. (NRS 7.135) Existing law prohibits payment of
+7 compensation and expenses unless such an attorney submits a claim within 60 days
+8 after the representation is terminated. (NRS 7.145)
+9 Section 1 of this bill instead allows such an attorney to submit a claim within
+10 90 days after performing the compensable service or incurring the expense. Section
+11 2 of this bill provides that the amendatory provisions of this bill apply to claims
+12 submitted by such an attorney who is appointed on or after July 1, 2027, the
+13 effective date of this bill.
+-
+*AB15*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 7.145 is hereby amended to read as follows:
+2 7.145 1. A claim for compensation and expenses made
+3 pursuant to NRS 7.125 or 7.135 must not be paid unless it is
+4 submitted within [60] 90 days after the [representation is
+5 terminated:] date the attorney performed the compensable service
+6 or incurred the expense:
+7 (a) In a county whose population is less than 100,000, to the
+8 Department or its designee in compliance with the plan of the
+9 county for the provision of indigent defense services; or
+10 (b) In a county whose population is 100,000 or more, in
+11 compliance with the plan of the county for the provision of indigent
+12 defense services.
+13 2. Each claim must be:
+14 (a) Supported by a sworn statement specifying the time
+15 expended in court, the services rendered out of court and the time
+16 expended therein, the expenses incurred while the case was pending
+17 and the compensation and reimbursement applied for or received in
+18 the same case from any other source.
+19 (b) Reviewed and, if necessary, modified and paid in
+20 compliance with the plan of the county for the provision of indigent
+21 defense services.
+22 3. Any dispute regarding the approval, denial or modification
+23 of a claim may be reviewed by the trial court based upon reasonable
+24 and necessary standards.
+25 Sec. 2. The amendatory provisions of this act apply to a claim
+26 for compensation and expenses made pursuant to NRS 7.125 or
+27 7.135 that is submitted by an attorney who is appointed on or after
+28 July 1, 2027.
+29 Sec. 3. This act becomes effective on July 1, 2027.
+H
+-
+*AB15*

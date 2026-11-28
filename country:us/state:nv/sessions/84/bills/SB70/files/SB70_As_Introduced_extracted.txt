@@ -1,0 +1,360 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 70
+SENATE BILL NO. 70–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 17, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to the compensation for
+certain positions in the Office of the Attorney
+General. (BDR 18-522)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the Office of the Attorney General; requiring
+the Division of Human Resource Management of the
+Department of Administration to biennially calculate the
+annual salaries for certain positions in the Office;
+requiring the Governor to include in the biennial proposed
+executive budget of the State a certain amount of money
+to pay such annual salaries; requiring the Attorney
+General to include in the biennial report to the Governor
+certain information related to annual salaries for certain
+positions in the Office; making an appropriation; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the Attorney General to appoint as many deputies as he
+2 or she deems necessary to perform fully the duties of his or her office. (NRS
+3 228.080) Based on information provided by the Office of the Attorney General,
+4 section 1 of this bill requires the Division of Human Resource Management of the
+5 Department of Administration, on or before August 1 of each even-numbered year,
+6 to: (1) in consultation with the Office of Finance and the Office of the Attorney
+7 General, calculate annual salaries for prescribed attorney positions in the Office of
+8 the Attorney General based on certain formulas; (2) prepare schedules of such
+9 calculated annual salaries; and (3) submit the schedules to the Office of the
+10 Attorney General, the Office of Finance and the Director of the Legislative Counsel
+11 Bureau for transmittal to the next regular session of the Legislature. Section 1
+12 requires the Governor to include in the biennial proposed executive budget of the
+-
+*SB70*
+
+– 2 –
+13 State an amount of money to pay the annual salaries of the employees in the
+14 prescribed positions in the Office of the Attorney General at the amounts set forth
+15 for those positions in the schedules for that biennium. Additionally, section 1
+16 requires the Division to recalculate and proportionally reduce the amounts of the
+17 annual salaries for such positions if, for any biennium, the money appropriated to or
+18 authorized to be expended by the Office of the Attorney General for payment of
+19 those annual salaries is insufficient to pay the annual salaries at the amounts
+20 initially calculated by the Division for that biennium. Finally, section 1 provides
+21 for the effective date of and requirements for the payment of those annual salaries.
+22 Section 3 of this bill requires the Division to: (1) calculate the annual salaries for
+23 the positions prescribed in section 1 for the 2027-2029 biennium; (2) prepare and
+24 submit the related salary schedules in the same manner set forth in section 1; and
+25 (3) post the schedules on the Internet website maintained by the Division. Section 3
+26 also provides for the effective date of and requirements for the payment of those
+27 annual salaries.
+28 Existing law requires the Attorney General, before September 1 of each even-
+29 numbered year, to report to the Governor the condition of the affairs of his or her
+30 department, including suggestions calculated to improve the laws of the State.
+31 (NRS 228.100) Section 2 of this bill requires the Attorney General to also include
+32 in this report: (1) the schedules of the annual salaries for the prescribed positions
+33 calculated pursuant to section 1 for the immediately preceding biennium; (2) a list
+34 of the actual annual salaries paid for those positions in that biennium; and (3) if
+35 applicable, an explanation of the difference between those amounts.
+36 Section 4 of this bill makes an appropriation to meet any deficiencies between
+37 the money otherwise appropriated or authorized by the 84th Session of the Nevada
+38 Legislature for the annual salaries of the employees in the positions in the Office of
+39 the Attorney General for which annual salaries were calculated pursuant to section
+40 3 and the amounts of the annual salaries for those positions set forth in the
+41 schedules prepared for the 2027-2029 biennium pursuant to section 3.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 228 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. On or before July 1 of each even-numbered year, the
+4 Office of the Attorney General shall provide to the Division of
+5 Human Resource Management of the Department of
+6 Administration the information necessary to calculate the annual
+7 salaries pursuant to subsection 2.
+8 2. On or before August 1 of each even-numbered year, the
+9 Division of Human Resource Management, in consultation with
+10 the Office of Finance in the Office of the Governor and the Office
+11 of the Attorney General, shall:
+12 (a) Calculate for the upcoming biennium an annual salary,
+13 which must be adjusted based on each retirement contribution
+14 method set forth in chapter 286 of NRS:
+-
+*SB70*
+
+– 3 –
+1 (1) For the position of deputy attorney general in an
+2 amount equal to 90 percent of the annual salary calculated
+3 pursuant to subparagraph (2);
+4 (2) For the positions of senior deputy attorney general,
+5 attorney general counsel for prosecuting attorneys and special
+6 assistant attorney general, each in an amount equal to the average
+7 of the maximum adjusted salary that is effective on July 1 of the
+8 year in which the calculation is being made for a deputy district
+9 attorney in the highest non-supervisory classification in each
+10 county whose population is 100,000 or more;
+11 (3) For the positions of chief deputy attorney general,
+12 special counsel and construction law counsel, each in an amount
+13 equal to the average of the maximum adjusted salary that is
+14 effective on July 1 of the year in which the calculation is being
+15 made for a deputy district attorney in the lowest supervisory
+16 classification in each county whose population is 100,000 or more;
+17 (4) For the position of bureau chief in an amount equal to
+18 108 percent of the annual salary calculated pursuant to
+19 subparagraph (3);
+20 (5) For the positions of general counsel and solicitor
+21 general, each in an amount equal to 112 percent of the annual
+22 salary calculated pursuant to subparagraph (3); and
+23 (6) For the positions of assistant attorney general and chief
+24 of staff, each in an amount equal to 119 percent of the annual
+25 salary calculated pursuant to subparagraph (3);
+26 (b) Prepare schedules of the annual salaries calculated
+27 pursuant to paragraph (a); and
+28 (c) Submit the schedules prepared pursuant to paragraph (b)
+29 to the Office of the Attorney General, the Office of Finance and
+30 the Director of the Legislative Counsel Bureau for transmittal to
+31 the next regular session of the Legislature.
+32 3. The Governor shall include in the biennial proposed
+33 executive budget of the State an amount of money to pay the
+34 annual salaries of the employees in positions in the Office of the
+35 Attorney General for which annual salaries are required to be
+36 calculated pursuant to subsection 2 at the amounts set forth for
+37 those positions in the schedules prepared pursuant to subsection 2
+38 for that biennium.
+39 4. If, for any biennium, the money appropriated to or
+40 authorized to be expended by the Office of the Attorney General
+41 for the payment of the annual salaries of the employees in
+42 positions in the Office for which annual salaries are required to be
+43 calculated pursuant to subsection 2 is insufficient to pay those
+44 annual salaries at the amounts set forth for those positions in the
+45 schedules prepared pursuant to subsection 2 for that biennium,
+-
+*SB70*
+
+– 4 –
+1 the Attorney General shall provide written notification to the
+2 Division of Human Resource Management of the amount of the
+3 deficiency. Upon receipt of such notification, the Division shall:
+4 (a) Recalculate the annual salaries for that biennium in such a
+5 manner as to proportionally reduce the annual salaries for the
+6 positions prescribed in subsection 2 in the amount of the
+7 deficiency;
+8 (b) Prepare revised schedules of the annual salaries calculated
+9 pursuant to paragraph (a);
+10 (c) Post the revised schedules prepared pursuant to paragraph
+11 (b) on the Internet website maintained by the Division; and
+12 (d) Submit the revised schedules prepared pursuant to
+13 paragraph (b) to the Office of the Attorney General, the Office of
+14 Finance and the Director of the Legislative Counsel Bureau for
+15 transmittal to the Interim Finance Committee.
+16 5. The annual salaries:
+17 (a) Calculated pursuant to subsection 2 are effective on July 1
+18 of the first fiscal year of the biennium for which the annual
+19 salaries are calculated.
+20 (b) Recalculated pursuant to subsection 4 are effective on the
+21 first day of the first pay period that begins after the revised
+22 schedules of those annual salaries are posted pursuant to
+23 paragraph (c) of subsection 4.
+24 6. The Attorney General, within the limits of money
+25 appropriated or authorized to be expended for this purpose, shall
+26 pay each employee in a position for which an annual salary is
+27 required to be calculated pursuant to subsection 2, the annual
+28 salary set forth for that position for the biennium in the
+29 appropriate schedule or revised schedule prepared pursuant to
+30 subsection 2 or 4, as applicable, notwithstanding any other
+31 limitation on the amount of that salary prescribed by law.
+32 7. As used in this section:
+33 (a) “Adjusted salary” means a salary adjusted by the
+34 retirement contribution method set forth in chapter 286 of NRS in
+35 which the employee’s portion of the contribution is paid by the
+36 employee’s employer.
+37 (b) “Highest non-supervisory classification” means the
+38 classification with the highest maximum salary among the
+39 classifications of the county that do not require the supervision of
+40 other attorneys employed in the office of the district attorney for
+41 the county.
+42 (c) “Lowest supervisory classification” means the
+43 classification with the lowest maximum salary among the
+44 classifications of the county that require the supervision of other
+-
+*SB70*
+
+– 5 –
+1 attorneys employed in the office of the district attorney for the
+2 county.
+3 Sec. 2. NRS 228.100 is hereby amended to read as follows:
+4 228.100 1. Before September 1 of each even-numbered year,
+5 for the biennium ending June 30 of such year, the Attorney General
+6 shall report to the Governor the condition of the affairs of his or her
+7 department, and in such report the Attorney General shall [make] :
+8 (a) Include:
+9 (1) The schedules prepared for the biennium pursuant to
+10 subsection 1 of section 1 of this act of the annual salaries for the
+11 positions prescribed in that subsection;
+12 (2) A list of the actual annual salaries paid for such
+13 positions in the biennium; and
+14 (3) If applicable, an explanation of the difference between
+15 the amounts in subparagraphs (1) and (2); and
+16 (b) Make such suggestions as shall appear to him or her
+17 calculated to improve the laws of the State.
+18 2. The Attorney General shall communicate to the Governor or
+19 either house of the Legislature, when requested, any information
+20 concerning his or her office.
+21 Sec. 3. 1. As soon as practicable after the effective date of
+22 this section, the Office of the Attorney General shall provide to the
+23 Division of Human Resource Management of the Department of
+24 Administration the information necessary to calculate the annual
+25 salaries pursuant to subsection 2.
+26 2. Upon receipt of the necessary information pursuant to
+27 subsection 1, the Division of Human Resource Management, in
+28 consultation with the Office of Finance in the Office of the
+29 Governor and the Office of the Attorney General, shall promptly:
+30 (a) Calculate for the 2027-2029 biennium an annual salary,
+31 which must be adjusted based on each retirement contribution
+32 method set forth in chapter 286 of NRS:
+33 (1) The position of deputy attorney general in an amount
+34 equal to 90 percent of the annual salary calculated pursuant to
+35 subparagraph (2);
+36 (2) The positions of senior deputy attorney general, attorney
+37 general counsel for prosecuting attorneys and special assistant
+38 attorney general, each in an amount equal to the average of the
+39 maximum adjusted salary that is effective on July 1, 2027, for a
+40 deputy district attorney in the highest non-supervisory classification
+41 in each county whose population is 100,000 or more;
+42 (3) The positions of chief deputy attorney general, special
+43 counsel and construction law counsel, each in an amount equal to
+44 the average of the maximum adjusted salary that is effective on
+-
+*SB70*
+
+– 6 –
+1 July 1, 2027, for a deputy district attorney in the lowest supervisory
+2 classification in each county whose population is 100,000 or more;
+3 (4) The position of bureau chief in an amount equal to 108
+4 percent of the annual salary calculated pursuant to subparagraph (3);
+5 (5) The positions of general counsel and solicitor general,
+6 each in an amount equal to 112 percent of the annual salary
+7 calculated pursuant to subparagraph (3); and
+8 (6) The positions of assistant attorney general and chief of
+9 staff, each in an amount equal to 119 percent of the annual salary
+10 calculated pursuant to subparagraph (3);
+11 (b) Prepare the schedules of annual salaries calculated pursuant
+12 to paragraph (a);
+13 (c) Post the schedules prepared pursuant to paragraph (b) on the
+14 Internet website maintained by the Division; and
+15 (d) Submit the schedules prepared pursuant to paragraph (b) to
+16 the Office of the Attorney General, the Office of Finance and the
+17 Director of the Legislative Counsel Bureau for transmittal to the
+18 Interim Finance Committee.
+19 3. If the money appropriated to or authorized to be expended
+20 by the Office of the Attorney General for the 2027-2029 biennium
+21 for the payment of the annual salaries of the employees in positions
+22 in the Office for which the annual salaries are required to be
+23 calculated pursuant to subsection 2 is insufficient to pay those
+24 annual salaries at the amounts set forth for those positions in the
+25 schedule prepared pursuant to subsection 2 for the 2027-2029
+26 biennium, the Attorney General shall provide written notification to
+27 the Division of Human Resource Management of the amount of the
+28 deficiency. Upon receipt of such notification, the Division shall:
+29 (a) Recalculate the annual salaries for the 2027-2029 biennium
+30 in such a manner as to proportionally reduce the annual salaries for
+31 the positions prescribed in subsection 2 in the amount of the
+32 deficiency;
+33 (b) Prepare revised schedules of the annual salaries calculated
+34 pursuant to paragraph (a);
+35 (c) Post the revised schedules prepared pursuant to paragraph (b)
+36 on the Internet website maintained by the Division; and
+37 (d) Submit the revised schedules prepared pursuant to paragraph
+38 (b) to the Office of the Attorney General, the Office of Finance and
+39 the Director of the Legislative Counsel Bureau for transmittal to the
+40 Interim Finance Committee.
+41 4. The annual salaries:
+42 (a) Calculated pursuant to subsection 2 are effective on the later
+43 of:
+44 (1) July 1, 2027; or
+-
+*SB70*
+
+– 7 –
+1 (2) The first day of the first pay period that begins after the
+2 schedules of the annual salaries are posted pursuant to paragraph (c)
+3 of subsection 2.
+4 (b) Recalculated pursuant to subsection 3 are effective on the
+5 first day of the first pay period that begins after the revised
+6 schedules of those annual salaries are posted pursuant to paragraph
+7 (c) of subsection 3.
+8 5. The Attorney General, within the limits of money
+9 appropriated or authorized to be expended for this purpose, shall pay
+10 each employee in a position for which an annual salary is required
+11 to be calculated pursuant to subsection 2 the annual salary set forth
+12 for that position for the biennium in the appropriate schedule or
+13 revised schedule prepared pursuant to subsection 2 or 3, as
+14 applicable, notwithstanding any limitation on the amount of that
+15 salary prescribed by law.
+16 6. As used in this section:
+17 (a) “Adjusted salary” means a salary adjusted by the retirement
+18 contribution method set forth in chapter 286 of NRS in which the
+19 employee’s portion of the contribution is paid by the employee’s
+20 employer.
+21 (b) “Highest non-supervisory classification” means the
+22 classification with the highest maximum salary among the
+23 classifications of the county that do not require the supervision of
+24 other attorneys employed in the office of the district attorney for the
+25 county.
+26 (c) “Lowest supervisory classification” means the classification
+27 with the lowest maximum salary among the classifications of the
+28 county that require the supervision of other attorneys employed in
+29 the office of the district attorney for the county.
+30 Sec. 4. 1. There is hereby appropriated from the State
+31 General Fund to the State Board of Examiners to meet any
+32 deficiencies between the money otherwise appropriated or
+33 authorized by the 84th Session of the Nevada Legislature for the
+34 annual salaries of the employees in the positions in the Office of the
+35 Attorney General for which annual salaries were calculated pursuant
+36 to section 3 of this act and the amounts of the annual salaries for
+37 those positions set forth in the schedules prepared pursuant to
+38 section 3 of this act the following sums:
+39 For the Fiscal Year 2027-2028 ............................... $4,750,000
+40 For the Fiscal Year 2028-2029 ............................... $4,750,000
+41 2. Upon the request of the Attorney General, the State Board of
+42 Examiners shall allocate and disburse to the Office of the Attorney
+43 General from the money appropriated by subsection 1 amounts
+44 necessary to pay such annual salaries in accordance with subsection
+45 5 of section 3 of this act.
+-
+*SB70*
+
+– 8 –
+1 3. Any balance of the sums appropriated by subsection 1
+2 remaining at the end of the respective fiscal years must not be
+3 committed for expenditure after June 30 of the respective fiscal
+4 years by the entity to which the appropriation is made or any entity
+5 to which money from the appropriation is granted or otherwise
+6 transferred in any manner, and any portion of the appropriated
+7 money remaining must not be spent for any purpose after
+8 September 15, 2028, and September 21, 2029, respectively, by
+9 either the entity to which the money was appropriated or the entity
+10 to which the money was subsequently granted or transferred, and
+11 must be reverted to the State General Fund on or before
+12 September 15, 2028, and September 21, 2029, respectively.
+13 Sec. 5. 1. This section and section 3 of this act become
+14 effective upon passage and approval.
+15 2. Sections 1, 2 and 4 of this act become effective on July 1,
+16 2027.
+H
+-
+*SB70*

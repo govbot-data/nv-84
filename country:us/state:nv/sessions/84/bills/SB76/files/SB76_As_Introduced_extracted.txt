@@ -1,0 +1,937 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 76
+SENATE BILL NO. 76–COMMITTEE ON EDUCATION
+(ON BEHALF OF THE DEPARTMENT OF EDUCATION)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Revises various provisions relating to education.
+(BDR 34-231)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to education; revising the requirement for the
+State Board of Education to adopt regulations to include
+certain educational programs in the statewide system of
+accountability; requiring the Department of Education to
+conduct studies regarding certain subjects; requiring the
+State Board to adopt regulations establishing programs of
+state seals and endorsements; requiring the State Board to
+adopt regulations establishing a program of innovation for
+public schools; revising terminology related to
+competency-based education; revising provisions
+governing methods for pupils to demonstrate proficiency
+in a course; revising provisions governing the enrollment
+of pupils in high school in certain required courses of
+study; repealing certain provisions governing state seals
+and certain alternative academic programs; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Superintendent of Public Instruction to establish
+2 various state seals to be awarded to pupils who graduate high school with a high
+3 level of proficiency in certain subjects, including biliteracy, civics, STEM, financial
+4 literacy and STEAM. (NRS 388.591, 391.5933, 388.594, 388.596, 388.597)
+5 Existing law additionally prescribes certain criteria a pupil must satisfy to obtain
+6 such a state seal. (NRS 388.593, 388.5935, 388.5945, 388.5962, 388.5975) Section
+7 13 of this bill repeals these provisions. Section 4 of this bill instead requires the
+-
+*SB76*
+
+– 2 –
+8 State Board of Education to adopt regulations establishing programs for the award
+9 of state seals or endorsements in certain subjects, including, without limitation, in
+10 the subjects for which existing law provides for a state seal or endorsement.
+11 Section 4 also: (1) sets forth requirements concerning the awarding of a state seal
+12 or endorsement to a pupil; (2) requires the State Board to conduct a biennial survey
+13 to identify additional subjects for which a state seal or endorsement may be
+14 awarded; and (3) requires the State Board to evaluate the results of such surveys,
+15 consult with certain persons and consider certain factors before establishing a new
+16 state seal or endorsement. Finally, section 4 requires the State Board to adopt
+17 regulations establishing programs to recognize certain achievements of schools,
+18 pupils and teachers and other educational personnel, including, without limitation,
+19 certain recognitions repealed by section 13. (NRS 388.5937) Section 5 of this bill
+20 makes a conforming change to remove a reference to the development of the
+21 criteria for a pupil to receive the State Seal of Financial Literacy which is repealed
+22 by section 13.
+23 Existing law: (1) requires the board of trustees of each school district to prepare
+24 certain notice regarding the courses, programs and services that are available to
+25 pupils enrolled in the school district; and (2) prescribes certain requirements for
+26 such notice. (NRS 392.018) Section 10 of this bill requires such notice to identify
+27 each state seal or endorsement established pursuant to section 4 that may be
+28 awarded to pupils enrolled in the school district and where courses and programs
+29 required for such a state seal or endorsement are available within the school district.
+30 Existing law requires the State Board to adopt regulations prescribing the
+31 courses of study required for a pupil to obtain promotion to high school. (NRS
+32 392.033) Existing law designates certain core academic subjects that each public
+33 school must teach to pupils and in which each high school student must enroll.
+34 (NRS 389.018) Existing law also requires the State Board to adopt regulations
+35 prescribing the criteria for a pupil to receive a standard high school diploma and a
+36 college and career ready high school diploma. (NRS 390.600-390.610) Section 3 of
+37 this bill requires the Department of Education to periodically conduct a study
+38 regarding these course work, graduation and diploma requirements. Section 3
+39 additionally sets forth: (1) the elements the study must consider; and (2) the
+40 methods for conducting the study, including, without limitation, the persons who
+41 must be surveyed and with whom the Department must consult. Finally, section 3
+42 requires the Department to provide the State Board with regular updates and a final
+43 report concerning the findings of the study and any recommendations resulting
+44 from those findings.
+45 Existing law authorizes the board of trustees of a school district and the State
+46 Public Charter School Authority to establish a pilot program to designate a public
+47 school within the school district or a charter school sponsored by the Authority, as
+48 applicable, as an innovation school. Existing law additionally sets forth: (1) the
+49 requirements a public school must meet to be designated as an innovation school;
+50 and (2) provisions governing the heighted measures of accountability and the
+51 resources an innovation school must receive. (NRS 388G.450) Section 6 of this bill
+52 eliminates these provisions and, instead: (1) requires the State Board to adopt
+53 regulations establishing a program of innovation for public schools; and (2)
+54 describes the purposes of such a program of innovation. Section 6 additionally
+55 requires such regulations to include, without limitation: (1) procedures for public
+56 schools to apply to the Superintendent of Public Instruction to provide a program of
+57 innovation; (2) eligibility requirements an applicant must meet to be approved by
+58 the Superintendent of Public Instruction to provide a program of innovation; (3) a
+59 method for a public school providing a program of innovation to request a waiver
+60 of certain requirements or rules prescribed in existing law and regulations or by the
+61 board of trustees of a school district; and (4) heightened measures of accountability
+62 and reporting requirements which apply to a program of innovation. Section 12 of
+-
+*SB76*
+
+– 3 –
+63 this bill repeals provisions of existing law under which a charter school with a
+64 certain rating is authorized to establish an experimental academic program or a new
+65 school model at the charter school and provisions of existing law authorizing the
+66 State Board to establish a pilot program in competency-based education. (NRS
+67 388A.3934, 389.200-389.230) Sections 1, 7 and 9 of this bill refer to “personalized
+68 competency-based learning” rather than “competency-based education.”
+69 Existing law: (1) requires the State Board to adopt regulations prescribing the
+70 manner in which pupils enrolled in certain alternative programs will be included in
+71 the statewide system of accountability; and (2) sets forth certain requirements for
+72 such regulations. (NRS 385A.620) Section 1 requires such regulations to also
+73 prescribe the manner in which pupils enrolled in a program of personalized
+74 competency-based learning or a program of innovation will be included in the
+75 statewide system of accountability.
+76 Existing law requires the State Board to adopt regulations that require each
+77 public school to establish and carry out a plan to identify pupils in grades 3 to 12,
+78 inclusive, for placement in more rigorous courses in mathematics, English language
+79 arts, science and social studies. Existing law additionally requires such regulations
+80 to require a school to use certain methods to identify pupils for such placement.
+81 (NRS 389.0095) Section 7 of this bill: (1) expands the type of examinations a
+82 school is authorized to use to identify pupils for such placement to include course-
+83 embedded examinations; and (2) prohibits a pupil from enrolling in a program of
+84 personalized competency-based learning unless the pupil has been placed in the
+85 most rigorous course in the applicable subject.
+86 Under existing law, a pupil enrolled in a public high school is required to enroll
+87 in certain courses of study and credits, including, without limitation, courses of
+88 study and credits required to receive certain high school diplomas or endorsements.
+89 (NRS 389.018) Section 8 of this bill additionally requires that at any time during
+90 high school, the pupil must be enrolled in such required courses and credits for the
+91 period of time that would be needed to complete the course.
+92 Existing law provides that a pupil may be granted credit for certain courses in
+93 lieu of course attendance if the pupil demonstrates proficiency to meet the
+94 objectives of a course or of a particular area or areas of a course using certain
+95 methods, including, without limitation: (1) through a portfolio of the pupil’s work;
+96 (2) through the pupil’s performance of a task that is designed to measure the
+97 proficiency of the pupil; or (3) as measured against the criteria prescribed by
+98 the State Board. (NRS 389.171) Section 9: (1) authorizes only a pupil enrolled in
+99 the most rigorous course applicable to the pupil to receive credits in this manner;
+100 (2) eliminates the use of certain methods for a pupil to demonstrate proficiency for
+101 the purpose of receiving credit for a course in lieu of attendance; and (3) requires
+102 the regulations adopted by the State Board to include the demonstration of mastery
+103 of or competency in a concept or skill in a program of personalized competency-
+104 based learning as criteria that may be used for a determination of the achievement
+105 of proficiency in a course.
+106 Section 11 of this bill requires the Department to conduct a study regarding the
+107 integration of instruction in academic content into programs of career and technical
+108 education and the potential for pupils to earn credit for the academic courses
+109 required for graduation from high school through such integrated instruction.
+110 Section 11 additionally: (1) sets forth the elements the study must consider and the
+111 methods for conducting the study; and (2) requires the Department to provide the
+112 State Board with regular updates and a final report concerning the findings of
+113 the study and any recommendations resulting from those findings.
+-
+*SB76*
+
+– 4 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 385A.620 is hereby amended to read as
+2 follows:
+3 385A.620 1. The State Board shall adopt regulations that
+4 prescribe, consistent with 20 U.S.C. §§ 6301 et seq., and the
+5 regulations adopted pursuant thereto, the manner in which pupils
+6 enrolled in:
+7 (a) A program of distance education pursuant to NRS 388.820 to
+8 388.874, inclusive;
+9 (b) An alternative program for the education of pupils at risk of
+10 dropping out of school pursuant to NRS 388.537; [or]
+11 (c) A program of education that:
+12 (1) Primarily serves pupils with disabilities; or
+13 (2) Is operated within a:
+14 (I) Local, regional or state facility for the detention of
+15 children;
+16 (II) Juvenile forestry camp;
+17 (III) Child welfare agency; or
+18 (IV) Correctional institution [,] ;
+19 (d) A program of personalized competency-based learning; or
+20 (e) A program of innovation pursuant to NRS 388G.450,
+21  will be included within the statewide system of accountability set
+22 forth in this chapter.
+23 2. The regulations adopted pursuant to subsection 1 must also
+24 set forth the manner in which:
+25 (a) The progress of pupils enrolled in a program [of distance
+26 education, an alternative program or a program of education]
+27 described in subsection 1 will be accounted for within the statewide
+28 system of accountability; and
+29 (b) The results of pupils enrolled in a program [of distance
+30 education, an alternative program or a program of education]
+31 described in subsection 1 on the examinations administered pursuant
+32 to NRS 390.105 and, if applicable for the grade levels of the pupils
+33 enrolled, the college and career readiness assessment administered
+34 pursuant to NRS 390.610 will be reported.
+35 3. As used in this section, “personalized competency-based
+36 learning” means a system of learning by which a pupil advances
+37 to a higher level of learning when the pupil demonstrates mastery
+38 of or competency in a concept or skill, regardless of the time, place
+39 or pace at which the pupil progresses.
+-
+*SB76*
+
+– 5 –
+1 Sec. 2. Chapter 388 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 3 and 4 of this act.
+3 Sec. 3. 1. The Department shall periodically conduct a
+4 study regarding the diplomas a pupil may receive upon graduation
+5 from high school, the requirements for graduation from high
+6 school and the courses of study and units of credit required to be
+7 completed for promotion to high school and for graduation from
+8 high school. The study must consider, without limitation:
+9 (a) Whether each element under consideration in the study
+10 properly prepares pupils to:
+11 (1) Succeed in college, enter into active military service or
+12 enter into a high-demand occupation;
+13 (2) Engage with an economy, society and culture that is
+14 modern, global and constantly evolving; and
+15 (3) Contribute to the needs of the community of the pupil;
+16 (b) The total amount and types of diplomas available for pupils
+17 to receive upon graduation from high school and whether such
+18 diplomas satisfy the objectives described in paragraph (a);
+19 (c) The requirements for promotion to high school, including,
+20 without limitation, the courses of study and units of credit
+21 required to be completed for promotion to high school that are
+22 prescribed by the State Board pursuant to NRS 392.033, and
+23 whether these requirements properly prepare pupils for high
+24 school and success after graduation from high school;
+25 (d) The courses of study and units of credit required for
+26 graduation from high school and whether such courses and
+27 credits satisfy the objectives described in paragraph (a);
+28 (e) The various methods a pupil may use to earn credit towards
+29 graduation from high school and the manner in which military
+30 education, training or occupational experience are evaluated
+31 pursuant to NRS 396.509;
+32 (f) Whether any recommendations resulting from the findings
+33 of the study conducted pursuant to this section align with or
+34 require revisions to standards of academic content, the selection of
+35 high-quality instructional materials and teacher preparation
+36 programs;
+37 (g) The use of statutes compared to the use of regulations for
+38 prescribing requirements to address the items considered as part
+39 of the study and whether relevant statutes and regulations,
+40 including, without limitation, this chapter and chapters 389, 390
+41 and 392 of NRS and the regulations adopted pursuant thereto,
+42 may be amended to more clearly articulate the requirements
+43 without negatively impacting the ability of any pupils currently
+44 enrolled in high school to graduate from high school; and
+-
+*SB76*
+
+– 6 –
+1 (h) A review of attainment and opportunity gaps across pupil
+2 populations and strategies to narrow such attainment or
+3 opportunity gaps.
+4 2. In conducting a study pursuant to this section the
+5 Department shall, without limitation:
+6 (a) Conduct working groups with, and administer surveys to
+7 obtain feedback from, interested parties, including, without
+8 limitation:
+9 (1) Representatives of school districts, sponsors of charter
+10 schools and university schools for profoundly gifted pupils;
+11 (2) Principals, teachers, specialized instructional support
+12 personnel and paraprofessionals;
+13 (3) Representatives of the Nevada System of Higher
+14 Education;
+15 (4) Representatives of business and industry in this State;
+16 and
+17 (5) Pupils enrolled in public schools in this State and the
+18 families of such pupils;
+19 (b) Solicit engagement with persons with expertise in relevant
+20 subject matter, including, without limitation, persons with
+21 expertise in standards of content, tier 1 instruction, high-quality
+22 instructional materials, youth development and psychology, school
+23 counseling, higher education, teacher preparation programs,
+24 programs for pupils at risk of dropping out and special education;
+25 (c) Conduct research that examines national and global
+26 practices regarding course work and requirements for graduation
+27 from high school; and
+28 (d) Conduct at least one listening session with the Commission
+29 on Innovation and Excellence in Education.
+30 3. The Department shall provide to the State Board:
+31 (a) Periodic updates regarding the progress and findings of a
+32 study conducted pursuant to this section and any
+33 recommendations resulting from the findings; and
+34 (b) A final report describing all findings of a study conducted
+35 pursuant to this section and any recommendations, including,
+36 without limitation, recommendations for legislation, resulting
+37 from the findings.
+38 4. As used in this section:
+39 (a) “Specialized instructional support personnel” has the
+40 meaning ascribed to it in NRS 388.890.
+41 (b) “Tier 1 instruction” means the core, universal instruction
+42 that all pupils receive as the foundational level of instruction
+43 before any supplemental supports are added to instruction.
+44 Sec. 4. 1. The State Board shall adopt regulations
+45 establishing programs for the award of state seals or endorsements
+-
+*SB76*
+
+– 7 –
+1 that recognize pupils who have attained a high level of proficiency
+2 in a specialized program and who have graduated from a public
+3 high school. The regulations adopted pursuant to this subsection
+4 must not become effective before July 1, 2028, must establish the
+5 criteria for a pupil to be awarded a state seal or endorsement
+6 established by regulation and must include, without limitation,
+7 programs of state seals or endorsements in:
+8 (a) Biliteracy, for pupils who have attained a high level of
+9 proficiency in one or more languages in addition to English;
+10 (b) Civics, for pupils who have attained a high level of
+11 proficiency in civics;
+12 (c) STEM, for pupils who have attained a high level of
+13 proficiency in science, technology, engineering and mathematics;
+14 (d) Financial literacy, for pupils who have attained a high
+15 level of proficiency in economics and finance; and
+16 (e) STEAM, for pupils who have attained a high level of
+17 proficiency in science, technology, engineering, the arts and
+18 mathematics.
+19 2. Any criteria established pursuant to subsection 1 for the
+20 award of a state seal or endorsement that relate to the grade point
+21 average of a pupil must apply only to grades in courses directly
+22 relevant to the subject area for which the state seal or
+23 endorsement is established.
+24 3. The board of trustees of each school district, the governing
+25 body of each charter school and the governing body of each
+26 university school for profoundly gifted pupils shall:
+27 (a) Notify the Superintendent of Public Instruction of each
+28 school within the school district, each charter school sponsored by
+29 the sponsor of charter schools and each university school for
+30 profoundly gifted pupils, as applicable, that provides courses of
+31 study and other programming that is sufficient to enable a pupil to
+32 meet the requirements to be awarded a state seal or endorsement
+33 established pursuant to this section;
+34 (b) Identify each pupil who has met the requirements
+35 necessary to be awarded a state seal or endorsement pursuant to
+36 this section; and
+37 (c) Affix a state seal or endorsement awarded pursuant to this
+38 section to the diploma of a pupil identified pursuant to paragraph
+39 (b) and note the award of the state seal or endorsement on the
+40 transcript of the pupil.
+41 4. The board of trustees of a school district, the governing
+42 body of a charter school and the governing body of a university
+43 school for profoundly gifted pupils must not limit the number of
+44 state seals or endorsements established by the regulations adopted
+-
+*SB76*
+
+– 8 –
+1 pursuant to subsection 1 that a pupil may receive if the pupil meets
+2 the requirements for the state seal or endorsement.
+3 5. On or before January 1 of each odd-numbered year, the
+4 State Board shall conduct a survey of pupils, teachers,
+5 administrators, representatives of business and industry in this
+6 State and representatives of organizations that advocate for public
+7 education in this State regarding the identification of areas of
+8 specialization for consideration for the awarding of state seals or
+9 endorsements pursuant to this section.
+10 6. In considering whether to establish a program to award a
+11 state seal or endorsement other than a program described in
+12 paragraphs (a) to (e), inclusive, of subsection 1, the State Board
+13 shall:
+14 (a) Evaluate the results of the most recent survey conducted
+15 pursuant to subsection 5;
+16 (b) Consult with persons with relevant expertise concerning
+17 the course work and criteria for awarding the state seal or
+18 endorsement; and
+19 (c) Consider the impact a state seal or endorsement would
+20 have in preparing pupils to succeed in college, enlist in the
+21 military or enter into a high-demand occupation.
+22 7. The State Board shall adopt regulations establishing
+23 programs of recognition for public schools, pupils, teachers and
+24 administrators relating to state seals and endorsements and
+25 programs of career and technical education. The regulations
+26 adopted pursuant to this subsection must set forth the criteria to
+27 earn such a recognition and include, without limitation, a
+28 program to recognize a public school as a Nevada School of Civic
+29 Excellence, a program to recognize a pupil as a Student Civic
+30 Leader and a program to recognize a teacher or other school
+31 employee as an Educator Civic Leader.
+32 Sec. 5. NRS 388.5968 is hereby amended to read as follows:
+33 388.5968 The State Financial Literacy Advisory Council
+34 created by NRS 388.5966 shall:
+35 1. Develop a strategic plan for the development of educational
+36 resources in financial literacy to serve as a foundation for
+37 professional development for pupils;
+38 2. Identify learning activities targeted toward the standards and
+39 criteria of a curriculum in financial literacy;
+40 3. Develop and facilitate, in coordination with the Department:
+41 (a) The Financial Literacy Month, including, without limitation,
+42 Student Smart Week, Money Week and the parent and family
+43 engagement summit established pursuant to NRS 388.5964; and
+44 (b) The annual summit for educators established pursuant to
+45 NRS 391A.210;
+-
+*SB76*
+
+– 9 –
+1 4. [In accordance with NRS 388.5962, develop the criteria a
+2 pupil must meet to be awarded the State Seal of Financial Literacy;
+3 5.] Apply for grants, gifts and donations of money to carry out
+4 the objectives of the Council; and
+5 [6.] 5. Prepare a written report which includes, without
+6 limitation, recommendations concerning the instruction and
+7 curriculum in financial literacy and the activities of the Council and,
+8 on or before January 31 of each even-numbered year, submit a copy
+9 of the report to the Superintendent of Public Instruction, the
+10 Chancellor of the Nevada System of Higher Education, the Joint
+11 Interim Standing Committee on Education and the Governor.
+12 Sec. 6. NRS 388G.450 is hereby amended to read as follows:
+13 388G.450 1. [Beginning July 1, 2026, the board of trustees of
+14 a school district may establish] The State Board shall adopt
+15 regulations establishing a [pilot] program [to designate a public
+16 school within the school district as an] of innovation [school. The
+17 State Public Charter School Authority may designate a charter
+18 school sponsored by the Authority as an innovation school.]
+19 pursuant to which a public school, including, without limitation, a
+20 charter school or university school for profoundly gifted pupils,
+21 may obtain the approval of the Superintendent of Public
+22 Instruction to provide a program of innovation designed to
+23 achieve the purposes set forth in subsection 2. The regulations
+24 adopted pursuant to this subsection:
+25 (a) Must establish procedures for a public school to apply to
+26 the Superintendent of Public Instruction to provide a program of
+27 innovation at the public school;
+28 (b) Must establish the information that a public school must
+29 submit to the Superintendent of Public Instruction with an
+30 application to provide a program of innovation at the public
+31 school;
+32 (c) Must prescribe the criteria that a public school must satisfy
+33 to obtain the approval of the Superintendent of Public Instruction
+34 to provide a program of innovation at the public school;
+35 (d) Must require a public school within a school district to
+36 obtain the approval of the board of trustees of the school district to
+37 apply to provide a program of innovation at the public school,
+38 require a charter school to obtain the approval of its governing
+39 body to apply to provide a program of innovation at the charter
+40 school and require a university school for profoundly gifted pupils
+41 to obtain the approval of its governing body to apply to provide a
+42 program of innovation at the school;
+43 (e) Must establish a method by which a public school that is
+44 approved to provide a program of innovation at the public school
+45 may apply to the Superintendent of Public Instruction for a waiver
+-
+*SB76*
+
+– 10 –
+1 of any requirement of this title or the regulations adopted
+2 pursuant thereto as necessary or desirable to achieve the purposes
+3 set forth in subsection 2, and the criteria that a public school must
+4 satisfy to obtain such a waiver from the Superintendent of Public
+5 Instruction;
+6 (f) Must require the board of trustees of each school district to
+7 establish a method by which a public school within the school
+8 district that is approved to provide a program of innovation at the
+9 public school may apply to the board of trustees for a waiver of
+10 any requirement, rule or policy of the school district as necessary
+11 or desirable to achieve the purposes set forth in subsection 2, and
+12 the criteria that a public school must satisfy to obtain such a
+13 waiver;
+14 (g) Must establish heightened measures of accountability and
+15 reporting requirements for a public school that has been approved
+16 to provide a program of innovation at the public school; and
+17 (h) May contain any other provisions to implement programs
+18 of innovation at public schools and achieve the purposes set forth
+19 in subsection 2.
+20 2. The purpose of [an] a program of innovation [school] is to
+21 implement innovative educational practices , experimental
+22 academic programs or new school models that are designed to
+23 improve pupil achievement, increase educational equity and address
+24 specific challenges within the public school or community it serves.
+25 [2. A public school may be designated as an innovation school
+26 only if:
+27 (a) At least 25 percent of the staff assigned to the public school
+28 express interest in the designation;
+29 (b) More than 50 percent of the staff assigned to the public
+30 school vote in favor of the designation; and
+31 (c) Any collective bargaining rights and agreements remain in
+32 effect after the designation.
+33 3. To be designated as an innovation school, a public school
+34 must develop an innovation plan that:
+35 (a) Identifies specific challenges or barriers to pupil
+36 achievement and proposes evidence-based strategies to address
+37 those challenges or barriers;
+38 (b) Outlines measurable goals and performance benchmarks;
+39 (c) Details the autonomies requested, including, without
+40 limitation, autonomy in any or all of the following:
+41 (1) Curriculum;
+42 (2) Budgeting;
+43 (3) Staffing;
+44 (4) Scheduling; or
+45 (5) Professional development; and
+-
+*SB76*
+
+– 11 –
+1 (d) Describes methods for engaging stakeholders, including,
+2 without limitation, teachers, parents and community members in the
+3 development and implementation of the innovation plan.
+4 4. A public school that has developed an innovation plan
+5 pursuant to subsection 3 shall submit the innovation plan to the
+6 board of trustees of the school district or the State Public Charter
+7 School Authority, as applicable. The board of trustees or State
+8 Public Charter School Authority shall review the plan and, if the
+9 plan is satisfactory, designate the public school as an innovation
+10 school.
+11 5. The board of trustees or State Public Charter School
+12 Authority, as applicable, shall subject an innovation school to
+13 heightened measures of accountability to ensure that the proposed
+14 innovations lead to measurable improvements in pupil outcomes. An
+15 innovation school shall provide to the entity that designated the
+16 innovation school an annual progress report that includes, without
+17 limitation:
+18 (a) Performance of pupils on standardized assessments and other
+19 academic benchmarks;
+20 (b) Progress toward goals specified in the innovation plan; and
+21 (c) Stakeholder engagement and satisfaction metrics.
+22 6. The Department may revoke the designation of an
+23 innovation school if the innovation school fails to meet the
+24 performance benchmarks outlined in its innovation plan or does not
+25 comply with applicable laws and regulations.
+26 7. A group of innovation schools serving geographically
+27 proximate or thematically aligned populations of pupils may be
+28 designated as an innovation zone by the board of trustees of a school
+29 district or the State Public Charter School Authority, as applicable.
+30 The innovation schools within an innovation zone may collaborate
+31 on shared goals, resources and strategies while maintaining school-
+32 level autonomy as outlined in their respective innovation plans.
+33 8. The board of trustees of a school district or the sponsor of a
+34 charter school, as applicable, shall ensure that an innovation school
+35 has access to adequate resources to implement effectively its
+36 innovation plan. A pilot innovation school may apply for grants or
+37 other funding opportunities provided by the State or the Federal
+38 Government to support innovative educational practices.
+39 9. The pilot innovation school program established pursuant to
+40 this section may include:
+41 (a) Not more than three pilot innovation schools in each county
+42 whose population is 100,000 or more.
+43 (b) Not more than one pilot innovation school in each county
+44 whose population is less than 100,000.
+-
+*SB76*
+
+– 12 –
+1 10. The Department shall adopt regulations prescribing the
+2 method for reviewing and approving a pilot innovation school
+3 pursuant to subsection 3.]
+4 Sec. 7. NRS 389.0095 is hereby amended to read as follows:
+5 389.0095 1. The State Board shall adopt regulations that
+6 require each public school to establish and carry out a plan to
+7 identify pupils in grades 3 to 12, inclusive, for placement in more
+8 rigorous courses in mathematics, English language arts, science and
+9 social studies. The regulations must require a school to use the
+10 criterion-referenced examinations administered pursuant to NRS
+11 390.105 , course-embedded examinations or norm-referenced,
+12 nationally recognized examinations and any other methods
+13 determined appropriate by the State Board to identify pupils for
+14 such placement.
+15 2. If a pupil is identified for placement in a more rigorous
+16 course pursuant to subsection 1 and such a course is offered at the
+17 public school in which the pupil is enrolled:
+18 (a) The principal of the public school in which the pupil is
+19 enrolled shall provide to the parent or guardian of the pupil written
+20 notice that the pupil has been identified for such placement which
+21 must include, without limitation:
+22 (1) The subject area for which the pupil has been identified
+23 for such placement; and
+24 (2) A statement that the pupil will be placed in a more
+25 rigorous course in that subject area unless the parent or guardian
+26 submits to the principal a written notice of his or her objection to
+27 such placement.
+28 (b) The pupil must be placed in the more rigorous course unless
+29 the parent or guardian submits to the principal a written notice of his
+30 or her objection to such placement.
+31 3. The board of trustees of a school district or the governing
+32 body of a charter school shall establish a more rigorous course in
+33 mathematics, English language arts, science or social studies if:
+34 (a) There are sufficient numbers of pupils enrolled in the highest
+35 level of a course in that subject area offered in the school district or
+36 charter school who are identified for placement in a more rigorous
+37 course pursuant to subsection 1 to warrant the establishment of such
+38 a more rigorous course; and
+39 (b) The school district or charter school has sufficient financial
+40 resources to establish the course.
+41 4. A pupil may not be enrolled in a program of personalized
+42 competency-based learning for a course of study unless the pupil
+43 has been placed in the most rigorous course applicable to the
+44 pupil.
+-
+*SB76*
+
+– 13 –
+1 5. The provisions of this section must not be construed to
+2 require a school district or charter school to establish a course for
+3 which sufficient financial resources are not available.
+4 6. As used in this section, “personalized competency-based
+5 learning” means a system of learning by which a pupil advances
+6 to a higher level of learning when the pupil demonstrates mastery
+7 of or competency in a concept or skill, regardless of the time, place
+8 or pace at which the pupil progresses.
+9 Sec. 8. NRS 389.018 is hereby amended to read as follows:
+10 389.018 1. The following subjects are designated as the core
+11 academic subjects that must be taught, as applicable for grade
+12 levels, in all public schools, the Caliente Youth Center, the Nevada
+13 Youth Training Center and any other state facility for the detention
+14 of children that is operated pursuant to title 5 of NRS:
+15 (a) English language arts;
+16 (b) Mathematics;
+17 (c) Science; and
+18 (d) Social studies, which includes only the subjects of history,
+19 geography, economics, civics, financial literacy and multicultural
+20 education.
+21 2. Except as otherwise provided in this subsection, a pupil
+22 enrolled in a public high school must enroll in a minimum of:
+23 (a) Four units of credit in English language arts;
+24 (b) Four units of credit in mathematics, including, without
+25 limitation, Algebra I and geometry, or an equivalent course of study
+26 that integrates Algebra I and geometry;
+27 (c) Three units of credit in science, including two laboratory
+28 courses; and
+29 (d) Three units of credit in social studies, including, without
+30 limitation:
+31 (1) One-half unit of credit in American government;
+32 (2) Two units of credit in American history, world history or
+33 geography; and
+34 (3) One-half unit of credit in economics.
+35  [A] Except as otherwise provided in this subsection, a pupil is
+36 not required to enroll in the courses of study and credits required by
+37 this subsection if the pupil, the parent or legal guardian of the pupil
+38 and an administrator or a counselor at the school in which the pupil
+39 is enrolled mutually agree to a modified course of study for the
+40 pupil and that modified course of study satisfies at least the
+41 requirements for a standard high school diploma, an adjusted
+42 diploma or an alternative diploma, as applicable. Notwithstanding
+43 any other provision of law, a pupil must be enrolled in a course of
+44 study in which the pupil is required to be enrolled pursuant to this
+45 subsection for the entire period of time that would be necessary to
+-
+*SB76*
+
+– 14 –
+1 complete the course at any time during high school, unless the
+2 pupil is a pupil with a disability and, in accordance with his or her
+3 individualized education program or a plan developed in
+4 accordance with section 504 of the Rehabilitation Act of 1973, 29
+5 U.S.C. § 794, is exempted from the requirement to enroll in the
+6 courses of study and credits required by this subsection. A school
+7 district may authorize one or more public high schools in the school
+8 district to offer a combined course in American government and
+9 economics for one unit of credit which satisfies the requirements of
+10 subparagraphs (1) and (3) if the curriculum of an advanced
+11 placement course is used for American government in the combined
+12 course.
+13 3. Except as otherwise provided in this subsection, in addition
+14 to the core academic subjects, the following subjects must be taught
+15 as applicable for grade levels and to the extent practicable in all
+16 public schools, the Caliente Youth Center, the Nevada Youth
+17 Training Center and any other state facility for the detention of
+18 children that is operated pursuant to title 5 of NRS:
+19 (a) The arts;
+20 (b) Computer education and technology;
+21 (c) Health; and
+22 (d) Physical education.
+23  If the State Board requires the completion of course work in a
+24 subject area set forth in this subsection for graduation from high
+25 school or promotion to the next grade, a public school shall offer the
+26 required course work. Except as otherwise provided for a course of
+27 study in health prescribed by subsection 1 of NRS 389.021 and the
+28 instruction prescribed by subsection 1 of NRS 389.064, unless a
+29 subject is required for graduation from high school or promotion to
+30 the next grade, a charter school is not required to comply with this
+31 subsection.
+32 4. Instruction in health and physical education provided
+33 pursuant to subsection 3 must include, without limitation,
+34 instruction concerning the importance of annual physical
+35 examinations by a provider of health care and the appropriate
+36 response to unusual aches and pains.
+37 5. Except as otherwise provided in subsection 6, in addition to
+38 the courses of study and credits required by subsection 2, a pupil
+39 enrolled in a public high school must enroll in:
+40 (a) Any additional courses of study and credits required by the
+41 State Board to receive a college and career ready high school
+42 diploma, including, without limitation, the courses of study and
+43 credits required to receive one of the endorsements described in
+44 subsection 3 of NRS 390.605; or
+-
+*SB76*
+
+– 15 –
+1 (b) Any additional courses of study and credits required to
+2 receive a diploma that is awarded by a school district and is
+3 equivalent to or more rigorous than a college and career ready high
+4 school diploma.
+5 6. A pupil is not required to enroll in the courses of study and
+6 credits required by subsection 5 if:
+7 (a) After the pupil’s ninth grade year, the pupil and, to the extent
+8 practicable, the parent or legal guardian of the pupil consult with a
+9 counselor and, to the extent practicable, an administrator, at the
+10 school in which the pupil is enrolled and the pupil, counselor and, if
+11 applicable, the parent or legal guardian and administrator, mutually
+12 agree to a modified course of study for the pupil and that modified
+13 course of study satisfies at least the requirements for a standard high
+14 school diploma, an adjusted diploma or an alternative diploma, as
+15 applicable; or
+16 (b) The pupil is a pupil with a disability and, in accordance with
+17 his or her individualized education program or a plan developed in
+18 accordance with section 504 of the Rehabilitation Act of 1973, 29
+19 U.S.C. § 794, is exempted from the requirement to enroll in the
+20 courses of study and credits required by this subsection.
+21 7. As used in this section, “individualized education program”
+22 has the meaning ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+23 Sec. 9. NRS 389.171 is hereby amended to read as follows:
+24 389.171 1. A pupil may be granted credit for a specific
+25 course of study without having attended the regularly scheduled
+26 classes in the course if the specific course of study for which the
+27 pupil is seeking such credit is the most rigorous course of study
+28 applicable to the pupil and the pupil demonstrates his or her
+29 proficiency to meet the:
+30 (a) Objectives of the course through the pupil’s performance on
+31 an examination prescribed by the State Board;
+32 (b) Objectives of a particular area or areas of the course in
+33 which the pupil is deficient through the pupil’s performance on an
+34 examination developed by the principal and the pupil’s teacher who
+35 provides instruction in the course that is designed to measure the
+36 proficiency of the pupil in that particular area or areas; or
+37 (c) Objectives of the course through the pupil’s performance on
+38 an examination that the principal determines is as rigorous or more
+39 rigorous than the examination prescribed by the State Board
+40 pursuant to paragraph (a), including, without limitation, an advanced
+41 placement examination in the subject area of the course . [;
+42 (d) Objectives of the course through a portfolio of the pupil’s
+43 work;
+-
+*SB76*
+
+– 16 –
+1 (e) Objectives of a particular area or areas of the course through
+2 the pupil’s performance of a task that is designed to measure the
+3 proficiency of the pupil in that particular area or areas; or
+4 (f) Objectives of the course as measured against the criteria
+5 prescribed by the State Board pursuant to paragraph (d) of
+6 subsection 2.]
+7 2. The State Board shall adopt regulations that prescribe the:
+8 (a) Form on which a pupil may apply to the board of trustees of
+9 a school district in which the pupil attends school or the governing
+10 body of the charter school in which the pupil is enrolled to be
+11 granted credit pursuant to subsection 1;
+12 (b) Courses of study for which pupils may be granted credit
+13 pursuant to subsection 1;
+14 (c) Minimum score on the examination prescribed pursuant to
+15 paragraph (a) of subsection 1 that is required to demonstrate
+16 proficiency in a course; and
+17 (d) Criteria, other than the criteria described in paragraphs (a)
+18 [to (e), inclusive,] , (b) and (c) of subsection 1, that may be used to
+19 determine whether a pupil has achieved proficiency in a course [.] ,
+20 including, without limitation, the demonstration of mastery of or
+21 competency in a concept or skill in a program of personalized
+22 competency-based learning.
+23 3. As used in this section, “personalized competency-based
+24 learning” means a system of learning by which a pupil advances
+25 to a higher level of learning when the pupil demonstrates mastery
+26 of or competency in a concept or skill, regardless of the time, place
+27 or pace at which the pupil progresses.
+28 Sec. 10. NRS 392.018 is hereby amended to read as follows:
+29 392.018 1. The board of trustees of each school district shall
+30 prepare a written notice which identifies all the advanced placement
+31 courses, honors courses, international baccalaureate courses, dual
+32 credit courses, special education services, gifted and talented
+33 programs and any other educational programs available to pupils
+34 enrolled in the school district, including, without limitation, to the
+35 extent information is available, programs, including, without
+36 limitation, dual credit courses, offered by charter schools within the
+37 school district, which will assist in the advancement of the education
+38 of those pupils. The notice must:
+39 (a) Specify where those courses, services and programs are
+40 available within the school district;
+41 (b) Identify the grade level of pupils for which those courses,
+42 services and programs are available; [and]
+43 (c) Identify each state seal or endorsement established
+44 pursuant to subsection 1 of section 4 of this act that may be
+45 awarded to pupils enrolled in the school district upon graduation
+-
+*SB76*
+
+– 17 –
+1 from high school and where courses and programs required for
+2 each such state seal or endorsement are available within the
+3 school district; and
+4 (d) Be posted on the Internet website maintained by the school
+5 district.
+6 2. Each public school shall:
+7 (a) Prepare a written notice which identifies the courses,
+8 services and programs identified pursuant to subsection 1 that are
+9 available at that public school;
+10 (b) Post in one or more conspicuous places at the school a notice
+11 indicating the availability and location of a complete list of the
+12 courses, services and programs:
+13 (1) Available within the school district, as identified pursuant
+14 to subsection 1; and
+15 (2) Available at that public school, as identified pursuant to
+16 paragraph (a); and
+17 (c) Ensure that the notices prepared pursuant to this section are
+18 made available to the parents and legal guardians of pupils enrolled
+19 in the school:
+20 (1) At the beginning of each school year or upon a pupil’s
+21 enrollment in public school, as applicable, including, without
+22 limitation, at meetings of parent organizations at the school and by
+23 distribution with other information that is sent home with pupils.
+24 (2) At parent-teacher conferences.
+25 3. The notices prepared pursuant to subsection 1 and paragraph
+26 (a) of subsection 2 must be made available in such languages as the
+27 board of trustees of the school district deems necessary.
+28 Sec. 11. 1. The Department of Education shall conduct a
+29 study regarding the integration of instruction in the courses of study
+30 required for graduation from high school into programs of career
+31 and technical education and the ability of pupils enrolled in a
+32 program of career and technical education to earn credits required
+33 for graduation from high school through such integrated instruction.
+34 The study must include, without limitation, consideration of:
+35 (a) Research in, and models of, integrating instruction in
+36 academic courses of study into programs of career and technical
+37 education, including, without limitation, the program for integrating
+38 instruction in mathematics into programs of career and technical
+39 education that is known as “Math-in-CTE”;
+40 (b) Academic content that is inherent in the course work and
+41 standards of programs of career and technical education and the
+42 potential for developing blended standards of content such that
+43 instruction in the standards of academic content is provided by
+44 applying such standards to the technical skills developed in a
+45 program of career and technical education;
+-
+*SB76*
+
+– 18 –
+1 (c) The manner in which pupils enrolled in programs of career
+2 and technical education may earn units of credit for the completion
+3 of course work required for graduation from high school through the
+4 integration of instruction in academic content into programs of
+5 career and technical education; and
+6 (d) The availability of professional development and teacher
+7 preparation programs to provide training to teachers in the
+8 integration of instruction in academic content into a course of career
+9 and technical education, the timelines needed to develop standards
+10 of content that integrate instruction in academic content into a
+11 program of career and technical education, the ability to develop
+12 model curricula, the availability of high-quality instructional
+13 materials and whether a working group or subcommittee is
+14 necessary to further consider the integration of instruction in
+15 academic content into programs of career and technical education.
+16 2. In conducting the study required by this section, the
+17 Department of Education shall:
+18 (a) Convene working groups consisting of representatives of
+19 school districts and charter schools and persons with expertise in
+20 standards of academic content, tier 1 instruction, standards of
+21 content and instruction for programs of career and technical
+22 education, school counseling, special education and any other
+23 relevant subject matter;
+24 (b) Conduct research on national practices for integrating
+25 instruction in academic content into programs of career and
+26 technical education;
+27 (c) Conduct at least one listening session with the Commission
+28 on Innovation and Excellence in Education; and
+29 (d) Conduct at least one listening session with the Career
+30 Pathways Oversight Committee.
+31 3. The Department of Education shall provide to the State
+32 Board of Education:
+33 (a) Periodic updates regarding the progress and findings of the
+34 study conducted pursuant to this section and any recommendations
+35 resulting from the findings of the study; and
+36 (b) A final report describing all findings of the study conducted
+37 pursuant to this section and any recommendations, including,
+38 without limitation, any recommendations for legislation, resulting
+39 from those findings.
+40 4. As used in this section, “tier 1 instruction” means the core,
+41 universal instruction that all pupils receive at the foundational level
+42 before any supplemental supports are added to instruction.
+43 Sec. 12. NRS 388A.3934, 389.200, 389.210 and 389.230 are
+44 hereby repealed.
+-
+*SB76*
+
+– 19 –
+1 Sec. 13. NRS 388.591, 388.593, 388.5933, 388.5935,
+2 388.5937, 388.594, 388.5945, 388.596, 388.5962, 388.597 and
+3 388.5975 are hereby repealed.
+4 Sec. 14. 1. This section and sections 1 to 9, inclusive, 11 and
+5 12 of this act become effective on July 1, 2027.
+6 2. Sections 10 and 13 of this act become effective on the later
+7 of October 1, 2028, or the date on which regulations to establish
+8 each state seal or endorsement required by paragraphs (a) to (e),
+9 inclusive, of subsection 1 of section 4 of this act have become
+10 effective.
+LEADLINES OF REPEALED SECTIONS
+388.591 Establishment of Program; creation and delivery
+of State Seal of Biliteracy; participation in Program;
+regulations.
+388.593 Criteria for award of State Seal of Biliteracy.
+388.5933 Establishment of Program; creation and delivery
+of State Seal of Civics; participation in Program; regulations.
+388.5935 Criteria for award of State Seal of Civics.
+388.5937 Designation of Nevada Schools of Civic
+Excellence, Student Civic Leaders and Educator Civic Leaders;
+regulations.
+388.594 Establishment of Program; creation and delivery
+of State Seal of STEM; participation in Program; regulations.
+388.5945 Criteria for award of State Seal of STEM.
+388.596 Establishment of State Seal of Financial Literacy
+Program; creation and delivery of State Seal; participation in
+Program; professional development; regulations.
+388.5962 Criteria for award of State Seal of Financial
+Literacy.
+388.597 Establishment of Program; creation and delivery
+of State Seal of STEAM; participation in Program; regulations.
+388.5975 Criteria for award of State Seal of STEAM.
+388A.3934 Requirements to request establishment of
+experimental academic program or new school model in school;
+limitations on enrollment in such program or model; authority
+to seek expansion if program or model receives high rating of
+performance.
+389.200 “Competency-based education” defined.
+-
+*SB76*
+
+– 20 –
+389.210 Establishment of pilot program to provide
+competency-based education; regulations; requirements for
+schools selected to participate in program.
+389.230 Public campaign to raise awareness; meetings to
+inform superintendents of school districts; distribution of
+available money to carry out program.
+H
+-
+*SB76*

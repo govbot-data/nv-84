@@ -1,0 +1,940 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 12
+SENATE BILL NO. 12–COMMITTEE ON COMMERCE AND LABOR
+(ON BEHALF OF THE CANNABIS COMPLIANCE BOARD)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to cannabis.
+(BDR 56-147)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to cannabis; revising requirements concerning
+hold orders issued by an agent of the Cannabis
+Compliance Board; setting forth requirements concerning
+conditions constituting a substantial hazard to the public
+safety at a cannabis establishment; prohibiting, with
+certain exceptions, an image of fruit from being used on
+the packaging of cannabis or a cannabis product; revising
+requirements for advertising by a cannabis establishment;
+revising the list of items that a cannabis sales facility is
+authorized to sell; limiting the applicability of the
+requirement that the Board establish an electronic
+database containing certain information relating to testing;
+authorizing a cannabis consumption lounge to obtain
+cannabis or cannabis products from any adult-use
+cannabis establishment; exempting the Board from the
+requirement to reimburse the Legislative Counsel Bureau
+for the cost of examining and revising a permanent
+regulation; expanding the circumstances under which an
+enforcement agent of the Board has the powers of a peace
+officer; and providing other matters properly relating
+thereto.
+-
+*SB12*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 Existing law requires the Cannabis Compliance Board to adopt regulations
+2 setting forth procedures and requirements for the issuance of a hold order for
+3 cannabis or a cannabis product. Under existing law, the regulations must authorize
+4 an agent of the Board to issue a hold order only under circumstances in which
+5 cannabis or a cannabis product fails to satisfy a requirement set forth in the
+6 provisions of existing law governing cannabis or the regulations adopted pursuant
+7 thereto and constitutes a substantial hazard to the public health. (NRS 678A.455)
+8 Section 1 of this bill instead requires the regulations to authorize the issuance of a
+9 hold order only under circumstances in which cannabis or a cannabis product fails
+10 to satisfy a requirement set forth in any statute or regulation and constitutes a
+11 substantial hazard to the public health or public safety.
+12 Existing law additionally requires the regulations governing hold orders to
+13 require a hold order to be automatically terminated not later than 30 days after its
+14 issuance unless the Board extends the duration of the hold order after notice and a
+15 hearing and for good cause shown. (NRS 678A.455) Section 1 revises that
+16 requirement to require a hearing to be held before the extension of the duration of a
+17 hold order only if the cannabis establishment to which notice of the extension was
+18 provided requests the hearing.
+19 Existing law sets forth procedures by which an agent of the Board who finds a
+20 condition in the operation of a cannabis establishment which constitutes a
+21 substantial hazard to the public health may issue an order that may require the
+22 immediate suspension of the license and discontinuance of the operations of the
+23 cannabis establishment. (NRS 678B.3875) Existing law requires the Board to adopt
+24 certain regulations concerning substantial hazards to the public health which may
+25 exist at a cannabis establishment. Existing law defines “substantial hazard to the
+26 public health” for the purpose of those provisions to include certain specified
+27 conditions. (NRS 678B.387) Sections 2 and 3 of this bill: (1) expand the scope of
+28 those provisions to apply to substantial hazards to the public health or public safety,
+29 rather than only substantial hazards to the public health; and (2) define “substantial
+30 hazard to the public health or public safety” to include the conditions set forth
+31 under existing law concerning substantial hazards to the public health and also
+32 additional conditions relating to public safety.
+33 Existing law prohibits a cannabis establishment from using, among other
+34 images, an image of fruit in advertising by the establishment. (NRS 678B.520)
+35 Section 4 of this bill removes that prohibition. Section 5 of this bill, effective
+36 July 1, 2028, prohibits a cannabis product from being presented in packaging that
+37 contains an image of fruit, except that such an image is authorized to be used in the
+38 logo of the cannabis production facility which produced the product.
+39 Existing law sets forth the items that a cannabis sales facility may sell. (NRS
+40 678B.520) Existing law authorizes a food safety authority to exempt a food
+41 establishment from the provisions of existing law governing the permitting and
+42 regulation of food establishments under certain circumstances. (NRS 580.900)
+43 Section 4 authorizes a cannabis sales facility which has been so exempted to sell
+44 any food that does not contain THC or cannabidiol which is authorized pursuant to
+45 the exemption.
+46 Existing law requires a cannabis establishment to ensure that all advertising by
+47 the cannabis establishment contains such warnings as may be prescribed by the
+48 Board. (NRS 678B.520) Section 4 sets forth requirements concerning how such
+49 warnings must be displayed on the advertisement if the advertisement is displayed
+50 visually.
+51 Existing law requires the Board to develop, implement and maintain an
+52 electronic database whereby the public may obtain information relating to testing
+53 conducted on cannabis and cannabis products by cannabis independent testing
+54 laboratories which has been collected through computer software used for the
+-
+*SB12*
+
+– 3 –
+55 seed-to-sale tracking of cannabis and cannabis products. (NRS 678B.635) Section
+56 6 of this bill provides that those requirements apply only to the extent that: (1)
+57 money is available for the purpose of carrying out those requirements; and (2) the
+58 provider of the computer software used for the seed-to-sale tracking of cannabis
+59 and cannabis products adopted by the Board is able to make the computer software
+60 compatible with the electronic database for the purpose of carrying out those
+61 requirements.
+62 Under existing law, a cannabis consumption lounge may obtain cannabis or
+63 cannabis products for the purposes of resale or the production of ready-to-consume
+64 cannabis products only from: (1) for a retail cannabis consumption lounge, the
+65 adult-use cannabis retail store to which the lounge is attached or immediately
+66 adjacent; and (2) for an independent cannabis consumption lounge, an adult-use
+67 cannabis retail store with which the lounge has entered into a contract. (NRS
+68 678D.470, 678D.475) Sections 7 and 10 of this bill revise those requirements to
+69 instead allow a cannabis consumption lounge to obtain cannabis and cannabis
+70 products for the purposes of resale or the production of ready-to-consume cannabis
+71 products from any adult-use cannabis establishment.
+72 Existing law requires any state agency subject to the Nevada Administrative
+73 Procedure Act that intends to adopt, amend or repeal a permanent regulation to
+74 deliver a copy of the proposed regulation to the Legislative Counsel for
+75 examination and revisions. (NRS 233B.063) Existing law requires a state agency to
+76 reimburse the Legislative Counsel Bureau for the cost of the examination and
+77 revisions. (NRS 233B.0635) Section 8 of this bill exempts the Board from the
+78 requirement to pay such reimbursement costs.
+79 Existing law provides that a person designated as an enforcement agent by the
+80 Board is a peace officer for the purpose of the enforcement of the provisions of
+81 existing law governing cannabis, including, without limitation, the prevention of
+82 unlicensed cannabis sales. (NRS 289.355) Section 9 of this bill expands the
+83 circumstances under which such an enforcement agent has the powers of a peace
+84 officer.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 678A.455 is hereby amended to read as
+2 follows:
+3 678A.455 1. An agent of the Board may issue a hold order
+4 for cannabis or a cannabis product to prohibit a person from
+5 transferring or moving the cannabis or cannabis product subject to
+6 the order without the approval of the Board or an agent of the Board
+7 only in accordance with the regulations adopted by the Board
+8 pursuant to this section.
+9 2. The Board shall adopt regulations setting forth procedures
+10 and requirements for the issuance of a hold order for cannabis or a
+11 cannabis product. The regulations must:
+12 (a) Authorize an agent of the Board to issue a hold order only
+13 under circumstances in which cannabis or a cannabis product fails to
+14 satisfy a requirement set forth in [this title or the regulations adopted
+15 pursuant thereto] any statute or regulation and constitutes a
+16 substantial hazard to the public health [.] or public safety.
+-
+*SB12*
+
+– 4 –
+1 (b) Require that at or before the time of issuance of a hold order
+2 notice be provided to the cannabis establishment whose cannabis or
+3 cannabis product is subject to the hold order stating the reasons for
+4 the hold order.
+5 (c) Require a hold order to be automatically terminated not later
+6 than 30 days after its issuance unless the Board [, after notice and a
+7 hearing and for good cause shown,] extends the duration of the hold
+8 order [.] after:
+9 (1) Providing notice to the cannabis establishment whose
+10 cannabis or cannabis product is subject to the hold order of the
+11 intent of the Board to extend the duration of the hold order; and
+12 (2) If the cannabis establishment to which notice is
+13 provided pursuant to subparagraph (1) requests a hearing on the
+14 matter, showing good cause for the extension of the duration of
+15 the hold order at the hearing.
+16 (d) Set forth the circumstances under which a hold order may be
+17 terminated. Such circumstances must include, without limitation, for
+18 cannabis or a cannabis product subject to a hold order because of the
+19 failure of any test conducted by a cannabis independent testing
+20 laboratory, the passing of that test upon retesting of the cannabis or
+21 cannabis product.
+22 (e) Require the Board to publish guidelines concerning hold
+23 orders which are based on investigations conducted by the Board
+24 relating to such hold orders.
+25 3. A person shall not transfer or move any cannabis or cannabis
+26 product for which a hold order has been issued pursuant to the
+27 regulations adopted pursuant to this section without the approval of
+28 the Board or an agent of the Board.
+29 Sec. 2. NRS 678B.387 is hereby amended to read as follows:
+30 678B.387 1. The Board shall adopt regulations establishing:
+31 (a) Procedures pursuant to which a cannabis establishment must
+32 immediately discontinue operations and notify the Board upon
+33 becoming aware that a condition constituting a substantial hazard to
+34 the public health or public safety exists at the cannabis
+35 establishment. Such procedures must not require a cannabis
+36 establishment at which a substantial hazard to the public health or
+37 public safety exists to discontinue operations if the hazard affects a
+38 discrete area of the cannabis establishment and the Board has
+39 approved a plan to allow the cannabis establishment to continue
+40 operations in the areas of the cannabis establishment unaffected by
+41 the hazard.
+42 (b) Procedures and requirements for a cannabis establishment to
+43 resume operations after a substantial hazard to the public health or
+44 public safety has been found to exist at the cannabis establishment.
+-
+*SB12*
+
+– 5 –
+1 2. As used in this section, “substantial hazard to the public
+2 health [”] or public safety” means any of the following:
+3 (a) A fire or flood.
+4 (b) Interruption of electrical service for more than 2 hours.
+5 (c) Interruption of water service.
+6 (d) Interruption in the operation of any security system.
+7 (e) Sewage backup.
+8 [(e)] (f) The misuse of poisonous or toxic materials.
+9 [(f)] (g) The onset of an apparent food-borne illness outbreak.
+10 [(g)] (h) A gross insanitary occurrence or condition.
+11 [(h)] (i) The failure of a cannabis establishment to maintain
+12 all licenses required for the operation of the cannabis
+13 establishment.
+14 (j) Any other occurrence or condition that may endanger the
+15 public health [.] or public safety.
+16 Sec. 3. NRS 678B.3875 is hereby amended to read as follows:
+17 678B.3875 1. Whenever an agent of the Board finds a
+18 condition in the operation of a cannabis establishment which
+19 constitutes a substantial hazard to the public health or public safety
+20 as defined in NRS 678B.387, the agent may, without warning,
+21 notice or hearing, issue a written order to the licensee citing the
+22 condition, specifying the corrective action to be taken and
+23 specifying the time within which the action must be taken. Except as
+24 otherwise provided in subsection 3, the order may state that the
+25 license of the cannabis establishment is immediately suspended and
+26 all operations must be immediately discontinued. Any person to
+27 whom such an order is issued shall comply with it immediately.
+28 Upon written petition to the Board, the person must be afforded a
+29 hearing before a hearing officer as soon as possible, but not later
+30 than 14 days after the date on which the order was issued unless the
+31 Board and the licensee agree in writing to a longer period.
+32 2. Any licensee whose license has been suspended pursuant to
+33 subsection 1 may, at any time, make an application for a
+34 reinspection for reinstatement of the license. As soon as practicable,
+35 but not more than 2 business days following receipt of a written
+36 request, including a statement signed by the applicant that in the
+37 opinion of the applicant the conditions causing the suspension of the
+38 license have been corrected, the Board shall make a reinspection. If
+39 the applicant is complying with all applicable requirements of this
+40 title and the regulations adopted pursuant thereto, the license must
+41 be reinstated.
+42 3. An order issued by an agent of the Board pursuant to
+43 subsection 1 must not order the immediate suspension of the license
+44 for the cannabis establishment and the immediate discontinuance of
+45 the operations of the cannabis establishment if the Board has
+-
+*SB12*
+
+– 6 –
+1 approved the continued operation of the cannabis establishment or,
+2 while the agent of the Board is on the premises of the cannabis
+3 establishment:
+4 (a) The condition is immediately corrected; or
+5 (b) The licensee presents to the agent of the Board a plan for the
+6 continued operation of the cannabis establishment and the agent of
+7 the Board approves the plan.
+8 Sec. 4. NRS 678B.520 is hereby amended to read as follows:
+9 678B.520 1. Each cannabis establishment shall, in
+10 consultation with the Board, cooperate to ensure that all cannabis
+11 products offered for sale:
+12 (a) Are labeled clearly and unambiguously:
+13 (1) As cannabis with the words “THIS PRODUCT
+14 CONTAINS CANNABIS” in bold type. The provisions of this
+15 subparagraph do not apply if those words in bold type are included
+16 on the packaging of the cannabis product.
+17 (2) As required by the provisions of this chapter, chapters
+18 678C and 678D of NRS and the regulations adopted by the Board.
+19 (b) Are not presented in packaging that contains an
+20 anthropomorphic image or an image of a cartoon character, mascot,
+21 action figure, balloon or toy, except that such an item may appear in
+22 the logo of the cannabis production facility which produced the
+23 product.
+24 (c) Are regulated and sold on the basis of the concentration of
+25 THC in the products and not by weight.
+26 (d) Are packaged and labeled in such a manner as to allow
+27 tracking by way of an inventory control system.
+28 (e) Are not packaged and labeled in a manner which is modeled
+29 after a brand of products primarily consumed by or marketed to
+30 children.
+31 (f) Are labeled in a manner or presented in packaging which
+32 indicates the amount of THC in the product, measured in
+33 milligrams, and includes a statement that the product contains
+34 cannabis and its potency was tested with an allowable variance of
+35 the amount determined by the Board by regulation.
+36 (g) Are not labeled or marketed as candy.
+37 (h) Are labeled with or presented in packaging that includes:
+38 (1) The words “Keep out of reach of children”;
+39 (2) A list of all ingredients used in the cannabis product;
+40 (3) A list of all major food allergens in the cannabis product;
+41 and
+42 (4) Any other information the Board may require by
+43 regulation.
+44 2. A cannabis production facility shall not produce cannabis
+45 products in any form that:
+-
+*SB12*
+
+– 7 –
+1 (a) Is or appears to be a lollipop.
+2 (b) Bears the likeness or contains characteristics of a real or
+3 fictional person, animal or fruit, including, without limitation, a
+4 caricature, cartoon or artistic rendering.
+5 (c) Contains an anthropomorphic image.
+6 (d) Is modeled after a brand of products primarily consumed by
+7 or marketed to children.
+8 (e) Is made by applying concentrated cannabis, as defined in
+9 NRS 453.042, to a commercially available candy or snack food item
+10 other than dried fruit, nuts or granola.
+11 3. A cannabis production facility shall:
+12 (a) Seal any cannabis product that consists of cookies or
+13 brownies in a bag or other container which is not transparent.
+14 (b) Maintain a hand washing area with hot water, soap and
+15 disposable towels which is located away from any area in which
+16 cannabis products are cooked or otherwise prepared.
+17 (c) Require each person who handles cannabis products to
+18 restrain his or her hair, wear clean clothing and keep his or her
+19 fingernails neatly trimmed.
+20 (d) Package all cannabis products produced by the cannabis
+21 production facility on the premises of the cannabis production
+22 facility.
+23 4. A cannabis establishment shall not engage in advertising that
+24 in any way makes cannabis or cannabis products appeal to children,
+25 including, without limitation, advertising which uses an
+26 anthropomorphic image or an image of a cartoon character, mascot,
+27 action figure, balloon [, fruit] or toy.
+28 5. Each cannabis sales facility shall offer for sale containers for
+29 the storage of cannabis and cannabis products which lock and are
+30 designed to prohibit children from unlocking and opening the
+31 container.
+32 6. A cannabis sales facility shall:
+33 (a) Convey to each purchaser of cannabis or cannabis products
+34 the following information in a manner prescribed by the Board:
+35 (1) To keep cannabis and cannabis products out of the reach
+36 of children;
+37 (2) That cannabis products can cause severe illness in
+38 children;
+39 (3) That allowing children to ingest cannabis or cannabis
+40 products or storing cannabis or cannabis products in a location
+41 which is accessible to children may result in an investigation by an
+42 agency which provides child welfare services or criminal
+43 prosecution for child abuse or neglect;
+44 (4) That the intoxicating effects of edible cannabis products
+45 may be delayed by 2 hours or more and users of edible cannabis
+-
+*SB12*
+
+– 8 –
+1 products should initially ingest a small amount of the product, then
+2 wait at least 120 minutes before ingesting any additional amount of
+3 the product;
+4 (5) That pregnant women should consult with a physician
+5 before ingesting cannabis or cannabis products;
+6 (6) That ingesting cannabis or cannabis products with
+7 alcohol or other drugs, including prescription medication, may result
+8 in unpredictable levels of impairment and that a person should
+9 consult with a physician before doing so;
+10 (7) That cannabis or cannabis products can impair
+11 concentration, coordination and judgment and a person should not
+12 operate a motor vehicle while under the influence of cannabis or
+13 cannabis products; and
+14 (8) That ingestion of any amount of cannabis or cannabis
+15 products before driving may result in criminal prosecution for
+16 driving under the influence.
+17 (b) Enclose all cannabis and cannabis products in opaque, child-
+18 resistant packaging upon sale.
+19 7. A cannabis sales facility shall allow any person who is at
+20 least 21 years of age to enter the premises of the cannabis sales
+21 facility.
+22 8. If the food safety authority, as defined in NRS 580.080,
+23 where a cannabis production facility, cannabis sales facility or
+24 cannabis consumption lounge which sells edible cannabis products
+25 is located requires persons who handle food at a food establishment
+26 to obtain certification, the cannabis production facility, cannabis
+27 sales facility or cannabis consumption lounge shall ensure that at
+28 least one employee maintains such certification.
+29 9. A cannabis production facility may sell a commodity or
+30 product made using hemp, as defined in NRS 557.160, or containing
+31 cannabidiol to a cannabis sales facility.
+32 10. In addition to any other product authorized by the
+33 provisions of this title, a cannabis sales facility may sell:
+34 (a) Any commodity or product made using hemp, as defined in
+35 NRS 557.160;
+36 (b) Any commodity or product containing cannabidiol with a
+37 THC concentration of not more than 0.3 percent; [and]
+38 (c) If the cannabis sales facility is exempt from the provisions
+39 of chapter 580 of NRS pursuant to NRS 580.900, any food which
+40 does not contain THC or cannabidiol and which is authorized
+41 pursuant to the exemption; and
+42 (d) Any other product specified by regulation of the Board.
+43 11. A cannabis establishment:
+44 (a) Shall not engage in advertising which contains any statement
+45 or illustration that:
+-
+*SB12*
+
+– 9 –
+1 (1) Is false or misleading;
+2 (2) Promotes overconsumption of cannabis or cannabis
+3 products;
+4 (3) Depicts the actual consumption of cannabis or cannabis
+5 products; or
+6 (4) Depicts a child or other person who is less than 21 years
+7 of age consuming cannabis or cannabis products or objects
+8 suggesting the presence of a child, including, without limitation,
+9 toys, characters or cartoons, or contains any other depiction which is
+10 designed in any manner to be appealing to or encourage
+11 consumption of cannabis or cannabis products by a person who is
+12 less than 21 years of age.
+13 (b) Shall not advertise in any publication or on radio, television
+14 or any other medium if 30 percent or more of the audience of that
+15 medium is reasonably expected to be persons who are less than 21
+16 years of age.
+17 (c) Shall not place an advertisement:
+18 (1) Within 1,000 feet of a public or private school,
+19 playground, public park or library, but may maintain such an
+20 advertisement if it was initially placed before the school,
+21 playground, public park or library was located within 1,000 feet of
+22 the location of the advertisement;
+23 (2) On or inside of a motor vehicle used for public
+24 transportation or any shelter for public transportation;
+25 (3) At a sports event to which persons who are less than 21
+26 years of age are allowed entry; or
+27 (4) At an entertainment event if it is reasonably estimated
+28 that 30 percent or more of the persons who will attend that event are
+29 less than 21 years of age.
+30 (d) Shall not advertise or offer any cannabis or cannabis product
+31 as “free” or “donated” without a purchase.
+32 (e) Shall ensure that all advertising by the cannabis
+33 establishment contains such warnings as may be prescribed by the
+34 Board . [, which] Such warnings must [include,] :
+35 (1) Include, without limitation, the following words:
+36 [(1)] (I) “Keep out of reach of children”; and
+37 [(2)] (II) “For use only by adults 21 years of age and older.”
+38 (2) For an advertisement that is displayed visually, be
+39 prominently displayed directly on the advertisement in a clear and
+40 conspicuous manner, including, without limitation, in a legible
+41 type that contrasts with the typography, layout and color of all
+42 other materials on the advertisement.
+43 (f) Shall ensure that all advertising by the cannabis
+44 establishment contains:
+45 (1) The name of the cannabis establishment; and
+-
+*SB12*
+
+– 10 –
+1 (2) Except as otherwise provided in subsection 12, the adult-
+2 use cannabis establishment license number or medical cannabis
+3 establishment license number of the cannabis establishment or any
+4 other unique identifier assigned to the cannabis establishment by the
+5 Board.
+6 12. A cannabis establishment that holds more than one license
+7 may satisfy the requirement set forth in subparagraph (2) of
+8 paragraph (f) of subsection 11 if the cannabis establishment includes
+9 in all advertising conducted by the cannabis establishment:
+10 (a) Any one of the adult-use cannabis establishment license
+11 numbers or medical cannabis establishment license numbers of the
+12 cannabis establishment; or
+13 (b) Any one unique identifier assigned to the cannabis
+14 establishment by the Board.
+15 13. Nothing in subsection 11 shall be construed to prohibit a
+16 local government, pursuant to chapter 244, 268 or 278 of NRS, from
+17 adopting an ordinance for the regulation of advertising relating to
+18 cannabis which is more restrictive than the provisions of subsection
+19 11 relating to:
+20 (a) The number, location and size of signs, including, without
+21 limitation, any signs carried or displayed by a natural person;
+22 (b) Handbills, pamphlets, cards or other types of advertisements
+23 that are distributed to the general public, excluding an advertisement
+24 placed in a newspaper of general circulation, trade publication or
+25 other form of print media;
+26 (c) Any stationary or moving display that is located on or near
+27 the premises of a cannabis establishment; and
+28 (d) The content of any advertisement used by a cannabis
+29 establishment if the ordinance sets forth specific prohibited content
+30 for such an advertisement.
+31 14. If a cannabis establishment engages in advertising for
+32 which it is required to determine the percentage of persons who are
+33 less than 21 years of age and who may reasonably be expected to
+34 view or hear the advertisement, the cannabis establishment shall
+35 maintain documentation for not less than 5 years after the date on
+36 which the advertisement is first broadcasted, published or otherwise
+37 displayed that demonstrates the manner in which the cannabis
+38 establishment determined the reasonably expected age of the
+39 audience for that advertisement.
+40 15. To the extent that they are inconsistent or otherwise
+41 conflict with the regulations adopted by the Board pursuant to NRS
+42 678D.480, the requirements of this section pertaining to cannabis
+43 products do not apply to ready-to-consume cannabis products
+44 prepared and sold by a cannabis consumption lounge.
+-
+*SB12*
+
+– 11 –
+1 16. In addition to any other penalties provided for by law, the
+2 Board may impose a civil penalty upon a cannabis establishment
+3 that violates the provisions of subsection 11 or 14 as follows:
+4 (a) For the first violation in the immediately preceding 2 years, a
+5 civil penalty not to exceed $1,250.
+6 (b) For the second violation in the immediately preceding 2
+7 years, a civil penalty not to exceed $2,500.
+8 (c) For the third violation in the immediately preceding 2 years,
+9 a civil penalty not to exceed $5,000.
+10 (d) For the fourth violation in the immediately preceding 2
+11 years, a civil penalty not to exceed $10,000.
+12 17. As used in this section:
+13 (a) “Anthropomorphic image” means any image, including,
+14 without limitation, a caricature, cartoon or artistic rendering, in
+15 which human characteristics are attributed to an animal, plant or
+16 other object or which uses similar anthropomorphic techniques.
+17 (b) “Motor vehicle used for public transportation” does not
+18 include a taxicab, as defined in NRS 706.124.
+19 Sec. 5. NRS 678B.520 is hereby amended to read as follows:
+20 678B.520 1. Each cannabis establishment shall, in
+21 consultation with the Board, cooperate to ensure that all cannabis
+22 products offered for sale:
+23 (a) Are labeled clearly and unambiguously:
+24 (1) As cannabis with the words “THIS PRODUCT
+25 CONTAINS CANNABIS” in bold type. The provisions of this
+26 subparagraph do not apply if those words in bold type are included
+27 on the packaging of the cannabis product.
+28 (2) As required by the provisions of this chapter, chapters
+29 678C and 678D of NRS and the regulations adopted by the Board.
+30 (b) Are not presented in packaging that contains an
+31 anthropomorphic image or an image of a cartoon character, mascot,
+32 action figure, balloon , fruit or toy, except that such an item may
+33 appear in the logo of the cannabis production facility which
+34 produced the product.
+35 (c) Are regulated and sold on the basis of the concentration of
+36 THC in the products and not by weight.
+37 (d) Are packaged and labeled in such a manner as to allow
+38 tracking by way of an inventory control system.
+39 (e) Are not packaged and labeled in a manner which is modeled
+40 after a brand of products primarily consumed by or marketed to
+41 children.
+42 (f) Are labeled in a manner or presented in packaging which
+43 indicates the amount of THC in the product, measured in
+44 milligrams, and includes a statement that the product contains
+-
+*SB12*
+
+– 12 –
+1 cannabis and its potency was tested with an allowable variance of
+2 the amount determined by the Board by regulation.
+3 (g) Are not labeled or marketed as candy.
+4 (h) Are labeled with or presented in packaging that includes:
+5 (1) The words “Keep out of reach of children”;
+6 (2) A list of all ingredients used in the cannabis product;
+7 (3) A list of all major food allergens in the cannabis product;
+8 and
+9 (4) Any other information the Board may require by
+10 regulation.
+11 2. A cannabis production facility shall not produce cannabis
+12 products in any form that:
+13 (a) Is or appears to be a lollipop.
+14 (b) Bears the likeness or contains characteristics of a real or
+15 fictional person, animal or fruit, including, without limitation, a
+16 caricature, cartoon or artistic rendering.
+17 (c) Contains an anthropomorphic image.
+18 (d) Is modeled after a brand of products primarily consumed by
+19 or marketed to children.
+20 (e) Is made by applying concentrated cannabis, as defined in
+21 NRS 453.042, to a commercially available candy or snack food item
+22 other than dried fruit, nuts or granola.
+23 3. A cannabis production facility shall:
+24 (a) Seal any cannabis product that consists of cookies or
+25 brownies in a bag or other container which is not transparent.
+26 (b) Maintain a hand washing area with hot water, soap and
+27 disposable towels which is located away from any area in which
+28 cannabis products are cooked or otherwise prepared.
+29 (c) Require each person who handles cannabis products to
+30 restrain his or her hair, wear clean clothing and keep his or her
+31 fingernails neatly trimmed.
+32 (d) Package all cannabis products produced by the cannabis
+33 production facility on the premises of the cannabis production
+34 facility.
+35 4. A cannabis establishment shall not engage in advertising that
+36 in any way makes cannabis or cannabis products appeal to children,
+37 including, without limitation, advertising which uses an
+38 anthropomorphic image or an image of a cartoon character, mascot,
+39 action figure, balloon or toy.
+40 5. Each cannabis sales facility shall offer for sale containers for
+41 the storage of cannabis and cannabis products which lock and are
+42 designed to prohibit children from unlocking and opening the
+43 container.
+44 6. A cannabis sales facility shall:
+-
+*SB12*
+
+– 13 –
+1 (a) Convey to each purchaser of cannabis or cannabis products
+2 the following information in a manner prescribed by the Board:
+3 (1) To keep cannabis and cannabis products out of the reach
+4 of children;
+5 (2) That cannabis products can cause severe illness in
+6 children;
+7 (3) That allowing children to ingest cannabis or cannabis
+8 products or storing cannabis or cannabis products in a location
+9 which is accessible to children may result in an investigation by an
+10 agency which provides child welfare services or criminal
+11 prosecution for child abuse or neglect;
+12 (4) That the intoxicating effects of edible cannabis products
+13 may be delayed by 2 hours or more and users of edible cannabis
+14 products should initially ingest a small amount of the product, then
+15 wait at least 120 minutes before ingesting any additional amount of
+16 the product;
+17 (5) That pregnant women should consult with a physician
+18 before ingesting cannabis or cannabis products;
+19 (6) That ingesting cannabis or cannabis products with
+20 alcohol or other drugs, including prescription medication, may result
+21 in unpredictable levels of impairment and that a person should
+22 consult with a physician before doing so;
+23 (7) That cannabis or cannabis products can impair
+24 concentration, coordination and judgment and a person should not
+25 operate a motor vehicle while under the influence of cannabis or
+26 cannabis products; and
+27 (8) That ingestion of any amount of cannabis or cannabis
+28 products before driving may result in criminal prosecution for
+29 driving under the influence.
+30 (b) Enclose all cannabis and cannabis products in opaque, child-
+31 resistant packaging upon sale.
+32 7. A cannabis sales facility shall allow any person who is at
+33 least 21 years of age to enter the premises of the cannabis sales
+34 facility.
+35 8. If the food safety authority, as defined in NRS 580.080,
+36 where a cannabis production facility, cannabis sales facility or
+37 cannabis consumption lounge which sells edible cannabis products
+38 is located requires persons who handle food at a food establishment
+39 to obtain certification, the cannabis production facility, cannabis
+40 sales facility or cannabis consumption lounge shall ensure that at
+41 least one employee maintains such certification.
+42 9. A cannabis production facility may sell a commodity or
+43 product made using hemp, as defined in NRS 557.160, or containing
+44 cannabidiol to a cannabis sales facility.
+-
+*SB12*
+
+– 14 –
+1 10. In addition to any other product authorized by the
+2 provisions of this title, a cannabis sales facility may sell:
+3 (a) Any commodity or product made using hemp, as defined in
+4 NRS 557.160;
+5 (b) Any commodity or product containing cannabidiol with a
+6 THC concentration of not more than 0.3 percent;
+7 (c) If the cannabis sales facility is exempt from the provisions of
+8 chapter 580 of NRS pursuant to NRS 580.900, any food which does
+9 not contain THC or cannabidiol and which is authorized pursuant to
+10 the exemption; and
+11 (d) Any other product specified by regulation of the Board.
+12 11. A cannabis establishment:
+13 (a) Shall not engage in advertising which contains any statement
+14 or illustration that:
+15 (1) Is false or misleading;
+16 (2) Promotes overconsumption of cannabis or cannabis
+17 products;
+18 (3) Depicts the actual consumption of cannabis or cannabis
+19 products; or
+20 (4) Depicts a child or other person who is less than 21 years
+21 of age consuming cannabis or cannabis products or objects
+22 suggesting the presence of a child, including, without limitation,
+23 toys, characters or cartoons, or contains any other depiction which is
+24 designed in any manner to be appealing to or encourage
+25 consumption of cannabis or cannabis products by a person who is
+26 less than 21 years of age.
+27 (b) Shall not advertise in any publication or on radio, television
+28 or any other medium if 30 percent or more of the audience of that
+29 medium is reasonably expected to be persons who are less than 21
+30 years of age.
+31 (c) Shall not place an advertisement:
+32 (1) Within 1,000 feet of a public or private school,
+33 playground, public park or library, but may maintain such an
+34 advertisement if it was initially placed before the school,
+35 playground, public park or library was located within 1,000 feet of
+36 the location of the advertisement;
+37 (2) On or inside of a motor vehicle used for public
+38 transportation or any shelter for public transportation;
+39 (3) At a sports event to which persons who are less than 21
+40 years of age are allowed entry; or
+41 (4) At an entertainment event if it is reasonably estimated
+42 that 30 percent or more of the persons who will attend that event are
+43 less than 21 years of age.
+44 (d) Shall not advertise or offer any cannabis or cannabis product
+45 as “free” or “donated” without a purchase.
+-
+*SB12*
+
+– 15 –
+1 (e) Shall ensure that all advertising by the cannabis
+2 establishment contains such warnings as may be prescribed by the
+3 Board. Such warnings must:
+4 (1) Include, without limitation, the following words:
+5 (I) “Keep out of reach of children”; and
+6 (II) “For use only by adults 21 years of age and older.”
+7 (2) For an advertisement that is displayed visually, be
+8 prominently displayed directly on the advertisement in a clear and
+9 conspicuous manner, including, without limitation, in a legible type
+10 that contrasts with the typography, layout and color of all other
+11 materials on the advertisement.
+12 (f) Shall ensure that all advertising by the cannabis
+13 establishment contains:
+14 (1) The name of the cannabis establishment; and
+15 (2) Except as otherwise provided in subsection 12, the adult-
+16 use cannabis establishment license number or medical cannabis
+17 establishment license number of the cannabis establishment or any
+18 other unique identifier assigned to the cannabis establishment by the
+19 Board.
+20 12. A cannabis establishment that holds more than one license
+21 may satisfy the requirement set forth in subparagraph (2) of
+22 paragraph (f) of subsection 11 if the cannabis establishment includes
+23 in all advertising conducted by the cannabis establishment:
+24 (a) Any one of the adult-use cannabis establishment license
+25 numbers or medical cannabis establishment license numbers of the
+26 cannabis establishment; or
+27 (b) Any one unique identifier assigned to the cannabis
+28 establishment by the Board.
+29 13. Nothing in subsection 11 shall be construed to prohibit a
+30 local government, pursuant to chapter 244, 268 or 278 of NRS, from
+31 adopting an ordinance for the regulation of advertising relating to
+32 cannabis which is more restrictive than the provisions of subsection
+33 11 relating to:
+34 (a) The number, location and size of signs, including, without
+35 limitation, any signs carried or displayed by a natural person;
+36 (b) Handbills, pamphlets, cards or other types of advertisements
+37 that are distributed to the general public, excluding an advertisement
+38 placed in a newspaper of general circulation, trade publication or
+39 other form of print media;
+40 (c) Any stationary or moving display that is located on or near
+41 the premises of a cannabis establishment; and
+42 (d) The content of any advertisement used by a cannabis
+43 establishment if the ordinance sets forth specific prohibited content
+44 for such an advertisement.
+-
+*SB12*
+
+– 16 –
+1 14. If a cannabis establishment engages in advertising for
+2 which it is required to determine the percentage of persons who are
+3 less than 21 years of age and who may reasonably be expected to
+4 view or hear the advertisement, the cannabis establishment shall
+5 maintain documentation for not less than 5 years after the date on
+6 which the advertisement is first broadcasted, published or otherwise
+7 displayed that demonstrates the manner in which the cannabis
+8 establishment determined the reasonably expected age of the
+9 audience for that advertisement.
+10 15. To the extent that they are inconsistent or otherwise
+11 conflict with the regulations adopted by the Board pursuant to NRS
+12 678D.480, the requirements of this section pertaining to cannabis
+13 products do not apply to ready-to-consume cannabis products
+14 prepared and sold by a cannabis consumption lounge.
+15 16. In addition to any other penalties provided for by law, the
+16 Board may impose a civil penalty upon a cannabis establishment
+17 that violates the provisions of subsection 11 or 14 as follows:
+18 (a) For the first violation in the immediately preceding 2 years, a
+19 civil penalty not to exceed $1,250.
+20 (b) For the second violation in the immediately preceding 2
+21 years, a civil penalty not to exceed $2,500.
+22 (c) For the third violation in the immediately preceding 2 years,
+23 a civil penalty not to exceed $5,000.
+24 (d) For the fourth violation in the immediately preceding 2
+25 years, a civil penalty not to exceed $10,000.
+26 17. As used in this section:
+27 (a) “Anthropomorphic image” means any image, including,
+28 without limitation, a caricature, cartoon or artistic rendering, in
+29 which human characteristics are attributed to an animal, plant or
+30 other object or which uses similar anthropomorphic techniques.
+31 (b) “Motor vehicle used for public transportation” does not
+32 include a taxicab, as defined in NRS 706.124.
+33 Sec. 6. NRS 678B.635 is hereby amended to read as follows:
+34 678B.635 1. [The] Except as otherwise provided in
+35 subsection 4, the Board shall develop, implement and maintain an
+36 electronic database whereby the public may obtain information
+37 relating to testing conducted on cannabis and cannabis products by
+38 cannabis independent testing laboratories which has been collected
+39 through computer software used for the seed-to-sale tracking of
+40 cannabis and cannabis products. Such a database must:
+41 (a) Contain the final results of all testing performed on cannabis
+42 or a cannabis product by a cannabis independent testing laboratory
+43 which have been collected through computer software used for the
+44 seed-to-sale tracking of cannabis and cannabis products;
+45 (b) Be electronically secure and accessible to the public; and
+-
+*SB12*
+
+– 17 –
+1 (c) Present the information contained in the database in a format
+2 that is exportable.
+3 2. The Board shall adopt regulations as it determines are
+4 necessary for the administration of the database required by
+5 subsection 1. Such regulations must ensure that:
+6 (a) The information required to be contained in the database
+7 pursuant to paragraph (a) of subsection 1 is uploaded to the database
+8 and made available to the public in a timely manner after it has been
+9 collected through computer software used for the seed-to-sale
+10 tracking of cannabis and cannabis products; and
+11 (b) The information contained in the database is presented in a
+12 format that is easily accessible to the public.
+13 3. The Board shall, on or before January 1 of each odd-
+14 numbered year, submit a report to the Director of the Legislative
+15 Counsel Bureau for transmittal to the next regular session of the
+16 Legislature which details the amount of data uploaded to the
+17 database required by subsection 1 and the statistical relevance of
+18 such data as it pertains to cannabis independent testing laboratories
+19 in this State.
+20 4. The provisions of this section apply only to the extent that:
+21 (a) Money is available to carry out the provisions of this
+22 section; and
+23 (b) The provider of the computer software used for the seed-to-
+24 sale tracking of cannabis and cannabis products adopted by the
+25 Board is able to make the computer software compatible with the
+26 electronic database required by subsection 1 for the purpose of
+27 carrying out the provisions of this section.
+28 Sec. 7. NRS 678D.470 is hereby amended to read as follows:
+29 678D.470 1. A [retail] cannabis consumption lounge may:
+30 (a) Obtain from [the] an adult-use cannabis [retail store to which
+31 the retail cannabis consumption lounge is attached or immediately
+32 adjacent:] establishment:
+33 (1) Single-use cannabis products for the purposes of resale;
+34 and
+35 (2) Cannabis or cannabis products for the purposes of
+36 producing ready-to-consume cannabis products;
+37 (b) Sell single-use cannabis products obtained pursuant to
+38 paragraph (a) to customers of the [retail] cannabis consumption
+39 lounge; and
+40 (c) Prepare ready-to-consume cannabis products using cannabis
+41 obtained pursuant to paragraph (a) and sell such products to
+42 customers of the cannabis consumption lounge.
+43 2. A [retail] cannabis consumption lounge shall ensure that
+44 only single-use cannabis products or ready-to-consume cannabis
+-
+*SB12*
+
+– 18 –
+1 products that were purchased from the [retail] cannabis consumption
+2 lounge are consumed in the lounge.
+3 Sec. 8. NRS 233B.0635 is hereby amended to read as follows:
+4 233B.0635 1. Except as otherwise provided in this section,
+5 each agency which submits a regulation for examination and
+6 revision pursuant to subsection 1 or 2 of NRS 233B.063 shall
+7 reimburse the Legislative Counsel Bureau for the cost of the
+8 examination and revision. The Legislative Commission shall
+9 establish the amount of reimbursement required pursuant to this
+10 subsection.
+11 2. The reimbursement required pursuant to subsection 1:
+12 (a) Must be an hourly fee for each hour spent by employees of
+13 the Legal Division of the Legislative Counsel Bureau in examining
+14 and revising the regulation. The hourly fee must not exceed the
+15 average hourly salary of the persons whose salaries are reimbursed
+16 pursuant to this section.
+17 (b) Must be established at a rate calculated to generate the
+18 amount approved in the budget of the Legislative Counsel Bureau
+19 for such reimbursement.
+20 (c) Must not be charged to [agencies] :
+21 (1) Agencies whose budgets are supported entirely from the
+22 State General Fund.
+23 (2) The Cannabis Compliance Board.
+24 Sec. 9. NRS 289.355 is hereby amended to read as follows:
+25 289.355 1. A person designated as an enforcement agent by
+26 the Cannabis Compliance Board [is a] who has been certified by the
+27 Peace Officers’ Standards and Training Commission has the
+28 powers of a peace officer [for] :
+29 (a) For the purpose of the enforcement of the provisions of
+30 [title] :
+31 (1) Title 56 of NRS [, including, without limitation, the
+32 prevention of unlicensed] and the regulations adopted pursuant
+33 thereto;
+34 (2) Chapters 372A, 439, 557, 586 and 598 of NRS involving
+35 a crime that involves cannabis [sales.] , hemp, cannabidiol or any
+36 derivative or synthetic equivalent of those substances;
+37 (3) When exercised in coordination with the Office of the
+38 Secretary of State, chapters 90 and 91 of NRS involving a crime
+39 that involves fraudulent conduct relating to cannabis or the
+40 cannabis industry;
+41 (4) Chapters 205 and 207 of NRS involving a crime against
+42 the property of a cannabis establishment; and
+43 (5) Any other laws of this State involving the prevention of
+44 unlicensed cannabis activity.
+-
+*SB12*
+
+– 19 –
+1 (b) When, during the performance of his or her official duties
+2 pursuant to title 56 of NRS:
+3 (1) A felony, gross misdemeanor or misdemeanor is
+4 committed or attempted in the agent’s presence; or
+5 (2) The agent is given reasonable cause to believe that a
+6 person has committed a felony or gross misdemeanor outside of
+7 the agent’s presence.
+8 (c) For the purpose of protecting members of the Cannabis
+9 Compliance Board and providing security at meetings of the
+10 Cannabis Compliance Board and Cannabis Advisory Commission.
+11 2. Nothing in this section shall be construed as limiting,
+12 superseding or depriving any law enforcement agency or peace
+13 officer who is not an enforcement agent described in subsection 1
+14 of any authority or jurisdiction to enforce any of the provisions
+15 specified in this section or any other laws of the State of Nevada.
+16 Sec. 10. NRS 678D.475 is hereby repealed.
+17 Sec. 11. 1. This section and sections 1 to 4, inclusive, and 6
+18 to 10, inclusive, of this act become effective on July 1, 2027.
+19 2. Section 5 of this act becomes effective on July 1, 2028.
+TEXT OF REPEALED SECTION
+678D.475 Independent cannabis consumption lounge:
+Requirement to enter into contract with adult-use cannabis
+retail store; authorized acts concerning acquisition, preparation
+and sale of single-use and ready-to-consume cannabis products;
+requirement to ensure only single-use or ready-to-consume
+cannabis products purchased from lounge are consumed in
+lounge; submission of contract to Board.
+1. An independent cannabis consumption lounge shall enter
+into a contract with one or more adult-use cannabis retail stores to
+sell to the independent cannabis consumption lounge:
+(a) Single-use cannabis products for the purpose of resale; and
+(b) Cannabis and cannabis products for the purpose of preparing
+ready-to-consume cannabis products.
+2. An independent cannabis consumption lounge which has
+entered into a contract pursuant to subsection 1 may:
+(a) Sell single-use cannabis products obtained pursuant to
+subsection 1 to customers of the independent cannabis consumption
+lounge; and
+(b) Prepare ready-to-consume cannabis products using cannabis
+and cannabis products obtained pursuant to subsection 1 and sell
+-
+*SB12*
+
+– 20 –
+such products to customers of the independent cannabis
+consumption lounge.
+3. An independent cannabis consumption lounge shall ensure
+that only single-use cannabis products or ready-to-consume
+cannabis products that were purchased from the independent
+cannabis consumption lounge are consumed in the lounge.
+4. The Board may require an independent cannabis
+consumption lounge to submit a contract entered into pursuant to
+subsection 1 to the Board for review.
+H
+-
+*SB12*

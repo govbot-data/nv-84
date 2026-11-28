@@ -1,0 +1,478 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE (§ 22)
+A.B. 59
+ASSEMBLY BILL NO. 59–COMMITTEE ON REVENUE
+(ON BEHALF OF THE LIEUTENANT GOVERNOR)
+PREFILED NOVEMBER 12, 2026
+____________
+Referred to Committee on Revenue
+SUMMARY—Establishes provisions relating to agriculture.
+(BDR 18-424)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to agriculture; requiring the Commission on
+Tourism to develop and administer a grant program
+relating to agritourism; defining certain terms relating to
+agritourism; requiring the Director of the State
+Department of Agriculture to adopt regulations
+establishing the types of businesses that qualify as
+agritourism; requiring the Department to carry out certain
+marketing and outreach duties relating to agritourism;
+establishing certain provisions relating to the liability of
+operators of businesses engaged in agritourism; revising
+provisions governing certification as an actual producer of
+certain farm products; making appropriations; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law creates the Commission on Tourism in the Department of Tourism
+2 and Cultural Affairs, which is charged with carrying out certain duties relating to
+3 the promotion of tourism and travel in this State and oversees a grant program for
+4 the development of projects relating to tourism. (NRS 231.8117, 231.8121,
+5 231.8127, 231.8171-231.8179) Section 1 of this bill requires the Commission to
+6 develop and administer a grant program for businesses that are engaged in or wish
+7 to engage in agritourism in this State. Section 23 of this bill makes an appropriation
+8 to the Commission for this grant program to award grants.
+9 Sections 1 and 6 of this bill define “agritourism” as the combination of
+10 agriculture, horticulture or viticulture with tourism to attract members of the
+11 general public to visit a business for enjoyment, education, recreation or
+-
+*AB59*
+
+– 2 –
+12 participation in agritourism activities. Sections 1 and 7 of this bill define
+13 “agritourism activity” as an activity offered by a business engaged in agritourism
+14 that invites members of the general public to view or participate in activities
+15 relating to agriculture, horticulture or viticulture.
+16 Section 2 of this bill applies the definitions in existing law relating to the
+17 Department of Tourism and Cultural Affairs to section 1.
+18 Existing law creates the Fund for Tourism and Cultural Affairs to support the
+19 operations of the Department of Tourism and Cultural Affairs in carrying out
+20 certain duties under existing law. (NRS 231.8141) Section 3 of this bill provides
+21 that the money in the Fund may also be used to support the Department of Tourism
+22 and Cultural Affairs in carrying out any duties under section 1.
+23 Existing law creates the State Department of Agriculture and charges the
+24 Department with administering various duties relating to agriculture, livestock and
+25 food and other commodities. (Titles 49, 50 and 51 of NRS, NRS 561.035) Section
+26 17 of this bill requires the Director of the Department to adopt regulations
+27 establishing the types of businesses that qualify as agritourism. Sections 8-16 of
+28 this bill define certain other terms relating to agritourism.
+29 Section 18 of this bill requires the Department to: (1) develop opportunities for
+30 businesses engaged in or that wish to engage in agritourism; (2) develop marketing
+31 campaigns for agritourism and agritourism activities in this State; and (3) provide
+32 support and outreach to businesses engaged in or that wish to engage in
+33 agritourism. Section 18 also requires the Director to employ a qualified
+34 professional to assist the Department in carrying out these duties. Section 24 of this
+35 bill makes appropriations to the Department: (1) to carry out duties relating to the
+36 marketing and development of agritourism in this State; (2) for membership in an
+37 organization relating to agritourism and attendance at the convention of the
+38 organization; and (3) for the salary of the qualified professional assisting the
+39 Department required by section 18.
+40 Section 20 of this bill requires an operator of a business engaged in agritourism
+41 to post certain warning signs at the entrance of the business and at the site of any
+42 agritourism activities and include in every contract offered or entered into by the
+43 operator certain language that warns the reader that: (1) agritourism activities have
+44 inherent risks; (2) failure to follow the written instructions for the agritourism
+45 activity may result in limiting or extinguishing the reader’s right to sue; and (3) the
+46 reader is not assuming certain risks when participating in an agricultural activity.
+47 Section 21 of this bill provides that an operator of a business engaged in
+48 agritourism is not liable for any injury, loss, damage or death to a person or the
+49 personal property of a person that results from the inherent risks of an agritourism
+50 activity if the operator has posted the warning signs and included the warning
+51 language and instructions for the agritourism activity in any contracts, as required
+52 by section 20. Section 19 of this bill sets forth the inherent risks of an agritourism
+53 activity for the purposes of sections 20 and 21.
+54 Existing law requires the State Department of Agriculture to adopt regulations
+55 which require a person who is an actual producer of farm products other than any
+56 livestock, livestock product or poultry to obtain certification as an actual producer
+57 of farm products, which are defined to include all agricultural, horticultural,
+58 viticultural and vegetable products of the soil. (NRS 576.0155, 576.128) Under
+59 existing law, a person who obtains such a certification is exempt from certain taxes
+60 or fees imposed by a county, city or town relating to the issuance of certain
+61 licenses, fees imposed for certain permits to sell or offer to sell certain farm
+62 products and fees for certain inspections relating to the sale of or offer to sell such
+63 farm products. (NRS 576.128) Section 22 of this bill also requires such regulations
+64 to include certification as an actual producer of value-added farm products, which
+65 is defined, with certain exceptions, as a food item manufactured or prepared from a
+66 raw farm product that was grown in soil or in or on any other medium at a business
+-
+*AB59*
+
+– 3 –
+67 engaged in agriculture, horticulture or viticulture. As a result of this change, a
+68 person who obtains such a certification as an actual producer of value-added farm
+69 products would also be exempt from such taxes and fees.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 231 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. The Commission on Tourism shall, subject to the
+4 availability of money appropriated for such purpose, develop and
+5 administer a grant program to award grants to businesses engaged
+6 in or that wish to engage in agritourism in this State.
+7 2. The Commission shall adopt regulations to carry out the
+8 provisions of this section. The regulations must prescribe, without
+9 limitation:
+10 (a) The criteria for eligibility to receive a grant from the grant
+11 program; and
+12 (b) Procedures for the submission and review of applications
+13 to receive money from the grant program.
+14 3. In adopting the regulations required pursuant to
+15 subsection 2, the Commission shall consult with the Department of
+16 Agriculture to establish the types of businesses which qualify as
+17 agritourism.
+18 4. As used in this section:
+19 (a) “Agritourism” means the combination of agriculture,
+20 horticulture or viticulture with tourism by a business, such as a
+21 farm, ranch or apiary, to attract members of the general public to
+22 visit the business for enjoyment, education, recreation or
+23 participation in agritourism activities. The term does not include
+24 any business which grows, farms, acquires, cultivates, processes,
+25 produces, delivers, transports, supplies or sells cannabis, cannabis
+26 products, hemp or a commodity or product made using hemp.
+27 (b) “Agritourism activity” means any activity offered by a
+28 business engaged in agritourism, regardless of whether there is a
+29 charge for the activity, that invites members of the general public
+30 to view or participate in activities relating to agriculture,
+31 horticulture or viticulture, including, without limitation, farming,
+32 ranching, beekeeping, harvest-your-own operations, farm stands
+33 and the sale of any farm products or value-added farm products at
+34 the site of the business, overnight farm or ranch stays, activities
+35 relating to natural resources, camping, brewing, wine-making,
+36 distilling, barrel-aging, preparing food items, farm-to-fork events
+37 and other food tastings.
+38 (c) “Apiary” has the meaning ascribed to it in NRS 552.0851.
+-
+*AB59*
+
+– 4 –
+1 (d) “Cannabis” has the meaning ascribed to it in
+2 NRS 678A.085.
+3 (e) “Cannabis product” has the meaning ascribed to it in
+4 NRS 678A.120.
+5 (f) “Farm products” has the meaning ascribed to it in
+6 NRS 576.0155.
+7 (g) “Farm-to-fork event” has the meaning ascribed to it in
+8 NRS 580.030.
+9 (h) “Hemp” has the meaning ascribed to it in NRS 557.160.
+10 (i) “Value-added farm product” means a food item
+11 manufactured or prepared from a raw farm product that was
+12 grown in soil or in or on any other medium at a business engaged
+13 in agriculture, horticulture or viticulture. The term does not
+14 include alcoholic beverages or any product manufactured or
+15 prepared from livestock or poultry.
+16 Sec. 2. NRS 231.8111 is hereby amended to read as follows:
+17 231.8111 As used in NRS 231.8111 to 231.8179, inclusive,
+18 and section 1 of this act, unless the context otherwise requires, the
+19 words and terms defined in NRS 231.8113 and 231.8115 have the
+20 meanings ascribed to them in those sections.
+21 Sec. 3. NRS 231.8141 is hereby amended to read as follows:
+22 231.8141 1. The Fund for Tourism and Cultural Affairs is
+23 hereby created in the State Treasury, to be administered by the
+24 Director.
+25 2. Money in the Fund must be used to support the operations of
+26 the Department in administering the provisions of NRS 231.8111 to
+27 231.8179, inclusive [.] , and section 1 of this act. The money in the
+28 Fund must remain in the Fund and does not revert to the State
+29 General Fund at the end of any fiscal year.
+30 3. Claims against the Fund must be paid as other claims against
+31 the State are paid.
+32 4. Interest and income earned on money in the Fund must be
+33 credited to the Fund.
+34 Sec. 4. Title 49 of NRS is hereby amended by adding thereto a
+35 new chapter to consist of the provisions set forth as sections 5 to 21,
+36 inclusive, of this act.
+37 Sec. 5. As used in sections 5 to 21, inclusive, of this act,
+38 unless the context otherwise requires, the words and terms defined
+39 in sections 6 to 16, inclusive, of this act, have the meanings
+40 ascribed to them in those sections.
+41 Sec. 6. “Agritourism” means the combination of agriculture,
+42 horticulture or viticulture with tourism by a business, such as a
+43 farm, ranch or apiary, to attract members of the general public to
+44 visit the business for enjoyment, education, recreation or
+45 participation in agritourism activities. The term does not include
+-
+*AB59*
+
+– 5 –
+1 any business which grows, farms, acquires, cultivates, processes,
+2 produces, delivers, transports, supplies or sells cannabis, cannabis
+3 products, hemp or a commodity or product made using hemp.
+4 Sec. 7. “Agritourism activity” means any activity offered by a
+5 business engaged in agritourism, regardless of whether there is a
+6 charge for the activity, that invites members of the general public
+7 to view or participate in activities relating to agriculture,
+8 horticulture or viticulture, including, without limitation, farming,
+9 ranching, beekeeping, harvest-your-own operations, farm stands
+10 and the sale of any farm products or value-added farm products at
+11 the site of the business, overnight farm or ranch stays, activities
+12 relating to natural resources, camping, brewing, wine-making,
+13 distilling, barrel-aging, preparing food items, farm-to-fork events
+14 and other food tastings.
+15 Sec. 8. “Apiary” has the meaning ascribed to it in
+16 NRS 552.0851.
+17 Sec. 9. “Cannabis” has the meaning ascribed to it in
+18 NRS 678A.085.
+19 Sec. 10. “Cannabis product” has the meaning ascribed to it
+20 in NRS 678A.120.
+21 Sec. 11. “Department” means the State Department of
+22 Agriculture.
+23 Sec. 12. “Director” means the Director of the Department.
+24 Sec. 13. “Farm products” has the meaning ascribed to it in
+25 NRS 576.0155.
+26 Sec. 14. “Farm-to-fork event” has the meaning ascribed to it
+27 in NRS 580.030.
+28 Sec. 15. “Hemp” has the meaning ascribed to it in
+29 NRS 557.160.
+30 Sec. 16. “Value-added farm product” means a food item
+31 manufactured or prepared from a raw farm product that was
+32 grown in soil or in or on any other medium at a business engaged
+33 in agriculture, horticulture or viticulture. The term does not
+34 include alcoholic beverages or any product manufactured or
+35 prepared from livestock or poultry.
+36 Sec. 17. 1. The Director shall adopt regulations
+37 establishing the types of businesses that qualify as agritourism for
+38 the purposes of sections 5 to 19, inclusive, of this act which must
+39 include, without limitation, farms, ranches, apiaries and other
+40 outdoor businesses that offer agritourism activities, such as
+41 wineries, breweries, distilleries, event venues, cottage food
+42 operations, craft food operations and businesses that offer
+43 overnight camping on the premises.
+44 2. The regulations adopted by the Director pursuant to
+45 subsection 1 must:
+-
+*AB59*
+
+– 6 –
+1 (a) Distinguish between a farm that grows and sells plants
+2 produced on the farm to the public and a retail operation that sells
+3 plants grown at a different location at the retail business; and
+4 (b) Ensure that a farm that grows and sells plants produced on
+5 the farm qualifies as agritourism.
+6 3. As used in this section:
+7 (a) “Cottage food operation” has the meaning ascribed to it in
+8 NRS 585.710.
+9 (b) “Craft food operation” has the meaning ascribed to it in
+10 NRS 587.693.
+11 Sec. 18. 1. The Department shall:
+12 (a) Develop opportunities for businesses engaged in or that
+13 wish to engage in agritourism in this State;
+14 (b) Develop marketing campaigns to promote agritourism and
+15 agritourism activities in this State;
+16 (c) Provide outreach and support to businesses engaged in or
+17 that wish to engage in agritourism in this State; and
+18 (d) Coordinate with the Department of Tourism and Cultural
+19 Affairs in carrying out the duties set forth in this subsection.
+20 2. To assist in carrying out the duties set forth in subsection
+21 1, the Director shall employ a full-time qualified professional and
+22 determine the qualifications, duties and compensation of the
+23 professional. Such employee is in the classified service of the
+24 State.
+25 Sec. 19. For the purposes of sections 20 and 21 of this act,
+26 the inherent risks of an agritourism activity include, without
+27 limitation:
+28 1. Any dangers or conditions that are an integral part of the
+29 agritourism activity, including, without limitation, surface and
+30 subsurface conditions, the natural condition of the land,
+31 vegetation or water, the behavior of wild or domestic animals and
+32 the ordinary dangers of structures or equipment used in farming
+33 and ranching operations; and
+34 2. The potential for a participant to act in a negligent manner
+35 that may contribute to injury, loss, damage or death to a
+36 participant or the personal property of the participant or other
+37 participants, including, without limitation, failing to follow
+38 instructions given by an operator of a business engaged in
+39 agritourism or failing to exercise reasonable caution while
+40 participating in an agritourism activity.
+41 Sec. 20. 1. An operator of a business engaged in
+42 agritourism shall prominently post and maintain warning signs in
+43 a clearly visible location at the entrance of the business and at the
+44 site of any agritourism activity offered by the business to members
+45 of the general public. The warning signs must, without limitation:
+-
+*AB59*
+
+– 7 –
+1 (a) Be written in black letters, with each letter not less than 1
+2 inch in height;
+3 (b) Include the language set forth in subsection 3; and
+4 (c) Comply with any applicable requirements of the Americans
+5 with Disabilities Act of 1990, 42 U.S.C. §§ 12101 et seq.
+6 2. Every contract entered into by an operator of a business
+7 engaged in agritourism on or off the site and every contract
+8 offered by an operator at the location of any agritourism activity
+9 must:
+10 (a) Contain in clearly readable print the language set forth
+11 subsection 3;
+12 (b) Include a written description of any of the following which
+13 the operator of the business has actual knowledge of or reasonably
+14 should know, as applicable:
+15 (1) Every dangerous condition of the vegetation, water,
+16 surface or subsurface of the land and structures of and equipment
+17 used at the site of the agritourism activity; and
+18 (2) Whether any wild or domestic animal at the site of the
+19 agritourism activity has a dangerous propensity;
+20 (c) Include written instructions for participating in the
+21 agritourism activity; and
+22 (d) Be signed by a participant of any agritourism activity
+23 before the participant engages in the agritourism activity.
+24 3. Every warning sign posted pursuant to subsection 1 and
+25 contract subject to the provisions of subsection 2 must include the
+26 following language:
+27
+28 WARNING
+29 Please note that agritourism activities may cause you to be
+30 exposed to the inherent risks of agritourism activities.
+31 Failure to follow the written instructions provided by our
+32 employees or agents may result in serious injury or even
+33 death and, if you suffer an injury while engaged in an
+34 agritourism activity, may result in limiting or extinguishing
+35 your right to sue. You are not assuming any risk of injury
+36 from or consenting to any tortious act of the agritourism
+37 business or its employees or agents or any risk of injury
+38 caused by a defective product.
+39 Sec. 21. 1. Except as otherwise provided in subsection 3, an
+40 operator of a business engaged in agritourism is not liable for an
+41 injury, loss, damage or death to a participant or the personal
+42 property of a participant resulting from any inherent risk of an
+43 activity offered by the business if the warnings required pursuant
+44 to section 20 of this act are posted and the warnings and
+-
+*AB59*
+
+– 8 –
+1 instructions are included in any contracts in accordance with the
+2 requirements of that section.
+3 2. An operator of a business engaged in agritourism may
+4 claim as an affirmative defense that an injury, loss, damage or
+5 death to a participant or the personal property of a participant
+6 resulted exclusively from an inherent risk of an agritourism
+7 activity offered by the business and the warning was posted and
+8 instructions provided in accordance with the requirements of
+9 section 20 of this act.
+10 3. Nothing in this section shall be construed to prevent or
+11 limit the liability of an operator of a business engaged in
+12 agritourism:
+13 (a) If the operator:
+14 (1) Commits or omits an act if the act or omission
+15 constitutes negligence or other tortious conduct and that act or
+16 omission was a legal cause of injury to a participant or the
+17 personal property of a participant;
+18 (2) Has actual knowledge or reasonably should have
+19 known of a dangerous condition on the land, vegetation, water or
+20 structures of or equipment used at the site of the agritourism
+21 activity or the dangerous propensity of a particular animal located
+22 at the site of such agritourism activity and does not make the
+23 danger known to the participant in writing, as required by
+24 subsection 2 of section 20 of this act, and the danger proximately
+25 causes an injury, loss, damage or death to a participant or the
+26 personal property of a participant; or
+27 (3) Fails to comply with any requirement set forth in
+28 section 20 of this act; or
+29 (b) In an action based upon a claim of a defective product or
+30 an abnormally dangerous activity.
+31 Sec. 22. NRS 576.128 is hereby amended to read as follows:
+32 576.128 1. The Department shall adopt regulations pursuant
+33 to which a person who is an actual producer of farm products , other
+34 than any livestock, livestock product , [or] poultry or value-added
+35 farm products, must obtain certification as an actual producer of
+36 farm products [.] or value-added farm products. The regulations
+37 may include provisions for the certification by reciprocity of a
+38 person who holds a similar certification from another jurisdiction
+39 where the requirements for that certification are substantially equal
+40 to the requirements in this State.
+41 2. The Department may impose fees for the certification of a
+42 person as an actual producer of farm products or value-added farm
+43 products specified in subsection 1 and any inspections necessary for
+44 that certification. The fees must be set in an amount which
+-
+*AB59*
+
+– 9 –
+1 approximates the cost to the Department of performing those
+2 services and activities.
+3 3. A person who obtains certification pursuant to this section is
+4 exempt from any:
+5 (a) Tax or other fee imposed pursuant to NRS 244.335, 266.355,
+6 subsection 7 of NRS 266.600, NRS 268.095, 269.170 or 269.175,
+7 relating to the issuance of any license to sell or offer to sell, in its
+8 natural and unprocessed state directly to any consumer, restaurant or
+9 grocery store, farm products or value-added farm products
+10 specified in subsection 1 for which the person has obtained
+11 certification pursuant to this section.
+12 (b) Fee imposed for:
+13 (1) The issuance of a permit pursuant to the provisions of
+14 chapter 580 of NRS to sell or offer to sell, in its natural and
+15 unprocessed state directly to any consumer, restaurant or grocery
+16 store, farm products or value-added farm products specified in
+17 subsection 1 for which the person has obtained certification pursuant
+18 to this section; or
+19 (2) Any inspection conducted pursuant to the provisions of
+20 chapter 580 of NRS relating to such a sale or offer to sell.
+21 4. As used in this section, “value-added farm product” means
+22 a food item manufactured or prepared from a raw farm product
+23 that was grown in soil or in or on any other medium at a business
+24 engaged in agriculture, horticulture or viticulture. The term does
+25 not include alcoholic beverages or any product manufactured or
+26 prepared from livestock or poultry.
+27 Sec. 23. 1. There is hereby appropriated from the State
+28 General Fund to the Commission on Tourism the sum of $50,000
+29 for the grant program created by section 1 of this act to award grants
+30 to businesses engaged in or that wish to engage in agritourism.
+31 2. Any remaining balance of the appropriation made by
+32 subsection 1 must not be committed for expenditure after June 30,
+33 2029, by the entity to which the appropriation is made or any entity
+34 to which money from the appropriation is granted or otherwise
+35 transferred in any manner, and any portion of the appropriated
+36 money remaining must not be spent for any purpose after
+37 September 21, 2029, by either the entity to which the money was
+38 appropriated or the entity to which the money was subsequently
+39 granted or transferred, and must be reverted to the State General
+40 Fund on or before September 21, 2029.
+41 Sec. 24. 1. There is hereby appropriated from the State
+42 General Fund to the State Department of Agriculture:
+43 (a) The sum of $47,500 for:
+-
+*AB59*
+
+– 10 –
+1 (1) Developing opportunities, marketing campaigns and
+2 providing outreach and support relating to agritourism pursuant to
+3 section 18 of this act; and
+4 (2) Membership in NAFDMA International Agritourism
+5 Association and to attend the convention held by NAFDMA
+6 International Agritourism Association.
+7 (b) The sum of $173,760 for the salary and costs related to the
+8 employment of the qualified professional employed by the Director
+9 of the Department pursuant to section 18 of this act.
+10 2. Any remaining balance of the appropriation made by
+11 subsection 1 must not be committed for expenditure after June 30,
+12 2029, by the entity to which the appropriation is made or any entity
+13 to which money from the appropriation is granted or otherwise
+14 transferred in any manner, and any portion of the appropriated
+15 money remaining must not be spent for any purpose after
+16 September 21, 2029, by either the entity to which the money was
+17 appropriated or the entity to which the money was subsequently
+18 granted or transferred, and must be reverted to the State General
+19 Fund on or before September 21, 2029.
+20 Sec. 25. 1. This section becomes effective upon passage and
+21 approval.
+22 2. Sections 1 to 18, inclusive, 23 and 24 of this act become
+23 effective on July 1, 2027.
+24 3. Sections 19 to 22, inclusive, of this act become effective:
+25 (a) Upon passage and approval for the purpose of adopting any
+26 regulations and performing any other preparatory administrative
+27 tasks that are necessary to carry out the provisions of this act; and
+28 (b) On July 1, 2028, for all other purposes.
+H
+-
+*AB59*

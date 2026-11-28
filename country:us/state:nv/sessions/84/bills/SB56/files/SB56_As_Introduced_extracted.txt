@@ -1,0 +1,256 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 56
+SENATE BILL NO. 56–COMMITTEE ON
+GROWTH AND INFRASTRUCTURE
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 12, 2026
+____________
+Referred to Committee on Growth and Infrastructure
+SUMMARY—Revises provisions relating to public utilities.
+(BDR 58-536)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public utilities; establishing requirements for
+the consideration of public comments in proceedings
+before the Public Utilities Commission of Nevada;
+revising provisions governing the composition and
+qualifications of the members of the Commission;
+revising provisions governing judicial review of final
+decisions of the Commission; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law generally requires that all hearings and meetings conducted by the
+2 Public Utilities Commission of Nevada be open to the public. (NRS 703.110)
+3 Existing law also requires the Commission and certain utilities that supply
+4 electricity in this State to conduct consumer sessions and to solicit comments from
+5 the public concerning certain matters relating to public utilities. (NRS 704.069,
+6 704.744) Section 1 of this bill requires: (1) the Commission to fully consider all
+7 comments, criticisms and data from the public in any proceeding before the
+8 Commission, including, without limitation, those submitted during a consumer
+9 session; and (2) the Commission to include in its final decision a brief description
+10 of and a reasoned response to any such comment, criticism or data that raises an
+11 issue material to the proceeding.
+12 Existing law provides that the Commission consists of three Commissioners
+13 appointed by the Governor. Existing law also: (1) requires each Commissioner to
+14 have at least 2 years of experience in certain fields; and (2) prohibits more than two
+15 Commissioners from belonging to the same political party or having experience in
+16 the same field. (NRS 703.030) Section 2 of this bill: (1) increases the number of
+-
+*SB56*
+
+– 2 –
+17 Commissioners from three to six; (2) requires three Commissioners to have at least
+18 2 years of experience in consumer protection; (3) increases from two to three the
+19 maximum number of Commissioners who may be members of the same political
+20 party or have experience in the same field; and (4) prohibits more than two
+21 Commissioners from having been an employee of the Commission for more than a
+22 cumulative period of 365 days before their appointment.
+23 Existing law entitles any party of record to a proceeding before the
+24 Commission to judicial review of a final decision of the Commission upon
+25 the exhaustion of all administrative remedies. Existing law also: (1) prescribes the
+26 courts in which a petition for judicial review may be filed; (2) requires a party of
+27 record who desires to participate in the judicial review to file a statement of intent
+28 to participate in the petition for judicial review; (3) requires a petitioner seeking
+29 judicial review to serve and file a memorandum of points and authorities within 30
+30 days after the Commission gives written notice that the record of the proceeding
+31 under review has been filed with the court; (4) requires the Commission and any
+32 other respondents to serve and file a reply memorandum of points and authorities
+33 within 30 days after service of the petitioner’s memorandum; and (5) prohibits the
+34 filing of further memoranda and requires the parties to be ready for a hearing upon
+35 20 days’ notice. (NRS 703.373) Section 3 of this bill authorizes the Regulatory
+36 Operations Staff of the Commission and the Bureau of Consumer Protection in the
+37 Office of the Attorney General to file a petition for judicial review in any county in
+38 this State. Section 3 also requires a party of record who files a statement of intent to
+39 participate in judicial review to indicate whether the party supports, opposes or
+40 expresses no position on the petition for judicial review. Finally, section 3: (1)
+41 expands the requirement to serve and file a memorandum of points and authorities
+42 within 30 days to include any party of record that filed a statement of intent to
+43 participate in support of the petition for judicial review; (2) expands the
+44 requirement to serve and file a response memorandum within 30 days after service
+45 of the memorandum of authorities to include any party of record that filed a
+46 statement of intent to participate in opposition to the position; (3) eliminates the
+47 prohibition against further memoranda and instead authorizes the petitioner and
+48 parties of record in support of the petition to serve and file a reply memorandum
+49 within 20 days after service of the response memorandum; and (4) replaces the
+50 requirement that the parties be ready for a hearing upon 20 days’ notice with
+51 procedures authorizing any party of record to request a hearing within 14 days after
+52 service of the reply memorandum.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 703 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. In any proceeding before the Commission, the Commission
+4 shall consider fully all comments, criticisms and data submitted by
+5 the public, including, without limitation, comments, criticisms and
+6 data submitted during a consumer session held pursuant to NRS
+7 704.069 or 704.744.
+8 2. The Commission shall include in its final decision a brief
+9 description of and a reasoned response addressing all comments,
+10 criticisms and data submitted pursuant to subsection 1 that raise
+11 an issue of fact or law, or a technical, economic or public interest
+-
+*SB56*
+
+– 3 –
+1 issue, and that is material to the proceeding before the
+2 Commission. The Commission may address substantially similar
+3 comments, criticisms or data collectively, provided that the
+4 response addresses the material issues raised by those comments,
+5 criticisms or data. The number of persons submitting substantially
+6 similar comments, criticisms or data must not be considered in
+7 determining whether the comment, criticism or data is material to
+8 the proceeding before the Commission.
+9 Sec. 2. NRS 703.030 is hereby amended to read as follows:
+10 703.030 1. The Commission consists of [three] six
+11 Commissioners appointed by the Governor for terms of 4 years.
+12 2. The Governor shall appoint as members of the Commission
+13 :
+14 (a) Three persons who have at least 2 years of experience in one
+15 or more of the following fields:
+16 [(a)] (1) Accounting.
+17 [(b)] (2) Business administration.
+18 [(c)] (3) Finance or economics.
+19 [(d)] (4) Administrative law.
+20 [(e)] (5) Professional engineering.
+21 (b) Three persons who have at least 2 years of experience in
+22 consumer protection.
+23 3. Not more than [two] three of the Commissioners may be:
+24 (a) Members of the same political party.
+25 (b) From the same field of experience.
+26 4. Not more than two of the Commissioners may have been
+27 an employee of the Commission a cumulative period of more than
+28 365 days before appointment to the Commission.
+29 5. As used in this section, “experience in consumer
+30 protection” means experience representing, assisting, promoting
+31 or protecting the rights and interests of consumers while employed
+32 by or in connection with:
+33 (a) The Bureau of Consumer Protection in the Office of the
+34 Attorney General;
+35 (b) A legal aid organization in this State, if the work performed
+36 concerned protecting consumers from unfair, fraudulent or
+37 unsafe business practices or advocating on behalf of customers of
+38 public utilities; or
+39 (c) A consumer advocacy organization in this State, if the work
+40 performed concerned advocating on behalf of customers of public
+41 utilities.
+42 Sec. 3. NRS 703.373 is hereby amended to read as follows:
+43 703.373 1. Any party of record to a proceeding before the
+44 Commission is entitled to judicial review of the final decision upon
+-
+*SB56*
+
+– 4 –
+1 the exhaustion of all administrative remedies by the party of record
+2 seeking judicial review.
+3 2. Proceedings for review may be instituted by filing a petition
+4 for judicial review [in] :
+5 (a) In any county in this State, if the petition for judicial
+6 review is filed by the Regulatory Operations Staff of the
+7 Commission or the Bureau of Consumer Protection in the Office
+8 of the Attorney General; or
+9 (b) In the District Court in and for Carson City, in and for the
+10 county in which the party of record seeking judicial review resides,
+11 or in and for the county where the act on which the proceeding is
+12 based occurred [.] , if the petition for judicial review is filed by any
+13 other party of record.
+14 3. A petition for judicial review must be filed within 30 days
+15 after final action by the Commission on reconsideration or
+16 rehearing, or if the Commission takes no action on reconsideration
+17 or rehearing, within 30 days after the date on which reconsideration
+18 or rehearing is deemed denied. Copies of the petition for judicial
+19 review must be served upon the Commission and all other parties of
+20 record.
+21 4. The Commission shall participate in the judicial review. Any
+22 party of record desiring to participate in the judicial review must file
+23 a statement of intent to participate in the petition for judicial review
+24 and serve the statement upon the Commission and every party
+25 within 15 days after service of the petition for judicial review. The
+26 statement of intent to participate must indicate whether the party
+27 of record supports, opposes or expresses no position on the
+28 petition for judicial review.
+29 5. Within 30 days after the service of the petition for judicial
+30 review or such time as is allowed by the court, the Commission
+31 shall transmit to the reviewing court a certified copy of the entire
+32 record of the proceeding under review, including a transcript of the
+33 evidence resulting in the final decision of the Commission [.] and
+34 the reasoned response required pursuant to subsection 2 of section
+35 1 of this act. The record may be shortened by stipulation of the
+36 parties to the proceedings.
+37 6. A petitioner who is seeking judicial review and any party of
+38 record that filed a statement of intent to participate pursuant to
+39 subsection 4 in support of the petition for judicial review must
+40 serve and file a memorandum of points and authorities within 30
+41 days after the Commission gives written notice to the parties that the
+42 record of the proceeding under review has been filed with the court.
+43 7. The Commission and any [other respondents] party of
+44 record that filed a statement of intent to participate pursuant to
+45 subsection 4 in opposition of the petition for judicial review shall
+-
+*SB56*
+
+– 5 –
+1 serve and file a [reply] response memorandum of points and
+2 authorities within 30 days after service of the memorandum of
+3 points and authorities. [Upon service and filing of the reply
+4 memorandum by the Commission and any other respondents:
+5 (a) No further memoranda may be filed; and
+6 (b) The parties must be ready for a hearing upon 20 days’
+7 notice.]
+8 8. The petitioner and any party of record that filed a
+9 statement of intent to participate pursuant to subsection 4 in
+10 support of the petition for judicial review may serve and file a
+11 reply memorandum of points and authorities, which must be
+12 served and filed within 20 days after service of the response
+13 memorandum.
+14 9. Within 14 days after service of the reply memorandum
+15 pursuant to subsection 8, any party of record may request a
+16 hearing. Unless a request for hearing has been filed, the matter
+17 shall be deemed submitted. If a hearing is requested, the court
+18 shall set the matter for hearing not more than 30 days after the
+19 court receives the request for a hearing. The court shall promptly
+20 notify the parties of the time and place set for the hearing.
+21 10. Judicial review of a final decision of the Commission must
+22 be:
+23 (a) Conducted by the court without a jury; and
+24 (b) Confined to the record.
+25  In cases concerning alleged irregularities in procedure before the
+26 Commission that are not shown in the record, the court may receive
+27 evidence concerning the irregularities.
+28 [9.] 11. The final decision of the Commission shall be deemed
+29 reasonable and lawful until reversed or set aside in whole or in part
+30 by the court. The burden of proof is on the petitioner to show that
+31 the final decision is invalid pursuant to subsection [11.] 13.
+32 [10.] 12. All actions brought under this section have
+33 precedence over any civil action of a different nature pending in the
+34 court.
+35 [11.] 13. The court shall not substitute its judgment for that of
+36 the Commission as to the weight of the evidence on questions of
+37 fact. The court may affirm the decision of the Commission or set it
+38 aside in whole or in part if substantial rights of the petitioner have
+39 been prejudiced because the final decision of the Commission is:
+40 (a) In violation of constitutional or statutory provisions;
+41 (b) In excess of the statutory authority of the Commission;
+42 (c) Made upon unlawful procedure;
+43 (d) Affected by other error of law;
+44 (e) Clearly erroneous in view of the reliable, probative and
+45 substantial evidence on the whole record; or
+-
+*SB56*
+
+– 6 –
+1 (f) Arbitrary or capricious or characterized by abuse of
+2 discretion.
+3 Sec. 4. This act becomes effective on July 1, 2027.
+H
+-
+*SB56*

@@ -1,0 +1,270 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 46
+SENATE BILL NO. 46–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF CLARK COUNTY)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to the public
+administration of estates. (BDR 20-580)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the public administration of estates; authorizing
+certain county officers to petition for an order appointing
+certain persons to carry out the duties and responsibilities
+relating to the public administration of estates;
+authorizing a board of county commissioners to set forth
+by ordinance any act or omission that creates a rebuttable
+presumption that the public administrator has committed
+an act of malfeasance or nonfeasance in office;
+authorizing the board of county commissioners to require
+the public administrator to appear at any regularly
+scheduled meeting of the board; authorizing the board of
+county commissioners to, by ordinance, authorize the
+coroner to carry out the duties of a public administrator in
+regards to certain money or property; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Under existing law, with certain exceptions, the public administrator is an
+2 elected county officer who administers the estates of certain deceased persons.
+3 (Chapter 253 of NRS)
+4 Section 2 of this bill authorizes the district attorney, coroner or public guardian
+5 of the county to petition a district court for an order appointing the district attorney,
+6 coroner, public guardian or any employee thereof, to carry out the duties and
+7 responsibilities of the public administrator generally or in regard to a particular
+8 estate.
+-
+*SB46*
+
+– 2 –
+9 Section 3 of this bill authorizes a board of county commissioners to set forth by
+10 ordinance any specific act or omission that creates a rebuttable presumption that the
+11 public administrator has committed an act of malfeasance or nonfeasance in office.
+12 Section 9 of this bill provides that the provisions of any ordinance adopted by a
+13 board of county commissioners pursuant to section 3 do not apply to a public
+14 administrator elected before October 1, 2027.
+15 Under existing law, the board of county commissioners is required to: (1)
+16 review certain reports submitted by the public administrator; and (2) investigate any
+17 complaint received by the board against the public administrator. (NRS 253.091)
+18 Section 4 of this bill authorizes the board of county commissioners to also require
+19 the public administrator to appear at any regularly scheduled meeting of the board
+20 to report on any matter relating to the office of the public administrator.
+21 Under existing law, the coroner is required, with certain exceptions, to
+22 inventory any money or property which may have been found on or about a
+23 deceased and deliver the inventory and money or property to the county treasurer.
+24 (NRS 259.150) The county treasurer is required to deliver such property to the
+25 public administrator or, if the public administrator office has been abolished, a
+26 person employed or contracted with the county. (NRS 259.160) Section 5 of this
+27 bill provides that the board of county commissioners may by ordinance authorize
+28 the coroner to carry out the duties and responsibilities of a public administrator in
+29 regard to money or property of a decedent that is of de minimis value. Section 7 of
+30 this bill makes an exception to the requirement under existing law that the coroner
+31 deliver the property and money of the decedent to the county treasurer if the
+32 coroner is authorized by an ordinance enacted pursuant to section 5 to dispose of
+33 the money and property. Section 8 of this bill provides that certain requirements
+34 that apply to the disposal of money and property of a decedent by the county
+35 treasurer do not apply if the coroner disposes of the money and property pursuant to
+36 an ordinance enacted pursuant to section 5.
+37 Existing law provides that the sheriff is ex officio coroner of the county unless
+38 the office of coroner is created and appointed by the board of county
+39 commissioners. (NRS 244.163, 259.020) Under existing law, certain provisions of
+40 the Nevada Revised Statutes apply to the coroner regardless of whether the coroner
+41 is the sheriff or an appointed office. (NRS 259.010) Section 6 of this bill provides
+42 that section 5 also applies to the coroner regardless of whether the coroner is the
+43 sheriff or an appointed office.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 253 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 and 3 of this act.
+3 Sec. 2. 1. The district attorney, coroner or public guardian
+4 may petition a district court for an order appointing the district
+5 attorney, coroner, public guardian or any employee thereof to
+6 carry out the duties and responsibilities set forth in this chapter
+7 and any other provision of law relating to a public administrator.
+8 A petition authorized pursuant to this section may:
+9 (a) Request the appointment by the court of one or more
+10 persons who meet the requirements set forth in subsection 2; and
+11 (b) Request the appointment of one or more persons for the
+12 purposes of carrying out the duties and responsibilities set forth in
+-
+*SB46*
+
+– 3 –
+1 this chapter and any other provision of law relating to a public
+2 administrator generally or in regard to a particular estate.
+3 2. A person appointed by a district court pursuant to this
+4 section must:
+5 (a) Be a qualified elector of the county;
+6 (b) Be at least 21 years of age;
+7 (c) Not have been convicted of a felony for which his or her
+8 civil rights have not been restored; and
+9 (d) Not have been found liable in a civil action involving a
+10 finding of fraud, misrepresentation, material omission,
+11 misappropriation, theft or conversion.
+12 3. If a person appointed by a district court pursuant to this
+13 section is not an elected officer, the person must take the
+14 constitutional official oath, which is for the faithful performance
+15 of the duties of his or her office.
+16 4. A person appointed by a district court pursuant to this
+17 section:
+18 (a) Is not required to give an official bond. For purposes of the
+19 appointment, the person serves as a representative of the office of
+20 public administrator but remains an employee of the district
+21 attorney, coroner or public guardian, as applicable.
+22 (b) Is entitled to collect all fees, costs and expenses provided by
+23 law for the administration of an estate of a deceased person, which
+24 must be paid into the county general fund.
+25 5. The appointment of a person pursuant to this section must
+26 not be construed to confer upon that person policymaking
+27 authority for the office of the public administrator or the county
+28 by which the person is employed.
+29 6. The provisions of this section do not require a vacancy in
+30 the office of public administrator to have occurred or the board of
+31 county commissioners to abolish the office of public
+32 administrator.
+33 Sec. 3. 1. A board of county commissioners may set forth
+34 by ordinance any specific act or omission that creates a rebuttable
+35 presumption that the public administrator has committed an act of
+36 malfeasance or nonfeasance in office.
+37 2. Any act or omission specified in an ordinance enacted
+38 pursuant to subsection 1 is in addition to any other act or omission
+39 which would constitute an act of malfeasance or nonfeasance in
+40 office pursuant to federal or state law.
+41 Sec. 4. NRS 253.091 is hereby amended to read as follows:
+42 253.091 1. The board of county commissioners shall:
+43 (a) Establish regulations for the form of any reports made by the
+44 public administrator or a person employed or contracted with
+45 pursuant to NRS 253.125, as applicable.
+-
+*SB46*
+
+– 4 –
+1 (b) Review reports submitted to the board by the public
+2 administrator or a person employed or contracted with pursuant to
+3 NRS 253.125, as applicable.
+4 (c) Investigate any complaint received by the board against the
+5 public administrator or a person employed or contracted with
+6 pursuant to NRS 253.125 and take any appropriate action it deems
+7 necessary to resolve the complaint.
+8 2. The board of county commissioners may at any time
+9 investigate any estate for which the public administrator or a person
+10 employed or contracted with pursuant to NRS 253.125, as
+11 applicable, is serving as administrator.
+12 3. In a county whose population is less than 100,000, the board
+13 of county commissioners may, by ordinance, require that, on or
+14 before March 1 of each year, the public administrator or person
+15 employed or contracted with pursuant to NRS 253.125, as
+16 applicable, submit to the board of county commissioners an
+17 independent audit report prepared by a certified public accountant of
+18 the records and office of the public administrator, or the records of
+19 the person, as applicable. The ordinance must:
+20 (a) Provide that each such audit report cover the period starting
+21 January 1 of the previous calendar year and ending December 31 of
+22 the previous calendar year.
+23 (b) Prescribe who is responsible for paying the costs of the
+24 audit.
+25 4. The board of county commissioners may require the public
+26 administrator to appear at any regularly scheduled meeting of the
+27 board of county commissioners to report on any matter relating to
+28 the office of the public administrator, including, without
+29 limitation:
+30 (a) The status of estates being administered by the public
+31 administrator, including, without limitation, the status of any case
+32 or litigation involving the public administrator;
+33 (b) The possession, management and disposition of property of
+34 any decedent;
+35 (c) The appointment, use and duties of deputies appointed
+36 pursuant to NRS 253.025;
+37 (d) Any interaction with another county office or department;
+38 and
+39 (e) Any other matter relating to the performance of the duties
+40 of the public administrator.
+41 Sec. 5. Chapter 259 of NRS is hereby amended by adding
+42 thereto a new section to read as follows:
+43 1. The board of county commissioners may by ordinance
+44 authorize the coroner to carry out the duties and responsibilities of
+45 a public administrator, as set forth in chapter 253 of NRS and any
+-
+*SB46*
+
+– 5 –
+1 other provision of law relating to a public administrator generally,
+2 in regard to money or property of a decedent that is of de minimis
+3 value.
+4 2. The provisions of this section do not require that the
+5 coroner be appointed by a district court to administer an estate
+6 pursuant to section 2 of this act.
+7 Sec. 6. NRS 259.010 is hereby amended to read as follows:
+8 259.010 1. Every county in this State constitutes a coroner’s
+9 district, except a county where a coroner is appointed pursuant to
+10 the provisions of NRS 244.163.
+11 2. The provisions of this chapter, except NRS 259.025,
+12 259.045, 259.047, 259.049, subsections 3 and 4 of NRS 259.050,
+13 NRS 259.053 and 259.150 to 259.180, inclusive, and section 5 of
+14 this act, do not apply to any county where a coroner is appointed
+15 pursuant to the provisions of NRS 244.163.
+16 Sec. 7. NRS 259.150 is hereby amended to read as follows:
+17 259.150 1. The coroner shall inventory, in the presence of at
+18 least one other person, any money or property which may have been
+19 found on or about the deceased, unless taken from his or her
+20 possession by legal authority . [, and] Unless the coroner is
+21 authorized by an ordinance enacted pursuant to section 5 of this
+22 act to dispose of the money and property, the coroner shall deliver
+23 without delay a signed copy of the inventory and the money or
+24 property to the treasurer of the county. If the coroner fails to pay or
+25 deliver such money or property to the county treasurer, the county
+26 treasurer may recover it by an action at law.
+27 2. The coroner shall affix appropriate seals, signs or other
+28 devices prohibiting entrance to the residence of a deceased person
+29 who had lived alone under circumstances indicating that no other
+30 person can reasonably be expected to provide immediate security for
+31 the deceased’s property. Any person, except the coroner, the
+32 coroner’s deputy, a law enforcement officer or the executor or
+33 administrator of the deceased’s estate, who removes such a
+34 coroner’s seal, sign or other device or who enters upon any property
+35 bearing such a seal, sign or other device is guilty of a misdemeanor.
+36 Sec. 8. NRS 259.160 is hereby amended to read as follows:
+37 259.160 1. Upon payment of money into the county
+38 treasurer’s office in such case, he or she shall place it to the credit of
+39 the county. Upon the delivery of property, he or she shall:
+40 (a) Deliver such property to the public administrator or a person
+41 employed or contracted with pursuant to NRS 253.125, as
+42 applicable, for disposition according to law; or
+43 (b) Give written notice to the public administrator or a person
+44 employed or contracted with pursuant to NRS 253.125, as
+45 applicable, of his or her intention to sell such property at public sale.
+-
+*SB46*
+
+– 6 –
+1 2. If within 10 days after the giving of notice pursuant to
+2 paragraph (b) of subsection 1, the public administrator or a person
+3 employed or contracted with pursuant to NRS 253.125, as
+4 applicable, claims the property for disposition, the county treasurer
+5 shall deliver it to him or her.
+6 3. If the public administrator or a person employed or
+7 contracted with pursuant to NRS 253.125, as applicable, does not
+8 claim the property as provided in subsection 2, the county treasurer
+9 may, after giving notice by posting at the courthouse for at least 10
+10 days, sell the property at public sale and place the proceeds to the
+11 credit of the county.
+12 4. The provisions of subsections 1 to 3, inclusive, do not apply
+13 if the board of county commissioners adopts an ordinance
+14 pursuant to section 5 of this act and the coroner disposes of the
+15 decedent’s money or property pursuant to that ordinance.
+16 Sec. 9. The provisions of any ordinance adopted by a board of
+17 county commissioners pursuant to section 3 of this act do not apply
+18 to a public administrator elected before October 1, 2027.
+H
+-
+*SB46*

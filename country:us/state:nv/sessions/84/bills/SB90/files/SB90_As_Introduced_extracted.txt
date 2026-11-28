@@ -1,0 +1,1243 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 90
+SENATE BILL NO. 90–COMMITTEE ON EDUCATION
+(ON BEHALF OF THE STATE TREASURER)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Revises provisions relating to education.
+(BDR 34-559)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to education; revising provisions governing
+academic plans for pupils and changing the name of such
+plans; requiring pupils to identify a postsecondary
+pathway before graduating from high school; requiring
+the Department of Education to adopt regulations relating
+to postsecondary pathways and instruction in financial
+literacy; revising provisions governing the duties of
+school counselors; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the State Board of Education to adopt regulations
+2 prescribing the criteria for a pupil to receive a standard high school diploma, which
+3 must provide that: (1) a pupil enrolled in grade 11 take the college and career
+4 readiness assessment; and (2) each pupil successfully complete a course of study
+5 designed to prepare the pupil for graduation from high school and readiness for
+6 college and career. (NRS 390.600) Section 7 of this bill additionally requires such
+7 regulations to provide that, commencing with the graduating class of 2031 and each
+8 graduating class thereafter, a pupil must identify a postsecondary pathway before
+9 graduating from high school.
+10 Section 6 of this bill requires the Department of Education, in consultation with
+11 certain entities, to adopt regulations requiring pupils enrolled in public high schools
+12 to identify a postsecondary pathway before graduation. Section 6 also requires such
+13 regulations to: (1) identify and establish criteria for eligible postsecondary
+14 pathways; (2) prescribe methods for pupils to provide proof that such pupils
+15 identified a postsecondary pathway to a school counselor; and (3) prescribe
+-
+*SB90*
+
+– 2 –
+16 alternative requirements for certain pupils. Section 13 of this bill requires the
+17 Department to adopt such regulations on or before July 1, 2028.
+18 Existing law requires the board of trustees of each school district to adopt a
+19 policy requiring each public middle school and junior high school to develop an
+20 academic plan for each pupil enrolled in the school. (NRS 388.165) Existing law
+21 also requires each public high school to develop a 4-year academic plan for each
+22 pupil at the beginning of the pupil’s ninth grade year. (NRS 388.205) Sections 1
+23 and 2 of this bill revise these provisions by changing the term “academic plan” to
+24 “individual learning plan.” Sections 3, 4 and 9-12 of this bill make conforming
+25 changes by replacing references to an academic plan with references to an
+26 individual learning plan.
+27 Section 1 additionally requires an individual learning plan developed for a
+28 pupil enrolled in a middle school or junior high school to set forth the specific
+29 postsecondary personal, academic and occupational goals of the pupil and a plan
+30 for pursuing such goals following graduation from high school. Section 2 similarly
+31 requires an individual learning plan developed for a pupil enrolled in high school to
+32 set forth the postsecondary personal, academic and occupational goals of the pupil
+33 established in collaboration with a school counselor and the steps the pupil intends
+34 to take in order to pursue those goals after graduation from high school.
+35 Existing law requires public schools to provide pupils with instruction in
+36 financial literacy and sets forth the required contents for such instruction. (NRS
+37 389.074) Section 5 of this bill additionally requires the Department, in
+38 collaboration with the State Treasurer and the board of trustees of each school
+39 district, to adopt regulations concerning the provision of financial literacy
+40 instruction to pupils enrolled in grades 9 to 12, inclusive, to assist such pupils in
+41 developing an individual learning plan and identifying a postsecondary pathway.
+42 Existing law prescribes the duties that a school counselor employed by a school
+43 district is required to perform and authorizes a school counselor to perform certain
+44 additional duties. (NRS 391.293) Section 8 of this bill additionally authorizes a
+45 school counselor to provide services to individual pupils relating to the
+46 establishment of postsecondary personal, academic and occupational goals,
+47 including identifying a postsecondary pathway for a pupil to pursue to satisfy the
+48 requirements set forth in section 6 before the pupil graduates from high school.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 388.165 is hereby amended to read as follows:
+2 388.165 1. The board of trustees of each school district shall
+3 adopt a policy for each middle school and junior high school in the
+4 school district to develop an [academic] individual learning plan for
+5 each pupil enrolled in the grade level at which the middle school or
+6 junior high school initially enrolls pupils. The [academic] individual
+7 learning plan must set forth:
+8 (a) The specific educational goals that the pupil intends to
+9 achieve before promotion to high school;
+10 (b) An identification of the courses required for promotion to
+11 high school;
+12 (c) An identification of all honors courses, career and technical
+13 education courses and other educational programs, courses and
+-
+*SB90*
+
+– 3 –
+1 pathways available to the pupil which will assist in the advancement
+2 of the education of the pupil; [and]
+3 (d) A description of the expectations of the teachers of pupils
+4 who are enrolled in middle school or junior high school [.] ; and
+5 (e) The specific postsecondary personal, academic and
+6 occupational goals of the pupil and a plan for pursuing those
+7 goals after graduation from high school.
+8 2. The policy must require each pupil enrolled in his or her
+9 initial year at the middle school or junior high school and the pupil’s
+10 parent or legal guardian to:
+11 (a) Have sufficient opportunities to work in consultation with a
+12 school counselor to develop an [academic] individual learning plan
+13 for the pupil;
+14 (b) Review the [academic] individual learning plan; and
+15 (c) Review the [academic] individual learning plan at least once
+16 each school year until the pupil is promoted to high school in
+17 consultation with the school counselor and revise the plan as
+18 necessary.
+19 3. If a pupil enrolls in a middle school or junior high school
+20 after the initial year of enrollment for that middle school or junior
+21 high school, an [academic] individual learning plan must be
+22 developed for that pupil with appropriate modifications for the grade
+23 level of the pupil.
+24 4. An [academic] individual learning plan for a pupil must be
+25 used as a guide for the pupil and the pupil’s parent or legal guardian
+26 to plan, monitor and manage the pupil’s educational development
+27 and make determinations of the appropriate courses of study for the
+28 pupil. If the pupil does not satisfy all the educational goals set forth
+29 in the [academic] individual learning plan, the pupil is eligible for
+30 promotion to high school if the pupil otherwise satisfies the
+31 requirements for promotion to high school.
+32 Sec. 2. NRS 388.205 is hereby amended to read as follows:
+33 388.205 1. The board of trustees of each school district shall
+34 adopt a policy for each public school in the school district in which
+35 ninth grade pupils are enrolled to develop a 4-year [academic]
+36 individual learning plan for each of those pupils. Except as
+37 otherwise provided in subsection 4, the policy must require each
+38 public school to provide each pupil with an [academic] individual
+39 learning plan at the beginning of the pupil’s ninth grade year. The
+40 [academic] individual learning plan [must] :
+41 (a) Must set forth the specific educational goals established
+42 pursuant to subsection 7 each year and the steps that the pupil
+43 intends to take in order to achieve those goals [. The plan may] ;
+44 (b) Must set forth the postsecondary personal, academic and
+45 occupational goals of the pupil established pursuant to subsection
+-
+*SB90*
+
+– 4 –
+1 7 and the steps the pupil intends to take in order to pursue those
+2 goals after graduation from high school; and
+3 (c) May include, without limitation, the designation of a career
+4 pathway and enrollment in dual credit courses, career and technical
+5 education courses, advanced placement courses and honors courses.
+6 2. The policy must ensure that each pupil enrolled in ninth
+7 grade and the pupil’s parent or legal guardian are provided with, to
+8 the extent practicable, information regarding:
+9 (a) The advanced placement courses, honors courses,
+10 international baccalaureate courses, dual credit courses, career and
+11 technical education courses, including, without limitation, career
+12 and technical skills-building programs, and any other educational
+13 programs, pathways or courses available to the pupil which will
+14 assist the pupil in the advancement of his or her education;
+15 (b) The requirements for graduation from high school with a
+16 diploma and the types of diplomas available;
+17 (c) The requirements for admission to the Nevada System of
+18 Higher Education, including, without limitation, the average score
+19 on the college and career readiness assessment administered
+20 pursuant to NRS 390.610 of students admitted to each community
+21 college, state college or university in the Nevada System of Higher
+22 Education, and the eligibility requirements for a Governor Guinn
+23 Millennium Scholarship;
+24 (d) The Free Application for Federal Student Aid and advice
+25 concerning how to finance enrollment in an institution that provides
+26 postsecondary and vocational education; and
+27 (e) The charter schools within the school district.
+28 3. The policy required by subsection 1 must require each pupil
+29 enrolled in ninth grade and the pupil’s parent or legal guardian to:
+30 (a) Be notified of opportunities to work in consultation with a
+31 school counselor to develop and review an [academic] individual
+32 learning plan for the pupil;
+33 (b) Sign the [academic] individual learning plan; and
+34 (c) Review the [academic] individual learning plan at least once
+35 each school year in consultation with a school counselor and revise
+36 the plan if necessary.
+37 4. If a pupil enrolls in a high school after ninth grade, an
+38 [academic] individual learning plan must be developed for that
+39 pupil as soon as reasonably practicable with appropriate
+40 modifications for the grade level of the pupil.
+41 5. If an [academic] individual learning plan for a pupil
+42 includes enrollment in a dual credit course, the plan must address
+43 how the dual credit course will enable the pupil to achieve his or her
+44 postgraduation goals.
+-
+*SB90*
+
+– 5 –
+1 6. An [academic] individual learning plan for a pupil must be
+2 used as a guide for the pupil and the parent or legal guardian of the
+3 pupil to plan, monitor and manage the pupil’s educational and
+4 occupational development and make determinations of the
+5 appropriate courses of study for the pupil. If a pupil does not satisfy
+6 all the goals set forth in the [academic] individual learning plan, the
+7 pupil is eligible to graduate and receive a high school diploma if the
+8 pupil otherwise satisfies the requirements for a diploma.
+9 7. Except as otherwise provided in subsection 4, a school
+10 counselor shall establish specific educational goals and
+11 postsecondary personal, academic and occupational goals for each
+12 pupil in consultation with the pupil and the parent or legal guardian
+13 of the pupil, to the extent practicable, at the beginning of each
+14 pupil’s ninth grade year and as a part of the review conducted
+15 pursuant to paragraph (c) of subsection 3.
+16 8. The policy adopted pursuant to subsection 1 must require
+17 each public school in the school district to:
+18 (a) Develop a procedure to identify a homeless pupil,
+19 unaccompanied pupil or pupil who lives in foster care; and
+20 (b) Review the [academic] individual learning plan for each
+21 such pupil and adjust the plan as appropriate to maximize the
+22 accrual of credits by the pupil and the progress of the pupil towards
+23 graduation.
+24 9. As used in this section:
+25 (a) “Foster care” has the meaning ascribed to it in 45 C.F.R. §
+26 1355.20.
+27 (b) “Homeless pupil” has the meaning ascribed to the term
+28 “homeless children and youths” in 42 U.S.C. § 11434a(2).
+29 (c) “Unaccompanied pupil” has the meaning ascribed to the term
+30 “unaccompanied youth” in 42 U.S.C. § 11434a(6).
+31 Sec. 3. NRS 388.208 is hereby amended to read as follows:
+32 388.208 1. Except as otherwise provided in this subsection,
+33 the board of trustees of each school district shall adopt a policy for
+34 each public high school in the school district to ensure that a
+35 counselor, administrator or other licensed educational personnel
+36 from the public high school meets individually at least once each
+37 school year with each pupil enrolled in grades 9, 10, 11 and 12 in
+38 the public high school to review with the pupil the [academic]
+39 individual learning plan developed for the pupil pursuant to NRS
+40 388.205. The parent or guardian of a pupil may elect to waive the
+41 requirements of this subsection on behalf of the pupil.
+42 2. At a meeting conducted pursuant to subsection 1, the
+43 counselor, administrator or other licensed educational personnel
+44 must use the results of the pupil’s college and career readiness
+45 assessment administered pursuant to NRS 390.610, if the results of
+-
+*SB90*
+
+– 6 –
+1 the assessment are available at the time of the meeting, the results of
+2 a preliminary National Merit Scholarship Qualifying Test, if the
+3 results of the test are available at the time of the meeting, and the
+4 pupil’s academic records, to review with the pupil the areas of his or
+5 her academic strengths and weaknesses, including, without
+6 limitation, areas where additional work in the subject areas tested on
+7 the assessment or test, as applicable, is necessary to prepare the
+8 pupil for college and career success without the need for
+9 remediation.
+10 3. If it is determined that the pupil requires remediation, the
+11 counselor, administrator or other licensed educational personnel
+12 must coordinate with the pupil and the pupil’s parent or legal
+13 guardian to revise the [academic] individual learning plan for the
+14 pupil to ensure that the pupil is prepared for college and career
+15 success before he or she graduates.
+16 Sec. 4. NRS 388E.105 is hereby amended to read as follows:
+17 388E.105 1. When a child enters foster care or changes
+18 placement while in foster care, the agency which provides child
+19 welfare services to the child shall determine whether it is in the best
+20 interests of the child for the child to remain in his or her school of
+21 origin. In making this determination, there is a rebuttable
+22 presumption that it is in the best interests of the child to remain in
+23 his or her school of origin.
+24 2. In determining whether it is in the best interests of a child in
+25 foster care to remain in his or her school of origin, the agency which
+26 provides child welfare services, in consultation with the local
+27 education agency and the educational decision maker appointed for
+28 the child pursuant to NRS 432B.462, must consider, without
+29 limitation:
+30 (a) The wishes of the child;
+31 (b) The educational success, stability and achievement of the
+32 child;
+33 (c) Any individualized education program , individual learning
+34 plan or academic plan developed for the child;
+35 (d) Whether the child has been identified as an English learner;
+36 (e) The health and safety of the child;
+37 (f) The availability of necessary services for the child at the
+38 school of origin;
+39 (g) Whether the child has a sibling enrolled in the school of
+40 origin; and
+41 (h) A plan for the continued education of the child, developed
+42 pursuant to NRS 432B.60847, if the child is admitted to a
+43 psychiatric hospital or facility which provides residential treatment
+44 for mental illness.
+-
+*SB90*
+
+– 7 –
+1  The costs of transporting the child to the school of origin must
+2 not be considered when determining whether it is in the best
+3 interests of the child to remain at his or her school of origin.
+4 3. If the agency which provides child welfare services
+5 determines that it is in the best interests of a child in foster care to
+6 attend a public school other than the child’s school of origin:
+7 (a) The agency which provides child welfare services must:
+8 (1) Provide written notice of its determination to every
+9 interested party as soon as practicable; and
+10 (2) In collaboration with the local education agency, ensure
+11 that the child is immediately enrolled in that public school; and
+12 (b) The public school may not refuse to the enroll the child on
+13 the basis that the public school does not have:
+14 (1) A certificate stating that the child has been immunized
+15 and has received proper boosters for that immunization;
+16 (2) A birth certificate or other document suitable as proof of
+17 the child’s identity;
+18 (3) A copy of the child’s records from the school the child
+19 most recently attended; or
+20 (4) Any other documentation required by a policy adopted by
+21 the public school or the local education agency.
+22 Sec. 5. NRS 389.074 is hereby amended to read as follows:
+23 389.074 1. The board of trustees of each school district and
+24 the governing body of each charter school shall ensure that
+25 instruction in financial literacy is provided to pupils enrolled in
+26 grades 3 to 12, inclusive, in each public school within the school
+27 district or in the charter school, as applicable. The instruction must
+28 include, without limitation:
+29 (a) The skills necessary to develop financial responsibility,
+30 including, without limitation:
+31 (1) Making reasonable financial decisions by analyzing the
+32 alternatives and consequences of those financial decisions;
+33 (2) Locating and evaluating financial information from
+34 various sources;
+35 (3) Judging the quality of services offered by a financial
+36 institution;
+37 (4) Developing communication strategies to discuss financial
+38 issues;
+39 (5) Controlling personal information; and
+40 (6) Reviewing and summarizing federal and state consumer
+41 protection laws.
+42 (b) The skills necessary to manage finances, including, without
+43 limitation:
+44 (1) Developing a plan for spending and saving;
+-
+*SB90*
+
+– 8 –
+1 (2) Developing a system for keeping and using financial
+2 records; and
+3 (3) Developing a personal financial plan.
+4 (c) The skills necessary to understand the use of credit and the
+5 incurrence of debt, including, without limitation:
+6 (1) Identifying the costs and benefits of various types of
+7 credit;
+8 (2) Understanding the methods to manage debt and the
+9 consequences of acquiring debt;
+10 (3) Understanding how interest rates, compounding
+11 frequency and the terms of a loan can affect the cost of credit;
+12 (4) Completing an application for a loan;
+13 (5) Understanding different types of loans, including, without
+14 limitation, payday loans, automobile loans, student loans and
+15 mortgages;
+16 (6) Explaining the purpose of a credit report, including,
+17 without limitation, the manner in which a credit report is used by
+18 lenders;
+19 (7) Describing the rights of a borrower regarding his or her
+20 credit report;
+21 (8) Identifying methods to avoid and resolve debt problems;
+22 and
+23 (9) Reviewing and summarizing federal and state consumer
+24 credit protection laws.
+25 (d) The skills necessary to understand the basic principles of
+26 saving and investing, including, without limitation:
+27 (1) Understanding how saving and investing contribute to
+28 financial well-being;
+29 (2) Understanding the methods of investing and alternatives
+30 to investing;
+31 (3) Understanding how to buy and sell investments;
+32 (4) Understanding compound interest, including, without
+33 limitation, in the context of investments;
+34 (5) Understanding various types of securities, including,
+35 without limitation, stocks and bonds; and
+36 (6) Understanding how the regulation of financial institutions
+37 protects investors.
+38 (e) The skills necessary to prevent and limit the consequences of
+39 identity theft and fraud.
+40 (f) The skills necessary to understand the basic assessment of
+41 taxes, including, without limitation, understanding the matter in
+42 which taxes are computed by local, state and federal governmental
+43 entities.
+44 (g) The skills necessary to understand the basic principles of
+45 insurance, including, without limitation:
+-
+*SB90*
+
+– 9 –
+1 (1) Understanding the function of various insurance policies;
+2 and
+3 (2) Determining the quality of an insurance provider.
+4 (h) The skills necessary to plan for higher education and career
+5 choices, including, without limitation:
+6 (1) Information concerning institutions of higher education
+7 and college preparedness;
+8 (2) Information concerning career options;
+9 (3) Writing a resume;
+10 (4) Information concerning opportunities for financial aid,
+11 including the Free Application for Federal Student Aid and the
+12 programs of the Western Interstate Commission for Higher
+13 Education, and the manner in which to qualify for such
+14 opportunities;
+15 (5) Information concerning scholarship opportunities,
+16 including, without limitation, the Governor Guinn Millennium
+17 Scholarship Program and Silver State Opportunity Grant Program;
+18 and
+19 (6) Information concerning prepaid tuition and college
+20 savings programs and plans established pursuant to chapter 353B of
+21 NRS and section 529 of the Internal Revenue Code, 26 U.S.C. §
+22 529.
+23 2. The instruction required by subsection 1 must be:
+24 (a) Age-appropriate; and
+25 (b) Included within a course of study for which the Council has
+26 established the relevant standards of content and performance,
+27 including, without limitation, a course of study in economics,
+28 mathematics or social studies.
+29 3. The board of trustees of each school district and the
+30 governing body of each charter school in which pupils are enrolled
+31 in any grade of grades 3 to 12, inclusive, shall encourage:
+32 (a) Persons to volunteer time, expertise and resources to assist a
+33 school district, governing body of a charter school, public school or
+34 teacher in the provision of instruction in financial literacy; and
+35 (b) Partnerships between a school district or charter school and
+36 relevant persons, businesses or entities in which those persons,
+37 businesses or entities provide the resources necessary to provide
+38 instruction in financial literacy.
+39 4. The Department shall, in collaboration with the State
+40 Treasurer and the board of trustees of each school district, adopt
+41 regulations concerning the provision of instruction in financial
+42 literacy pursuant to this section to pupils enrolled in grades 9 to
+43 12, inclusive, to assist such pupils in developing an individual
+44 learning plan pursuant to NRS 388.205 and identifying a
+-
+*SB90*
+
+– 10 –
+1 postsecondary pathway in accordance with the regulations
+2 adopted pursuant to section 6 of this act.
+3 Sec. 6. Chapter 390 of NRS is hereby amended by adding
+4 thereto a new section to read as follows:
+5 1. The Department shall, in consultation with the board of
+6 trustees of each school district, the Nevada State Education
+7 Association, the Clark County Education Association, the Nevada
+8 Parent Teacher Association or its successor organization,
+9 institutions within the Nevada System of Higher Education and
+10 apprenticeship training programs in this State, adopt regulations
+11 requiring each pupil enrolled in a public high school to identify a
+12 postsecondary pathway before graduating from high school.
+13 2. The regulations adopted pursuant to subsection 1 must:
+14 (a) Identify, and establish criteria for, postsecondary pathways
+15 that may be used to satisfy the requirement set forth in subsection
+16 1, including, without limitation:
+17 (1) Higher education;
+18 (2) Employment;
+19 (3) Military service;
+20 (4) Job training;
+21 (5) Apprenticeships; and
+22 (6) Programs for pupils to participate in after graduation
+23 from high school and before enrollment in an institution of higher
+24 education;
+25 (b) Include methods for a pupil to provide proof that he or she
+26 has identified a postsecondary pathway to the school counselor at
+27 the school in which the pupil is enrolled, including, without
+28 limitation:
+29 (1) A letter of acceptance into a 2-year or 4-year program at
+30 a college or university, or into a program to obtain a certificate
+31 offered by a college or university;
+32 (2) A written employment agreement between the pupil and
+33 an employer;
+34 (3) A contract for enlistment in the Armed Forces of the
+35 United States;
+36 (4) A letter of acceptance into a program of job training;
+37 (5) A letter of acceptance into an apprenticeship program;
+38 and
+39 (6) A letter of acceptance into a qualified internship, public
+40 service or experiential learning program; and
+41 (c) Prescribe alternative requirements for specific groups of
+42 pupils, including, without limitation, pupils with disabilities and
+43 pupils in foster care.
+-
+*SB90*
+
+– 11 –
+1 Sec. 7. NRS 390.600 is hereby amended to read as follows:
+2 390.600 1. The State Board shall adopt regulations that
+3 prescribe the criteria for a pupil to receive a standard high school
+4 diploma, which must include, without limitation, the requirement
+5 that:
+6 (a) A pupil enrolled in grade 11 take the college and career
+7 readiness assessment administered pursuant to NRS 390.610; [and]
+8 (b) Commencing with the graduating class of 2022 and each
+9 graduating class thereafter, a pupil successfully complete a course of
+10 study designed to prepare the pupil for graduation from high school
+11 and for readiness for college and career [.] ; and
+12 (c) Commencing with the graduating class of 2031 and each
+13 graduating class thereafter, a pupil identifies a postsecondary
+14 pathway in accordance with the regulations prescribed by the
+15 Department pursuant to section 6 of this act.
+16 2. The criteria prescribed by the State Board pursuant to
+17 subsection 1 for a pupil to receive a standard high school diploma
+18 must not include the results of the pupil on the college and career
+19 readiness assessment administered to the pupil in grade 11 pursuant
+20 to NRS 390.610.
+21 3. A pupil with a disability who does not satisfy the
+22 requirements for receipt of a standard high school diploma
+23 prescribed by the State Board pursuant to subsection 1 may receive
+24 a diploma designated as an:
+25 (a) Adjusted diploma if the pupil satisfies the requirements set
+26 forth in his or her individualized education program; or
+27 (b) Alternative diploma if the pupil:
+28 (1) Has a significant cognitive disability; and
+29 (2) Participates in an alternate assessment prescribed by the
+30 State Board.
+31 4. If a pupil does not satisfy the requirements to receive a
+32 standard high school diploma prescribed by the State Board
+33 pursuant to subsection 1, the pupil must not be issued a certificate of
+34 attendance or any other document indicating that the pupil attended
+35 high school but did not satisfy the requirements for such a diploma.
+36 The provisions of this subsection do not apply to a pupil who
+37 receives an adjusted diploma or an alternative diploma pursuant to
+38 subsection 3.
+39 5. As used in this section, “individualized education program”
+40 has the meaning ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+41 Sec. 8. NRS 391.293 is hereby amended to read as follows:
+42 391.293 1. A school counselor shall:
+43 (a) Design and deliver a comprehensive program for school
+44 counseling that promotes achievement of pupils; and
+-
+*SB90*
+
+– 12 –
+1 (b) Devote not less than 80 percent of his or her time providing
+2 direct or indirect services to pupils.
+3 2. A school counselor may, through consultation or
+4 collaboration with other educational personnel or by providing
+5 direct services:
+6 (a) Analyze data concerning the academic, career, social and
+7 emotional development of pupils to identify issues, needs and
+8 challenges of pupils;
+9 (b) Address needs relating to the academic, career, social and
+10 emotional development of all pupils;
+11 (c) Advocate for equitable access to a rigorous education for all
+12 pupils and work to remove systemic barriers to such access;
+13 (d) Deliver school counseling lessons through large-group,
+14 classroom, small-group and individual settings to promote pupil
+15 success;
+16 (e) Provide to individual pupils services relating to academic
+17 planning and goal setting;
+18 (f) Provide peer facilitation, crisis counseling and short-term
+19 counseling to pupils in individual and small-group settings;
+20 (g) Provide referrals to a pupil and the parent or legal guardian
+21 of a pupil, as needed, for additional support services provided by the
+22 school or within the community;
+23 (h) Participate on committees within the school and the school
+24 district, as appropriate; [and]
+25 (i) Participate in planning for and implementing a response to a
+26 crisis at the school [.] ; and
+27 (j) Provide to individual pupils services relating to establishing
+28 postsecondary personal, academic and occupational goals,
+29 including, without limitation, identifying a postsecondary pathway
+30 for a pupil to pursue to satisfy the requirements set forth in section
+31 6 of this act, before the pupil graduates from high school.
+32 3. Each school counselor must be supervised by a licensed
+33 administrator.
+34 Sec. 9. NRS 392.466 is hereby amended to read as follows:
+35 392.466 1. Except as otherwise provided in this section, any
+36 pupil who sells or distributes any controlled substance while on the
+37 premises of any public school, at an activity sponsored by a public
+38 school or on any school bus shall meet with the school and his or
+39 her parent or legal guardian. The school shall provide a plan of
+40 action based on restorative justice to the parent or legal guardian of
+41 the pupil or, if the pupil is an unaccompanied pupil, the pupil. The
+42 pupil may be suspended, expelled or permanently expelled from the
+43 school, except that:
+44 (a) A pupil who is less than 11 years of age may not be expelled
+45 or permanently expelled pursuant to this subsection.
+-
+*SB90*
+
+– 13 –
+1 (b) A pupil who is less than 6 years of age may be suspended
+2 pursuant to this subsection, and the suspension must be reviewed
+3 and approved by the superintendent of the school district or the
+4 administrative head of the charter school or university school for
+5 profoundly gifted pupils, as applicable, or his or her designee.
+6 (c) For a pupil with a disability who has been suspended or
+7 expelled pursuant to this subsection, the school in which the pupil is
+8 enrolled shall make available to the pupil a free appropriate public
+9 education in compliance with the Individuals with Disabilities
+10 Education Act, 20 U.S.C. §§ 1400 et seq., for each school day the
+11 pupil is suspended or expelled after the pupil has been removed for
+12 10 cumulative days.
+13 2. Except as otherwise provided in this section, any pupil who
+14 commits a battery against an employee of the school while on the
+15 premises of any public school, at an activity sponsored by a public
+16 school or on any school bus shall meet with the school and his or
+17 her parent or legal guardian. The school shall provide a plan of
+18 action based on restorative justice to the parent or legal guardian of
+19 the pupil or, if the pupil is an unaccompanied pupil, the pupil. The
+20 pupil may be suspended, expelled or permanently expelled from the
+21 school, except that:
+22 (a) A pupil who is less than 8 years of age may not be expelled
+23 or permanently expelled pursuant to this subsection.
+24 (b) A pupil who is less than 6 years of age may be suspended
+25 pursuant to this subsection, and the suspension must be reviewed
+26 and approved by the superintendent of the school district or the
+27 administrative head of the charter school or university school for
+28 profoundly gifted pupils, as applicable, or his or her designee.
+29 (c) For a pupil with a disability who has been suspended or
+30 expelled pursuant to this subsection, the school in which the pupil is
+31 enrolled shall make available to the pupil a free appropriate public
+32 education in compliance with the Individuals with Disabilities
+33 Education Act, 20 U.S.C. §§ 1400 et seq., for each school day the
+34 pupil is suspended or expelled after the pupil has been removed for
+35 10 cumulative days.
+36 3. Except as otherwise provided in this section, any pupil who
+37 commits a battery which is intended to result in the bodily injury of
+38 an employee of the school while on the premises of any public
+39 school, at an activity sponsored by a public school or on any school
+40 bus shall meet with the school and his or her parent or legal
+41 guardian. The school shall provide a plan of action based on
+42 restorative justice to the parent or legal guardian of the pupil or, if
+43 the pupil is an unaccompanied pupil, the pupil. The pupil must be
+44 suspended, expelled or permanently expelled from the school,
+45 except that:
+-
+*SB90*
+
+– 14 –
+1 (a) A pupil who is less than 8 years of age may not be expelled
+2 or permanently expelled pursuant to this subsection.
+3 (b) A pupil who is less than 6 years of age may be suspended
+4 pursuant to this subsection, and the suspension must be reviewed
+5 and approved by the superintendent of the school district or the
+6 administrative head of the charter school or university school for
+7 profoundly gifted pupils, as applicable, or his or her designee.
+8 (c) For a pupil with a disability who has been suspended or
+9 expelled pursuant to this subsection, the school in which the pupil is
+10 enrolled shall make available to the pupil a free appropriate public
+11 education in compliance with the Individuals with Disabilities
+12 Education Act, 20 U.S.C. §§ 1400 et seq., for each school day the
+13 pupil is suspended or expelled after the pupil has been removed for
+14 10 cumulative days.
+15 4. An employee who is a victim of a battery which is intended
+16 to result in the bodily injury of an employee of the school may
+17 appeal to the school a plan of action provided pursuant to subsection
+18 3 if:
+19 (a) The employee feels any actions taken pursuant to such plan
+20 are inappropriate; and
+21 (b) For a pupil with a disability who committed the battery, the
+22 board of trustees of the school district or the governing body of the
+23 charter school or university school for profoundly gifted pupils, as
+24 applicable, or its designee has reviewed the circumstances and
+25 determined that such an appeal is in compliance with the Individuals
+26 with Disabilities Education Act, 20 U.S.C. §§ 1400 et seq.
+27 5. Except as otherwise provided in this section, any pupil,
+28 including, without limitation, a pupil with a disability, who poses a
+29 continuing danger to persons or property or an ongoing threat of
+30 disrupting the academic process or who is found in possession of a
+31 dangerous weapon other than a firearm while on the premises of any
+32 public school, at an activity sponsored by a public school or on any
+33 school bus may be removed from the public school immediately
+34 upon being given an explanation of the reasons for the removal of
+35 the pupil and pending proceedings, which must be conducted as
+36 soon as practicable after removal, for his or her suspension,
+37 expulsion or permanent expulsion, except that:
+38 (a) A pupil who is less than 11 years of age may not be expelled
+39 or permanently expelled pursuant to this subsection.
+40 (b) A pupil who is less than 6 years of age may be suspended
+41 pursuant to this subsection only after the suspension is reviewed and
+42 approved by the superintendent of the school district or the
+43 administrative head of the charter school or university school for
+44 profoundly gifted pupils, as applicable, or his or her designee.
+-
+*SB90*
+
+– 15 –
+1 (c) For a pupil with a disability who has been suspended or
+2 expelled pursuant to this subsection, the public school in which the
+3 pupil is enrolled shall make available to the pupil a free appropriate
+4 public education in compliance with the Individuals with
+5 Disabilities Education Act, 20 U.S.C. §§ 1400 et seq., for each
+6 school day the pupil is suspended or expelled after the pupil has
+7 been removed for 10 cumulative days.
+8 6. Except as otherwise provided in this section, any pupil,
+9 including, without limitation, a pupil with a disability, who is found
+10 in possession of a firearm while on the premises of any public
+11 school, at an activity sponsored by a public school or on any school
+12 bus must be removed from the public school immediately upon
+13 being given an explanation of the reasons for the removal of the
+14 pupil and pending proceedings, which must be conducted as soon as
+15 practicable after removal, for his or her suspension, expulsion or
+16 permanent expulsion. A pupil who is:
+17 (a) Eleven years of age or older shall be suspended, expelled or
+18 permanently expelled pursuant to this section.
+19 (b) At least 8 but less than 11 years of age shall be suspended or
+20 expelled pursuant to this subsection.
+21 (c) At least 6 but less than 8 years of age may be suspended
+22 pursuant to this subsection.
+23 (d) Less than 6 years of age may be suspended pursuant to this
+24 subsection only after the suspension is reviewed and approved by
+25 the superintendent of the school district or the administrative head
+26 of the charter school or university school for profoundly gifted
+27 pupils, as applicable, or his or her designee.
+28 (e) A pupil with a disability who has been suspended or expelled
+29 pursuant to this subsection must be provided with a free appropriate
+30 public education in compliance with the Individuals with
+31 Disabilities Education Act, 20 U.S.C. §§ 1400 et seq., by the public
+32 school in which the pupil is enrolled for each school day the pupil is
+33 suspended or expelled after the pupil has been removed for 10
+34 cumulative days.
+35 7. If a school is unable to retain a pupil in the school pursuant
+36 to subsections 1 to 6, inclusive, for the safety of any person or
+37 because doing so would not be in the best interest of the pupil, the
+38 pupil may be suspended, expelled or placed in another school. If a
+39 pupil, including, without limitation, a pupil who is less than 11 years
+40 of age, is placed in another school, the current school of the pupil
+41 shall explain what services will be provided to the pupil at the new
+42 school that the current school is unable to provide to address the
+43 specific needs and behaviors of the pupil. The current school of the
+44 pupil shall coordinate with the new school to create a plan of action
+45 based on restorative justice for the pupil and to ensure that any
+-
+*SB90*
+
+– 16 –
+1 resources required to execute the plan of action based on restorative
+2 justice are available at the new school.
+3 8. Except as otherwise provided in this section, if a pupil is
+4 deemed a habitual disciplinary problem pursuant to NRS 392.4655
+5 and the school has made a reasonable effort to complete a plan of
+6 action based on restorative justice with the pupil, based on the
+7 seriousness of the acts which were the basis for the discipline, the
+8 pupil may be:
+9 (a) Suspended from the school; or
+10 (b) Expelled from the school under extraordinary circumstances
+11 as determined by the principal of the school.
+12 9. If the pupil is expelled, or the period of the pupil’s
+13 suspension is for one school semester, the pupil must:
+14 (a) Enroll in a private school pursuant to chapter 394 of NRS or
+15 be homeschooled;
+16 (b) Enroll in a program of independent study provided pursuant
+17 to NRS 389.155 for pupils who have been suspended or expelled
+18 from public school or a program of distance education provided
+19 pursuant to NRS 388.820 to 388.874, inclusive, if the pupil qualifies
+20 for enrollment and is accepted for enrollment in accordance with the
+21 requirements of the applicable program; or
+22 (c) Enroll in a program of alternative education provided by the
+23 school district in which the pupil resides. Each school district shall,
+24 alone or through a partnership with another school district, provide a
+25 program of alternative education pursuant to this paragraph in an in-
+26 person setting that allows each pupil enrolled in the program to
+27 receive educational services in the least restrictive educational
+28 environment.
+29 10. The superintendent of schools of a school district or the
+30 administrative head of a charter school or university school for
+31 profoundly gifted pupils, as applicable, may, for good cause shown
+32 in a particular case in that school district or public school, as
+33 applicable, allow a modification to a suspension or expulsion
+34 pursuant to subsections 1 to 8, inclusive, if such modification is set
+35 forth in writing. The superintendent or the administrative head of a
+36 charter school or university school for profoundly gifted pupils, as
+37 applicable, shall allow such a modification if he or she determines
+38 that a plan of action based on restorative justice may be used
+39 successfully.
+40 11. This section does not prohibit a pupil from having in his or
+41 her possession a knife or firearm with the approval of the principal
+42 of the school. A principal may grant such approval only in
+43 accordance with the policies or regulations adopted by the board of
+44 trustees of the school district or the governing body of the charter
+-
+*SB90*
+
+– 17 –
+1 school or university school for profoundly gifted pupils, as
+2 applicable.
+3 12. Except as otherwise provided in subsection 5 or 6, a pupil
+4 with a disability who is at least 11 years of age may, in accordance
+5 with the procedural policy adopted by the board of trustees of the
+6 school district or the governing body of the charter school or
+7 university school for profoundly gifted pupils, as applicable, for
+8 such matters and only after the board of trustees of the school
+9 district or governing body, as applicable, or its designee has
+10 reviewed the circumstances and determined that the action is in
+11 compliance with the Individuals with Disabilities Education Act, 20
+12 U.S.C. §§ 1400 et seq., be:
+13 (a) Suspended from school pursuant to this section for not more
+14 than 10 days. Such a suspension may be imposed pursuant to this
+15 paragraph for each occurrence of conduct proscribed by
+16 subsection 1.
+17 (b) Expelled from school pursuant to this section.
+18 (c) Permanently expelled from school pursuant to this section.
+19 13. If a school has notice that the pupil is homeless or in foster
+20 care, a homeless pupil or a pupil in foster care may be suspended
+21 from school pursuant to this section for more than 5 days if,
+22 following a review of all available information and, if an
+23 educational decision maker has been appointed for the pupil
+24 pursuant to NRS 432B.462, a meeting with the educational decision
+25 maker for the pupil, the principal determines that the conduct of the
+26 pupil poses an ongoing threat to the pupil or other persons at the
+27 school and if a determination is made that homelessness or being in
+28 foster care was not a factor in the behavior that led to the
+29 consideration for suspension or expulsion.
+30 14. As soon as possible and not later than the 10th school day
+31 after the pupil was suspended from school pursuant to subsection
+32 13, the principal shall review all relevant information to consider
+33 whether the behavior which led to the suspension was caused by or
+34 had a direct and substantial relationship to the pupil being in foster
+35 care or being homeless in a meeting with the educational decision
+36 maker for the pupil or surrogate parent, if one has been appointed
+37 pursuant to NRS 432B.462 or 34 C.F.R. § 300.519, as applicable, an
+38 advocate for pupils in foster care at the school and any other person
+39 the principal determines necessary. The relevant information to be
+40 reviewed during the meeting must include, without limitation:
+41 (a) The pupil’s cumulative record;
+42 (b) The pupil’s academic or individual learning plan, if one
+43 exists;
+44 (c) Observations by staff of the conduct leading to suspension
+45 and the pupil generally; and
+-
+*SB90*
+
+– 18 –
+1 (d) Any other information provided by a person at the meeting.
+2 15. If during the meeting held pursuant to subsection 14, the
+3 principal determines that the behavior leading to suspension was
+4 caused by or had a substantial relationship to the pupil being in
+5 foster care or being homeless, the principal shall:
+6 (a) Eliminate the period of suspension and provide the pupil
+7 with behavioral and academic support, including, without limitation,
+8 the development of or revisions to an academic or individual
+9 learning plan; or
+10 (b) Assign the pupil to a temporary alternative placement for not
+11 more than 45 school days pursuant to NRS 392.4645, if the pupil is
+12 a habitual disciplinary problem pursuant to NRS 392.4655 or the
+13 behavior that led to the suspension consisted of, while on the
+14 premises of any public school, at an activity sponsored by a public
+15 school or on any school bus:
+16 (1) Possessing a dangerous weapon or firearm;
+17 (2) Knowingly possessing, using, selling, distributing or
+18 soliciting for sale a controlled substance; or
+19 (3) Committing a battery with the intent to cause bodily
+20 injury.
+21 16. If the principal provides three written notices on 3 separate
+22 days requesting a person attend a meeting required by subsection 13
+23 or 14 and does not receive a response from the person within 24
+24 hours after sending the third notice, the principal may hold the
+25 meeting without that person.
+26 17. The principal of a public school may, at his or her
+27 discretion, reduce or eliminate the period of suspension, convert an
+28 expulsion to a suspension or otherwise reduce, eliminate or alter a
+29 disciplinary action imposed upon a pupil who commits a battery
+30 which results in the bodily injury of an employee of the school.
+31 18. The principal of a public school may reduce the period of
+32 suspension or convert an expulsion to a suspension for a pupil who
+33 distributes a controlled substance while on the premises of a public
+34 school, at an activity sponsored by a public school or on a school
+35 bus if:
+36 (a) The pupil is less than 11 years of age;
+37 (b) The pupil has not engaged in such proscribed conduct
+38 before; and
+39 (c) After a thorough review of the facts and circumstances, the
+40 principal determines that the pupil did not know that the substance
+41 being distributed was a controlled substance.
+42 19. The provisions of chapter 241 of NRS do not apply to any
+43 hearing or proceeding conducted pursuant to this section. Such
+44 hearings or proceedings must be closed to the public.
+45 20. As used in this section:
+-
+*SB90*
+
+– 19 –
+1 (a) “Battery” has the meaning ascribed to it in paragraph (a) of
+2 subsection 1 of NRS 200.481.
+3 (b) “Bodily injury” means any actual damage or injury to a
+4 person that interferes with or is detrimental to the health of the
+5 person and is more than merely accidental, transient or trifling in
+6 nature.
+7 (c) “Dangerous weapon” includes, without limitation, a
+8 blackjack, slungshot, billy, sand-club, sandbag, metal knuckles, dirk
+9 or dagger, a nunchaku or trefoil, as defined in NRS 202.350, a
+10 butterfly knife or any other knife described in NRS 202.350, a
+11 switchblade knife as defined in NRS 202.265, or any other object
+12 which is used, or threatened to be used, in such a manner and under
+13 such circumstances as to pose a threat of, or cause, bodily injury to a
+14 person.
+15 (d) “Firearm” includes, without limitation, any pistol, revolver,
+16 shotgun, explosive substance or device, and any other item included
+17 within the definition of a “firearm” in 18 U.S.C. § 921, as that
+18 section existed on July 1, 1995.
+19 (e) “Foster care” has the meaning ascribed to it in 45 C.F.R. §
+20 1355.20.
+21 (f) “Homeless pupil” has the meaning ascribed to the term
+22 “homeless children and youths” in 42 U.S.C. § 11434a(2).
+23 (g) “Permanently expelled” means the disciplinary removal of a
+24 pupil from the school in which the pupil is currently enrolled:
+25 (1) Except as otherwise provided in subparagraph (2),
+26 without the possibility of returning to the school in which the pupil
+27 is currently enrolled or another public school within the school
+28 district; and
+29 (2) With the possibility of enrolling in a program or public
+30 school for alternative education for pupils who are expelled or
+31 permanently expelled after being permanently expelled.
+32 (h) “Restorative justice” has the meaning ascribed to it in
+33 NRS 392.472.
+34 (i) “Unaccompanied pupil” has the meaning ascribed to the term
+35 “unaccompanied youth” in 42 U.S.C. § 11434a(6).
+36 21. The provisions of this section do not prohibit a pupil who is
+37 suspended or expelled from enrolling in a charter school that is
+38 designed exclusively for the enrollment of pupils with disciplinary
+39 problems if the pupil is accepted for enrollment by the charter
+40 school pursuant to NRS 388A.453 or 388A.456. Upon request, the
+41 governing body of a charter school must be provided with access to
+42 the records of the pupil relating to the pupil’s suspension or
+43 expulsion in accordance with applicable federal and state law before
+44 the governing body makes a decision concerning the enrollment of
+45 the pupil.
+-
+*SB90*
+
+– 20 –
+1 Sec. 10. NRS 392.467 is hereby amended to read as follows:
+2 392.467 1. Except as otherwise provided in subsections 5 and
+3 6 and NRS 392.466, the board of trustees of a school district or the
+4 governing body of a charter school or university school for
+5 profoundly gifted pupils, as applicable, or its designee may
+6 authorize the suspension or expulsion of any pupil who is at least 11
+7 years of age from a public school. Except as otherwise provided in
+8 this subsection and subsections 5 and 6 of NRS 392.466, a pupil
+9 who is at least 6 years of age but less than 11 years of age must not
+10 be expelled or permanently expelled from school. In extraordinary
+11 circumstances, a school may request an exception to the prohibition
+12 set forth in this subsection against expelling or permanently
+13 expelling a pupil who is less than 11 years of age from school from
+14 the board of trustees of the school district or the governing body of
+15 the charter school or university school, as applicable.
+16 2. A pupil who is less than 6 years of age must not be
+17 permanently expelled from school.
+18 3. Except as otherwise provided in subsection 6, no pupil may
+19 be suspended or expelled until the pupil has been given notice of the
+20 charges against him or her, an explanation of the evidence and an
+21 opportunity to schedule a hearing, except that a pupil who:
+22 (a) Poses a continuing danger to persons or property;
+23 (b) Is an ongoing threat of disrupting the academic process;
+24 (c) Is selling or distributing any controlled substance; or
+25 (d) Is found to be in possession of a firearm or a dangerous
+26 weapon as provided in NRS 392.466,
+27  may be removed from the school immediately upon being given
+28 an explanation of the reasons for his or her removal and pending
+29 proceedings, to be conducted as soon as practicable after removal,
+30 for the pupil’s suspension or expulsion.
+31 4. The provisions of chapter 241 of NRS do not apply to any
+32 hearing or proceeding conducted pursuant to this section. Such
+33 hearings or proceedings must be closed to the public.
+34 5. The board of trustees of a school district or the governing
+35 body of a charter school or university school for profoundly gifted
+36 pupils, as applicable, or its designee shall not authorize the
+37 expulsion, suspension or removal of any pupil from the public
+38 school system solely for offenses related to attendance or because
+39 the pupil is declared a truant or habitual truant in accordance with
+40 NRS 392.130 or 392.140.
+41 6. A pupil with a disability may, in accordance with the
+42 procedural policy adopted by the board of trustees of the school
+43 district or the governing body of the charter school or university
+44 school for profoundly gifted pupils, as applicable, for such matters
+45 and only after an administrative review of the circumstances and a
+-
+*SB90*
+
+– 21 –
+1 determination that the action is in compliance with the Individuals
+2 with Disabilities Education Act, 20 U.S.C. §§ 1400 et seq., be:
+3 (a) Suspended from school pursuant to this section for not more
+4 than 10 days for each occurrence of proscribed conduct.
+5 (b) Expelled from school pursuant to this section.
+6 (c) Permanently expelled from school pursuant to this section.
+7 7. If the school is on notice that a pupil is homeless or in foster
+8 care, a homeless pupil or a pupil in foster care may be suspended
+9 from school pursuant to this section for more than 5 days if,
+10 following a review of all available information and, if an
+11 educational decision maker has been appointed for the pupil
+12 pursuant to NRS 432B.462, a meeting with the educational decision
+13 maker for the pupil, the principal determines that the conduct of the
+14 pupil poses an ongoing threat to the pupil or other persons at the
+15 school and if a determination is made that homelessness or being in
+16 foster care was not a factor in the behavior that led to the
+17 consideration for suspension or expulsion.
+18 8. As soon as practicable and not later than the 10th school day
+19 after the pupil was suspended from school pursuant to subsection 7,
+20 the principal shall review all relevant information to consider
+21 whether the behavior which led to the suspension was caused by or
+22 had a direct and substantial relationship to the pupil being in foster
+23 care or being homeless in a meeting with the educational decision
+24 maker for the pupil or surrogate parent, if one has been appointed
+25 pursuant to NRS 432B.462 or 34 C.F.R. § 300.519, as applicable, an
+26 advocate for pupils in foster care at the school and any other person
+27 the principal determines necessary. The relevant information to be
+28 reviewed during the meeting must include, without limitation:
+29 (a) The pupil’s cumulative record;
+30 (b) The pupil’s academic or individual learning plan, if one
+31 exists;
+32 (c) Observations by staff of the conduct leading to suspension
+33 and the pupil generally; and
+34 (d) Any other information provided by a person at the meeting.
+35 9. If during the meeting held pursuant to subsection 8, the
+36 principal determines that the behavior leading to suspension was
+37 caused by or had a substantial relationship to the pupil being in
+38 foster care or being homeless, the principal shall:
+39 (a) Eliminate the period of suspension and provide the pupil
+40 with behavioral and academic support, including, without limitation,
+41 the development of or revisions to an academic or individual
+42 learning plan; or
+43 (b) Assign the pupil to a temporary alternative placement for not
+44 more than 45 school days pursuant to NRS 392.4645, if the pupil is
+45 a habitual disciplinary problem pursuant to NRS 392.4655 or the
+-
+*SB90*
+
+– 22 –
+1 behavior that led to the suspension consisted of, while on the
+2 premises of any public school, at an activity sponsored by a public
+3 school or on any school bus:
+4 (1) Possessing a dangerous weapon or firearm;
+5 (2) Knowingly possessing, using, selling, distributing or
+6 soliciting for sale a controlled substance; or
+7 (3) Committing a battery with intent to cause bodily injury.
+8 10. If the principal provides three written notices on 3 separate
+9 days requesting a person attend a meeting required by subsection 7
+10 or 8 and does not receive a response from the person, the principal
+11 may hold the meeting without that person.
+12 11. As used in this section:
+13 (a) “Battery” has the meaning ascribed to it in NRS 392.466.
+14 (b) “Bodily injury” has the meaning ascribed to it in
+15 NRS 392.466.
+16 (c) “Dangerous weapon” has the meaning ascribed to it in
+17 NRS 392.466.
+18 (d) “Firearm” has the meaning ascribed to it in NRS 392.466.
+19 (e) “Foster care” has the meaning ascribed to it in 45 C.F.R. §
+20 1355.20.
+21 (f) “Homeless pupil” has the meaning ascribed to the term
+22 “homeless children and youths” in 42 U.S.C. § 11434a(2).
+23 (g) “Permanently expelled” means the disciplinary removal of a
+24 pupil from the school in which the pupil is currently enrolled:
+25 (1) Except as otherwise provided in subparagraph (2),
+26 without the possibility of returning to the school in which the pupil
+27 is currently enrolled or another public school within the school
+28 district; and
+29 (2) With the possibility of enrolling in a program or public
+30 school for alternative education for pupils who are expelled or
+31 permanently expelled after being permanently expelled.
+32 Sec. 11. NRS 424.019 is hereby amended to read as follows:
+33 424.019 The Division shall adopt regulations to ensure:
+34 1. That a school district is informed when a foster child is
+35 enrolled in an elementary school within the school district so that
+36 the elementary school may prepare an academic plan or an
+37 individual learning plan for the child as required pursuant to
+38 NRS 388.155.
+39 2. That the licensing authority receives a copy of an academic
+40 plan or an individual learning plan prepared for a foster child
+41 pursuant to NRS 388.155, 388.165 or 388.205.
+42 Sec. 12. NRS 432B.580 is hereby amended to read as follows:
+43 432B.580 1. Except as otherwise provided in this section and
+44 NRS 432B.513, if a child is placed pursuant to NRS 432B.550 other
+45 than with a parent, the placement must be reviewed by the court at
+-
+*SB90*
+
+– 23 –
+1 least semiannually, and within 90 days after a request by a party to
+2 any of the prior proceedings. Unless the parent, guardian or the
+3 custodian objects to the referral, the court may enter an order
+4 directing that the placement be reviewed by a panel appointed
+5 pursuant to NRS 432B.585.
+6 2. An agency acting as the custodian of the child shall, before
+7 any hearing for review of the placement of a child, submit a report
+8 to the court, or to the panel if it has been designated to review the
+9 matter, which includes:
+10 (a) An evaluation of the progress of the child and the family of
+11 the child and any recommendations for further supervision,
+12 treatment or rehabilitation.
+13 (b) Information concerning the placement of the child in relation
+14 to the child’s siblings, including, without limitation:
+15 (1) Whether the child was placed together with the siblings;
+16 (2) Any efforts made by the agency to have the child placed
+17 together with the siblings;
+18 (3) Any actions taken by the agency to ensure that the child
+19 has contact with the siblings; and
+20 (4) If the child is not placed together with the siblings:
+21 (I) The reasons why the child is not placed together with
+22 the siblings; and
+23 (II) A plan for the child to visit the siblings, which must
+24 be presented at the first hearing to occur after the siblings are
+25 separated and approved by the court. The plan for visitation must be
+26 updated as necessary to reflect any change in the placement of the
+27 child or a sibling, including, without limitation, any such change
+28 that occurs after the termination of parental rights to the child or a
+29 sibling or the adoption of a sibling.
+30 (c) Information concerning the child’s education, including:
+31 (1) A copy of any academic plan , individual learning plan
+32 or individual graduation plan developed for the child pursuant to
+33 NRS 388.155, 388.165, 388.205 or 388.227;
+34 (2) The grade and school in which the child is enrolled;
+35 (3) The name of each school the child attended before
+36 enrolling in the school in which he or she is currently enrolled and
+37 the corresponding dates of attendance;
+38 (4) Whether the child has not completed or passed any
+39 course of instruction that the child should have completed or passed
+40 by the time the report is submitted, which has resulted in the child
+41 having a deficiency in credits;
+42 (5) A copy of any individualized education program
+43 developed for the child;
+44 (6) A copy of any plan developed in accordance with section
+45 504 of the Rehabilitation Act of 1973, 29 U.S.C. § 794;
+-
+*SB90*
+
+– 24 –
+1 (7) A summary of any special education services received by
+2 the child;
+3 (8) A copy of the most recent report card of the child;
+4 (9) A statement of the number of credits earned by the child
+5 during the most recent semester, if applicable;
+6 (10) A statement of the number of times the child has been
+7 absent from school during the current or most recent school year for
+8 which the child was enrolled in school;
+9 (11) The scores the child received on any academic
+10 assessments or standardized examinations administered to the child;
+11 (12) Any information provided by the educational decision
+12 maker appointed for the child pursuant to NRS 432B.462; and
+13 (13) Whether a request that the child receive special
+14 education services has been made and, if so, the outcome of such a
+15 request.
+16 (d) A copy of any explanations regarding medication that has
+17 been prescribed for the child that have been submitted by a foster
+18 home pursuant to NRS 424.0383.
+19 (e) Documentation of any accounting conducted pursuant to
+20 NRS 432.0385 within the immediately preceding 6 months.
+21 3. Except as otherwise provided in this subsection, a copy of
+22 the report submitted pursuant to subsection 2 must be given to the
+23 parents, the guardian ad litem and the attorney, if any, representing
+24 the parent or the child. If the child was delivered to a provider of
+25 emergency services pursuant to NRS 432B.630 and the parent has
+26 not appeared in the action, the report need not be sent to that parent.
+27 4. After a plan for visitation between a child and the siblings of
+28 the child submitted pursuant to subparagraph (4) of paragraph (b) of
+29 subsection 2 has been approved by the court, the agency which
+30 provides child welfare services must request the court to issue an
+31 order requiring the visitation set forth in the plan for visitation.
+32 Upon the issuance of such an order, the court shall provide each
+33 sibling of the child with the case number of the proceeding for the
+34 purpose of allowing the sibling to petition the court for visitation or
+35 enforcement of the order for visitation. If a person refuses to comply
+36 with or disobeys an order issued pursuant to this subsection, the
+37 person may be punished as for a contempt of court.
+38 5. The court or the panel shall hold a hearing to review the
+39 placement, unless the parent, guardian or custodian files a motion
+40 with the court to dispense with the hearing. If the motion is granted,
+41 the court or panel may make its determination from any report,
+42 statement or other information submitted to it.
+43 6. Except as otherwise provided in subsection 7 and subsection
+44 5 of NRS 432B.520, notice of the hearing must be filed with the
+45 court and must be given by first-class mail or any other means
+-
+*SB90*
+
+– 25 –
+1 agreed upon in writing between the agency which provides child
+2 welfare services and the recipient of the notice to:
+3 (a) All the parties to any of the prior proceedings;
+4 (b) Any persons planning to adopt the child;
+5 (c) A sibling of the child, if known, who has been granted a
+6 right to visitation of the child pursuant to this section or NRS
+7 127B.430 and his or her attorney, if any;
+8 (d) Any other relatives of the child or providers of foster care
+9 who are currently providing care to the child; and
+10 (e) The educational decision maker appointed for the child
+11 pursuant to NRS 432B.462.
+12 7. The notice of the hearing required to be filed and given
+13 pursuant to subsection 6:
+14 (a) Must include a statement indicating that if the child is placed
+15 for adoption the right to visitation of the child is subject to the
+16 provisions of NRS 127B.430;
+17 (b) Must not include any confidential information described in
+18 NRS 127A.230;
+19 (c) Need not be given to a parent whose rights have been
+20 terminated pursuant to chapter 128 of NRS or who has voluntarily
+21 relinquished the child for adoption pursuant to NRS 127B.230,
+22 127C.230 and 127D.130; and
+23 (d) Need not be given to a parent who delivered a child to a
+24 provider of emergency services pursuant to NRS 432B.630.
+25 8. The court or panel may require the presence of the child at
+26 the hearing and shall provide to each person to whom notice was
+27 given pursuant to subsection 6 a right to be heard at the hearing.
+28 9. The court or panel shall, after considering the report
+29 provided in subsection 2 and any other relevant evidence, determine
+30 based on a preponderance of the evidence:
+31 (a) The continuing necessity for and appropriateness of the
+32 placement;
+33 (b) The extent of compliance with the plan submitted pursuant
+34 to subsection 2 of NRS 432B.540;
+35 (c) Any progress which has been made in alleviating the
+36 problem which resulted in the placement of the child;
+37 (d) The date the child may be returned to, and safely maintained
+38 in, the home or placed for adoption or under a legal guardianship;
+39 and
+40 (e) Whether the child is making adequate academic progress and
+41 receiving the educational services or supports necessary to ensure
+42 the academic success of the child.
+43 10. If the child is placed in a qualified residential treatment
+44 program, the determination pursuant to paragraph (a) of
+-
+*SB90*
+
+– 26 –
+1 subsection 9 must include, without limitation, a finding on each
+2 factor prescribed by subsection 4 of NRS 432B.575.
+3 11. The provision of notice and a right to be heard pursuant to
+4 this section does not cause any person planning to adopt the child,
+5 any sibling of the child or any other relative, any adoptive parent of
+6 a sibling of the child or a provider of foster care to become a party
+7 to the hearing.
+8 12. As used in this section, “individualized education program”
+9 has the meaning ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+10 Sec. 13. The Department of Education shall adopt the
+11 regulations required pursuant to section 6 of this act on or before
+12 July 1, 2028.
+13 Sec. 14. 1. This section and section 13 of this act become
+14 effective upon passage and approval.
+15 2. Sections 5, 6 and 7 of this act become effective:
+16 (a) Upon passage and approval for the purpose of adopting any
+17 regulations and performing any other preparatory administrative
+18 tasks that are necessary to carry out the provisions of this act; and
+19 (b) On October 1, 2027, for all other purposes.
+20 3. Sections 1 to 4, inclusive, and 8 to 12, inclusive, of this act
+21 become effective on October 1, 2027.
+H
+-
+*SB90*

@@ -1,0 +1,497 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 55
+ASSEMBLY BILL NO. 55–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE STATE BOARD
+OF PAROLE COMMISSIONERS)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to corrections.
+(BDR 16-165)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to corrections; revising provisions relating to
+alternative correctional programs; revising provisions
+relating to correctional programs; revising provisions
+relating to judicial programs; revising provisions relating
+to programs of work release; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes a judicial district to establish a judicial program for
+2 the reentry of offenders and parolees into the community. Existing law authorizes
+3 the Chair of the State Board of Parole Commissioners, after consulting with the
+4 Division of Parole and Probation of the Department of Public Safety, to refer a
+5 prisoner who is being considered for parole or a parolee who has violated a term or
+6 condition of parole to the reentry court under certain circumstances to determine
+7 whether the prisoner or parolee should be ordered by the State Board of Parole
+8 Commissioners to participate in the judicial program. Similarly, existing law
+9 requires the reentry court to determine the suitability of such persons for the
+10 judicial program and, upon approval, authorizes the Chair of the State Board of
+11 Parole Commissioners to assign the person to the judicial program under certain
+12 circumstances. (NRS 209.4883, 213.625) Sections 1 and 7 of this bill provide that
+13 the referral and assignment is made by the State Board of Parole Commissioners
+14 instead of the Chair of the State Board of Parole Commissioners. Section 7 also
+15 eliminates the requirement that the State Board of Parole Commissioners consult
+16 with the Division before providing the referral.
+17 Existing law requires the State Board of Parole Commissioners, upon granting
+18 parole to a prisoner who has been assigned to a judicial program, to require the
+-
+*AB55*
+
+– 2 –
+19 parolee to continue to participate in the judicial program as a condition of parole.
+20 (NRS 213.625) Section 7 makes this requirement a discretionary decision of the
+21 State Board of Parole Commissioners.
+22 Existing law authorizes the Director of the Department of Corrections to
+23 establish a correctional program for the reentry of offenders and parolees into the
+24 community. (NRS 209.4887) Existing law authorizes the Chair of the State Board
+25 of Parole Commissioners to refer a prisoner who is being considered for parole or a
+26 parolee who has violated a term or condition of parole to the Director under certain
+27 circumstances to determine whether the person is suitable to participate in the
+28 correctional program. (NRS 209.4887, 213.632) Similarly, existing law requires the
+29 Director of the Department to determine the suitability of offenders and parolees
+30 for participation in the correctional program and requires the Director of the
+31 Department to notify the Chair of the State Board of Parole Commissioners of the
+32 suitability of the referred prisoner or parolee for, and request their assignment to,
+33 the correctional program. (NRS 209.4887, 209.4888, 213.632) Sections 3 and 8 of
+34 this bill remove the provisions relating to the referral, notification and assignment
+35 process between the Chair of the State Board of Parole Commissioners and the
+36 Director of the Department and instead provide for a bifurcated process whereby:
+37 (1) the Director of the Department determines the suitability of offenders who are
+38 not being considered for parole for participation in the correctional program; and
+39 (2) the State Board of Parole Commissioners determines the suitability and
+40 assignment of offenders who are being considered for parole and parolees who
+41 have violated a term or condition of parole for participation or continued
+42 participation in the correctional program, as applicable. To facilitate the bifurcated
+43 process of assigning offenders and parolees to a correctional program, sections 3
+44 and 4 of this bill also make various changes to require the Director of the
+45 Department to request that the Chief Parole and Probation Officer, instead of the
+46 Chair of the State Board of Parole Commissioners, assign offenders who are not
+47 being considered for parole to the correctional program.
+48 Existing law authorizes the Director of the Department to establish an
+49 alternative correctional program for the reentry of offenders into the community.
+50 Existing law provides that an offender who is suitable for a correctional program
+51 but who is not assigned by the Chair of the State Board of Parole Commissioners
+52 qualifies for participation in the alternative correctional program. (NRS 209.48883)
+53 Section 5 of this bill makes a conforming change to reflect the assignment of an
+54 offender who is not being considered for parole to a correctional program by the
+55 Chief Parole and Probation Officer instead of the Chair of the State Board of Parole
+56 Commissioners.
+57 Existing law authorizes the Director of the Department to establish a program
+58 of work release for certain offenders. (NRS 213.300) Existing law requires the
+59 Director of the Department to determine the eligibility of an offender for the
+60 program and refer the eligible offender to the Chair of the State Board of Parole
+61 Commissioners for release into the program. (NRS 213.310) Section 6 of this bill
+62 provides that the referral is made to the Chief Parole and Probation Officer instead
+63 of the Chair of the State Board of Parole Commissioners.
+64 Sections 2 and 4 of this bill make technical changes to differentiate the
+65 references to the State Board of Parole Commissioners from the references to the
+66 Board of State Prison Commissioners.
+-
+*AB55*
+
+– 3 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 209.4883 is hereby amended to read as
+2 follows:
+3 209.4883 1. A judicial district may establish a judicial
+4 program for reentry of offenders and parolees into the community
+5 pursuant to this section.
+6 2. If a judicial district establishes a judicial program pursuant
+7 to this section, the reentry court shall:
+8 (a) Determine whether offenders who are referred by the
+9 Director pursuant to NRS 209.4886 should be assigned to the
+10 custody of the Division to participate in a judicial program.
+11 (b) Determine whether parolees who are referred by the [Chair
+12 of the] State Board of Parole Commissioners pursuant to NRS
+13 213.625 should be ordered by the State Board of Parole
+14 Commissioners to participate in a judicial program as a condition of
+15 their parole.
+16 (c) Supervise offenders and parolees participating in the judicial
+17 program during their participation in the judicial program.
+18 3. An offender may not be assigned to the custody of the
+19 Division to participate in a judicial program unless the reentry court
+20 grants prior approval of the assignment pursuant to this section.
+21 4. Except as otherwise provided in NRS 213.625, a parolee
+22 may not participate in a judicial program as a condition of his or her
+23 parole unless the reentry court grants prior approval for his or her
+24 participation pursuant to this section.
+25 Sec. 2. NRS 209.4886 is hereby amended to read as follows:
+26 209.4886 1. Except as otherwise provided in this section, if a
+27 judicial program has been established in the judicial district in
+28 which an offender was sentenced to imprisonment, the Director
+29 may, after consulting with the Division, refer the offender to the
+30 reentry court if:
+31 (a) The Director believes that the offender would participate
+32 successfully in and benefit from the judicial program;
+33 (b) The offender has demonstrated a willingness to:
+34 (1) Engage in employment or participate in vocational
+35 rehabilitation or job skills training; and
+36 (2) Meet any existing obligation for restitution to any victim
+37 of his or her crime; and
+38 (c) The offender is within 2 years of his or her probable release
+39 from prison, as determined by the Director.
+40 2. Except as otherwise provided in this section, if the Director
+41 is notified by the reentry court pursuant to NRS 209.4883 that an
+42 offender should be assigned to the custody of the Division to
+-
+*AB55*
+
+– 4 –
+1 participate in the judicial program, the Director shall assign the
+2 offender to the custody of the Division to participate in the judicial
+3 program for not longer than the remainder of the offender’s
+4 sentence.
+5 3. The Director shall, by regulation, adopt standards setting
+6 forth which offenders are eligible to be assigned to the custody of
+7 the Division to participate in the judicial program pursuant to this
+8 section. The standards adopted by the Director must be approved by
+9 the Board of State Prison Commissioners and must provide that an
+10 offender who:
+11 (a) Has recently committed a serious infraction of the rules of an
+12 institution or facility of the Department;
+13 (b) Has not performed the duties assigned to the offender in a
+14 faithful and orderly manner;
+15 (c) Has, within the immediately preceding year, been convicted
+16 of any crime involving the use or threatened use of force or violence
+17 against a victim that is punishable as a felony;
+18 (d) Has ever been convicted of a sexual offense that is
+19 punishable as a felony; or
+20 (e) Has escaped or attempted to escape from any jail or
+21 correctional institution for adults,
+22  is not eligible for assignment to the custody of the Division
+23 pursuant to this section to participate in a judicial program.
+24 4. The Director shall adopt regulations requiring offenders who
+25 are assigned to the custody of the Division pursuant to this section
+26 to reimburse the reentry court, the Division and the Department for
+27 the cost of their participation in a judicial program, to the extent of
+28 their ability to pay.
+29 5. The reentry court may return the offender to the custody of
+30 the Department at any time for any violation of the terms and
+31 conditions imposed by the reentry court.
+32 6. If an offender assigned to the custody of the Division
+33 pursuant to this section violates any of the terms or conditions
+34 imposed by the reentry court and is returned to the custody of the
+35 Department, the offender forfeits all or part of the credits for good
+36 behavior earned by the offender before the offender was returned to
+37 the custody of the Department, as determined by the Director. The
+38 Director may provide for a forfeiture of credits pursuant to this
+39 subsection only after proof of the violation and notice is given to the
+40 offender. The Director may restore credits so forfeited for such
+41 reasons as the Director considers proper. The decision of the
+42 Director regarding such a forfeiture is final.
+43 7. The assignment of an offender to the custody of the Division
+44 pursuant to this section shall be deemed:
+-
+*AB55*
+
+– 5 –
+1 (a) A continuation of the offender’s imprisonment and not a
+2 release on parole; and
+3 (b) For the purposes of NRS 209.341, an assignment to a facility
+4 of the Department,
+5  except that the offender is not entitled to obtain any benefits or to
+6 participate in any programs provided to offenders in the custody of
+7 the Department.
+8 8. An offender does not have a right to be assigned to the
+9 custody of the Division pursuant to this section, or to remain in that
+10 custody after such an assignment. It is not intended that the
+11 establishment or operation of a judicial program creates any right or
+12 interest in liberty or property or establishes a basis for any cause of
+13 action against the State of Nevada, its political subdivisions,
+14 agencies, boards, commissions, departments, officers or employees.
+15 Sec. 3. NRS 209.4887 is hereby amended to read as follows:
+16 209.4887 1. The Director may establish a correctional
+17 program for reentry of offenders and parolees into the community .
+18 [pursuant to this section.]
+19 2. If the Director establishes a correctional program pursuant to
+20 this section, the Director shall [:] , unless an offender is eligible for
+21 assignment to a correctional program pursuant to NRS 213.632:
+22 (a) Determine whether offenders in the custody of the
+23 Department are suitable to participate in a correctional program [.] ;
+24 and
+25 (b) [Determine whether parolees who are referred by the Chair
+26 of the State Board of Parole Commissioners pursuant to NRS
+27 213.632. are suitable to participate in a correctional program as a
+28 condition of their parole.
+29 (c)] Request that the [Chair of the State Board of Parole
+30 Commissioners] Chief Parole and Probation Officer assign to a
+31 correctional program offenders [and parolees] determined by the
+32 Director to be suitable to participate in a correctional program,
+33 under the terms and conditions agreed upon by the Director and the
+34 [Chair,] Chief Parole and Probation Officer, including, if
+35 appropriate, supervision of the offenders [and parolees] by the
+36 Division during [their] participation in the correctional program.
+37 3. [An] Except as otherwise provided in NRS 213.632, an
+38 offender [or parolee] may not be assigned to the custody of the
+39 Division to participate in a correctional program unless the Director
+40 grants prior approval of the assignment pursuant to this section.
+41 4. The Division may receive and distribute restitution paid by
+42 an offender assigned to the custody of the Division pursuant to this
+43 section.
+-
+*AB55*
+
+– 6 –
+1 Sec. 4. NRS 209.4888 is hereby amended to read as follows:
+2 209.4888 1. Except as otherwise provided in this section, and
+3 unless an offender is eligible for assignment to a correctional
+4 program pursuant to NRS 213.632, if a correctional program has
+5 been established by the Director in the county in which an offender
+6 was sentenced to imprisonment, the Director may, after consulting
+7 with the Division, determine that an offender is suitable to
+8 participate in the correctional program if:
+9 (a) The Director believes that the offender would participate
+10 successfully in and benefit from the correctional program;
+11 (b) The offender has demonstrated a willingness to:
+12 (1) Engage in employment or participate in vocational
+13 rehabilitation or job skills training; and
+14 (2) Meet any existing obligation for restitution to any victim
+15 of his or her crime; and
+16 (c) The offender is within 2 years of his or her probable release
+17 from prison, as determined by the Director.
+18 2. Except as otherwise provided in this section, if the Director
+19 determines that an offender is suitable to participate in the
+20 correctional program [,] pursuant to subsection 1, the Director shall
+21 request that the [Chair of the State Board of Parole Commissioners]
+22 Chief Parole and Probation Officer assign the offender to the
+23 custody of the Division to participate in the correctional program.
+24 The [Chair] Chief Parole and Probation Officer may assign
+25 the offender to the custody of the Division to participate in the
+26 correctional program for not longer than the remainder of the
+27 offender’s sentence.
+28 3. The Director shall, by regulation, adopt standards setting
+29 forth which offenders are suitable to participate in the correctional
+30 program pursuant to this section. The standards adopted by the
+31 Director must be approved by the Board of State Prison
+32 Commissioners and must provide that an offender who:
+33 (a) Has recently committed a serious infraction of the rules of an
+34 institution or facility of the Department;
+35 (b) Has not performed the duties assigned to the offender in a
+36 faithful and orderly manner;
+37 (c) Has, within the immediately preceding year, been convicted
+38 of any crime involving the use or threatened use of force or violence
+39 against a victim that is punishable as a felony;
+40 (d) Has ever been convicted of a sexual offense that is
+41 punishable as a felony; or
+42 (e) Has escaped or attempted to escape from any jail or
+43 correctional institution for adults,
+44  is not eligible for assignment to the custody of the Division
+45 pursuant to this section to participate in a correctional program.
+-
+*AB55*
+
+– 7 –
+1 4. The Director shall adopt regulations requiring offenders who
+2 are assigned to the custody of the Division pursuant to this section
+3 to reimburse the Division and the Department for the cost of their
+4 participation in a correctional program, to the extent of their ability
+5 to pay.
+6 5. The Director may return [the] an offender assigned to the
+7 custody of the Division pursuant to this section to the custody of
+8 the Department at any time for any violation of the terms and
+9 conditions agreed upon by the Director and the [Chair.] Chief
+10 Parole and Probation Officer.
+11 6. If an offender assigned to the custody of the Division
+12 pursuant to this section violates any of the terms or conditions
+13 agreed upon by the Director and the [Chair] Chief Parole and
+14 Probation Officer and is returned to the custody of the Department,
+15 the offender forfeits all or part of the credits for good behavior
+16 earned by the offender before the offender was returned to the
+17 custody of the Department, as determined by the Director. The
+18 Director may provide for a forfeiture of credits pursuant to this
+19 subsection only after proof of the violation and notice is given to the
+20 offender. The Director may restore credits so forfeited for such
+21 reasons as the Director considers proper. The decision of the
+22 Director regarding such a forfeiture is final.
+23 7. The assignment of an offender to the custody of the Division
+24 pursuant to this section shall be deemed:
+25 (a) A continuation of the offender’s imprisonment and not a
+26 release on parole; and
+27 (b) For the purposes of NRS 209.341, an assignment to a facility
+28 of the Department,
+29  except that the offender is not entitled to obtain any benefits or to
+30 participate in any programs provided to offenders in the custody of
+31 the Department.
+32 8. An offender does not have a right to be assigned to the
+33 custody of the Division pursuant to this section, or to remain in that
+34 custody after such an assignment. It is not intended that the
+35 establishment or operation of a correctional program creates any
+36 right or interest in liberty or property or establishes a basis for any
+37 cause of action against the State of Nevada, its political
+38 subdivisions, agencies, boards, commissions, departments, officers
+39 or employees.
+40 Sec. 5. NRS 209.48883 is hereby amended to read as follows:
+41 209.48883 1. The Director may establish an alternative
+42 correctional program for the reentry of offenders into the
+43 community pursuant to this section.
+44 2. If the Director establishes an alternative correctional
+45 program pursuant to this section, the Director shall determine
+-
+*AB55*
+
+– 8 –
+1 whether offenders in the custody of the Department are suitable to
+2 participate in the alternative correctional program.
+3 3. An offender is suitable to participate in an alternative
+4 correctional program if:
+5 (a) The Director has requested that the [Chair of the State Board
+6 of Parole Commissioners] Chief Parole and Probation Officer
+7 assign the offender to the custody of the Division to participate in a
+8 correctional program pursuant to subsection 2 of NRS 209.4888;
+9 and
+10 (b) The [Chair] Chief Parole and Probation Officer does not
+11 assign the offender to the custody of the Division to participate in a
+12 correctional program pursuant to subsection 2 of NRS 209.4888.
+13 4. The Director may assign an offender to an alternative
+14 correctional program if:
+15 (a) The Director determines that an offender is suitable to
+16 participate in an alternative correctional program; and
+17 (b) The offender has requested and agreed to participate in the
+18 alternative correctional program.
+19 Sec. 6. NRS 213.310 is hereby amended to read as follows:
+20 213.310 1. If a program is established by the Department
+21 pursuant to NRS 213.300, the Director shall, by appropriate means
+22 of classification and selection, determine which of the offenders,
+23 during the last 6 months’ confinement, are suitable for the program,
+24 excluding those sentenced to life imprisonment who are not eligible
+25 for parole and those imprisoned for violations of chapter 201 of
+26 NRS who have not been certified by the designated board as eligible
+27 for parole.
+28 2. The Director shall then select the names of those offenders
+29 the Director determines to be eligible for the program, and the
+30 Director shall refer the names of those offenders to the [Chair of the
+31 State Board of Parole Commissioners] Chief Parole and Probation
+32 Officer for release into the program and, if appropriate, for
+33 residential confinement or other appropriate supervision as
+34 determined by the Division of Parole and Probation of the
+35 Department of Public Safety.
+36 Sec. 7. NRS 213.625 is hereby amended to read as follows:
+37 213.625 1. Except as otherwise provided in this section, if a
+38 judicial program has been established in the judicial district in
+39 which a prisoner or parolee may be paroled, the [Chair of the] Board
+40 may [, after consulting with the Division,] refer a prisoner who is
+41 being considered for parole or a parolee who has violated a term or
+42 condition of his or her parole to the reentry court if the [Chair]
+43 Board believes that the person:
+44 (a) Would participate successfully in and benefit from a judicial
+45 program; and
+-
+*AB55*
+
+– 9 –
+1 (b) Has demonstrated a willingness to:
+2 (1) Engage in employment or participate in vocational
+3 rehabilitation or job skills training; and
+4 (2) Meet any existing obligation for restitution to any victim
+5 of his or her crime.
+6 2. Except as otherwise provided in this section, if the [Chair]
+7 Board is notified by the reentry court pursuant to NRS 209.4883
+8 that a person should be ordered to participate in a judicial program,
+9 the Board may, in accordance with the provisions of this section:
+10 (a) If the person is a prisoner who is being considered for parole,
+11 upon the granting of parole to the prisoner, require as a condition of
+12 parole that the person participate in and complete the judicial
+13 program; or
+14 (b) If the person is a parolee who has violated a term or
+15 condition of his or her parole, order the parolee to participate in and
+16 complete the judicial program as a condition of the continuation of
+17 his or her parole and in lieu of revoking his or her parole and
+18 returning the parolee to confinement.
+19 3. If a prisoner who has been assigned to the custody of the
+20 Division to participate in a judicial program pursuant to NRS
+21 209.4886 is being considered for parole:
+22 (a) The Board [shall,] may, if the Board grants parole to the
+23 prisoner, require as a condition of parole that the person continue to
+24 participate in and complete the judicial program.
+25 (b) The Board is not required to refer the prisoner to the reentry
+26 court pursuant to subsection 1 or to obtain prior approval of the
+27 reentry court pursuant to NRS 209.4883 for the prisoner to continue
+28 participating in the judicial program while the prisoner is on parole.
+29 4. In determining whether to order a person to participate in
+30 and complete a judicial program pursuant to this section, the Board
+31 shall consider:
+32 (a) The criminal history of the person; and
+33 (b) The safety of the public.
+34 5. The Board shall adopt regulations requiring persons who are
+35 ordered to participate in and complete a judicial program pursuant to
+36 this section to reimburse the reentry court and the Division for the
+37 cost of their participation in a judicial program, to the extent of their
+38 ability to pay.
+39 6. The Board shall not order a person to participate in a judicial
+40 program if the time required to complete the judicial program is
+41 longer than the unexpired maximum term or the unexpired
+42 maximum aggregate term, as applicable, of the person’s original
+43 sentence.
+-
+*AB55*
+
+– 10 –
+1 Sec. 8. NRS 213.632 is hereby amended to read as follows:
+2 213.632 1. [Except as otherwise provided in this section, if a
+3 correctional program has been established by the Director in the
+4 county in which an offender or parolee may be paroled, the Chair of
+5 the Board may, after consulting with the Division, refer a prisoner
+6 who is being considered for parole or a parolee who has violated a
+7 term or condition of his or her parole to the Director if the Chair
+8 believes that the person:
+9 (a) Would participate successfully in and benefit from a
+10 correctional program; and
+11 (b) Has demonstrated a willingness to:
+12 (1) Engage in employment or participate in vocational
+13 rehabilitation or job skills training; and
+14 (2) Meet any existing obligation for restitution to any victim
+15 of his or her crime.
+16 2. Except as otherwise provided in this section, if the Chair is
+17 notified by the Director pursuant to NRS 209.4887 that a person is
+18 suitable to participate in a correctional program, the] The Board
+19 may, in accordance with the provisions of this section:
+20 (a) If [the person is] an offender [who] is being considered for
+21 parole, upon the granting of parole to the offender, require as a
+22 condition of parole that the offender participate in and complete
+23 [the] a correctional program; [or]
+24 (b) If [the person is] a parolee [who] has violated a term or
+25 condition of his or her parole, order the parolee to participate in and
+26 complete [the] a correctional program as a condition of the
+27 continuation of his or her parole and in lieu of revoking his or her
+28 parole and returning the parolee to confinement [.] ; or
+29 [3.] (c) If an offender who has been assigned to the custody of
+30 the Division to participate in a correctional program pursuant to
+31 NRS 209.4888 is being considered for parole, [the Board shall, if]
+32 and the Board grants parole to the offender, require as a condition of
+33 parole that the offender continue to participate in and complete [the]
+34 a correctional program.
+35 [4.] 2. In determining whether to order a person to participate
+36 in and complete a correctional program pursuant to this section, the
+37 Board shall consider:
+38 (a) The criminal history of the person; and
+39 (b) The safety of the public.
+40 [5.] 3. The Board shall adopt regulations requiring persons who
+41 are ordered to participate in and complete a correctional program
+42 pursuant to this section to reimburse the Department of Corrections
+43 and the Division for the cost of their participation in a correctional
+44 program, to the extent of their ability to pay.
+-
+*AB55*
+
+– 11 –
+1 [6.] 4. The Board shall not order a person to participate in a
+2 correctional program if the time required to complete the
+3 correctional program is longer than the unexpired maximum term or
+4 the unexpired maximum aggregate term, as applicable, of the
+5 person’s original sentence.
+6 Sec. 9. This act becomes effective on July 1, 2027.
+H
+-
+*AB55*

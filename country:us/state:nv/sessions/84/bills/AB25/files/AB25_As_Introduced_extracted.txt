@@ -1,0 +1,177 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 25
+ASSEMBLY BILL NO. 25–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF CARSON CITY)
+PREFILED NOVEMBER 2, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Makes various changes to the Carson City Charter.
+(BDR S-421)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to Carson City; revising provisions relating to
+regular meetings of the Board of Supervisors of Carson
+City; revising the requirements for the form of
+ordinances; revising provisions relating to the regulation
+of animals; revising the period for which the Clerk is
+required to keep election returns; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 The existing Charter of Carson City requires the Board of Supervisors of
+2 Carson City to hold at least two regular meetings each month and authorizes the
+3 Board of Supervisors to provide by ordinance for the holding of additional regular
+4 meetings. (Carson City Charter § 2.050) Section 1 of this bill requires instead that
+5 the Board of Supervisors hold at least one regular meeting each month. Section 1
+6 further provides that when a regular meeting falls on a Saturday or on a nonjudicial
+7 day, the Board of Supervisors may hold the meeting on another business day so
+8 long as the requirements for public notice of the meeting, as set forth in the Open
+9 Meeting Law, have been satisfied.
+10 The existing Charter of Carson City sets forth the style and other requirements
+11 for all ordinances, including the requirement that any ordinance indicate matter to
+12 be omitted by enclosing it in brackets and indicate new matter by underscoring or
+13 by italics. (Carson City Charter § 2.100) Section 2 of this bill requires instead that
+14 new language proposed to be enacted by ordinance and proposed amendments to
+15 add or remove language from an existing ordinance be set forth in a clear,
+16 conspicuous and uniform manner. Section 2 further requires that any proposed
+-
+*AB25*
+
+– 2 –
+17 ordinance or amendment to an existing ordinance specify the date on which the
+18 proposed ordinance or amendment, as applicable, becomes effective.
+19 The existing Charter of Carson City authorizes the Board of Supervisors to
+20 impose an annual per capita tax on all dogs, regulate or prohibit the running at large
+21 of all kinds of animals and poultry, establish a pound, appoint a Poundkeeper and
+22 prohibit cruelty to animals. (Carson City Charter § 2.180) Section 3 of this bill
+23 instead authorizes the Board of Supervisors to impose an annual license fee on
+24 animals, establish an animal shelter and appoint an Animal Services Manager, and
+25 removes certain provisions relating to dogs and poultry.
+26 The existing Charter of Carson City requires the Clerk to seal and keep the
+27 election returns from a municipal election for 6 months. (Carson City Charter §
+28 5.100) Section 4 of this bill instead requires the Clerk to seal and keep those
+29 election returns for the period set forth in existing law for city elections, generally.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Section 2.050 of the Charter of Carson City, being
+2 chapter 213, Statutes of Nevada 1969, as amended by chapter 255,
+3 Statutes of Nevada 2001, at page 1130, is hereby amended to read as
+4 follows:
+5 Sec. 2.050 Meetings: Quorum.
+6 1. The Board shall hold at least [two] one regular
+7 [meetings] meeting each month, and by ordinance may
+8 provide for the holding of additional regular meetings. When
+9 a regular meeting falls on a Saturday or on a nonjudicial
+10 day, the Board may hold the regular meeting on another
+11 business day so long as the requirements for public notice of
+12 the meeting, as set forth in chapter 241 of NRS, have been
+13 satisfied.
+14 2. Special meetings may be held on call of the Mayor or
+15 by a majority of the Board, by giving a minimum of 6 hours’
+16 notice of such special meeting to each member of the Board
+17 prior to the meeting. No contract involving the expenditure of
+18 money may be made or claim allowed at a special meeting
+19 unless notice of the meeting called to consider such action is
+20 published in a newspaper within Carson City at least 1 day
+21 before such meeting, and no business may be transacted at a
+22 special meeting except such as has been stated in the call of
+23 the meeting, and no ordinance may be passed at a special
+24 meeting except an emergency ordinance.
+25 3. Except as otherwise provided in NRS 241.0355, a
+26 majority of all members of the Board constitutes a quorum to
+27 do business, but a lesser number may meet and recess from
+28 time to time, and compel the attendance of the absent
+29 members.
+-
+*AB25*
+
+– 3 –
+1 4. Except as otherwise provided by law, the sessions and
+2 all proceedings of the Board must be public.
+3 Sec. 2. Section 2.100 of the Charter of Carson City, being
+4 chapter 213, Statutes of Nevada 1969, as amended by chapter 52,
+5 Statutes of Nevada 2023, at page 240, is hereby amended to read as
+6 follows:
+7 Sec. 2.100 Ordinances: Passage by bill; amendments;
+8 subject matter; [title] requirements.
+9 1. No ordinance may be passed except by bill and by a
+10 majority vote of the whole Board of Supervisors. The style of
+11 all ordinances shall be as follows: “The Board of Supervisors
+12 of Carson City does ordain.”
+13 2. No ordinance shall contain more than one subject,
+14 which shall be briefly indicated in the title. Where the subject
+15 of the ordinance is not so expressed in the title, the ordinance
+16 is void as to the matter not expressed in the title.
+17 3. New language proposed to be enacted by ordinance
+18 and proposed amendments to add or remove language from
+19 an existing ordinance must be set forth in a clear,
+20 conspicuous and uniform manner. Any ordinance which
+21 amends an existing ordinance shall set out in full the
+22 ordinance or sections thereof to be amended . [, and shall
+23 indicate matter to be omitted by enclosing it in brackets and
+24 shall indicate new matter by underscoring or by italics.]
+25 4. Any proposed ordinance or amendment to an
+26 existing ordinance must specify the date on which the
+27 proposed ordinance or amendment, as applicable, becomes
+28 effective.
+29 Sec. 3. Section 2.180 of the Charter of Carson City, being
+30 chapter 213, Statutes of Nevada 1969, as last amended by chapter
+31 341, Statutes of Nevada 1999, at page 1407, is hereby amended to
+32 read as follows:
+33 Sec. 2.180 Power of Board: Animals . [and poultry.]
+34 The Board may:
+35 1. Fix, impose and collect an annual [per capita tax]
+36 license fee on [all dogs and provide for the capture and
+37 disposal of all dogs on which the tax is not paid.] animals.
+38 2. Regulate or prohibit the running at large within
+39 Carson City of all kinds of animals [and poultry, establish a
+40 pound, appoint a Poundkeeper] , establish an animal shelter,
+41 and appoint an Animal Services Manager and prescribe his
+42 or her duties . [, distrain and impound animals and poultry
+43 running at large, and provide for the disposition of such
+44 animals and poultry. The proceeds arising from the
+45 disposition of such animals and poultry, after the payment of
+-
+*AB25*
+
+– 4 –
+1 all costs, must be deposited in the Treasury to be disposed of
+2 according to law.]
+3 3. Prohibit cruelty to animals.
+4 Sec. 4. Section 5.100 of the Charter of Carson City, being
+5 chapter 213, Statutes of Nevada 1969, as last amended by chapter
+6 619, Statutes of Nevada 2019, at page 4134, is hereby amended to
+7 read as follows:
+8 Sec. 5.100 Election returns; canvass; certificates of
+9 election; entry of officers upon duties.
+10 1. The election returns from any special, primary or
+11 general municipal election shall be filed with the Clerk, who
+12 shall immediately place such returns in a safe or vault, and no
+13 person shall be permitted to handle, inspect or in any manner
+14 interfere with such returns until canvassed by the Board.
+15 2. The Board shall meet within the time set forth in NRS
+16 293C.387 after any election and canvass the returns and
+17 declare the result. The election returns shall then be sealed
+18 and kept by the Clerk for [6 months] the period set forth in
+19 NRS 293C.387 and no person shall have access thereto
+20 except on order of a court of competent jurisdiction or by
+21 order of the Board.
+22 3. The Clerk, under his or her hand and official seal,
+23 shall issue to each person declared to be elected a certificate
+24 of election. The officers so elected shall qualify and enter
+25 upon the discharge of their respective duties on the 1st
+26 Monday in January next following their election.
+27 Sec. 5. This act becomes effective upon passage and approval.
+H
+-
+*AB25*

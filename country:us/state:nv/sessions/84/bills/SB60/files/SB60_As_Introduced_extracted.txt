@@ -1,0 +1,545 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 60
+SENATE BILL NO. 60–COMMITTEE ON EDUCATION
+(ON BEHALF OF THE RURAL REGIONAL
+BEHAVIORAL HEALTH POLICY BOARD)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Revises provisions relating to behavioral health in
+public schools. (BDR 34-524)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§§ 2, 3)
+(NOT REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to behavioral health; revising provisions
+governing the development and review of school
+emergency operations plans for certain schools; revising
+provisions governing policies for the prevention of
+suicide in certain schools; requiring certain educational
+personnel and athletic staff to receive training concerning
+suicide prevention; requiring the Department of Education
+to establish a program of training concerning suicide
+prevention for educational personnel; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the board of trustees of each school district and the
+2 governing body of each charter school to establish an emergency operations plan
+3 development committee to develop a plan for responding to a crisis, emergency or
+4 suicide. (NRS 388.241) Existing law also: (1) requires such a committee to
+5 determine which persons and organizations in the community can assist pupils and
+6 staff in recovering from a crisis, emergency or suicide; and (2) prescribes certain
+7 requirements for the plan for responding to a crisis, emergency or suicide. (NRS
+8 388.243) Section 1 of this bill additionally requires an emergency operations plan
+9 development committee to coordinate with such persons and organizations to
+10 establish roles and responsibilities for such persons and organizations and
+-
+*SB60*
+
+– 2 –
+11 procedures for providing behavioral health services during and after a crisis,
+12 emergency or suicide. Section 1 additionally requires an emergency operations plan
+13 development committee to include in the plan: (1) procedures for contacting certain
+14 persons and organizations in the community and coordinating the provision of
+15 behavioral health services; and (2) a plan which includes certain procedures for
+16 providing behavioral health services in coordination with providers of such services
+17 in the community and certain information concerning the management of a crisis,
+18 emergency or suicide, as applicable.
+19 Existing law requires each emergency operations plan development committee
+20 to review and update, as appropriate, the plan developed by the committee at least
+21 once each year in consultation with certain persons. (NRS 388.245) Section 2 of
+22 this bill additionally requires the annual review of the plan to include at least one
+23 tabletop exercise in which the emergency operations plan development committee
+24 and representatives of certain organizations participate to review and coordinate
+25 roles, responsibilities and procedures for providing behavioral health services
+26 during and after certain behavioral health incidents.
+27 Existing law requires the board of trustees of each school district and the
+28 governing body of each charter school that provides instruction to pupils in grades
+29 7 to 12, inclusive, and the governing body of each university school for profoundly
+30 gifted pupils, to adopt a policy for the prevention of suicide in grades 7 to 12,
+31 inclusive, and to review the policy at least once every 5 years and update the policy
+32 as necessary. Existing law also prescribes certain requirements for the contents of
+33 the policy, including: (1) procedures for the prevention of suicide and intervention
+34 with pupils who are at risk of suicide; and (2) required training for teachers and
+35 pupils concerning the prevention of suicide. (NRS 388.256) Section 3 of this bill
+36 expands the applicability of the required suicide prevention policy to school
+37 districts and charter schools that provide instruction to pupils enrolled in
+38 kindergarten and grades 1 to 12, inclusive, and requires the policy to be reviewed
+39 and updated at least once every 5 years based on the results of certain quality
+40 improvement activities. Additionally, section 3 revises the requirements of such a
+41 policy to: (1) require the inclusion of certain procedures concerning the prevention
+42 of suicide that are consistent with emerging, evidence-based practices; (2) expand
+43 the required suicide prevention training for teachers and pupils to include evidence-
+44 based instruction concerning mental illness, emotional distress and suicide; and (3)
+45 require certain educational personnel and athletic staff to complete 6 hours of
+46 evidence-based training concerning the prevention of suicide before first interacting
+47 with pupils. Section 4 of this bill provides that a person required to receive such
+48 training who serves in his or her position with a public school on or before
+49 October 1, 2027, must complete such training on or before August 1, 2029, to
+50 maintain his or her position. Finally, section 3 requires the Department of
+51 Education to establish an evidence-based program of training concerning the
+52 prevention of suicide and methods for identifying indicators that a pupil may be at
+53 risk of suicide and risk factors associated with suicide among pupils.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 388.243 is hereby amended to read as follows:
+2 388.243 1. Each emergency operations plan development
+3 committee established by the board of trustees of a school district
+4 shall develop one plan, which constitutes the minimum requirements
+5 of a plan, to be used by all the public schools other than the charter
+-
+*SB60*
+
+– 3 –
+1 schools in the school district in responding to a crisis, emergency or
+2 suicide and all other hazards. Each emergency operations plan
+3 development committee established by the governing body of a
+4 charter school shall develop a plan, which constitutes the minimum
+5 requirements of a plan, to be used by the charter school in
+6 responding to a crisis, emergency or suicide and all other hazards.
+7 Each emergency operations plan development committee shall,
+8 when developing the plan:
+9 (a) Consult with local social service agencies and local public
+10 safety agencies in the county in which its school district or charter
+11 school is located.
+12 (b) If the school district has an emergency manager designated
+13 pursuant to NRS 388.262, consult with the emergency manager.
+14 (c) If the school district has school resource officers, consult
+15 with the school resource officer or a person designated by him or
+16 her.
+17 (d) If the school district has school police officers, consult with
+18 the chief of school police of the school district or a person
+19 designated by him or her.
+20 (e) Consult with the director of the local organization for
+21 emergency management or, if there is no local organization for
+22 emergency management, with the Chief of the Office of Emergency
+23 Management within the Office of the Governor or his or her
+24 designee.
+25 (f) Consult with the State Fire Marshal or his or her designee
+26 and a representative of a local government responsible for
+27 enforcement of the ordinances, codes or other regulations governing
+28 fire safety.
+29 (g) Determine [which] the persons and organizations in the
+30 community, including, without limitation, a provider of mental
+31 health services which is operated by a state or local agency, that
+32 could be made available to assist pupils and staff in recovering from
+33 a crisis, emergency or suicide [.] , and coordinate with those
+34 persons and organizations, as appropriate, to establish the roles
+35 and responsibilities of each person and organization and
+36 procedures for providing behavioral health services during and
+37 after a crisis, emergency or suicide. Such coordination must not
+38 require a school district to expend any money in excess of its
+39 approved budget unless the school district and those persons and
+40 organizations agree otherwise in a memorandum of
+41 understanding.
+42 2. The plan developed pursuant to subsection 1 must include,
+43 without limitation:
+44 (a) The plans, procedures and information included in the model
+45 plan developed by the Department pursuant to NRS 388.253;
+-
+*SB60*
+
+– 4 –
+1 (b) A procedure for responding to a crisis or an emergency and
+2 for responding during the period after a crisis or an emergency has
+3 concluded, including, without limitation, a crisis or an emergency
+4 that results in immediate physical harm to a pupil or employee of a
+5 school in the school district or the charter school;
+6 (c) A procedure for enforcing discipline within a school in the
+7 school district or the charter school and for obtaining and
+8 maintaining a safe and orderly environment during a crisis or an
+9 emergency;
+10 (d) The names of persons and organizations in the community,
+11 including, without limitation, a provider of mental health services
+12 which is operated by a state or local agency, that are available to
+13 provide counseling and other services to pupils and staff of the
+14 school to assist them in recovering from a crisis, emergency or
+15 suicide;
+16 (e) A plan for making the persons and organizations described in
+17 paragraph (d) available to pupils and staff after a crisis, emergency
+18 or suicide [;] , including, without limitation, procedures for
+19 contacting such persons and organizations and coordinating the
+20 provision of behavioral health services;
+21 (f) A procedure for responding to a crisis or an emergency that
+22 occurs during an extracurricular activity which takes place on school
+23 grounds;
+24 (g) A plan which includes [strategies] , without limitation:
+25 (1) Strategies to assist pupils and staff at a school in
+26 recovering from a suicide;
+27 (2) Procedures for providing immediate, short-term and
+28 long-term behavioral health services in coordination with
+29 providers of such services in the community;
+30 (3) The identification of a multidisciplinary crisis team,
+31 which is responsible for responding to a crisis, emergency or
+32 suicide within the school district, and the roles and responsibilities
+33 of such a team, which must be composed of, without limitation,
+34 school counselors, school nurses, school psychologists and school
+35 administrators within the school district and providers of mental
+36 health services in the community; and
+37 (4) Information concerning:
+38 (I) The prevention and mitigation of a crisis, emergency
+39 or suicide, which includes, without limitation, information
+40 concerning the identification of circumstances that may cause a
+41 crisis, emergency or suicide, the indicators of a potential crisis,
+42 emergency or suicide and the behavioral health needs of
+43 individual pupils before an incident occurs;
+44 (II) Protocols for immediate intervention, which
+45 includes, without limitation, procedures for assessing the
+-
+*SB60*
+
+– 5 –
+1 imminent risk of harm, providing short-term stabilization during a
+2 crisis, emergency or suicide, using techniques to safely de-escalate
+3 a crisis or emergency and coordinating with crisis teams capable
+4 of providing a mobile response to a crisis, emergency or suicide;
+5 and
+6 (III) Practices for recovery after a crisis, emergency or
+7 suicide, which include, without limitation, procedures for using
+8 trauma-informed practices to provide triage and psychological
+9 first-aid services and restoring school routines that provide a
+10 supportive environment for pupils and staff affected by the crisis,
+11 emergency or suicide;
+12 (h) A description of the organizational structure which ensures
+13 there is a clearly defined hierarchy of authority and responsibility
+14 used by the school for the purpose of responding to a crisis,
+15 emergency or suicide;
+16 (i) If the school district has school police officers, a plan to
+17 coordinate with local law enforcement agencies to train school
+18 police officers in active assailant movement techniques;
+19 (j) A plan to coordinate with local law enforcement agencies or
+20 public safety organizations to provide active assailant trainings to
+21 each employee of the school;
+22 (k) A plan to provide support to:
+23 (1) Pupils who have experienced a crisis or emergency by
+24 using trauma-informed and age-appropriate resources; and
+25 (2) Members of the faculty and staff who have experienced a
+26 crisis or emergency by using trauma-informed resources;
+27 (l) A plan to ensure that members of the faculty and staff and a
+28 pupil’s parents or legal guardians are notified of the occurrence,
+29 development and conclusion of a crisis or an emergency through
+30 any communication method established by a school, including,
+31 without limitation, communicating through text message or
+32 electronic mail;
+33 (m) A plan to inform, at least twice each academic year, a
+34 pupil’s parent or legal guardian of any state requirement related to
+35 the storage of firearms, including, without limitation, the crimes and
+36 penalties described in subsection 5 of NRS 202.300 and 202.3623;
+37 and
+38 (n) A plan for immediately responding to a medical emergency
+39 involving the heart, including, without limitation, a person in
+40 cardiac arrest.
+41 3. Each emergency operations plan development committee
+42 shall provide for review a copy of the plan that it develops pursuant
+43 to this section to the board of trustees of the school district that
+44 established the committee or the governing body of the charter
+45 school that established the committee.
+-
+*SB60*
+
+– 6 –
+1 4. The board of trustees of the school district that established
+2 the committee or the governing body of the charter school that
+3 established the committee shall submit for review to the Office of
+4 Emergency Management within the Office of the Governor the plan
+5 developed pursuant to this section.
+6 5. Except as otherwise provided in NRS 388.249 and 388.251,
+7 each public school must comply with the plan developed for it
+8 pursuant to this section.
+9 6. As used in this section:
+10 (a) “Active assailant movement techniques” means any training
+11 in the technical and tactical skills necessary for school police
+12 officers to respond to a crisis or emergency concerning an active
+13 assailant.
+14 (b) “Active assailant training” means any training in responding
+15 to a crisis or emergency concerning an active assailant that is
+16 necessary to evacuate or secure the school.
+17 Sec. 2. NRS 388.245 is hereby amended to read as follows:
+18 388.245 1. Each emergency operations plan development
+19 committee shall, at least once each year, review and update as
+20 appropriate the plan that it developed pursuant to NRS 388.243. In
+21 reviewing and updating the plan, the emergency operations plan
+22 development committee shall consult with the director of the local
+23 organization for emergency management or, if there is no local
+24 organization for emergency management, with the Chief of the
+25 Office of Emergency Management within the Office of the
+26 Governor or his or her designee. The review conducted pursuant to
+27 this subsection must include, without limitation, at least one
+28 tabletop exercise focused on responding to behavioral health
+29 crises or emergencies and suicide, assisting pupils and staff in
+30 recovering from such incidents and coordinating roles,
+31 responsibilities and procedures for providing behavioral health
+32 services during and after such incidents. The emergency
+33 operations plan development committee and representatives of the
+34 organizations identified pursuant to paragraph (d) of subsection 2
+35 of NRS 388.243 must participate in any tabletop exercises
+36 conducted pursuant to this subsection.
+37 2. On or before August 1 of each year, each emergency
+38 operations plan development committee shall provide an updated
+39 copy of the plan to the board of trustees of the school district that
+40 established the committee or the governing body of the charter
+41 school that established the committee.
+42 3. On or before August 15 of each year, the board of trustees of
+43 the school district that established the committee or the governing
+44 body of the charter school that established the committee shall
+45 submit for review to the Office of Emergency Management within
+-
+*SB60*
+
+– 7 –
+1 the Office of the Governor the plan updated pursuant to
+2 subsection 1.
+3 4. The board of trustees of each school district and the
+4 governing body of each charter school shall:
+5 (a) Post a notice of the completion of each review and update
+6 that its emergency operations plan development committee performs
+7 pursuant to subsection 1 on the Internet website maintained by the
+8 school district or governing body and by each school in the school
+9 district or by the charter school, as applicable;
+10 (b) File with the Department a copy of the notice posted
+11 pursuant to paragraph (a);
+12 (c) Post a link to NRS 388.229 to 388.266, inclusive, on the
+13 Internet website maintained by each school in its school district or
+14 by the charter school;
+15 (d) Retain a copy of each plan developed pursuant to NRS
+16 388.243, each plan updated pursuant to subsection 1 and each
+17 deviation approved pursuant to NRS 388.251;
+18 (e) Provide a copy of each plan developed pursuant to NRS
+19 388.243 and each plan updated pursuant to subsection 1 to:
+20 (1) Each local public safety agency in the county in which
+21 the school district or charter school is located; and
+22 (2) The local organization for emergency management, if
+23 any;
+24 (f) Upon request, provide a copy of each plan developed
+25 pursuant to NRS 388.243 and each plan updated pursuant to
+26 subsection 1 to a local agency that is included in the plan and to an
+27 employee of a school who is included in the plan;
+28 (g) Provide a copy of each deviation approved pursuant to NRS
+29 388.251 as soon as practicable to:
+30 (1) The Department;
+31 (2) A local public safety agency in the county in which the
+32 school district or charter school is located;
+33 (3) The Office of Emergency Management within the Office
+34 of the Governor;
+35 (4) The local organization for emergency management, if
+36 any;
+37 (5) A local agency that is included in the plan; and
+38 (6) An employee of a school who is included in the plan; and
+39 (h) At least once each year, provide training in responding to a
+40 crisis and training in responding to an emergency to each employee
+41 of the school district or of the charter school, including, without
+42 limitation, training concerning drills for evacuating and securing
+43 schools.
+44 5. The board of trustees of each school district and the
+45 governing body of each charter school may apply for and accept
+-
+*SB60*
+
+– 8 –
+1 gifts, grants and contributions from any public or private source to
+2 carry out the provisions of NRS 388.229 to 388.266, inclusive.
+3 6. As used in this section, “tabletop exercise” means a
+4 discussion-based exercise in which participants respond to a
+5 simulated crisis to facilitate discussion, identify strengths and
+6 areas for improvement and evaluate or propose changes to the
+7 plan developed pursuant to NRS 388.243.
+8 Sec. 3. NRS 388.256 is hereby amended to read as follows:
+9 388.256 1. The board of trustees of each school district, the
+10 governing body of each charter school that provides instruction to
+11 pupils enrolled in kindergarten and grades [7] 1 to 12, inclusive,
+12 and the governing body of each university school for profoundly
+13 gifted pupils shall, in consultation with pupils, parents or guardians
+14 of pupils, school employees, persons who provide mental health
+15 services to pupils, persons and organizations with expertise in the
+16 prevention of suicide and other interested persons and entities:
+17 (a) Adopt [a] an age-appropriate policy for the prevention of
+18 suicide in kindergarten and grades [7] 1 to 12, inclusive; and
+19 (b) Review and update the policy at least once every 5 years
+20 [and update the policy as necessary.] based on the results of
+21 activities designed to evaluate and improve the quality and
+22 effectiveness of the policy.
+23 2. The policy adopted pursuant to subsection 1 must include,
+24 without limitation:
+25 (a) Procedures consistent with emerging, evidence-based
+26 practices for the prevention of suicide and intervention with a pupil
+27 who is at risk of suicide . [;]
+28 (b) Procedures for outreach to persons and organizations in the
+29 community in which the school is located, including, without
+30 limitation, religious and other nonprofit organizations, that may be
+31 able to assist with the prevention of suicide or intervention with a
+32 pupil who is at risk of suicide . [; and]
+33 (c) Required training for teachers and pupils concerning the
+34 prevention of suicide. Such training:
+35 (1) Must include, without limitation, instruction concerning
+36 the identification of:
+37 (I) Appropriate mental health services at the school and in
+38 the community in which the school is located and when and how to
+39 refer pupils and their families for such services; and
+40 (II) Other persons and organizations in the community in
+41 which the school is located, including, without limitation, religious
+42 and other nonprofit organizations, that may be able to assist with the
+43 response to a suicide [.] ;
+-
+*SB60*
+
+– 9 –
+1 (2) Must provide evidence-based instruction, as applicable,
+2 concerning mental illness, emotional distress and suicide,
+3 including, without limitation, instruction on:
+4 (I) Indicators, symptoms and risk factors associated with
+5 mental illness, emotional distress, suicide and other concerns
+6 relating to mental health;
+7 (II) Factors that protect and promote the mental health,
+8 well-being and resilience of pupils;
+9 (III) Strategies for identifying and responding to pupils
+10 experiencing emotional distress;
+11 (IV) Procedures for referring pupils to behavioral
+12 health services and crisis resources available at the school and in
+13 the community;
+14 (V) Procedures for responding to pupils experiencing a
+15 behavioral health crisis;
+16 (VI) The use of the number 988 which may be dialed to
+17 access the hotline established for persons who are considering
+18 suicide or otherwise in a behavioral health crisis, or any successor
+19 number for a hotline established pursuant to the National Suicide
+20 Prevention Lifeline program;
+21 (VII) Trauma-informed practices and the use of
+22 appropriate language when interacting with pupils;
+23 (VIII) Responses to adverse childhood experiences and
+24 positive childhood experiences;
+25 (IX) Methods for preventing and responding to bullying;
+26 (X) The safe and responsible use of social media;
+27 (XI) The identification of indicators that a pupil may be
+28 experiencing problems related to gambling; and
+29 (XII) Strategies for creating safe, supportive and
+30 inclusive environments for pupils participating in extracurricular
+31 and athletic activities; and
+32 (3) May include, without limitation, the review of
+33 appropriate materials concerning the prevention of suicide or
+34 participation in the program of training established pursuant to
+35 paragraph (d) of subsection 1 of NRS 388.1342.
+36 (d) Training for educational personnel and athletic staff,
+37 including, without limitation, a coach, assistant coach, director of
+38 in-school or extracurricular activities, manager or other person
+39 associated with a school athletic activity in the school district,
+40 charter school or university school for profoundly gifted pupils.
+41 Such training:
+42 (1) Must consist of at least 6 hours of evidence-based
+43 instruction to be completed before a person who is required to
+44 receive the training pursuant to this paragraph interacts with
+-
+*SB60*
+
+– 10 –
+1 pupils enrolled in the school district, charter school or university
+2 school for profoundly gifted pupils;
+3 (2) Must provide each person receiving the training with
+4 the knowledge and skills necessary to:
+5 (I) Identify indicators that a pupil may be at risk of
+6 suicide and risk factors associated with suicide among pupils;
+7 (II) Respond appropriately when a pupil may be at risk
+8 of suicide;
+9 (III) Refer a pupil who may be at risk of suicide to a
+10 qualified mental health professional, as defined in NRS 458A.057;
+11 (IV) Engage in age-appropriate discussions with pupils
+12 concerning suicide and the prevention of suicide; and
+13 (V) Follow procedures established by the board of
+14 trustees of the school district or the governing body of the charter
+15 school or university school for profoundly gifted pupils for the
+16 prevention of suicide; and
+17 (3) May be completed through professional development
+18 training provided by the board of trustees of the school district or
+19 governing body of the charter school or university school for
+20 profoundly gifted pupils, the Department through the program of
+21 training established pursuant to subsection 6 or a regional
+22 training program for the professional development of teachers and
+23 administrators created pursuant to NRS 391A.120.
+24 3. The policy adopted pursuant to subsection 1 must address
+25 the needs of groups of pupils at a high risk of suicide, including,
+26 without limitation:
+27 (a) Pupils affected by a suicide;
+28 (b) Pupils with disabilities, mental illness or substance use
+29 disorders;
+30 (c) Pupils who reside in settings other than a traditional home,
+31 including, without limitation, foster care and homelessness;
+32 (d) Lesbian, gay, bisexual, transgender or questioning pupils;
+33 and
+34 (e) Any other group that scientific research indicates to be at a
+35 high risk of suicide.
+36 4. The policy adopted pursuant to subsection 1 must not
+37 require or authorize a school employee to provide services which he
+38 or she is not licensed to provide, including, without limitation,
+39 services related to the diagnosis and treatment of mental illness.
+40 5. The Department, in consultation with the Office for a Safe
+41 and Respectful Learning Environment created by NRS 388.1323
+42 and the Statewide Program for Suicide Prevention created by NRS
+43 439.511, shall develop a model policy on the prevention of suicide
+44 in kindergarten and grades [7] 1 to 12, inclusive, to provide
+45 guidance to:
+-
+*SB60*
+
+– 11 –
+1 (a) Boards of trustees of school districts and governing bodies of
+2 charter schools and university schools for profoundly gifted pupils
+3 in the adoption of policies pursuant to subsection 1; and
+4 (b) Governing bodies of private schools in the adoption of
+5 policies pursuant to NRS 394.1693.
+6 6. The Department shall establish a program of training for
+7 educational personnel concerning evidence-based instruction on
+8 the prevention of suicide and methods for identifying indicators
+9 that a pupil may be at risk of suicide and risk factors associated
+10 with suicide among pupils.
+11 7. The Department, each school district and each public school
+12 that maintains an Internet website shall post on the Internet website
+13 maintained by the Department, school district or public school, as
+14 applicable, a link to the Internet or network site maintained by the
+15 Coordinator of the Statewide Program for Suicide Prevention
+16 pursuant to NRS 439.511.
+17 8. As used in this section:
+18 (a) “National Suicide Prevention Lifeline program” has the
+19 meaning ascribed to it in NRS 433.702.
+20 (b) “School athletic activity” has the meaning ascribed to it in
+21 NRS 391.092.
+22 (c) “Social media” means any electronic service or account or
+23 electronic content, including, without limitation, videos,
+24 photographs, blogs, video blogs, podcasts, instant and text
+25 messages, live chat, mobile applications, online services or
+26 Internet website profiles.
+27 Sec. 4. A person described in paragraph (d) of subsection 2 of
+28 388.256, as amended by section 3 of this act, who serves in his or
+29 her position at a school district, charter school or university school
+30 for profoundly gifted pupils on or before October 1, 2027, and who
+31 is required to complete the training prescribed by paragraph (d) of
+32 subsection 2 of NRS 388.256, as amended by section 3 of this act,
+33 must complete such training on or before August 1, 2029, to
+34 continue his or her employment or service at the school district,
+35 charter school or university school for profoundly gifted pupils.
+36 Sec. 5. The provisions of NRS 354.599 do not apply to any
+37 additional expenses of a local government that are related to the
+38 provisions of this act.
+39 Sec. 6. 1. This section and sections 4 and 5 of this act
+40 become effective upon passage and approval.
+41 2. Sections 1 and 3 of this act become effective:
+42 (a) Upon passage and approval for purposes of adopting
+43 regulations and performing any other preparatory administrative
+44 tasks; and
+45 (b) On October 1, 2027, for all other purposes.
+-
+*SB60*
+
+– 12 –
+1 3. Section 2 of this act becomes effective on October 1, 2027.
+H
+-
+*SB60*

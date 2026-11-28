@@ -1,0 +1,254 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 6
+ASSEMBLY BILL NO. 6–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE DIVISION OF PAROLE AND PROBATION
+OF THE DEPARTMENT OF PUBLIC SAFETY)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions governing the conditions for
+lifetime supervision of sex offenders. (BDR 16-159)
+FISCAL NOTE: Effect on Local Government: Increases or Newly
+Provides for Term of Imprisonment in County or City
+Jail or Detention Facility.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to sex offenders; revising provisions governing
+the conditions of lifetime supervision applicable to sex
+offenders whose supervision is transferred to another state
+pursuant to the Interstate Compact for Adult Offender
+Supervision; providing a penalty; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law ratifies the Interstate Compact for Adult Offender Supervision,
+2 which: (1) provides the framework for the control and regulation of interstate
+3 movement of certain criminal offenders; (2) creates an Interstate Commission for
+4 Adult Offender Supervision to adopt rules governing the Interstate Compact; and
+5 (3) provides that those rules have the force and effect of statutory law in
+6 compacting states. (NRS 213.215) Existing law also requires the State Board of
+7 Parole Commissioners to impose certain conditions on sex offenders placed under a
+8 program of lifetime supervision. (NRS 213.1243) In McNeill v. State, 132 Nev. 551
+9 (2016), the Nevada Supreme Court held that the Board does not have the authority
+10 to impose conditions of lifetime supervision that are not among the conditions
+11 prescribed by the applicable statute. (NRS 213.1243)
+12 Section 1 of this bill requires the Board to impose, as a condition of lifetime
+13 supervision, requirements that apply if a sex offender is transferred to another state
+14 pursuant to the Interstate Compact. Under those requirements, the sex offender
+15 must: (1) refrain from behavior that requires retaking as defined by the rules
+16 adopted by the Interstate Commission; and (2) comply with any additional
+-
+*AB6*
+
+– 2 –
+17 conditions required by those rules. Section 1 also makes it a gross misdemeanor for
+18 a sex offender whose supervision has been transferred pursuant to the Interstate
+19 Compact to engage in behavior requiring retaking, as defined by the rules adopted
+20 by the Interstate Commission. Section 2 of this bill applies the condition of lifetime
+21 supervision required by section 1 to sex offenders who are placed under a program
+22 of lifetime supervision before, on or after October 1, 2027.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 213.1243 is hereby amended to read as
+2 follows:
+3 213.1243 1. The Board shall establish by regulation a
+4 program of lifetime supervision of sex offenders to commence after
+5 any period of probation or any term of imprisonment and any period
+6 of release on parole. The program must provide for the lifetime
+7 supervision of sex offenders by parole and probation officers.
+8 2. Lifetime supervision shall be deemed a form of parole for:
+9 (a) The limited purposes of the applicability of the provisions of
+10 NRS 213.1076, subsection 9 of NRS 213.1095, NRS 213.1096 and
+11 subsection 2 of NRS 213.110; and
+12 (b) The purposes of the Interstate Compact for Adult Offender
+13 Supervision ratified, enacted and entered into by the State of Nevada
+14 pursuant to NRS 213.215.
+15 3. Except as otherwise provided in subsection [9,] 10, the
+16 Board shall require as a condition of lifetime supervision that the
+17 sex offender reside at a location only if:
+18 (a) The residence has been approved by the parole and probation
+19 officer assigned to the person.
+20 (b) If the residence is a facility that houses more than three
+21 persons who have been released from prison, the facility is a facility
+22 for transitional living for released offenders that is licensed pursuant
+23 to chapter 449 of NRS.
+24 (c) The person keeps the parole and probation officer informed
+25 of his or her current address.
+26 4. Except as otherwise provided in subsection [9,] 10, the
+27 Board shall require as a condition of lifetime supervision that the
+28 sex offender, unless approved by the parole and probation officer
+29 assigned to the sex offender and by a psychiatrist, psychologist or
+30 counselor treating the sex offender, if any, not knowingly be within
+31 500 feet of any place, or if the place is a structure, within 500 feet of
+32 the actual structure, that is designed primarily for use by or for
+33 children, including, without limitation, a public or private school, a
+34 school bus stop, a center or facility that provides day care services, a
+35 video arcade, an amusement park, a playground, a park, an athletic
+-
+*AB6*
+
+– 3 –
+1 field or a facility for youth sports, or a motion picture theater. The
+2 provisions of this subsection apply only to a sex offender who is a
+3 Tier 3 offender.
+4 5. Except as otherwise provided in subsection [9,] 10, if a sex
+5 offender is convicted of a sexual offense listed in subsection 6 of
+6 NRS 213.1255 against a child under the age of 14 years, the sex
+7 offender is a Tier 3 offender and the sex offender is sentenced to
+8 lifetime supervision, the Board shall require as a condition of
+9 lifetime supervision that the sex offender:
+10 (a) Reside at a location only if the residence is not located
+11 within 1,000 feet of any place, or if the place is a structure, within
+12 1,000 feet of the actual structure, that is designed primarily for use
+13 by or for children, including, without limitation, a public or private
+14 school, a school bus stop, a center or facility that provides day care
+15 services, a video arcade, an amusement park, a playground, a park,
+16 an athletic field or a facility for youth sports, or a motion picture
+17 theater.
+18 (b) As deemed appropriate by the Chief, be placed under a
+19 system of active electronic monitoring that is capable of identifying
+20 his or her location and producing, upon request, reports or records
+21 of his or her presence near or within a crime scene or prohibited area
+22 or his or her departure from a specified geographic location.
+23 (c) Pay any costs associated with his or her participation under
+24 the system of active electronic monitoring, to the extent of his or her
+25 ability to pay.
+26 6. A sex offender placed under the system of active electronic
+27 monitoring pursuant to subsection 5 shall:
+28 (a) Follow the instructions provided by the Division to maintain
+29 the electronic monitoring device in working order.
+30 (b) Report any incidental damage or defacement of the
+31 electronic monitoring device to the Division within 2 hours after the
+32 occurrence of the damage or defacement.
+33 (c) Abide by any other conditions set forth by the Division with
+34 regard to his or her participation under the system of active
+35 electronic monitoring.
+36 7. Except as otherwise provided in this subsection, a person
+37 who intentionally removes or disables or attempts to remove or
+38 disable an electronic monitoring device placed on a sex offender
+39 pursuant to this section is guilty of a gross misdemeanor. The
+40 provisions of this subsection do not prohibit a person authorized by
+41 the Division from performing maintenance or repairs to an
+42 electronic monitoring device.
+43 8. A sex offender whose supervision is transferred pursuant
+44 to the Interstate Compact for Adult Offender Supervision and who
+45 engages in behavior requiring retaking, as defined by the rules
+-
+*AB6*
+
+– 4 –
+1 adopted by the Interstate Commission, is guilty of a gross
+2 misdemeanor.
+3 9. Except as otherwise provided in [subsection] subsections 7
+4 [,] and 8, a sex offender who commits a violation of a condition
+5 imposed on him or her pursuant to the program of lifetime
+6 supervision is guilty of a category B felony and shall be punished by
+7 imprisonment in the state prison for a minimum term of not less
+8 than 1 year and a maximum term of not more than 6 years, and may
+9 be further punished by a fine of not more than $5,000.
+10 [9.] 10. The Board is not required to impose a condition
+11 pursuant to the program of lifetime supervision listed in subsections
+12 3, 4 and 5 if the Board finds that extraordinary circumstances are
+13 present and the Board states those extraordinary circumstances in
+14 writing.
+15 [10.] 11. The Board shall require as a condition of lifetime
+16 supervision that the sex offender not have contact or communicate
+17 with a victim of the sexual offense or a witness who testified against
+18 the sex offender or solicit another person to engage in such contact
+19 or communication on behalf of the sex offender, unless approved by
+20 the Chief or his or her designee and a written agreement is entered
+21 into and signed.
+22 [11.] 12. The Board shall require as a condition of lifetime
+23 supervision, in addition to any other condition imposed pursuant to
+24 this section, that the sex offender:
+25 (a) Participate in and complete a program of professional
+26 counseling approved by the Division, unless, before commencing a
+27 program of lifetime supervision, the sex offender previously
+28 completed a program of professional counseling recommended or
+29 ordered by the Board or the court upon conviction of the sexual
+30 offense for which the sex offender will be placed under a program
+31 of lifetime supervision.
+32 (b) Not use aliases or fictitious names.
+33 (c) Not possess any sexually explicit material that is harmful to
+34 minors as defined in NRS 201.257.
+35 (d) Not enter, visit or patronize an establishment which offers a
+36 sexually related form of entertainment as its primary business.
+37 (e) Inform the parole and probation officer assigned to the sex
+38 offender of any post office box used by the sex offender.
+39 [12.] 13. If the sex offender is convicted of a sexual offense
+40 involving the use of the Internet, the Board shall require, in addition
+41 to any other condition imposed pursuant to this section, that the sex
+42 offender not possess any electronic device capable of accessing the
+43 Internet and not access the Internet through any such device or any
+44 other means, unless the sex offender installs a device or subscribes
+45 to a service which enables the parole and probation officer assigned
+-
+*AB6*
+
+– 5 –
+1 to the sex offender to regulate the sex offender’s use of the Internet.
+2 The provisions of this subsection do not apply to a device used by a
+3 sex offender within the course and scope of his or her employment.
+4 [13.] 14. If the sex offender is convicted of a sexual offense
+5 involving the use of alcohol, cannabis or a controlled substance, the
+6 Board shall require, in addition to any other condition imposed
+7 pursuant to this section, that the sex offender participate in and
+8 complete a program of counseling pertaining to substance use
+9 disorders approved by the Division, unless, before commencing a
+10 program of lifetime supervision, the sex offender previously
+11 completed a program of counseling pertaining to substance use
+12 disorders recommended or ordered by the Board or the court upon
+13 conviction of the sexual offense for which the sex offender will be
+14 placed under a program of lifetime supervision.
+15 [14.] 15. If a court issues a warrant for arrest for a violation of
+16 this section, the court shall cause to be transmitted, in the manner
+17 prescribed by the Central Repository for Nevada Records of
+18 Criminal History, notice of the issuance of the warrant for arrest in a
+19 manner which ensures that such notice is received by the Central
+20 Repository within 3 business days.
+21 [15.] 16. For the purposes of prosecution of a violation by a sex
+22 offender of a condition imposed upon him or her pursuant to the
+23 program of lifetime supervision:
+24 (a) In which the violation occurred outside this State, the
+25 violation shall be deemed to have occurred in, and may only be
+26 prosecuted in, the county in which the court that imposed the
+27 sentence of lifetime supervision pursuant to NRS 176.0931 is
+28 located, regardless of whether the acts or conduct constituting the
+29 violation took place, in whole or in part, outside that county or
+30 outside this State; or
+31 (b) In which the violation occurred within this State, the
+32 violation shall be deemed to have occurred in, and may only be
+33 prosecuted in, the county in which the violation occurred.
+34 [16.] 17. The Board shall require, as a condition of lifetime
+35 supervision, that if the sex offender is transferred to the
+36 supervision of another state pursuant to the Interstate Compact
+37 for Adult Offender Supervision, the sex offender must:
+38 (a) Refrain from engaging in behavior requiring retaking as
+39 defined by the rules adopted by the Interstate Commission; and
+40 (b) Comply with any additional conditions required by the
+41 rules adopted by the Interstate Commission.
+42 18. As used in this section, “sex offender” means any person
+43 who has been convicted of a sexual offense as defined in paragraph
+44 (b) of subsection 5 of NRS 176.0931.
+-
+*AB6*
+
+– 6 –
+1 Sec. 2. The amendatory provisions of section 1 of this act that
+2 prescribe a condition of lifetime supervision apply to a person who
+3 is placed under a program of lifetime supervision before, on or after
+4 October 1, 2027. For a person who is placed under a program of
+5 lifetime supervision before October 1, 2027, the condition
+6 prescribed by section 1 of this act applies on October 1, 2027,
+7 without further action by the State Board of Parole Commissioners.
+H
+-
+*AB6*

@@ -1,0 +1,982 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 86
+SENATE BILL NO. 86–COMMITTEE ON COMMERCE AND LABOR
+(ON BEHALF OF THE DIVISION OF INSURANCE OF THE
+DEPARTMENT OF BUSINESS AND INDUSTRY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to associations of self-
+insured employers. (BDR 53-183)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to industrial insurance; revising provisions
+relating to associations of self-insured public or private
+employers; requiring the submission of certain
+information to the Commissioner of Insurance before
+changing an association’s administrator; revising
+provisions relating to the financial condition of an
+association; revising provisions relating to certain excess
+insurance an association is required to maintain;
+prohibiting the Commissioner from certifying any new
+association after October 1, 2027; prohibiting an
+association’s administrator from taking certain actions;
+revising provisions relating to the membership of an
+association; revising provisions relating to investing
+certain money of an association; prohibiting the
+Commissioner from issuing a new solicitor’s permit after
+October 1, 2027; requiring the filing of certain
+information with the Commissioner relating to annual
+assessments; revising requirements for an association to
+declare and distribute dividends; revising the
+circumstances under which the Commissioner may
+withdraw the certificate of an association; and providing
+other matters properly relating thereto.
+-
+*SB86*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 Existing law authorizes a group of five or more public or private employers to
+2 act as an association of self-insured employers for the purpose of providing
+3 industrial insurance if the group, among other requirements, obtains a certificate to
+4 act as such an association issued by the Commissioner of Insurance. (NRS
+5 616B.350) Section 5 of this bill prohibits the Commissioner from issuing any new
+6 certificate after October 1, 2027, thereby prohibiting the formation of new
+7 associations of self-insured public or private employers after that date.
+8 Existing law requires an association of self-insured employers to be operated by
+9 a board of trustees, and requires the board of trustees of such an association to
+10 employ full-time an association’s administrator to carry out the policies of the
+11 board of trustees. (NRS 616B.365) Sections 2 and 10 of this bill require a board of
+12 trustees of an association to provide certain information to the Commissioner if the
+13 board wishes to change the association’s administrator. Section 6 of this bill
+14 prohibits an association’s administrator from soliciting or offering for sale in this
+15 State any policies or memberships in connection with an association. Section 6 also
+16 revises certain requirements and qualifications of the members of the board of
+17 trustees of an association.
+18 Existing law requires an association of self-insured employers to annually file
+19 with the Commissioner an audited statement of financial condition. (NRS
+20 616B.404) Section 3 of this bill requires the Commissioner to provide certain
+21 notice to an association’s administrator if the Commissioner determines that the
+22 association is financially impaired, based on a review of the association’s audited
+23 financial statement. Under section 3, an association is financially impaired if: (1)
+24 the assets of the association are less than the liabilities of the association; or (2) the
+25 reserves of the association are less than the amount of reserves which the
+26 association is required to maintain by existing law. Section 3 requires an
+27 association that receives such notice to submit to the Commissioner a financial
+28 remediation plan for his or her approval and, if approved, such reports or updates as
+29 the Commissioner deems necessary. Section 15 of this bill authorizes the
+30 Commissioner to withdraw the certificate of an association of self-insured
+31 employers if the association is financially impaired and has not successfully
+32 implemented a financial remediation plan within the timeline set by the
+33 Commissioner in accordance with section 3.
+34 Existing law requires an association of self-insured private employers, after 3
+35 years of successful operation, to have combined net cash flows from operating
+36 activities plus net cash flows from financing activities of all members in the
+37 association of five times the average of claims paid for each of the last 3 years or
+38 $7,500,000, whichever is less. (NRS 616B.353) Sections 4 and 9 of this bill
+39 remove those requirements and instead require an association of self-insured
+40 private employers, after 3 years of successful operation, to have a tangible net
+41 worth as an association of at least $2,500,000, as evidenced in the annual statement
+42 of financial condition that the association is required by existing law to file with the
+43 Commissioner. Section 4 also revises provisions relating to policies of specific and
+44 aggregate excess insurance which an association of self-insured public or private
+45 employers is required to maintain.
+46 Existing law authorizes the board of trustees of an association of self-insured
+47 employers to invest the money of the association not needed to pay the obligations
+48 of the association in accordance with existing law which is generally applicable to
+49 other insurers. (NRS 616B.368; chapter 682A of NRS) Section 7 of this bill revises
+50 that authorization to instead authorize a board of trustees of an association of self-
+51 insured employers to invest such money in accordance with regulations adopted by
+52 the Commissioner.
+53 Existing law, with certain exceptions, requires a person to obtain a solicitor’s
+54 permit from the Commissioner to advertise or offer for sale in this State any
+-
+*SB86*
+
+– 3 –
+55 policies or memberships or solicit or receive any money, subscriptions,
+56 applications, premiums, assessments, memberships or any other fee or charge in
+57 connection with a proposed association of self-insured public or private employers.
+58 (NRS 616B.374) Section 8 of this bill prohibits the Commissioner from issuing any
+59 new solicitor’s permit after October 1, 2027, thereby prohibiting, with certain
+60 exceptions, any person who has not obtained a solicitor’s permit on or before that
+61 date from engaging in such activities.
+62 Section 9 revises certain procedures for: (1) an employer to submit an
+63 application for membership in an association of self-insured employers; and (2) an
+64 association of self-insured employers to approve an application for membership or
+65 cancel the membership of a member of the association.
+66 Existing law establishes certain requirements for the calculation of an annual
+67 assessment which is required to be paid by each member of an association of self-
+68 insured employers, including that such an assessment be calculated by a licensed
+69 rate service organization unless otherwise approved by the Commissioner. (NRS
+70 616B.407) Section 11 of this bill requires an association or rate service
+71 organization that calculates such an assessment to file certain information with the
+72 Commissioner for review and approval not later than 30 days before the proposed
+73 date on which the filing will become effective.
+74 Existing law authorizes the board of trustees of an association of self-insured
+75 employers to declare and distribute dividends to members of the association after
+76 obtaining the approval of the Commissioner, under certain circumstances. (NRS
+77 616B.413) Section 12 of this bill sets forth criteria the Commissioner must consider
+78 to determine whether to approve the request of a board of trustees to declare and
+79 distribute dividends.
+80 If the assets of an association of self-insured employers are insufficient to make
+81 certain payments and to maintain certain reserves, existing law requires the
+82 association to immediately notify the Commissioner and take certain actions to
+83 make up for the deficiency. If the association fails to make up the deficiency within
+84 30 days after notifying the Commissioner, existing law requires the Commissioner
+85 to order the association to make up the deficiency. Existing law deems such an
+86 association to be insolvent if the association fails, after being ordered by the
+87 Commissioner, to: (1) collect an additional assessment from its members within 30
+88 days; or (2) make up the deficiency in any other manner within 60 days. (NRS
+89 616B.422) Section 13 of this bill removes the requirement for the Commissioner to
+90 order such an association to make up a deficiency and instead authorizes the
+91 Commissioner to issue such an order. Section 13 also requires an association that
+92 notifies the Commissioner of and takes actions to make up a deficiency also to file
+93 a corrective action plan with the Commissioner, subject to the approval of the
+94 Commissioner, that details how such actions will remedy the deficiency and
+95 prevent a deficiency from reoccurring.
+96 Section 14 of this bill authorizes the Commissioner to issue a cease and desist
+97 order to an association relating to any act or practice in violation of section 2 or 3.
+98 Existing law provides that an association of self-insured employers is insolvent
+99 if the association is unable to pay its outstanding obligations as they mature in the
+100 regular course of its business. (NRS 616B.440) Section 16 of this bill establishes
+101 certain additional circumstances in which an association of self-insured employers
+102 is insolvent. Section 17 of this bill authorizes the Commissioner to adopt
+103 administrative regulations as are necessary to carry out the provisions of sections 2
+104 and 3.
+-
+*SB86*
+
+– 4 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 616B of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 and 3 of this act.
+3 Sec. 2. If the board of trustees of an association of self-
+4 insured public or private employers wishes to change the
+5 association’s administrator, the board shall provide to the
+6 Commissioner:
+7 1. A copy of the contract or other agreement the association
+8 has entered into with the person who will assume the duties of the
+9 association’s administrator, not later than 30 days after the date
+10 on which any such contract or agreement is executed; and
+11 2. Not later than 60 days before the date on which the person
+12 who will assume the duties of the association’s administrator as
+13 described in subsection 1 begins to perform the duties of the
+14 association’s administrator:
+15 (a) The name and contact information of the person who will
+16 assume the duties of the association’s administrator, which must
+17 include, without limitation, the physical address, mailing address
+18 and electronic mail address of the person;
+19 (b) The address of:
+20 (1) The principal office of the association; and
+21 (2) The location where the books and records of the
+22 association will be maintained; and
+23 (c) A disclosure of:
+24 (1) The ownership of the person who will assume the duties
+25 of the association’s administrator; and
+26 (2) Any contracts or other agreements between the person
+27 who will assume the duties of the association’s administrator and
+28 other persons who provide services to the association.
+29 Sec. 3. 1. If the Commissioner determines, based upon the
+30 audited statement of financial condition filed pursuant to NRS
+31 616B.404, that an association is financially impaired, the
+32 Commissioner shall send a written notice to the association’s
+33 administrator, by certified mail, that the association is financially
+34 impaired.
+35 2. For the purposes of subsection 1, an association of self-
+36 insured public or private employers is financially impaired if:
+37 (a) The assets of the association, excluding any deposit
+38 required by NRS 616B.353, are less than the liabilities of the
+39 association; or
+40 (b) The reserves of the association are less than the amount of
+41 reserves which the association is required to maintain pursuant to
+42 NRS 616B.419.
+-
+*SB86*
+
+– 5 –
+1 3. Within 60 days after the receipt of the notice required
+2 pursuant to subsection 1, the board of trustees of the association
+3 shall submit to the Commissioner a financial remediation plan
+4 designed to remedy the financial impairment of the association.
+5 The plan must include, without limitation:
+6 (a) An actuarial review of the reserves for losses and loss-
+7 adjustment expenses of the association;
+8 (b) A proposal to address guidelines for underwriting,
+9 expenses of the association, cash flows and assessments required
+10 to be paid by members;
+11 (c) A proposal for additional assessments from association
+12 members to eliminate any shortfall in the surplus or reserves of
+13 the association;
+14 (d) A timeline for the financial remediation plan which
+15 includes, without limitation:
+16 (1) The date by which any shortfall in the surplus or
+17 reserves of the association will be eliminated, which must not be
+18 later than 3 years after the date on which the notice required
+19 pursuant to subsection 1 was received by the association’s
+20 administrator or such other time as the Commissioner may allow;
+21 and
+22 (2) Projections of the financial condition of the association
+23 under the plan, including, without limitation, the surplus and
+24 reserves of the association; and
+25 (e) Any other supporting documentation or analysis which the
+26 Commissioner may require.
+27 4. Not later than 30 days after the date on which a financial
+28 remediation plan is submitted pursuant to subsection 3, the
+29 Commissioner shall approve or reject the plan. The plan may be
+30 approved with modifications which have been mutually agreed
+31 upon between the Commissioner and the board of trustees of the
+32 association.
+33 5. An association for which a financial remediation plan has
+34 been approved pursuant to subsection 4 shall submit to the
+35 Commissioner such reports or updates as the Commissioner deems
+36 necessary to carry out the provisions of this section. Any such
+37 report or update must include, without limitation:
+38 (a) A comparison of the current actual financial condition of
+39 the association, including, without limitation, the surplus and
+40 reserves of the association, with the projections contained in the
+41 financial remediation plan;
+42 (b) If there is a shortfall between the current actual financial
+43 condition of the association and the projections in the financial
+44 remediation plan, revisions to the plan to address the shortfall,
+45 including, without limitation, any actuarially determined increases
+-
+*SB86*
+
+– 6 –
+1 to reserves for losses and loss-adjustment expenses relative to
+2 previous estimates; and
+3 (c) Any other supporting documentation or analysis which the
+4 Commissioner may require.
+5 Sec. 4. NRS 616B.353 is hereby amended to read as follows:
+6 616B.353 1. An association of self-insured public or private
+7 employers shall:
+8 (a) Execute an indemnity agreement jointly and severally
+9 binding the association and each member of the association to
+10 secure the payment of all compensation due pursuant to chapters
+11 616A to 617, inclusive, of NRS. The indemnity agreement must be
+12 in a form prescribed by the Commissioner. An association may add
+13 provisions to the indemnity agreement if they are first approved by
+14 the Commissioner.
+15 (b) Except as otherwise provided in this subsection, maintain [a
+16 policy] one or more policies of specific [and] excess insurance,
+17 aggregate excess insurance or both, in a form and amount required
+18 by the Commissioner. The excess insurance must be written by an
+19 insurer approved by the Commissioner. To determine the amount of
+20 excess insurance required, the Commissioner shall consider:
+21 (1) The number of members in the association;
+22 (2) If the association is an association of self-insured public
+23 employers, the types of governmental services provided by the
+24 members of the association;
+25 (3) If the association is an association of self-insured private
+26 employers, the classifications of employment of the members of the
+27 association;
+28 (4) The number of years the association has been in
+29 existence; and
+30 (5) Such other information as the Commissioner deems
+31 necessary.
+32  Nothing in this paragraph prohibits an association from
+33 purchasing secondary excess insurance in addition to the excess
+34 insurance required by this paragraph.
+35 (c) Collect an annual assessment from each member of the
+36 association in an aggregate amount of at least $250,000 or in an
+37 aggregate amount which the Commissioner determines is
+38 satisfactory based on an annual review conducted by the
+39 Commissioner of the actuarial solvency of the association.
+40 (d) Except as otherwise provided in paragraph (e), deposit as
+41 security with the Commissioner a bond executed by the association
+42 as principal, and by a licensed surety, payable to the State of
+43 Nevada, and conditioned upon the payment of compensation for
+44 injuries and occupational diseases to their employees. The bond
+45 must be in an amount determined by the Commissioner to be
+-
+*SB86*
+
+– 7 –
+1 reasonably sufficient to ensure payment of such compensation, but
+2 in no event may it be less than $100,000.
+3 (e) In lieu of a bond, deposit with the Commissioner a like
+4 amount of lawful money of the United States or any other form of
+5 security authorized by NRS 100.065. If security is provided in the
+6 form of a savings certificate, certificate of deposit or investment
+7 certificate, the certificate must state that the amount is unavailable
+8 for withdrawal except upon order of the Commissioner.
+9 2. Except as otherwise provided in subsection 3, in addition to
+10 complying with the requirements of subsection 1, an association of
+11 self-insured private employers shall:
+12 (a) At the time of initial qualification and until the association
+13 has operated successfully as a qualified association of self-insured
+14 private employers for 3 years, as determined by the Commissioner,
+15 have a combined tangible net worth of all members in the
+16 association of at least $2,500,000, as evidenced by a statement of
+17 tangible net worth provided to the Division of Insurance of the
+18 Department of Business and Industry by an independent certified
+19 public accountant [;] in a form required by the Commissioner; or
+20 (b) After 3 years of successful operation as a qualified
+21 association of self-insured private employers, as determined by the
+22 Commissioner, have [combined] a tangible net [cash flows from
+23 operating activities plus net cash flows from financing activities of
+24 all members in the] worth as an association of [five times] at least
+25 $2,500,000, as evidenced in the [average] statement of [claims paid
+26 for each] financial condition of the [last 3 years or $7,500,000,
+27 whichever is less.] association filed pursuant to NRS 616B.404.
+28 3. [In lieu of complying with] If an association of self-insured
+29 private employers does not demonstrate the [requirements of]
+30 required tangible net worth as described in subsection 2, the
+31 association’s administrator shall ensure that a solvency bond, in a
+32 form prescribed by the Commissioner and in an aggregate amount
+33 of at least $2,500,000, is deposited with the Commissioner by the
+34 association or members of the association on behalf of the
+35 association.
+36 4. The association’s administrator shall deposit with the
+37 Commissioner a bond executed by the association’s administrator as
+38 principal, and by a licensed surety, payable to the State of Nevada,
+39 and conditioned upon the faithful performance of his or her duties.
+40 The bond must be in an amount determined by the Commissioner.
+41 5. The Commissioner may increase or decrease the amount of
+42 any bond or money required to be deposited by this section in
+43 accordance with chapter 681B of NRS and the Commissioner’s
+44 regulations for loss reserves in casualty insurance. If the
+45 Commissioner requires an association or association’s administrator
+-
+*SB86*
+
+– 8 –
+1 to increase its deposit, the Commissioner may specify the form of
+2 the additional security. The association or association’s
+3 administrator shall comply with such a requirement within 60 days
+4 after receiving notice from the Commissioner.
+5 6. The Account for Associations of Self-Insured Public and
+6 Private Employers is hereby created in the State Agency Fund for
+7 Bonds. All money received by the Commissioner pursuant to this
+8 section must be deposited with the State Treasurer to the credit of
+9 the Account. All claims against this Account must be paid as other
+10 claims against the State are paid.
+11 7. Nothing in the provisions of this section affects the
+12 obligation of a third-party administrator to comply with the
+13 requirements of NRS 683A.0857.
+14 Sec. 5. NRS 616B.359 is hereby amended to read as follows:
+15 616B.359 1. [The] Except as otherwise provided in this
+16 subsection and subsection 6, the Commissioner shall grant or deny
+17 an application for certification as an association of self-insured
+18 public or private employers within 60 days after receiving the
+19 application. If the application is materially incomplete or does not
+20 comply with the applicable provisions of the law, the Commissioner
+21 shall notify the applicant of the additional information or changes
+22 required. Under such circumstances, if the Commissioner is unable
+23 to act upon the application within this 60-day period, the
+24 Commissioner may extend the period for granting or denying the
+25 application, but for not longer than an additional 90 days.
+26 2. [Upon] Except as otherwise provided in this subsection and
+27 subsection 6, upon determining that an association is qualified as an
+28 association of self-insured public or private employers, the
+29 Commissioner shall issue a certificate to that effect to the
+30 association and the association’s administrator. No certificate may
+31 be issued to an association that, within the 2 years immediately
+32 preceding its application, has had its certification as an association
+33 of self-insured public or private employers involuntarily withdrawn
+34 by the Commissioner.
+35 3. A certificate issued pursuant to this section must include,
+36 without limitation:
+37 (a) The name of the association;
+38 (b) The name of each employer who the Commissioner
+39 determines is a member of the association at the time of the issuance
+40 of the certificate;
+41 (c) An identification number assigned to the association by the
+42 Commissioner; and
+43 (d) The date on which the certificate was issued.
+44 4. A certificate issued pursuant to this section remains in effect
+45 until the certificate is withdrawn by the Commissioner, the
+-
+*SB86*
+
+– 9 –
+1 certificate is cancelled at the request of the association or an
+2 association does not pay, in addition to any other fee or charge, all
+3 applicable fees required pursuant to NRS 680C.110. Coverage for
+4 an association granted a certificate becomes effective on the date of
+5 certification or the date specified in the certificate.
+6 5. The Commissioner shall not grant a request to cancel a
+7 certificate unless the association has insured or reinsured all
+8 incurred obligations with an insurer authorized to do business in this
+9 State pursuant to an agreement filed with and approved by the
+10 Commissioner. The agreement must include coverage for actual
+11 claims and claims incurred but not reported, and the expenses
+12 associated with those claims.
+13 6. The Commissioner shall not issue any new certificate
+14 pursuant to this section after October 1, 2027.
+15 Sec. 6. NRS 616B.365 is hereby amended to read as follows:
+16 616B.365 1. An association of self-insured public or private
+17 employers must be operated by a board of trustees consisting of at
+18 least five members whom the members of the association elect for
+19 terms set forth in the bylaws of the association. The board of
+20 trustees of an association of self-insured public or private
+21 employers must not include any member who is a vendor or
+22 service provider for the association or any owner, officer,
+23 employee or other person affiliated with such a vendor or service
+24 provider. If the association is an association of self-insured:
+25 (a) Public employers, the members of the board of trustees must
+26 be officers or employees of the public employers who are members
+27 of the association.
+28 (b) Private employers [, at] :
+29 (1) At least two-thirds of the members of the board of
+30 trustees must be employees, officers or directors of the members of
+31 the association.
+32 (2) At least one member of the board of trustees must have
+33 at least 2 years of experience in insurance or auditing.
+34 (3) No association’s administrator or third-party
+35 administrator employed by the association, or any owner, officer,
+36 employee or other person affiliated with the association’s
+37 administrator or third-party administrator, may serve as a member of
+38 the board of trustees.
+39 (4) Each member of the board of trustees must be a resident
+40 of this State or an officer of a corporation authorized to do business
+41 in this State.
+42 2. The board of trustees of an association shall:
+43 (a) Ensure the prompt payment of any compensation due
+44 pursuant to chapters 616A to 616D, inclusive, or chapter 617 of
+45 NRS.
+-
+*SB86*
+
+– 10 –
+1 (b) Take such actions as are necessary to protect the assets of the
+2 association.
+3 (c) Employ full-time an association’s administrator to carry out
+4 the policies of the board of trustees and perform such duties as the
+5 board delegates to him or her. An association’s administrator shall
+6 not [perform] :
+7 (1) Perform any of the duties assigned to a third-party
+8 administrator [.] ; or
+9 (2) Solicit or offer for sale in this State any policies or
+10 memberships in connection with an association of self-insured
+11 public or private employers.
+12 (d) Employ a third-party administrator to carry out the duties set
+13 forth in NRS 616B.503.
+14 (e) Employ an independent certified public accountant to
+15 prepare the statement of financial condition required by
+16 NRS 616B.404.
+17 (f) Maintain minutes of its meetings and make the minutes
+18 available for inspection by the Commissioner.
+19 3. The board of trustees of an association shall not:
+20 (a) Extend credit to any member of the association for the
+21 payment of that member’s annual assessment, except pursuant to a
+22 payment plan approved by the Commissioner.
+23 (b) Borrow any money from the association or in the name of
+24 the association, except in the ordinary course of its business, without
+25 the prior approval of the Commissioner.
+26 Sec. 7. NRS 616B.368 is hereby amended to read as follows:
+27 616B.368 1. The board of trustees of an association of self-
+28 insured public or private employers is responsible for the money
+29 collected and disbursed by the association.
+30 2. The board of trustees shall:
+31 (a) Establish a claims account in a financial institution in this
+32 State which is approved by the Commissioner and which is federally
+33 insured or insured by a private insurer approved pursuant to NRS
+34 672.755. Except as otherwise provided in subsection 3, at least 75
+35 percent of the annual assessment collected by the association from
+36 its members must be deposited in this account to pay:
+37 (1) Claims;
+38 (2) Expenses related to those claims;
+39 (3) The costs associated with the association’s policy of
+40 excess insurance; and
+41 (4) Assessments, payments and penalties related to the
+42 Subsequent Injury Account and the Uninsured Employers’ Claim
+43 Account.
+44 (b) Establish an administrative account in a financial institution
+45 in this State which is approved by the Commissioner and which is
+-
+*SB86*
+
+– 11 –
+1 federally insured or insured by a private insurer approved pursuant
+2 to NRS 672.755. The amount of the annual assessment collected by
+3 the association that is not deposited in its claims account must be
+4 deposited in this account to pay the administrative expenses of the
+5 association.
+6 3. The Commissioner may authorize an association to deposit
+7 less than 75 percent of its annual assessment in its claims account if
+8 the association presents evidence to the satisfaction of the
+9 Commissioner that:
+10 (a) More than 25 percent of the association’s annual assessment
+11 is needed to maintain its programs for loss control and occupational
+12 safety; and
+13 (b) The association’s policy of excess insurance attaches at less
+14 than 75 percent.
+15 4. The board of trustees may invest the money of the
+16 association not needed to pay the obligations of the association
+17 [pursuant to chapter 682A of NRS.] in accordance with regulations
+18 adopted by the Commissioner.
+19 5. The Commissioner shall review the accounts of an
+20 association established pursuant to this section at such times as the
+21 Commissioner deems necessary to ensure compliance with the
+22 provisions of this section.
+23 Sec. 8. NRS 616B.377 is hereby amended to read as follows:
+24 616B.377 1. [After] Except as otherwise provided in
+25 subsection 4, after the filing of an application for a solicitor’s
+26 permit, the Commissioner shall promptly cause an investigation to
+27 be made of:
+28 (a) The identity, character, reputation, experience, financial
+29 standing and motives of the persons proposing to organize, promote
+30 or finance the association of self-insured public or private
+31 employers;
+32 (b) The character, financial responsibility, management
+33 experience and business qualifications of the officers, directors and
+34 managers of the existing or proposed association; and
+35 (c) Any other aspects of the solicitor, association or proposed
+36 financing as the Commissioner deems advisable.
+37 2. [The] Except as otherwise provided in subsection 4, the
+38 Commissioner shall expeditiously examine an application for a
+39 solicitor’s permit and complete the investigation required pursuant
+40 to subsection 1. Except as otherwise provided in subsection 3 [,] or
+41 4, if the Commissioner finds after performing an examination and
+42 investigation that:
+43 (a) The application is complete and the applicable fee has been
+44 paid;
+-
+*SB86*
+
+– 12 –
+1 (b) The documents filed with the application are proper in form;
+2 and
+3 (c) The proposed financing is reasonable and adequate in
+4 amount for the purposes intended and the applicant is otherwise
+5 entitled to the permit,
+6  the Commissioner shall issue a permit and assign a permit
+7 number to the applicant.
+8 3. If the Commissioner does not so find, or finds that:
+9 (a) The applicant is not competent, trustworthy, financially
+10 responsible or of good personal and business reputation;
+11 (b) Any of the persons associated or to be associated with the
+12 association are not of good reputation as to business affairs or
+13 financial responsibility; or
+14 (c) There is material variance, adverse to the applicant, as
+15 between the information furnished by the applicant in connection
+16 with the application and that determined by the Commissioner on
+17 investigation,
+18  the Commissioner shall give notice to the applicant that a permit
+19 will not be granted, stating the particulars of the grounds for the
+20 denial. The Commissioner shall not refund the fee for the filing of
+21 the application.
+22 4. The Commissioner shall not issue any new permit
+23 pursuant to this section after October 1, 2027.
+24 Sec. 9. NRS 616B.386 is hereby amended to read as follows:
+25 616B.386 1. If an employer wishes to become a member of
+26 an association of self-insured public or private employers, the
+27 employer must:
+28 (a) Submit an application for membership to the board of
+29 trustees or [third-party] the association’s administrator ; [of the
+30 association;] and
+31 (b) Enter into an indemnity agreement as required by
+32 NRS 616B.353.
+33 2. The membership of the applicant becomes effective when
+34 [each member] the board of trustees of the association or a
+35 designated subcommittee of the board of trustees approves the
+36 application or on a later date specified by the association. The
+37 application for membership and the action taken on the application
+38 must be maintained as permanent records of the board of trustees.
+39 3. Each member who is a member of an association during the
+40 12 months immediately following the formation of the association
+41 must:
+42 (a) Have a tangible net worth of at least $500,000 [;] , as
+43 evidenced by a reviewed financial statement prepared by an
+44 independent certified public accountant; or
+-
+*SB86*
+
+– 13 –
+1 (b) Have had a reported payroll for the previous 12 months
+2 which would have resulted in a manual premium of at least $15,000,
+3 calculated in accordance with a manual prepared pursuant to
+4 subsection 4 of NRS 686B.1765.
+5 4. An employer who seeks to become a member of the
+6 association after the 12 months immediately following the formation
+7 of the association must meet the requirement set forth in paragraph
+8 (a) or (b) of subsection 3 unless the Commissioner adjusts the
+9 requirement for membership in the association after conducting an
+10 annual review of the actuarial solvency of the association pursuant
+11 to subsection 1 of NRS 616B.353.
+12 5. An association of self-insured private employers may apply
+13 to the Commissioner for authority to determine the amount of
+14 tangible net worth and manual premium that an employer must have
+15 to become a member of the association. The Commissioner shall
+16 approve the application if the association:
+17 (a) Has been certified to act as an association for at least the 3
+18 consecutive years immediately preceding the date on which the
+19 association filed the application with the Commissioner;
+20 (b) Has, as determined by the Commissioner, either:
+21 (1) A combined tangible net worth of all members in the
+22 association of at least $5,000,000 [;] , as evidenced by a statement
+23 of tangible net worth prepared by an independent certified public
+24 accountant and provided in a form required by the Commissioner;
+25 or
+26 (2) [Combined] A tangible net [cash flows from operating
+27 activities plus net cash flows from financing activities of all
+28 members in the] worth as an association of [five times] at least
+29 $2,500,000, as evidenced in the [average] statement of [claims paid
+30 for each] financial condition of the [last 3 years or $7,500,000,
+31 whichever is less;] association filed pursuant to NRS 616B.404;
+32 (c) Has at least 15 members; and
+33 (d) Has not been required to meet informally with the
+34 Commissioner pursuant to subsection 1 of NRS 616B.431 during
+35 the 18-month period immediately preceding the date on which the
+36 association filed the application with the Commissioner or, if the
+37 association has been required to attend such a meeting during that
+38 period, has not had its certificate withdrawn before the date on
+39 which the association filed the application.
+40 6. An association of self-insured private employers may apply
+41 to the Commissioner for authority to determine the documentation
+42 demonstrating solvency that an employer must provide to become a
+43 member of the association. The Commissioner shall approve the
+44 application if the association:
+-
+*SB86*
+
+– 14 –
+1 (a) Has been certified to act as an association for at least the 3
+2 consecutive years immediately preceding the date on which the
+3 association filed the application with the Commissioner;
+4 (b) Has, as determined by the Commissioner, either:
+5 (1) A combined tangible net worth of all members in the
+6 association of at least $5,000,000 [;] , as evidenced by a statement
+7 of tangible net worth prepared by an independent certified public
+8 accountant and provided in a form required by the Commissioner;
+9 or
+10 (2) [Combined] A tangible net [cash flows from operating
+11 activities plus net cash flows from financing activities of all
+12 members in the] worth as an association of [five times] at least
+13 $2,500,000, as evidenced in the [average] statement of [claims paid
+14 for each] financial condition of the [last 3 years or $7,500,000,
+15 whichever is less;] association filed pursuant to NRS 616B.404;
+16 and
+17 (c) Has at least 15 members.
+18 7. The Commissioner may withdraw approval of an application
+19 submitted pursuant to subsection 5 or 6 if the Commissioner
+20 determines the association has ceased to comply with any of the
+21 requirements set forth in subsection 5 or 6, as applicable.
+22 8. A member of an association of self-insured public or private
+23 employers may terminate his or her membership at any time. To
+24 terminate his or her membership, a member must submit to the
+25 association’s administrator a notice of intent to withdraw from the
+26 association at least 120 days before the effective date of withdrawal.
+27 The notice of intent to withdraw shall be deemed rescinded if the
+28 member does not provide to the association before the expiration of
+29 the 120-day period proof that the member has:
+30 (a) Been certified as a self-insured employer pursuant to
+31 NRS 616B.312;
+32 (b) Become a member of another association of self-insured
+33 public or private employers; or
+34 (c) Become insured by a private carrier.
+35 9. The [members] board of trustees of an association or a
+36 designated subcommittee of the board of trustees may cancel the
+37 membership of any member of the association in accordance with
+38 the bylaws of the association.
+39 10. The association shall:
+40 (a) Within 30 days after the addition of an employer to the
+41 membership of the association, notify the Commissioner of the
+42 addition and:
+43 (1) If the association has not received authority from the
+44 Commissioner pursuant to subsection 5 or 6, as applicable, provide
+45 to the Commissioner all information and assurances for the new
+-
+*SB86*
+
+– 15 –
+1 member that were required from each of the original members of the
+2 association upon its organization; or
+3 (2) If the association has received authority from the
+4 Commissioner pursuant to subsection 5 or 6, as applicable, provide
+5 to the Commissioner evidence that is satisfactory to the
+6 Commissioner that the new member is a member or associate
+7 member of the bona fide trade association as required pursuant to
+8 paragraph (a) of subsection 2 of NRS 616B.350, a copy of the
+9 indemnity agreement that jointly and severally binds the new
+10 member, the other members of the association and the association
+11 that is required to be executed pursuant to paragraph (a) of
+12 subsection 1 of NRS 616B.353 and any other information the
+13 Commissioner may reasonably require to determine whether the
+14 amount of security deposited with the Commissioner pursuant to
+15 paragraph (d) or (e) of subsection 1 of NRS 616B.353 is sufficient,
+16 but such information must not exceed the information required to be
+17 provided to the Commissioner pursuant to subparagraph (1);
+18 (b) Notify the Commissioner and the Administrator of the
+19 termination or cancellation of the membership of any member of the
+20 association within 10 days after the termination or cancellation; and
+21 (c) At the expense of the member whose membership is
+22 terminated or cancelled, maintain coverage for that member for 60
+23 days after notice is given pursuant to paragraph (b), unless the
+24 association first receives notice from the Administrator that the
+25 member has:
+26 (1) Been certified as a self-insured employer pursuant to
+27 NRS 616B.312;
+28 (2) Become a member of another association of self-insured
+29 public or private employers; or
+30 (3) Become insured by a private carrier.
+31 11. If a member of an association changes his or her name or
+32 form of organization, the member remains liable for any obligations
+33 incurred or any responsibilities imposed pursuant to chapters 616A
+34 to 617, inclusive, of NRS under the member’s former name or form
+35 of organization.
+36 12. An association is liable for the payment of any
+37 compensation required to be paid by a member of the association
+38 pursuant to chapters 616A to 616D, inclusive, or chapter 617 of
+39 NRS during the member’s period of membership. The insolvency or
+40 bankruptcy of a member does not relieve the association of liability
+41 for the payment of the compensation.
+42 Sec. 10. NRS 616B.392 is hereby amended to read as follows:
+43 616B.392 1. [An] Except as otherwise provided in section 2
+44 of this act, an association of self-insured public or private
+45 employers shall notify the Commissioner of any change in the
+-
+*SB86*
+
+– 16 –
+1 information submitted in its application for certification or in the
+2 manner of its compliance with NRS 616B.353 not later than 30 days
+3 after the change.
+4 2. For the purposes of this section, the addition of an employer
+5 to the membership of an association of self-insured private
+6 employers is not a change in the information that the association
+7 submitted in its application for certification.
+8 Sec. 11. NRS 616B.407 is hereby amended to read as follows:
+9 616B.407 1. Except as otherwise provided in subsection 2,
+10 the annual assessment required to be paid by each member of an
+11 association of self-insured public or private employers must be:
+12 (a) Calculated by a rate service organization that is licensed
+13 pursuant to chapter 686B of NRS; and
+14 (b) Based on the premium rate for the classification of that
+15 member, adjusted by the member’s individual experience.
+16  If approved by the Commissioner, payments of assessments may
+17 be reduced by an amount based on the association’s level of
+18 expenses and loss experience.
+19 2. If approved by the Commissioner, an association may
+20 calculate the annual assessment required to be paid by each member
+21 of the association. An assessment calculated by the association must
+22 be based on at least 5 years of the member’s individual experience.
+23 3. Each association or rate service organization, as
+24 applicable, which calculates an annual assessment required to be
+25 paid by each member of an association pursuant to this section
+26 shall file with the Commissioner for review and approval:
+27 (a) The system of classifications of employment used by the
+28 association or rate service organization, as applicable;
+29 (b) The amount of the premium rate for each classification,
+30 any proposed increase or decrease in the amount of such a rate
+31 and any other change concerning the imposition and collection of
+32 the annual assessment; and
+33 (c) Any supplementary information concerning the calculation
+34 of the annual assessment.
+35 4. A filing made pursuant to subsection 3 must include a
+36 proposed effective date and must be filed not later than 30 days
+37 before that proposed effective date, except that a filing for a
+38 proposed increase or decrease in the amount of the premium rate
+39 for a classification of employment may include a request that the
+40 Commissioner authorize an effective date that is earlier than the
+41 proposed effective date.
+42 Sec. 12. NRS 616B.413 is hereby amended to read as follows:
+43 616B.413 1. [If the assets] The board of trustees of an
+44 association of self-insured public or private employers may, after
+45 obtaining the approval of the Commissioner, declare and
+-
+*SB86*
+
+– 17 –
+1 distribute dividends to the members of the association if, after the
+2 distribution of the dividends:
+3 (a) The assets of the association, excluding any deposit
+4 required by NRS 616B.353, will exceed the [amount necessary for]
+5 liabilities of the association ; and
+6 (b) The association will be able to:
+7 [(a)] (1) Pay its obligations and administrative expenses;
+8 [(b) Carry reasonable]
+9 (2) Maintain actuarially appropriate loss reserves [;] in
+10 accordance with the provisions of NRS 616B.419; and
+11 [(c)] (3) Provide for contingencies . [,
+12  the board of trustees of the association may, after obtaining the
+13 approval of the Commissioner, declare and distribute dividends to
+14 the members of the association.]
+15 2. To determine whether to approve the request of a board of
+16 trustees to declare and distribute dividends pursuant to subsection
+17 1, the Commissioner shall consider the following factors,
+18 including, without limitation:
+19 (a) The leverage ratios and liquidity ratios of the association;
+20 (b) Any reoccurring losses of the association in the 3 years
+21 immediately preceding the date of such a request;
+22 (c) Any adverse findings from the most recent examination of
+23 the association pursuant to NRS 616B.395; and
+24 (d) Any other factor as determined by the Commissioner.
+25 3. Any dividend declared pursuant to subsection 1 must be
+26 distributed not less than 12 months after the end of the fund year.
+27 [3.] 4. A dividend may be paid only to those members who are
+28 members of the association for the entire fund year. The payment of
+29 a dividend must not be conditioned upon the member continuing his
+30 or her membership in the association after the fund year.
+31 [4.] 5. An association shall give to each prospective member of
+32 the association a written description of its plan for distributing
+33 dividends when the prospective member applies for membership in
+34 the association.
+35 Sec. 13. NRS 616B.422 is hereby amended to read as follows:
+36 616B.422 1. If the assets of an association of self-insured
+37 public or private employers are insufficient to make certain the
+38 prompt payment of all compensation under chapters 616A to 617,
+39 inclusive, of NRS and to maintain the reserves required by NRS
+40 616B.419, as described in subsection 4, the association shall
+41 immediately notify the Commissioner of the deficiency and:
+42 (a) Transfer any surplus acquired from a previous fund year to
+43 the current fund year to make up the deficiency;
+44 (b) Transfer money from its administrative account to its claims
+45 account;
+-
+*SB86*
+
+– 18 –
+1 (c) Collect an additional assessment from its members in an
+2 amount required to make up the deficiency; or
+3 (d) Take any other action to make up the deficiency which is
+4 approved by the Commissioner.
+5  Any action taken to address the deficiency must be
+6 accompanied by a corrective action plan, filed with the
+7 Commissioner and subject to his or her approval, that details how
+8 the action will remedy the deficiency and prevent a deficiency
+9 from reoccurring.
+10 2. If the association wishes to transfer any surplus from one
+11 fund year to another, the association must first notify the
+12 Commissioner of the transfer.
+13 3. The Commissioner [shall] may order the association to make
+14 up any deficiency pursuant to subsection 1 if the association fails to
+15 do so within 30 days after notifying the Commissioner of the
+16 deficiency. The association shall be deemed insolvent if it fails to:
+17 (a) Collect an additional assessment from its members within 30
+18 days after being ordered to do so by the Commissioner; or
+19 (b) Make up the deficiency in any other manner within 60 days
+20 after being ordered to do so by the Commissioner.
+21 4. For the purposes of this section, the assets of an
+22 association are insufficient to maintain the reserves required by
+23 NRS 616B.419 if the assets of the association, excluding any
+24 securities deposited pursuant to NRS 616B.353, are less than the
+25 required reserves.
+26 Sec. 14. NRS 616B.425 is hereby amended to read as follows:
+27 616B.425 1. The Commissioner may issue an order requiring
+28 an association of self-insured public or private employers or a
+29 member of the association to cease and desist from engaging in any
+30 act or practice found to be in violation of any provision of NRS
+31 616B.350 to 616B.446, inclusive, and sections 2 and 3 of this act,
+32 or any regulation adopted pursuant thereto.
+33 2. If the Commissioner determines that an association or a
+34 member of the association has violated an order to cease and desist,
+35 the Commissioner may impose an administrative fine of not more
+36 than $10,000 for each violation of the order, not to exceed an
+37 aggregate amount of $100,000, or withdraw the certificate of the
+38 association, or both.
+39 Sec. 15. NRS 616B.428 is hereby amended to read as follows:
+40 616B.428 1. The Commissioner may impose an
+41 administrative fine for each violation of any provision of NRS
+42 616B.350 to 616B.446, inclusive, and sections 2 and 3 of this act,
+43 or any regulation adopted pursuant thereto. Except as otherwise
+44 provided in those sections, the amount of the fine may not exceed
+45 $1,000 for each violation or an aggregate amount of $10,000.
+-
+*SB86*
+
+– 19 –
+1 2. The Commissioner may withdraw the certificate of an
+2 association of self-insured public or private employers if:
+3 (a) The association’s certificate was obtained by fraud;
+4 (b) The application for certification contained a material
+5 misrepresentation;
+6 (c) The association is found to be [insolvent;] :
+7 (1) Insolvent pursuant to NRS 616B.440; or
+8 (2) Financially impaired pursuant to paragraph (b) of
+9 subsection 2 of section 3 of this act and is unable to remedy the
+10 financial impairment through the successful implementation of a
+11 financial remediation plan within the timeline established by the
+12 Commissioner pursuant to that section;
+13 (d) The association fails to have five or more members;
+14 (e) The association fails to pay the costs of any examination or
+15 any penalty, fee or assessment required by the provisions of chapters
+16 616A to 616D, inclusive, or chapter 617 of NRS;
+17 (f) The association fails to comply with any of the provisions of
+18 this chapter or chapter 616A, 616C, 616D or 617 of NRS, or any
+19 regulation adopted pursuant thereto;
+20 (g) The association fails to comply with any order of the
+21 Commissioner within the time prescribed by the provisions of
+22 chapters 616A to 616D, inclusive, or chapter 617 of NRS or in the
+23 order of the Commissioner; or
+24 (h) The association or its third-party administrator
+25 misappropriates, converts, illegally withholds or refuses to pay any
+26 money to which a person is entitled and that was entrusted to the
+27 association in its fiduciary capacity.
+28 3. If the Commissioner withdraws the certification of an
+29 association of self-insured public or private employers, each
+30 employer who is a member of the association remains liable for his
+31 or her obligations incurred before and after the order of withdrawal.
+32 4. Any employer who is a member of an association whose
+33 certification is withdrawn shall, on the effective date of the
+34 withdrawal, qualify as an employer pursuant to NRS 616B.650.
+35 Sec. 16. NRS 616B.440 is hereby amended to read as follows:
+36 616B.440 1. For the purposes of NRS 616B.350 to
+37 616B.446, inclusive, and sections 2 and 3 of this act, an association
+38 of self-insured public or private employers is insolvent if [it] :
+39 (a) The association has been deemed insolvent pursuant to
+40 subsection 3 of NRS 616B.422;
+41 (b) The association is financially impaired as provided in
+42 paragraph (a) of subsection 2 of section 3 of this act and is unable
+43 to remedy the financial impairment through the successful
+44 implementation of a financial remediation plan within the timeline
+45 established by the Commissioner pursuant to that section; or
+-
+*SB86*
+
+– 20 –
+1 (c) The association is unable to pay its outstanding obligations
+2 as they mature in the regular course of its business.
+3 2. If an association of self-insured public or private employers
+4 becomes insolvent, institutes any voluntary proceeding pursuant to
+5 the Bankruptcy Act or is named in any voluntary proceeding
+6 thereunder, makes a general or special assignment for the benefit of
+7 creditors or fails to pay compensation pursuant to chapters 616A to
+8 616D, inclusive, or chapter 617 of NRS after an order for the
+9 payment of any claim becomes final, the Commissioner may, after
+10 giving at least 10 days’ notice to the association and any insurer or
+11 guarantor, use money or interest on securities, sell securities or
+12 institute legal proceedings on surety bonds deposited with the
+13 Commissioner pursuant to NRS [679B.175] 616B.353 to the extent
+14 necessary to make those payments.
+15 3. A licensed surety providing a surety bond pursuant to NRS
+16 616B.353 may terminate liability on its surety bond by giving the
+17 Commissioner and the association or association’s administrator 90
+18 days’ written notice. The termination does not limit liability that was
+19 incurred under the surety bond before the termination.
+20 Sec. 17. NRS 616B.446 is hereby amended to read as follows:
+21 616B.446 The Commissioner may adopt such regulations as
+22 are necessary to carry out the provisions of NRS 616B.350 to
+23 616B.446, inclusive [.] , and sections 2 and 3 of this act.
+24 Sec. 18. 1. Notwithstanding the amendatory provisions of
+25 this act, a board of trustees of an association of self-insured public
+26 or private employers that invests the money of the association
+27 pursuant to subsection 4 of NRS 616B.368, as that section existed
+28 on June 30, 2027, shall continue to comply with the applicable
+29 provisions of chapter 682A of NRS until the regulations of the
+30 Commissioner of Insurance described in subsection 4 of NRS
+31 616B.368, as amended by section 7 of this act, are adopted by the
+32 Commissioner of Insurance and filed with the Secretary of State.
+33 2. As used in this section:
+34 (a) “Association of self-insured private employers” has the
+35 meaning ascribed to it in NRS 616A.050.
+36 (b) “Association of self-insured public employers” has the
+37 meaning ascribed to it in NRS 616A.055.
+38 Sec. 19. This act becomes effective on July 1, 2027.
+H
+-
+*SB86*

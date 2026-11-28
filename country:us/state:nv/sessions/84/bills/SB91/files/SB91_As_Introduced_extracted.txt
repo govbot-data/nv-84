@@ -1,0 +1,454 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 91
+SENATE BILL NO. 91–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE STATE TREASURER)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to the Nevada Employee
+Savings Trust Program. (BDR 31-561)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to employment; revising the employers and
+employees covered by the Nevada Employee Savings
+Trust Program; revising provisions governing the support
+for the Program provided by other state agencies;
+authorizing the Board of Trustees of the Nevada
+Employee Savings Trust to adopt certain regulations; to
+enforce compliance with the Program; authorizing such
+regulations to include certain penalties for
+noncompliance; requiring the Secretary of State to refuse
+to renew the state business license of certain employers
+who are not in compliance with the Program; authorizing
+the disclosure of certain records of the Department of
+Taxation for the purposes of the Program; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing federal law provides for individual retirement accounts and individual
+2 retirement annuities by which persons may save money for retirement under
+3 favorable income tax treatment. (26 U.S.C. § 408, 408A) Existing state law
+4 establishes the Nevada Employee Savings Trust Program, which is operated by the
+5 Board of Trustees of the Nevada Employee Savings Trust, with administrative
+6 support from the staff of the State Treasurer. Under the Program, a covered
+7 employer is required to automatically enroll a covered employee in the Program,
+8 unless the covered employee opts out of the Program. In addition, a covered
+9 employer is required to withhold contributions from the compensation of each
+10 covered employee at the contribution rate set by the Board, unless the covered
+-
+*SB91*
+
+– 2 –
+11 employee elects not to contribute or to contribute at a different rate. The covered
+12 employer is required to deposit such contributions with the Trustee of the Program
+13 for credit to an individual retirement account created for the covered employee.
+14 (NRS 353D.310)
+15 Under existing law, an employer is a covered employer required to participate
+16 in the Program if the employer employs 6 or more persons in this State, has been in
+17 business for at least 36 months and does not maintain a tax-favored retirement plan
+18 for its employees. (NRS 353D.070) Section 2 of this bill reduces the number of
+19 employees that an employer must have to be a covered employer from 6 or more
+20 persons in this State to 3 or more persons in this State. Additionally, section 2
+21 reduces the length of time that an employer must have been in business to be a
+22 covered employer from at least 36 months to at least 24 months.
+23 Under existing law, an employee with respect to whom an employer is required
+24 to comply with the requirements of the Program, with certain exceptions, is an
+25 employee who is employed by a covered employer for not less than 120 days, is
+26 paid wages or compensation in this State and is at least 18 years of age. (NRS
+27 353D.060) Section 1 of this bill eliminates the 120-day employment requirement,
+28 thereby requiring a covered employer to comply with the requirements of the
+29 Program with respect to an employee upon employment of the employee, provided
+30 the employee meets the other criteria to be a covered employee.
+31 Existing law authorizes the Board to enter into intergovernmental agreements
+32 or contracts with any officer, agency, division or department of the State to obtain
+33 outreach, technical assistance and compliance services. Existing law requires each
+34 officer, agency, division or department of the State to provide the Board any
+35 information necessary for the Board to implement the Program regardless of
+36 whether the Board has entered into an intergovernmental agreement or contract
+37 with the officer, agency, division or department. (NRS 353D.210) Section 3 of this
+38 bill authorizes: (1) the Board to request such outreach, technical assistance and
+39 compliance services rather than entering into intergovernmental agreements or
+40 contracts to obtain them; (2) any staff of the State Treasurer authorized to provide
+41 administrative support to the Board to make such requests on behalf of the Board;
+42 and (3) data to be requested in this manner. Section 3 also requires an officer,
+43 agency, division or department of the State to provide information necessary for the
+44 Board to implement the Program within 30 days after receiving a request for such
+45 information, unless federal law prevents the officer, agency, division or department
+46 from providing such information.
+47 Existing law authorizes the Board to adopt regulations, rules and procedures for
+48 the establishment and operation of the Program. (NRS 353D.300) Section 4 of this
+49 bill authorizes the Board to adopt regulations, rules and procedures to ensure
+50 compliance with the Program by covered employers, including regulations
+51 imposing certain penalties for noncompliance after notice and opportunity for a
+52 hearing. Under section 4, such penalties may include, without limitation, monetary
+53 penalties or notification to the Secretary of State to refuse to renew the state
+54 business license of a covered employer. Section 5 of this bill requires the Secretary
+55 of State to refuse to renew the state business license if the Secretary of State has
+56 received such a notice and the covered employer is not in compliance with the
+57 requirements of the Program by the date on which the covered employer is required
+58 to renew its state business license.
+59 Under existing law, with certain exceptions, the records and files of the
+60 Department of Taxation concerning the administration or collection of any tax, fee,
+61 assessment or other amount required by law to be collected or the imposition of
+62 disciplinary action are confidential and privileged. However, existing law
+63 authorizes disclosures of such records and files in confidence to certain
+64 governmental entities for certain purposes. (NRS 360.255) Section 6 of this bill
+65 additionally authorizes the disclosure of such records and files in confidence to the
+-
+*SB91*
+
+– 3 –
+66 Board or the State Treasurer for the administration, operation and compliance
+67 efforts of the Program.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 353D.060 is hereby amended to read as
+2 follows:
+3 353D.060 1. “Covered employee” means a person who:
+4 (a) Is employed by a covered employer ; [for not less than 120
+5 days;]
+6 (b) Has wages or other compensation that is allocable to the
+7 State; and
+8 (c) Is at least 18 years of age.
+9 2. For purposes of the investment, withdrawal, transfer,
+10 rollover or other distribution of an Individual Retirement Account,
+11 the term also includes the beneficiary of a deceased covered
+12 employee.
+13 3. The term does not include:
+14 (a) Any employee covered under the federal Railway Labor Act,
+15 45 U.S.C. §§ 151 et seq.;
+16 (b) Any employee on whose behalf an employer makes
+17 contributions to a Taft-Hartley multiemployer pension trust fund; or
+18 (c) Any person who is an employee of the Federal Government,
+19 the State or any other state, county or municipal corporation, or any
+20 of this State’s or any other state’s units or instrumentalities.
+21 Sec. 2. NRS 353D.070 is hereby amended to read as follows:
+22 353D.070 “Covered employer” means an employer that:
+23 1. Employs [more than five] three or more persons in this
+24 State;
+25 2. Has been in business for at least [36] 24 months; and
+26 3. Has not maintained a tax-favored retirement plan for its
+27 employees or has not done so in an effective form and operation at
+28 any time within the current calendar year or 3 immediately
+29 preceding calendar years.
+30 Sec. 3. NRS 353D.210 is hereby amended to read as follows:
+31 353D.210 1. The State Treasurer shall, within the limits of
+32 legislative appropriations, provide staff support to the Board and
+33 may otherwise provide administrative support to the Board.
+34 2. The Board and any staff of the State Treasurer authorized
+35 to provide administrative support to the Board may [enter into an
+36 intergovernmental agreement or contract to obtain] request data,
+37 outreach, technical assistance or compliance services [with] from
+38 any officer, agency, division or department of the State, including,
+39 without limitation, the Lieutenant Governor, Secretary of State,
+-
+*SB91*
+
+– 4 –
+1 Department of Taxation, Department of Employment, Training and
+2 Rehabilitation, Department of Business and Industry and Office of
+3 the Labor Commissioner. An officer, agency, division or department
+4 that [enters into such an intergovernmental agreement or contract
+5 with] receives such a request from the Board or any staff of the
+6 State Treasurer authorized to provide administrative support to the
+7 Board shall collaborate with any other officer, agency, division or
+8 department of the State as necessary to provide such data, outreach,
+9 technical assistance or compliance services to the Board.
+10 3. Each officer, agency, division or department of the State
+11 must provide any information necessary for the Board to implement
+12 the Program [regardless of whether the Board has entered into an
+13 intergovernmental agreement or contract with the officer, agency,
+14 division or department pursuant to subsection 2] , not later than 30
+15 days after receiving a request for such information, unless the
+16 provision of such information is prohibited by federal law.
+17 Sec. 4. NRS 353D.300 is hereby amended to read as follows:
+18 353D.300 The Board is authorized and empowered to:
+19 1. Design, establish, and operate the Nevada Employee
+20 Savings Trust Program;
+21 2. Enter into contracts necessary or desirable for the
+22 administration of the Program, including, without limitation,
+23 contracts with one or more other states to:
+24 (a) Provide for the administration of all or part of the Program
+25 by another state;
+26 (b) Administer all or part of the qualified employee savings trust
+27 program of another state; or
+28 (c) Jointly administer the Program with the qualified employee
+29 savings trust program of one or more other states;
+30 3. Hire, retain and terminate third party service providers as the
+31 Board deems necessary or desirable for the Program, including,
+32 without limitation, nonprofit organizations, consultants, investment
+33 managers or advisers, trustees, custodians, insurance companies,
+34 record keepers, administrators, actuaries, counsel, auditors and other
+35 professionals;
+36 4. Determine, without limitation, the:
+37 (a) Types of Individual Retirement Accounts to be offered;
+38 (b) Default contribution rate; and
+39 (c) Process for automatic escalation of participant contributions;
+40 5. Develop an option for participants to convert contributions
+41 into fixed lifetime income streams;
+42 6. Develop and implement an outreach plan to gain input and
+43 disseminate information regarding the Program and retirement and
+44 financial education in general to employees, employers and other
+45 constituents in this State;
+-
+*SB91*
+
+– 5 –
+1 7. Determine the number of days during which a covered
+2 employer must make the Program available to a covered employee
+3 upon first becoming a covered employer or covered employee;
+4 8. Determine the number of days, which must not be less than
+5 90 days, after the Program is first made available to a covered
+6 employee during which the covered employee may exercise the
+7 employee’s right to opt out of the Program without penalty; [and]
+8 9. Adopt regulations, rules and procedures for the
+9 establishment and operation of the Program and to take such other
+10 actions necessary or desirable to establish and operate the Program
+11 [.] ; and
+12 10. Adopt regulations, rules and procedures necessary or
+13 desirable to ensure a covered employer complies with the
+14 requirements imposed on the covered employer pursuant to the
+15 provisions of this chapter, including, without limitation,
+16 regulations providing for:
+17 (a) The issuance of a notice of noncompliance to a covered
+18 employer who has not complied with a requirement of this
+19 chapter;
+20 (b) The issuance of a notice of noncompliance with a
+21 requirement of this chapter by a covered employer to the Secretary
+22 of State, the Department of Taxation and the Department of
+23 Employment, Training and Rehabilitation;
+24 (c) The, after notice and the opportunity for a hearing,
+25 imposition of monetary or other penalties by the Board, which:
+26 (1) May include, without limitation, notifying the Secretary
+27 of State to refuse to renew the state business license issued
+28 pursuant to chapter 76 of NRS to the covered employer; and
+29 (2) Must be determined by the Board based on the severity
+30 of the violation, the record of compliance with the requirements of
+31 this chapter by the covered employer and whether the penalty
+32 effectively ensures compliance with the provisions of this chapter;
+33 and
+34 (d) Any other mechanisms designed by the Board to increase
+35 compliance with the Program by covered employers.
+36 Sec. 5. Chapter 76 of NRS is hereby amended by adding
+37 thereto a new section to read as follows:
+38 1. The Secretary of State shall refuse to renew a state
+39 business license if:
+40 (a) The Board of Trustees of the Nevada Employee Savings
+41 Trust created by NRS 353D.200 has found that the holder of the
+42 state business license has not complied with a requirement of
+43 chapter 353D of NRS;
+44 (b) The Board of Trustees of the Nevada Savings Trust, or the
+45 staff of the State Treasurer authorized to provide administrative
+-
+*SB91*
+
+– 6 –
+1 support to the Board, has issued a notice to the Secretary of State
+2 pursuant to the regulations adopted pursuant to NRS 353D.300 to
+3 refuse to renew the state business license of the holder; or
+4 (c) The holder of the state business license has not
+5 demonstrated to the Board of Trustees of the Nevada Savings
+6 Trust, or the staff of the State Treasurer authorized to provide
+7 administrative support to the Board, on or before the date on
+8 which the holder is required to renew its state business license,
+9 that the holder is in compliance with the requirements of chapter
+10 353D of NRS.
+11 2. The Secretary of State shall not renew or reinstate the state
+12 business license of a holder described in subsection 1 or issue a
+13 new state business license to the holder unless the Board of
+14 Trustees of the Nevada Savings Trust, or the staff of the State
+15 Treasurer authorized to provide administrative support to the
+16 Board, notifies the Secretary of State that the holder is in
+17 compliance with the requirements of chapter 353D of NRS.
+18 Sec. 6. NRS 360.255 is hereby amended to read as follows:
+19 360.255 1. Except as otherwise provided in this section and
+20 NRS 239.0115, 360.250 and 607.217, the records and files of the
+21 Department concerning the administration or collection of any tax,
+22 fee, assessment or other amount required by law to be collected or
+23 the imposition of disciplinary action are confidential and privileged.
+24 The Department, an employee of the Department and any other
+25 person engaged in the administration or collection of any tax, fee,
+26 assessment or other amount required by law to be collected or the
+27 imposition of disciplinary action or charged with the custody of any
+28 such records or files:
+29 (a) Shall not disclose any information obtained from those
+30 records or files; and
+31 (b) May not be required to produce any of the records or files for
+32 the inspection of any person or governmental entity or for use in any
+33 action or proceeding.
+34 2. The records and files of the Department concerning the
+35 administration and collection of any tax, fee, assessment or other
+36 amount required by law to be collected or the imposition of
+37 disciplinary action are not confidential and privileged in the
+38 following cases:
+39 (a) Testimony by a member or employee of the Department and
+40 production of records, files and information on behalf of the
+41 Department or a person in any action or proceeding before
+42 the Nevada Tax Commission, the State Board of Equalization, the
+43 Department, a grand jury or any court in this State if that testimony
+44 or the records, files or information, or the facts shown thereby, are
+45 directly involved in the action or proceeding.
+-
+*SB91*
+
+– 7 –
+1 (b) Delivery to a person or his or her authorized representative
+2 of a copy of any document filed by the person pursuant to the
+3 provisions of any law of this State.
+4 (c) Publication of statistics so classified as to prevent the
+5 identification of a particular business or document.
+6 (d) Exchanges of information with the Internal Revenue Service
+7 in accordance with compacts made and provided for in such cases,
+8 or disclosure to any federal agency, state or local law enforcement
+9 agency, including, without limitation, the Cannabis Compliance
+10 Board, or local regulatory agency that requests the information for
+11 the use of the agency in a federal, state or local prosecution or
+12 criminal, civil or regulatory investigation.
+13 (e) Disclosure in confidence to:
+14 (1) The Governor or his or her agent in the exercise of the
+15 Governor’s general supervisory powers;
+16 (2) The Budget Division of the Office of Finance for use in
+17 the projection of revenue;
+18 (3) Any person authorized to audit the accounts of the
+19 Department in pursuance of an audit;
+20 (4) The Attorney General or other legal representative of the
+21 State in connection with an action or proceeding relating to a
+22 taxpayer or licensee; [or]
+23 (5) The State Treasurer or the Board of Trustees of the
+24 Nevada Employee Savings Trust for use in the administration,
+25 operation and compliance efforts of the Nevada Employee Savings
+26 Program; or
+27 (6) Any agency of this or any other state charged with the
+28 administration or enforcement of laws relating to workers’
+29 compensation, unemployment compensation, public assistance,
+30 taxation, labor or gaming.
+31 (f) Exchanges of information pursuant to an agreement between
+32 the Nevada Tax Commission and any county fair and recreation
+33 board or the governing body of any county, city or town.
+34 (g) Upon written request made by a public officer of a local
+35 government, disclosure of the name and address of a taxpayer or
+36 licensee who must file a return with the Department. The request
+37 must set forth the social security number of the taxpayer or licensee
+38 about which the request is made and contain a statement signed by
+39 the proper authority of the local government certifying that the
+40 request is made to allow the proper authority to enforce a law to
+41 recover a debt or obligation owed to the local government. Except
+42 as otherwise provided in NRS 239.0115, the information obtained
+43 by the local government is confidential and privileged and may not
+44 be used or disclosed for any purpose other than the collection of a
+45 debt or obligation owed to that local government. The Executive
+-
+*SB91*
+
+– 8 –
+1 Director may charge a reasonable fee for the cost of providing the
+2 requested information.
+3 (h) Disclosure of information as to amounts of any unpaid tax or
+4 amounts of tax required to be collected, interest and penalties to
+5 successors, receivers, trustees, executors, administrators, assignees
+6 and guarantors, if directly interested.
+7 (i) Disclosure of relevant information as evidence in an appeal
+8 by the taxpayer from a determination of tax due if the Nevada Tax
+9 Commission has determined the information is not proprietary or
+10 confidential in a hearing conducted pursuant to NRS 360.247.
+11 (j) Disclosure of the identity of a person and the amount of tax
+12 assessed and penalties imposed against the person at any time after a
+13 determination, decision or order of the Executive Director or other
+14 officer of the Department imposing upon the person a penalty for
+15 fraud or intent to evade a tax imposed by law becomes final or is
+16 affirmed by the Nevada Tax Commission.
+17 (k) Disclosure of the identity of a licensee against whom
+18 disciplinary action has been taken and the type of disciplinary action
+19 imposed against the licensee at any time after a determination,
+20 decision or order of the Executive Director or other officer of the
+21 Department imposing upon the licensee disciplinary action becomes
+22 final or is affirmed by the Nevada Tax Commission.
+23 (l) Disclosure of information pursuant to subsection 2 of
+24 NRS 370.257.
+25 (m) With respect to an application for a registration certificate to
+26 operate a medical marijuana establishment pursuant to chapter 453A
+27 of NRS, as that chapter existed on June 30, 2020, or a license to
+28 operate a marijuana establishment pursuant to chapter 453D of
+29 NRS, as that chapter existed on June 30, 2020, which was submitted
+30 on or after May 1, 2017, and on or before June 30, 2020, and
+31 regardless of whether the application was ultimately approved,
+32 disclosure of the following information:
+33 (1) The identity of an applicant, including, without
+34 limitation, any owner, officer or board member of an applicant;
+35 (2) The contents of any tool used by the Department to
+36 evaluate an applicant;
+37 (3) The methodology used by the Department to score and
+38 rank applicants and any documentation or other evidence showing
+39 how that methodology was applied; and
+40 (4) The final ranking and scores of an applicant, including,
+41 without limitation, the score assigned to each criterion in the
+42 application that composes a part of the total score of an applicant.
+43 (n) Disclosure of the name of a licensee and the jurisdiction of
+44 that licensee pursuant to chapter 453A or 453D of NRS, as those
+-
+*SB91*
+
+– 9 –
+1 chapters existed on June 30, 2020, and any regulations adopted
+2 pursuant thereto.
+3 (o) Disclosure of information related to the computation by the
+4 Department of the gross yield and net proceeds for all minerals
+5 extracted in this State as provided in NRS 362.120.
+6 3. The Executive Director shall periodically, as he or she
+7 deems appropriate, but not less often than annually, transmit to the
+8 Administrator of the Division of Industrial Relations of the
+9 Department of Business and Industry a list of the businesses of
+10 which the Executive Director has a record. The list must include the
+11 mailing address of the business as reported to the Department.
+12 4. The Executive Director may request from any other
+13 governmental agency or officer such information as the Executive
+14 Director deems necessary to carry out his or her duties with respect
+15 to the administration or collection of any tax, fee, assessment or
+16 other amount required by law to be collected or the imposition of
+17 disciplinary action. If the Executive Director obtains any
+18 confidential information pursuant to such a request, he or she shall
+19 maintain the confidentiality of that information in the same manner
+20 and to the same extent as provided by law for the agency or officer
+21 from whom the information was obtained.
+22 5. As used in this section:
+23 (a) “Applicant” means any person listed on the application for a
+24 registration certificate to operate a medical marijuana establishment
+25 pursuant to chapter 453A of NRS, as that chapter existed on
+26 June 30, 2020, or a license to operate a marijuana establishment
+27 pursuant to chapter 453D of NRS, as that chapter existed on
+28 June 30, 2020.
+29 (b) “Disciplinary action” means any suspension or revocation of
+30 a license, registration, permit or certificate issued by the Department
+31 pursuant to this title or chapter 453A or 453D of NRS, as those
+32 chapters existed on June 30, 2020, or any other disciplinary action
+33 against the holder of such a license, registration, permit or
+34 certificate.
+35 (c) “Licensee” means a person to whom the Department has
+36 issued a license, registration, permit or certificate pursuant to this
+37 title or chapter 453A or 453D of NRS, as those chapters existed on
+38 June 30, 2020. The term includes, without limitation, any owner,
+39 officer or board member of an entity to whom the Department has
+40 issued a license.
+41 (d) “Records” or “files” means any records and files related to
+42 an investigation or audit or a disciplinary action, financial
+43 information, correspondence, advisory opinions, decisions of a
+44 hearing officer in an administrative hearing and any other
+45 information specifically related to a taxpayer or licensee.
+-
+*SB91*
+
+– 10 –
+1 (e) “Taxpayer” means a person who pays any tax, fee,
+2 assessment or other amount required by law to the Department.
+H
+-
+*SB91*

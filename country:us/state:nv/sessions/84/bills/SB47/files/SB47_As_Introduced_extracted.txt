@@ -1,0 +1,390 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 47
+SENATE BILL NO. 47–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF CLARK COUNTY)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to decedents.
+(BDR 20-579)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§ 1)
+(NOT REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to decedents; revising the circumstances relating
+to when a coroner must cause a postmortem examination
+to be performed on a decedent; authorizing a physician
+assistant to sign a medical certificate of death;
+establishing immunity, under certain circumstances, for
+physicians, physician assistants and advanced practice
+registered nurses who sign medical certificates of death;
+revising the duties of a funeral director concerning a death
+occurring without medical attendance; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires a coroner to conduct an investigation when the coroner or
+2 a coroner’s deputy is informed that a person has been killed, has committed suicide
+3 or has suddenly died under such circumstances as to afford reasonable ground to
+4 suspect that the death has been occasioned by unnatural means. Existing law further
+5 requires a coroner to cause a postmortem examination to be performed on a
+6 decedent by a forensic pathologist, with certain exceptions, where it is apparent or
+7 can be reasonably inferred that a death may have been caused by drug use or
+8 poisoning. (NRS 259.050) Section 1 of this bill additionally requires a coroner to
+9 cause a postmortem examination to be performed on a decedent by a forensic
+10 pathologist if: (1) it is apparent to or can be reasonably inferred by the coroner that
+11 a death may have been caused by violence or some other related act, unexpected or
+-
+*SB47*
+
+– 2 –
+12 unexplained circumstances or certain previously unreported or undiagnosed
+13 diseases; (2) the death occurred under such circumstances as to afford reasonable
+14 ground to suspect that the death has been occasioned by unnatural means or in
+15 which a postmortem examination is necessary to determine the cause and manner
+16 of death or while the person was in the custody of a governmental agency of this
+17 State; or (3) the body is unable to be identified.
+18 Under existing law, a certificate of stillbirth or a medical certificate of death
+19 must be signed by a physician, advanced practice registered nurse or certain other
+20 qualified persons. (NRS 440.340, 440.380) Sections 7 and 8 of this bill authorize a
+21 physician assistant to sign a certificate of stillbirth or a medical certificate of death,
+22 respectively. Sections 9-16 of this bill make conforming changes to account for the
+23 authorization of a physician assistant to sign a certificate of stillbirth or a medical
+24 certificate of death, as applicable. Section 8 also requires a medical certificate of
+25 death to be signed not later than 72 hours after the occurrence of death and provides
+26 that, in addition to a physician, physician assistant or advanced practice registered
+27 nurse, if any, last in attendance of the deceased, the requirement to sign a death
+28 certificate may also be fulfilled by a physician, physician assistant or advanced
+29 practice registered nurse: (1) designated by the medical facility where the death
+30 occurred, under certain circumstances; or (2) who rendered current care, as defined
+31 in section 4 of this bill, to the decedent within the preceding 18 months before the
+32 occurrence of death. Finally, section 8 provides that a physician, physician assistant
+33 or advanced practice registered nurse who signs a medical certificate of death in
+34 good faith is immune from: (1) any disciplinary action taken by an applicable
+35 professional licensing board; and (2) civil liability for any act or omission with
+36 respect to any determinations made on the medical certificate of death.
+37 When a person dies without medical attendance, existing law requires the
+38 funeral director to notify the local health officer, coroner or coroner’s deputy and
+39 refer the case to the local health officer, coroner or coroner’s deputy for immediate
+40 investigation and certification. (NRS 440.420) Section 12 requires such notification
+41 and referral of a case from a funeral director when a person dies without the
+42 provision of current care. Existing law also authorizes a local health officer to make
+43 the certificate of death only in such cases where there is no qualified physician or
+44 advanced practice registered nurse in attendance of the decedent. (NRS 440.420)
+45 Section 12 additionally authorizes a local health officer to make the certificate of
+46 death in a case where there has been no provision of current care to the decedent
+47 within the preceding 18 months before the occurrence of death.
+48 Sections 3-6 of this bill define certain terms relating to the recordkeeping of
+49 births and deaths in this State.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 259.050 is hereby amended to read as follows:
+2 259.050 1. When a coroner or the coroner’s deputy is
+3 informed that a person has been killed, has committed suicide or has
+4 suddenly died under such circumstances as to afford reasonable
+5 ground to suspect that the death has been occasioned by unnatural
+6 means, the coroner shall make an appropriate investigation.
+7 2. In all cases where it is apparent or can be reasonably inferred
+8 that the death may have been caused by a criminal act, the coroner
+9 or the coroner’s deputy shall notify the district attorney of the
+-
+*SB47*
+
+– 3 –
+1 county where the inquiry is made, and the district attorney shall
+2 make an investigation with the assistance of the coroner. If the
+3 sheriff is not ex officio the coroner, the coroner shall also notify
+4 the sheriff, and the district attorney and sheriff shall make the
+5 investigation with the assistance of the coroner.
+6 3. [If it] The coroner shall cause a postmortem examination
+7 to be performed on a decedent by a forensic pathologist if:
+8 (a) It is apparent to or can be reasonably inferred by the coroner
+9 that a death may have been caused by [drug] :
+10 (1) Drug use or poisoning, [the coroner shall cause a
+11 postmortem examination to be performed on the decedent by a
+12 forensic pathologist] unless the death occurred following a
+13 hospitalization stay of 24 hours or more [.] ;
+14 (2) Violence or some other related act;
+15 (3) Unexpected or unexplained circumstances; or
+16 (4) A previously unreported or undiagnosed disease that
+17 constitutes a threat to public safety;
+18 (b) The death occurred:
+19 (1) Under such circumstances as to afford reasonable
+20 ground to suspect that the death has been occasioned by unnatural
+21 means;
+22 (2) While the person was in the custody of a governmental
+23 agency of this State; or
+24 (3) Under such circumstances in which a postmortem
+25 examination is necessary to determine the cause and manner of
+26 death; or
+27 (c) The body is unable to be identified.
+28 4. A coroner may issue a subpoena for the production of any
+29 document, record or material that is directly related or believed to
+30 contain evidence related to an investigation by the coroner.
+31 5. The holding of a coroner’s inquest is within the sound
+32 discretion of the district attorney or district judge of the county. An
+33 inquest need not be conducted in any case of death manifestly
+34 occasioned by natural cause, suicide, accident, motor vehicle crash
+35 or when it is publicly known that the death was caused by a person
+36 already in custody, but an inquest must be held unless the district
+37 attorney or a district judge certifies that no inquest is required.
+38 6. If an inquest is to be held, the district attorney shall call
+39 upon a justice of the peace of the county to preside over it. The
+40 justice of the peace shall summon three persons qualified by law to
+41 serve as jurors, to appear before the justice of the peace forthwith at
+42 the place where the body is or such other place within the county as
+43 may be designated by him or her to inquire into the cause of death.
+44 7. A single inquest may be held with respect to more than one
+45 death, where all the deaths were occasioned by a common cause.
+-
+*SB47*
+
+– 4 –
+1 Sec. 2. Chapter 440 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 3 to 6, inclusive, of this
+3 act.
+4 Sec. 3. As used in this chapter, “attending” or “in
+5 attendance” means having primary responsibility for the treatment
+6 and care of a patient in a medical facility.
+7 Sec. 4. As used in this chapter, “current care” means
+8 medical care, examination or treatment, including prescription of
+9 medication, that a physician, physician assistant or advanced
+10 practice registered nurse provides to a patient for a chronic or
+11 acute medical condition not caused by a singular incident.
+12 Sec. 5. As used in this chapter, “medical facility” means:
+13 1. A facility for skilled nursing as defined in NRS 449.0039;
+14 2. A facility for hospice care as defined in NRS 449.0033;
+15 3. A hospital as defined in NRS 449.012;
+16 4. An agency to provide nursing in the home as defined in
+17 NRS 449.0015; or
+18 5. A facility for intermediate care as defined in
+19 NRS 449.0038.
+20 Sec. 6. As used in this chapter, “physician assistant” means
+21 a person who is licensed as a physician assistant pursuant to
+22 chapter 630 or 633 of NRS.
+23 Sec. 7. NRS 440.340 is hereby amended to read as follows:
+24 440.340 1. Stillborn children or those dead at birth shall be
+25 registered as a stillbirth and a certificate of stillbirth shall be filed
+26 with the local health officer in the usual form and manner.
+27 2. The medical certificate of the cause of death shall be signed
+28 by the attending physician , attending physician assistant or
+29 attending advanced practice registered nurse, if any.
+30 3. Midwives shall not sign certificates of stillbirth for stillborn
+31 children; but such cases, and stillbirths occurring without attendance
+32 of either physician, physician assistant, advanced practice
+33 registered nurse or midwife, shall be treated as deaths without
+34 medical attention as provided for in this chapter.
+35 Sec. 8. NRS 440.380 is hereby amended to read as follows:
+36 440.380 1. The medical certificate of death [must] :
+37 (a) Must be signed not later than 72 hours after the occurrence
+38 of death by [the] :
+39 (1) The physician , physician assistant or advanced practice
+40 registered nurse, if any, last in attendance on the deceased [, or
+41 pursuant] ;
+42 (2) If the death was occasioned in a medical facility by
+43 natural means, a physician, physician assistant or advanced
+44 practice registered nurse designated by the medical facility; or
+-
+*SB47*
+
+– 5 –
+1 (3) If the death was occasioned outside of a medical facility
+2 by an acute or chronic medical condition or complications from
+3 such a medical condition, a physician, physician assistant or
+4 advanced practice registered nurse who rendered current care to
+5 the decedent within the preceding 18 months before the
+6 occurrence of death; or
+7 (b) May be signed, pursuant to regulations adopted by the
+8 Board, [it may be signed] by the attending physician’s associate
+9 physician, the chief medical officer of the hospital or institution in
+10 which the death occurred, or the pathologist who performed an
+11 autopsy upon the deceased.
+12 2. The person who signs the medical certificate of death shall
+13 specify:
+14 (a) The social security number of the deceased.
+15 (b) The hour and day on which the death occurred.
+16 (c) The cause of death, so as to show the cause of disease or
+17 sequence of causes resulting in death, giving first the primary cause
+18 of death or the name of the disease causing death, and the
+19 contributory or secondary cause, if any, and the duration of each.
+20 [2.] 3. In deaths in hospitals or institutions, or of nonresidents,
+21 the physician , physician assistant or advanced practice registered
+22 nurse shall furnish the information required under this section, and
+23 may state where, in his or her opinion, the disease was contracted.
+24 4. A physician, physician assistant or advanced practice
+25 registered nurse who signs a medical certificate of death pursuant
+26 to this section in good faith is immune from:
+27 (a) Any disciplinary action taken by an applicable professional
+28 licensing board; and
+29 (b) Civil liability for any act or omission with respect to any
+30 determinations made on the medical certificate of death.
+31 Sec. 9. NRS 440.390 is hereby amended to read as follows:
+32 440.390 The certificate of stillbirth must be presented by the
+33 funeral director or person acting as undertaker to the physician ,
+34 physician assistant or advanced practice registered nurse in
+35 attendance at the stillbirth, for the certificate of the fact of stillbirth
+36 and the medical data pertaining to stillbirth as the physician ,
+37 physician assistant or advanced practice registered nurse can
+38 furnish them in his or her professional capacity.
+39 Sec. 10. NRS 440.400 is hereby amended to read as follows:
+40 440.400 Indefinite and unsatisfactory terms, indicating only
+41 symptoms of disease or conditions resulting from disease, will not
+42 be held sufficient for issuing a burial or removal permit. Any
+43 certificate containing only such terms as defined by the State Board
+44 of Health shall be returned to the physician , physician assistant or
+-
+*SB47*
+
+– 6 –
+1 advanced practice registered nurse for correction and more definite
+2 statement.
+3 Sec. 11. NRS 440.415 is hereby amended to read as follows:
+4 440.415 1. A physician who anticipates the death of a patient
+5 because of an illness, infirmity or disease may authorize a specific
+6 registered nurse or physician assistant or the registered nurses or
+7 physician assistants employed by a medical facility or program for
+8 hospice care to make a pronouncement of death if they attend the
+9 death of the patient. An advanced practice registered nurse who
+10 anticipates the death of a patient because of an illness, infirmity or
+11 disease may authorize a specific registered nurse or the registered
+12 nurses employed by a medical facility or program for hospice care
+13 to make a pronouncement of death if they attend the death of the
+14 patient.
+15 2. Such an authorization is valid for 120 days. Except as
+16 otherwise provided in subsection 3, the authorization must:
+17 (a) Be a written order entered on the chart of the patient;
+18 (b) State the name of the registered nurse or nurses or physician
+19 assistant or assistants authorized to make the pronouncement of
+20 death; and
+21 (c) Be signed and dated by the physician or advanced practice
+22 registered nurse.
+23 3. If the patient is in a medical facility or under the care of a
+24 program for hospice care, the physician may authorize the registered
+25 nurses or physician assistants employed by the facility or program,
+26 or an advanced practice registered nurse may authorize such a
+27 registered nurse, to make pronouncements of death without
+28 specifying the name of each nurse or physician assistant, as
+29 applicable.
+30 4. If a pronouncement of death is made by a registered nurse or
+31 physician assistant, the physician or advanced practice registered
+32 nurse who authorized that action , or the physician assistant who
+33 made the pronouncement of death, shall sign the medical
+34 certificate of death within 24 hours after being presented with the
+35 certificate.
+36 5. If a patient in a medical facility is pronounced dead by a
+37 registered nurse or physician assistant employed by the facility, the
+38 registered nurse or physician assistant may release the body of the
+39 patient to a licensed funeral director pending the completion of
+40 the medical certificate of death by the attending physician ,
+41 attending physician assistant or attending advanced practice
+42 registered nurse if the physician, physician assistant, advanced
+43 practice registered nurse or the medical director or chief of the
+44 medical staff of the facility has authorized the release in writing.
+-
+*SB47*
+
+– 7 –
+1 6. The Board may adopt regulations concerning the
+2 authorization of a registered nurse or physician assistant to make
+3 pronouncements of death.
+4 7. As used in this section:
+5 (a) [“Advanced practice registered nurse” means a registered
+6 nurse who holds a valid license as an advanced practice registered
+7 nurse issued by the State Board of Nursing pursuant to
+8 NRS 632.237.
+9 (b) “Medical facility” means:
+10 (1) A facility for skilled nursing as defined in NRS 449.0039;
+11 (2) A facility for hospice care as defined in NRS 449.0033;
+12 (3) A hospital as defined in NRS 449.012;
+13 (4) An agency to provide nursing in the home as defined in
+14 NRS 449.0015; or
+15 (5) A facility for intermediate care as defined in
+16 NRS 449.0038.
+17 (c) “Physician assistant” means a person who holds a license as
+18 a physician assistant pursuant to chapter 630 or 633 of NRS.
+19 (d)] “Program for hospice care” means a program for hospice
+20 care licensed pursuant to chapter 449 of NRS.
+21 [(e)] (b) “Pronouncement of death” means a declaration of the
+22 time and date when the cessation of the cardiovascular and
+23 respiratory functions of a patient occurs as recorded in the patient’s
+24 medical record by the attending provider of health care in
+25 accordance with the provisions of this chapter.
+26 Sec. 12. NRS 440.420 is hereby amended to read as follows:
+27 440.420 1. In case of any death occurring without medical
+28 attendance [,] or provision of current care, the funeral director shall
+29 notify the local health officer, coroner or coroner’s deputy of such
+30 death and refer the case to the local health officer, coroner or
+31 coroner’s deputy for immediate investigation and certification.
+32 2. Where there is no qualified physician , physician assistant
+33 or advanced practice registered nurse in attendance, or where there
+34 has been no provision of current care to the decedent within the
+35 preceding 18 months before the occurrence of death, and in such
+36 cases only, the local health officer is authorized to make the
+37 certificate and return from the statements of relatives or other
+38 persons having adequate knowledge of the facts.
+39 3. If the death was caused by unlawful or suspicious means, the
+40 local health officer shall then refer the case to the coroner for
+41 investigation and certification.
+42 4. In counties which have adopted an ordinance authorizing a
+43 coroner’s examination in cases of sudden infant death syndrome, the
+44 funeral director shall notify the local health officer whenever the
+45 cause or suspected cause of death is sudden infant death syndrome.
+-
+*SB47*
+
+– 8 –
+1 The local health officer shall then refer the case to the coroner for
+2 investigation and certification.
+3 5. The coroner or the coroner’s deputy may certify the cause of
+4 death in any case which is referred to the coroner by the local health
+5 officer or pursuant to a local ordinance.
+6 Sec. 13. NRS 440.470 is hereby amended to read as follows:
+7 440.470 The funeral director or person acting as undertaker
+8 shall present the certificate to the attending physician [or] ,
+9 attending physician assistant, attending advanced practice
+10 registered nurse [,] or provider of current care, if any, or to the
+11 health officer or coroner, for the medical certificate of the cause of
+12 death and other particulars necessary to complete the record unless
+13 the attending physician [or] , attending physician assistant,
+14 attending advanced practice registered nurse or provider of current
+15 care initiated the record of death and provided the required
+16 information at the time of death.
+17 Sec. 14. NRS 440.720 is hereby amended to read as follows:
+18 440.720 Any physician , physician assistant or advanced
+19 practice registered nurse who was in medical attendance upon any
+20 deceased person at the time of death who neglects or refuses to
+21 make out and deliver to the funeral director, sexton or other person
+22 in charge of the interment, removal or other disposition of the body,
+23 upon request, the medical certificate of the cause of death shall be
+24 punished by a fine of not more than $250.
+25 Sec. 15. NRS 440.730 is hereby amended to read as follows:
+26 440.730 If any physician , physician assistant or advanced
+27 practice registered nurse knowingly makes a false certification of
+28 the cause of death in any case, the physician , physician assistant or
+29 advanced practice registered nurse shall be punished by a fine of not
+30 more than $250.
+31 Sec. 16. NRS 440.735 is hereby amended to read as follows:
+32 440.735 1. Except as otherwise provided in subsection 2, it is
+33 unlawful for any person to affix his or her signature to an
+34 uncompleted death certificate.
+35 2. A physician, physician assistant, advanced practice
+36 registered nurse, health officer or coroner may affix his or her
+37 signature to an uncompleted death certificate after completing the
+38 portions of the death certificate applicable to the physician,
+39 physician assistant, advanced practice registered nurse, health
+40 officer or coroner.
+41 Sec. 17. The provisions of NRS 354.599 to not apply to any
+42 additional expenses of a local government that are related to the
+43 provisions of this act.
+H
+-
+*SB47*

@@ -1,0 +1,173 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 47
+ASSEMBLY BILL NO. 47–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE NEVADA ASSOCIATION OF COUNTIES)
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to Medicaid.
+(BDR 38-543)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: Contains Appropriation from the
+State General Fund not included in Executive Budget.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to Medicaid; providing for a reduction in
+obligations by counties toward the nonfederal share of
+certain expenditures for Medicaid; making an
+appropriation; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Nevada Health Authority to administer Medicaid.
+2 (NRS 422.270) Existing law requires Medicaid to cover the medical, administrative
+3 and transactional costs, to the extent not covered by private insurance, of certain
+4 recipients of Medicaid who are admitted to a hospital, facility for intermediate care
+5 or facility for skilled nursing for not less than 30 consecutive days. (NRS 422.272)
+6 Existing law provides for the counties of this State to contribute toward the
+7 nonfederal share of the expenses for such coverage. (NRS 428.206, 428.285)
+8 Existing law also requires Medicaid to cover assisted living supportive services for
+9 senior citizens who reside in certain assisted living facilities. (NRS 422.3962)
+10 Section 1 of this bill requires the Director of the Authority to reduce the obligations
+11 by counties during a fiscal year toward certain Medicaid costs for such assisted
+12 living supportive services or long-term care in a hospital, facility for intermediate
+13 care or facility for skilled nursing by an amount that depends on: (1) the amount of
+14 rebates retained by the Authority for the purchase of prescription drugs for the
+15 Medicaid program during the immediately preceding fiscal year; and (2) the
+16 percentage of the nonfederal share of total expenditures for Medicaid in this State
+17 during the second preceding fiscal year that is attributable to payments by the
+18 county toward such services or care. If the Authority deposits into the State General
+-
+*AB47*
+
+– 2 –
+19 Fund rebates for the purchase of prescription drugs for the Medicaid program in an
+20 amount that exceeds the amount budgeted for such rebates, section 1 requires the
+21 Director to use a certain amount of those surplus rebates to further reduce the
+22 obligations of counties toward certain Medicaid costs for assisted living supportive
+23 services or long-term care in a hospital, facility for intermediate care or facility for
+24 skilled nursing. Section 2 of this bill appropriates money to the Authority to further
+25 reduce the obligations of counties toward certain Medicaid costs for assisted living
+26 supportive services or long-term care in a hospital, facility for intermediate care or
+27 facility for skilled nursing during the 2027-2029 biennium.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 428 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. On or before September 1 of each year, the Director of the
+4 Nevada Health Authority shall:
+5 (a) Calculate, for each county in this State, the percentage of
+6 the nonfederal share of total expenditures for Medicaid in this
+7 State during the second preceding fiscal year that is attributable to
+8 all payments by the county toward:
+9 (1) The nonfederal share of expenditures set forth in NRS
+10 422.272, including, without limitation, any payments by the county
+11 into the Fund for Hospital Care to Indigent Persons that are used
+12 pursuant to NRS 428.206 to satisfy a portion of the obligation of
+13 the county to pay the nonfederal share of such expenditures; and
+14 (2) The nonfederal share of expenditures for the services
+15 included under the provisions of the home and community-based
+16 services waiver which are amended pursuant to NRS 422.3962.
+17 (b) Multiply the amount of the total rebates retained by the
+18 Nevada Health Authority for the purchase of prescription drugs
+19 for the Medicaid program during the immediately preceding fiscal
+20 year, after any required payments from those rebates to the
+21 Federal Government, by the percentage calculated pursuant to
+22 paragraph (a) to determine the amount by which the obligation of
+23 each county will be reduced pursuant to paragraph (a) of
+24 subsection 2 for the current fiscal year.
+25 (c) Calculate the amount of surplus rebates that were
+26 deposited into the State General Fund during the immediately
+27 preceding fiscal year, if any.
+28 (d) If the Nevada Health Authority deposited surplus rebates
+29 for the purchase of prescription drugs for the Medicaid program
+30 into the State General Fund during the immediately preceding
+31 fiscal year:
+32 (1) Calculate, for each county in this State, the percentage
+33 of total payments by all counties in this State for the purposes
+-
+*AB47*
+
+– 3 –
+1 described in subparagraphs (1) and (2) of paragraph (a) during
+2 the second preceding fiscal year that is attributable to the county.
+3 (2) Determine the amount by which to reduce total
+4 obligations by all counties pursuant to paragraph (b) of subsection
+5 2 during the current fiscal year. That amount:
+6 (I) Except where the minimum amount established in
+7 this sub-subparagraph would exceed the maximum amount
+8 established in sub-subparagraph (III), must not be less than 5
+9 percent of the amount calculated pursuant to paragraph (c);
+10 (II) Must not be greater than 10 percent of the amount
+11 calculated pursuant to paragraph (c); and
+12 (III) Must not exceed $10,000,000.
+13 (3) Multiply the total amount calculated pursuant to
+14 subparagraph (2) by the percentage calculated for each county
+15 pursuant to subparagraph (1) to determine the amount by which
+16 the obligation for each county will be reduced pursuant to
+17 paragraph (b) of subsection 2 for the current fiscal year.
+18 2. For a fiscal year, the Director of the Nevada Health
+19 Authority shall reduce the obligation of each county toward the
+20 nonfederal share of expenditures set forth in NRS 422.272 and the
+21 nonfederal share of expenditures for the services included under
+22 the provisions of the home and community-based services waiver
+23 which are amended pursuant to NRS 422.3962 by:
+24 (a) The amount calculated pursuant to paragraph (b) of
+25 subsection 1 for that county; and
+26 (b) Any additional amount calculated pursuant to
+27 subparagraph (3) of paragraph (d) of subsection 1 for that county.
+28 3. As used in this section:
+29 (a) “Fund for Hospital Care to Indigent Persons” means the
+30 Fund for Hospital Care to Indigent Persons created by
+31 NRS 428.175.
+32 (b) “Surplus rebates” means the rebates received by the
+33 Nevada Health Authority for the purchase of prescription drugs
+34 for the Medicaid program that exceed the amount designated for
+35 such rebates in the budget approved by the Legislature for the
+36 fiscal year.
+37 Sec. 2. 1. There is hereby appropriated from the State
+38 General Fund to the Nevada Health Authority the sum of
+39 $30,000,000 to pay:
+40 (a) The nonfederal share of expenditures set forth in NRS
+41 422.272; and
+42 (b) The nonfederal share of expenditures for the services
+43 included under the provisions of the home and community-based
+44 services waiver which are amended pursuant to NRS 422.3962.
+-
+*AB47*
+
+– 4 –
+1 2. In addition to the reductions required by section 1 of this act,
+2 the Director of the Nevada Health Authority shall reduce the
+3 obligation of each county toward the expenditures set forth in
+4 subsection 1:
+5 (a) For the 2027-2028 Fiscal Year, by an amount equal to
+6 $15,000,000 multiplied by the percentage calculated for that county
+7 pursuant to subparagraph (1) of paragraph (d) of subsection 1 of
+8 section 1 of this act for the 2025-2026 Fiscal Year.
+9 (b) For the 2028-2029 Fiscal Year, by an amount equal to
+10 $15,000,000 multiplied by the percentage calculated for that county
+11 pursuant to subparagraph (1) of paragraph (d) of subsection 1 of
+12 section 1 of this act for the 2026-2027 Fiscal Year.
+13 3. Any remaining balance of the appropriation made by
+14 subsection 1 must not be committed for expenditure after June 30,
+15 2029, by the entity to which the appropriation is made or any entity
+16 to which money from the appropriation is granted or otherwise
+17 transferred in any manner, and any portion of the appropriated
+18 money remaining must not be spent for any purpose after
+19 September 21, 2029, by either the entity to which the money was
+20 appropriated or the entity to which the money was subsequently
+21 granted or transferred, and must be reverted to the State General
+22 Fund on or before September 21, 2029.
+23 Sec. 3. This act becomes effective upon passage and approval.
+H
+-
+*AB47*

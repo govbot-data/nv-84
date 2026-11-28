@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 53
+ASSEMBLY BILL NO. 53–COMMITTEE ON
+LEGISLATIVE OPERATIONS AND ELECTIONS
+(ON BEHALF OF THE DEPARTMENT OF
+INDIGENT DEFENSE SERVICES)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Legislative Operations and Elections
+SUMMARY—Revises provisions relating to fiscal notes.
+(BDR 17-142)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to fiscal notes; requiring the Fiscal Analysis
+Division of the Legislative Counsel Bureau to make
+certain considerations relating to the provision of indigent
+defense services when determining whether to obtain a
+fiscal note on a bill or joint resolution; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Fiscal Analysis Division of the Legislative Counsel
+2 Bureau to obtain a fiscal note from a state agency that is affected by a bill or joint
+3 resolution that: (1) creates or increases any fiscal responsibility of the State or
+4 decreases any revenue of the State which appears to be in excess of $2,000; or (2)
+5 increases or newly provides for a term of imprisonment in the state prison or makes
+6 release on probation or parole less likely. (NRS 218D.430) Similarly, existing law
+7 requires the Fiscal Analysis Division to obtain a fiscal note from a local
+8 government that is affected by a bill or joint resolution that reduces or increases the
+9 expenditures of the local government unless the only impact on the local
+10 government is that the bill or joint resolution increases or newly provides for a term
+11 of imprisonment in a county or city jail or detention facility, or makes release on
+12 probation therefore less likely. (NRS 218D.435)
+13 Section 1 of this bill requires the Fiscal Analysis Division, when determining
+14 whether to obtain a fiscal note on a bill or joint resolution from a state agency or
+15 local government, to consider whether the bill or joint resolution may require an
+16 increase in the provision of indigent defense services and whether that increase may
+17 fiscally impact any county or the Department of Indigent Defense Services,
+-
+*AB53*
+
+– 2 –
+18 including the Office of the State Public Defender. Sections 2 and 3 of this bill
+19 make conforming changes relating to the applicability of section 1.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 218D of NRS is hereby amended by
+2 adding thereto a new section to read as follows:
+3 The Fiscal Analysis Division, in determining whether to obtain
+4 a fiscal note on a bill or joint resolution pursuant to NRS
+5 218D.430 and 218D.435, shall consider whether the bill or joint
+6 resolution may require an increase in the provision of indigent
+7 defense services and whether that increase may impact any county
+8 or the Department of Indigent Defense Services, including the
+9 Office of the State Public Defender.
+10 Sec. 2. NRS 218D.400 is hereby amended to read as follows:
+11 218D.400 As used in NRS 218D.400 to 218D.495, inclusive,
+12 and section 1 of this act, unless the context otherwise requires,
+13 “presiding officer” means:
+14 1. In the Assembly, the Speaker of the Assembly or another
+15 member of the Assembly who is performing the functions of the
+16 Speaker during the absence or inability of the Speaker.
+17 2. In the Senate, the Majority Leader of the Senate or another
+18 member of the Senate who is performing the functions of the
+19 Majority Leader during the absence or inability of the Majority
+20 Leader.
+21 Sec. 3. NRS 218D.495 is hereby amended to read as follows:
+22 218D.495 1. Agencies and local governments may use the
+23 bills and joint resolutions submitted to them pursuant to NRS
+24 218D.400 to 218D.495, inclusive, and section 1 of this act, for
+25 official purposes only.
+26 2. A person shall not copy or otherwise disseminate
+27 information concerning any bill or joint resolution which has been
+28 submitted to the person pursuant to NRS 218D.400 to 218D.495,
+29 inclusive, and section 1 of this act, unless:
+30 (a) The bill or joint resolution has been prefiled pursuant to NRS
+31 218D.580, introduced in the Legislature or otherwise lawfully
+32 released to the public; or
+33 (b) The person has obtained the consent of the requester.
+34 3. A person who knowingly disseminates information in
+35 violation of this section is guilty of a misdemeanor.
+H
+-
+*AB53*

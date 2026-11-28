@@ -1,0 +1,2164 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE
+(§§ 9 & NRS 19.013-19.0313)
+A.B. 82
+ASSEMBLY BILL NO. 82–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to governmental
+administration. (BDR 18-587)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§ 34)
+(NOT REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to governmental administration; creating the
+Office of the Public Access Counselor within the Office
+of the Attorney General; setting forth the powers and
+duties of the Public Access Counselor; providing that
+records of criminal history that are eligible to be sealed
+are confidential; authorizing certain persons to petition to
+seal a record of criminal investigation; revising provisions
+relating to records of criminal history; requiring, with
+certain exceptions, the dissemination of a record of
+criminal history; authorizing a person to file a complaint
+with the Office of the Public Access Counselor; revising
+provisions relating to a request to inspect, copy or receive
+a copy of a public book or record; authorizing a
+governmental entity to deny such a request under certain
+circumstances; revising provisions governing judicial
+relief for actions relating to public records; providing that
+a governmental entity may determine that certain
+information is confidential under certain circumstances;
+transferring the authority to investigate complaints of
+violations of the Open Meeting Law from the Attorney
+-
+*AB82*
+
+– 2 –
+General to the Public Access Counselor; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides that, unless otherwise declared by law to be confidential,
+2 all public books and records of a state or local governmental entity are required to
+3 be open at all times during office hours for the public to inspect, copy or receive a
+4 copy thereof. (NRS 239.010) Section 3 of this bill: (1) creates the Office of the
+5 Public Access Counselor within the Office of the Attorney General; (2) requires the
+6 Attorney General to appoint the Public Access Counselor for a term of 4 years; and
+7 (3) sets forth the qualifications of the Public Access Counselor. Sections 2, 33 and
+8 39 of this bill defines the term “Public Access Counselor” for the purposes of these
+9 provisions and certain provisions of existing law relating to public records and the
+10 Open Meeting Law.
+11 Section 4 of this bill establishes the powers and duties of the Public Access
+12 Counselor, which include: (1) establishing a mediation program for complaints
+13 relating to public books and records; (2) receiving and investigating complaints
+14 relating to public books and records and open meetings; and (3) providing training,
+15 education and educational material concerning public books and records and open
+16 meetings.
+17 Existing law authorizes a person to request a copy of a public book or record
+18 from a governmental entity that has legal custody or control of the public book or
+19 record. (NRS 239.010) Section 33 of this bill defines the term “person” to mean a
+20 natural person. As a result of this change, only a natural person may submit a
+21 request to inspect, copy or receive a copy of a public book or record and all other
+22 provisions of existing law relating to such public records are limited to natural
+23 persons.
+24 Section 33 defines the term “legal custody or control.” Section 30 of this bill
+25 requires a request for a copy of a public book or record to: (1) be in writing; (2)
+26 include the contact information of the requester and a sufficiently identifiable
+27 description of the public book or record; and (3) include signed attestations that the
+28 request is not for a commercial purpose, or the use for a commercial purpose is
+29 authorized by law or contract, and the request is not for use in any pending
+30 litigation or administrative proceedings in which the requester, or person on whose
+31 behalf the request is made, is a party.
+32 Section 30 also requires a governmental entity to deny a request for a public
+33 book or record that will be used for a commercial purpose or in pending litigation
+34 or an administrative proceeding. Section 36 of this bill makes a conforming change
+35 to reflect the requirement for such a request to be made in writing.
+36 Section 31 of this bill authorizes a governmental entity to deny a request to
+37 inspect, copy or receive a copy of a public book or record under certain
+38 circumstances if the governmental entity reasonably believes that the request: (1) is
+39 related to data scraping or phishing; (2) is submitted by a third-party facilitator; (3)
+40 could jeopardize the security of the systems or data of the governmental entity; or
+41 (4) is a bot request.
+42 Section 36 requires a governmental entity that denies a request for a reason set
+43 forth in section 30 or 31 to provide to the requester in writing: (1) notice of the
+44 denial; and (2) a citation to the statute that authorizes the denial.
+45 Section 32 of this bill authorizes a person to file a complaint with the Office of
+46 the Public Access Counselor under certain circumstances. Upon receiving a
+47 complaint, section 32 requires the Public Access Counselor to notify the
+48 governmental entity of the complaint and offer the parties the opportunity to
+49 resolve the complaint through mediation. If a party refuses mediation or the
+50 mediation is unsuccessful, section 32 authorizes the Public Access Counselor to
+-
+*AB82*
+
+– 3 –
+51 initiate an investigation into the complaint and issue a final determination not later
+52 than 90 days after initiating the investigation, which may: (1) deny the request; (2)
+53 require inspection, copying or receipt of a copy of the public book or record; (3)
+54 narrow the scope of the request; or (4) waive or reduce the fees charged by the
+55 governmental entity for providing a copy of the public book or record.
+56 Existing law requires the heads of each agency of the Executive Department to
+57 designate one or more employees of the agency to act as records official for the
+58 agency. (NRS 239.008) Section 34 of this bill requires each other governmental
+59 entity to also designate one or more employees to act as records official for the
+60 governmental entity. Section 34 also requires: (1) the head of each agency of the
+61 Executive Department and each governmental entity to designate one or more
+62 employees to act as support for the records official; and (2) each agency and
+63 governmental entity to post certain information at the principal office and on the
+64 Internet website of the agency or governmental entity relating to the records
+65 official, submitting requests to the records official and the public books and records
+66 maintained by the agency or governmental entity.
+67 Existing law requires the State Library, Archives and Public Records
+68 Administrator, in cooperation with the Attorney General, to prescribe the form for a
+69 request to inspect, copy or receive a copy of a public book or record and the form
+70 for certain notices that are required to be provided by an agency of the Executive
+71 Department in response to such a request. (NRS 239.008) Section 34 authorizes
+72 each other governmental entity to establish the form for a request to inspect, copy
+73 or receive a copy of a public book or record. Section 35 of this bill prohibits an
+74 officer or employee who has legal custody or control of a public record from
+75 refusing a request that contains the information required by section 30 because the
+76 request is not on such a form.
+77 If a request for inspection, copying or receipt of a copy of a public book or
+78 record is denied or unreasonably delayed, or if the person making the request
+79 believes that the fee charged by the governmental entity is excessive or improper,
+80 existing law authorizes a requester to apply to a district court for an order
+81 permitting the requester to make or receive a copy of the book or record or
+82 providing relief relating to the amount of the fee. (NRS 239.011) Section 37 of this
+83 bill authorizes a requester or governmental entity that is aggrieved by the final
+84 determination of the Public Access Counselor to seek judicial relief.
+85 Existing law provides that a record or portion of a record that contains
+86 personally identifiable information collected by automated means over the Internet
+87 or other digital network by a governmental entity as part of the electronic collection
+88 of information from the general public is confidential if the governmental entity
+89 determines that the disclosure of the information could potentially create negative
+90 consequences for the person to whom the information pertains. (NRS 239.014)
+91 Section 38 of this bill provides that the following records or portions thereof are
+92 also confidential if the governmental entity determines the disclosure could
+93 potentially create negative consequences, if a record or portion thereof: (1) is part
+94 of an investigation relating to a pending criminal action; (2) is part of a personnel
+95 file of a public employee maintained by the employing governmental entity; or (3)
+96 was created for law enforcement purposes and will result in certain negative
+97 consequences. Section 38 also revises the definition of personally identifiable
+98 information to provide that the term does not include certain information that may
+99 be used to identify a person and that is necessary to evaluate certain governmental
+100 and political activities.
+101 The Open Meeting Law requires all meetings of public bodies to be open and
+102 public. (NRS 241.020) The Open Meeting Law requires all public bodies to comply
+103 with certain requirements including: (1) making available to the public notice of a
+104 meeting, supporting material and the agenda; (2) taking public comment during
+105 meetings; and (3) keeping written minutes of a meeting. (NRS 241.020, 241.021,
+-
+*AB82*
+
+– 4 –
+106 241.035) A person may file a complaint regarding a violation of the Open Meeting
+107 Law with the Attorney General, who is required to investigate and prosecute the
+108 complaint, as appropriate. (NRS 241.039) Section 41 of this bill instead authorizes
+109 a person to file a complaint with the Office of the Public Access Counselor, and the
+110 Public Access Counselor is then required to investigate the complaint. If the Public
+111 Access Counselor determines that a violation of the Open Meeting Law has
+112 occurred, section 41 requires the Public Access Counselor to refer the matter to the
+113 Attorney General for prosecution. Section 42 of this bill makes a conforming
+114 change to reflect the requirement that the Public Access Counselor will investigate
+115 complaints and make findings of fact and conclusions of law regarding violations.
+116 Section 40 of this bill requires that, if a public body makes an audio recording
+117 or transcribes a meeting, the recording or transcription must be made available to
+118 the Attorney General or Public Access Counselor upon request.
+119 Existing law establishes a system for the sealing of criminal records. (NRS
+120 179.2405-179.301) Section 8 of this bill provides that records of criminal history
+121 which are eligible to be sealed are confidential and not a public book or record.
+122 Existing law authorizes a person to petition a court to seal all records relating to
+123 an arrest if: (1) the person was never prosecuted for the crime; (2) a charge was
+124 filed against the person but later dismissed; or (3) the person was acquitted of the
+125 crime. (NRS 179.255) Section 9 of this bill authorizes a person who was
+126 investigated for alleged criminal conduct but never arrested to petition a court to
+127 seal a record of criminal investigation relating to the criminal investigation of the
+128 person. Section 9 requires the court to grant the petition to seal the record of
+129 criminal investigation if the law enforcement agency which investigated the person
+130 stipulates to sealing of the records or the court finds that there is no evidence that
+131 further action will be brought against the person.
+132 Section 7 of this bill defines the term “record of criminal investigation.”
+133 Section 6 of this bill defines the term “record of criminal history.” Section 11 of
+134 this bill revises the definition of the term “record” to mean a record of criminal
+135 history or a record of criminal investigation. Sections 13-16 of this bill make
+136 conforming changes to reflect these definitions.
+137 Under existing law, there is a presumption that criminal records should be
+138 sealed when the petitioner satisfies the statutory requirements for the sealing of
+139 records. (NRS 179.2445) Section 12 of this bill provides that this rebuttable
+140 presumption also applies to the sealing of records of criminal investigation under
+141 section 9.
+142 Section 10 of this bill applies certain definitions relating to the sealing of
+143 records of criminal proceedings to the provisions of sections 6-9.
+144 Sections 17-21 of this bill apply certain provisions governing the sealing
+145 records of criminal history to the sealing of records of criminal investigation.
+146 Existing law creates the Central Repository for Nevada Records of Criminal
+147 History within the Records, Communications and Compliance Division of the
+148 Department of Public Safety and requires each agency of criminal justice to submit
+149 information relating to records of criminal history that the agency creates, issues or
+150 collects to the Division and each state and local law enforcement agency to submit
+151 uniform crime reports to the Central Repository. (NRS 179A.075) Existing law
+152 provides that a record of criminal history does not include certain investigative or
+153 intelligence information, reports of crime or other information concerning specific
+154 persons collected in the course of the enforcement of criminal laws. (NRS
+155 179A.070) Section 23 of this bill defines the term “record of criminal
+156 investigation” to mean such investigative or intelligence information, reports or
+157 other information. Section 26 of this bill applies this definition to the provisions of
+158 existing law relating to records of criminal history and information relating to
+159 public safety. Section 27 of this bill makes a conforming change to the definition of
+160 the term “record of criminal history” to reflect this definition.
+-
+*AB82*
+
+– 5 –
+161 Existing law establishes requirements governing which records of criminal
+162 history may be disseminated or disclosed without restriction and which records of
+163 criminal history may be disseminated upon request. (NRS 179A.100) Section 24 of
+164 this bill provides that, unless the dissemination or disclosure is authorized by
+165 specific statute, a record of criminal history is confidential and may only be
+166 disseminated or disclosed in the manner provided by existing law.
+167 Existing law requires the Central Repository and each state, municipal, county
+168 and metropolitan police agency to permit a person who believes he or she may be
+169 the subject of information in records of criminal history to inspect that information
+170 and provides that this right does not include intelligence, investigative or other
+171 related files or any information other than what is contained in a record of criminal
+172 history. (NRS 179A.150) Section 25 of this bill requires an agency of criminal
+173 justice to disseminate a record of criminal investigation to any person upon request
+174 unless the agency determines that the record relates to an active and ongoing
+175 investigation or prosecution. Section 28 of this bill makes a conforming change to
+176 remove the provision that the right of access does not include such intelligence or
+177 investigative or other related files.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 228 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2, 3 and 4 and of this act.
+3 Sec. 2. “Public Access Counselor” means the Public Access
+4 Counselor appointed pursuant to section 3 of this act.
+5 Sec. 3. 1. The Office of the Public Access Counselor is
+6 hereby created within the Office of the Attorney General.
+7 2. The Attorney General shall appoint the Public Access
+8 Counselor for a term of 4 years. The Public Access Counselor is in
+9 the unclassified service of the State.
+10 3. The person appointed as the Public Access Counselor:
+11 (a) Must be knowledgeable in the laws relating to public books
+12 and records and open meetings;
+13 (b) Must have no pecuniary interest in any matter that comes
+14 before the Office of the Public Access Counselor; and
+15 (c) Must not be a member of any political convention or a
+16 member of any committee of any political party.
+17 4. Except as otherwise provided in NRS 284.143, the Public
+18 Access Counselor shall devote all of his or her time to the business
+19 of the Office of the Public Access Counselor and shall not pursue
+20 any other business or vocation or hold any other office of profit.
+21 5. Within the limits of money available for that purpose, the
+22 Public Access Counselor may employ personnel to assist the
+23 Public Access Counselor in carrying out his or her duties.
+24 6. The Attorney General may remove the Public Access
+25 Counselor from office for inefficiency, neglect of duty or
+26 malfeasance in office.
+-
+*AB82*
+
+– 6 –
+1 Sec. 4. 1. The Public Access Counselor shall:
+2 (a) Establish a mediation program to facilitate the resolution
+3 of disputes relating to requests to inspect, copy or receive a copy of
+4 public books and records, as provided in section 32 of this act;
+5 (b) Receive and investigate complaints of alleged violations of
+6 chapter 239 of NRS filed pursuant to section 32 of this act;
+7 (c) Receive and investigate complaints of alleged violations of
+8 chapter 241 of NRS by public bodies and, if the Public Access
+9 Counselor determines that a violation may have occurred, refer
+10 the matter to the Attorney General for prosecution or other
+11 appropriate action pursuant to NRS 241.039;
+12 (d) Provide training on public books and records and open
+13 meetings to governmental entities and their staff;
+14 (e) Educate the public on the rights of the public and the
+15 responsibilities of governmental entities under chapters 239 and
+16 241 of NRS; and
+17 (f) Prepare and publish educational material relating to public
+18 books and records and open meetings.
+19 2. To carry out the duties set forth in subsection 1, the Public
+20 Access Counselor may, notwithstanding any other provision of
+21 law, have access to all:
+22 (a) Books and records of a governmental entity that are
+23 potentially responsive to a request to inspect, copy or receive a
+24 copy of a public book or record, including, without limitation, any
+25 confidential books and records of the governmental entity. Any
+26 such book or record that is provided to the Public Access
+27 Counselor remains confidential or privileged. The Public Access
+28 Counselor shall not disclose such a book or record except as
+29 authorized by law, and the provision of such book or record to the
+30 Public Access Counselor does not waive any privilege or waive the
+31 confidential status of the information.
+32 (b) Complaints filed against a public body alleging a violation
+33 of chapter 241 of NRS.
+34 3. The Public Access Counselor may adopt regulations to
+35 carry out the provisions of this section, NRS 241.039 and sections
+36 30, 31 and 32 of this act.
+37 4. As used in this section:
+38 (a) “Governmental entity” has the meaning ascribed to it in
+39 NRS 239.005.
+40 (b) “Public body” has the meaning ascribed to it in
+41 NRS 241.015.
+-
+*AB82*
+
+– 7 –
+1 Sec. 5. Chapter 179 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 6 to 9, inclusive, of this
+3 act.
+4 Sec. 6. “Record of criminal history” has the meaning
+5 ascribed to it in NRS 179A.070.
+6 Sec. 7. “Record of criminal investigation” means any
+7 investigative or intelligence information, reports of crime or other
+8 information concerning specific persons collected in the course of
+9 the enforcement of criminal laws.
+10 Sec. 8. Records of criminal history which are eligible to be
+11 sealed pursuant to NRS 179.2405 to 179.301, inclusive, and
+12 sections 6 to 9, inclusive, of this act are confidential and not a
+13 public book or record within the meaning of NRS 239.010,
+14 regardless of whether the records have been sealed.
+15 Sec. 9. 1. If a person has been investigated for alleged
+16 criminal conduct but the person was never arrested or the person
+17 was arrested for alleged criminal conduct, but charges were never
+18 brought against the person, the person may petition:
+19 (a) The court in which charges for the alleged criminal
+20 conduct were filed against another person; or
+21 (b) The district court for the area in which the law
+22 enforcement agency investigating the alleged criminal conduct is
+23 located,
+24  for the sealing of any records of criminal investigation relating
+25 to the criminal investigation of the person.
+26 2. A petition submitted pursuant to subsection 1:
+27 (a) May be submitted at any time:
+28 (1) After a conviction is obtained for the criminal conduct;
+29 (2) After the applicable statute of limitations has run; or
+30 (3) Eight years after the investigation.
+31 (b) Must include, without limitation:
+32 (1) Whether a conviction was obtained for the alleged
+33 criminal conduct and the disposition of any proceedings for the
+34 alleged criminal conduct, if known to the petitioner;
+35 (2) A list of any other public or private agency, company,
+36 official and other custodian of records that is reasonably known to
+37 the petitioner to have possession of the record of criminal
+38 investigation and to whom the order to seal records of criminal
+39 investigation, if issued, will be directed; and
+40 (3) Information that, to the best knowledge and belief of the
+41 petitioner, accurately and completely identifies the record of
+42 criminal investigation to be sealed, including, without limitation,
+43 the:
+44 (I) Date of birth of the petitioner; and
+-
+*AB82*
+
+– 8 –
+1 (II) Specific criminal investigation to which the record
+2 of criminal investigation to be sealed pertain.
+3 3. Upon receiving a petition submitted pursuant to subsection
+4 1, the court shall notify the law enforcement agency that
+5 investigated the petitioner for the alleged criminal conduct. The
+6 law enforcement agency and any person having relevant evidence
+7 may testify and present evidence at any hearing on the petition.
+8 4. If the law enforcement agency that investigated the alleged
+9 criminal conduct stipulates to the sealing of the record of criminal
+10 investigation, the court shall apply the presumption set forth in
+11 NRS 179.2445 and seal the record of criminal investigation. If the
+12 law enforcement agency does not stipulate to the sealing of the
+13 record of criminal investigation or does not file a written objection
+14 within 30 days after receiving notification pursuant to subsection
+15 3 and the court makes the findings set forth in subsection 5, the
+16 court may order the sealing of the record of criminal investigation
+17 in accordance with subsection 5 without a hearing. If the court
+18 does not order the sealing of the record of criminal investigation
+19 or the law enforcement agency files a written objection, a hearing
+20 on the petition must be conducted. At the hearing, unless an
+21 objecting party presents evidence sufficient to rebut the
+22 presumption set forth in NRS 179.2445, the court shall apply the
+23 presumption and seal the record of criminal investigation.
+24 5. If the court finds that there is no evidence that further
+25 action will be brought against the person, the court shall order
+26 sealed all records of criminal investigation relating to the
+27 petitioner which are in the custody of any agency of criminal
+28 justice or any public or private company, agency, official or other
+29 custodian of records in the State of Nevada.
+30 Sec. 10. NRS 179.241 is hereby amended to read as follows:
+31 179.241 As used in NRS 179.2405 to 179.301, inclusive, and
+32 sections 6 to 9, inclusive, of this act, unless the context otherwise
+33 requires, the words and terms defined in NRS 179.242, 179.243 and
+34 179.244 and sections 6 and 7 of this act have the meanings ascribed
+35 to them in those sections.
+36 Sec. 11. NRS 179.244 is hereby amended to read as follows:
+37 179.244 “Record” [has the meaning ascribed to “] means a
+38 record of criminal history [” in NRS 179A.070.] as defined in
+39 section 6 of this act or a record of criminal investigation as
+40 defined in section 7 of this act.
+41 Sec. 12. NRS 179.2445 is hereby amended to read as follows:
+42 179.2445 1. Except as otherwise provided in subsection 2,
+43 upon the filing of a petition for the sealing of records pursuant to
+44 NRS 179.245, 179.247, 179.255, 179.259 or 179.2595 [,] or section
+45 9 of this act, there is a rebuttable presumption that the records
+-
+*AB82*
+
+– 9 –
+1 should be sealed if the applicant satisfies all statutory requirements
+2 for the sealing of the records.
+3 2. The presumption set forth in subsection 1 does not apply to a
+4 defendant who is given a dishonorable discharge from probation
+5 pursuant to NRS 176A.850 and applies to the court for the sealing
+6 of records relating to the conviction.
+7 Sec. 13. NRS 179.245 is hereby amended to read as follows:
+8 179.245 1. Except as otherwise provided in subsection 6 and
+9 NRS 176.211, 176A.245, 176A.265, 176A.295, 179.247, 179.259,
+10 201.354 and 453.3365, a person may petition the court in which the
+11 person was convicted for the sealing of all records of criminal
+12 history relating to a conviction of:
+13 (a) A category A felony, a crime of violence or residential
+14 burglary pursuant to NRS 205.060 after 10 years from the date of
+15 release from actual custody or discharge from parole or probation,
+16 whichever occurs later;
+17 (b) Except as otherwise provided in paragraphs (a) and (e), a
+18 category B, C or D felony after 5 years from the date of release from
+19 actual custody or discharge from parole or probation, whichever
+20 occurs later;
+21 (c) A category E felony after 2 years from the date of release
+22 from actual custody or discharge from parole or probation,
+23 whichever occurs later;
+24 (d) Except as otherwise provided in paragraph (e), any gross
+25 misdemeanor after 2 years from the date of release from actual
+26 custody or discharge from probation, whichever occurs later;
+27 (e) A violation of NRS 422.540 to 422.570, inclusive, a
+28 violation of NRS 484C.110 or 484C.120 other than a felony, or a
+29 battery which constitutes domestic violence pursuant to NRS 33.018
+30 other than a felony, after 7 years from the date of release from actual
+31 custody or from the date when the person is no longer under a
+32 suspended sentence, whichever occurs later;
+33 (f) Except as otherwise provided in paragraph (e), if the offense
+34 is punished as a misdemeanor, a battery pursuant to NRS 200.481,
+35 harassment pursuant to NRS 200.571, stalking pursuant to NRS
+36 200.575 or a violation of a temporary or extended order for
+37 protection, after 2 years from the date of release from actual custody
+38 or from the date when the person is no longer under a suspended
+39 sentence, whichever occurs later; or
+40 (g) Any other misdemeanor after 1 year from the date of release
+41 from actual custody or from the date when the person is no longer
+42 under a suspended sentence, whichever occurs later.
+43 2. A petition filed pursuant to subsection 1 must:
+-
+*AB82*
+
+– 10 –
+1 (a) Be accompanied by the petitioner’s current, verified records
+2 of criminal history received from the Central Repository for Nevada
+3 Records of Criminal History;
+4 (b) If the petition references NRS 453.3365, include a certificate
+5 of acknowledgment or the disposition of the proceedings for the
+6 records of criminal history to be sealed from all agencies of
+7 criminal justice which maintain such records [;] of criminal history;
+8 (c) Include a list of any other public or private agency, company,
+9 official or other custodian of records that is reasonably known to the
+10 petitioner to have possession of records of criminal history of the
+11 conviction and to whom the order to seal records [,] of criminal
+12 history, if issued, will be directed;
+13 (d) Include information that, to the best knowledge and belief of
+14 the petitioner, accurately and completely identifies the records of
+15 criminal history to be sealed, including, without limitation, the:
+16 (1) Date of birth of the petitioner;
+17 (2) Specific conviction to which the records of criminal
+18 history to be sealed pertain; and
+19 (3) Date of arrest relating to the specific conviction to which
+20 the records of criminal history to be sealed pertain; and
+21 (e) If applicable, include a statement from the petitioner
+22 certifying that at the time the crime for which the records of
+23 criminal history to be sealed was committed, the petitioner was
+24 being sex trafficked pursuant to NRS 201.300.
+25 3. Upon receiving a petition pursuant to this section, the court
+26 shall notify the law enforcement agency that arrested the petitioner
+27 for the crime and the prosecuting attorney, including, without
+28 limitation, the Attorney General, who prosecuted the petitioner for
+29 the crime. The prosecuting attorney and any person having relevant
+30 evidence may testify and present evidence at any hearing on the
+31 petition.
+32 4. If the prosecuting agency that prosecuted the petitioner for
+33 the crime stipulates to the sealing of the records [,] of criminal
+34 history, the court shall apply the presumption set forth in NRS
+35 179.2445 and seal the records [.] of criminal history. If the
+36 prosecuting agency does not stipulate to the sealing of the records of
+37 criminal history or does not file a written objection within 30 days
+38 after receiving notification pursuant to subsection 3 and the court
+39 makes the findings set forth in subsection 5, the court may order the
+40 sealing of the records of criminal history in accordance with
+41 subsection 5 without a hearing. If the court does not order the
+42 sealing of the records of criminal history or the prosecuting agency
+43 files a written objection, a hearing on the petition must be
+44 conducted. At the hearing, unless an objecting party presents
+45 evidence sufficient to rebut the presumption set forth in
+-
+*AB82*
+
+– 11 –
+1 NRS 179.2445, the court shall apply the presumption and seal the
+2 records [.] of criminal history.
+3 5. If the court finds that, in the period prescribed in subsection
+4 1, the petitioner has not been charged with any offense for which the
+5 charges are pending or convicted of any offense, except for minor
+6 moving or standing traffic violations, the court may order sealed all
+7 records of criminal history of the conviction which are in the
+8 custody of any agency of criminal justice or any public or private
+9 agency, company, official or other custodian of records in the State
+10 of Nevada, and may also order all such records of criminal history
+11 of the petitioner returned to the file of the court where the
+12 proceeding was commenced from, including, without limitation, the
+13 Federal Bureau of Investigation and all other agencies of criminal
+14 justice which maintain such records of criminal history and which
+15 are reasonably known by either the petitioner or the court to have
+16 possession of such records [.] of criminal history.
+17 6. A person may not petition the court to seal records of
+18 criminal history relating to a conviction of:
+19 (a) A crime against a child;
+20 (b) A sexual offense;
+21 (c) Invasion of the home with a deadly weapon pursuant to
+22 NRS 205.067;
+23 (d) A violation of NRS 484C.110 or 484C.120 that is punishable
+24 as a felony pursuant to paragraph (c) of subsection 1 of
+25 NRS 484C.400;
+26 (e) A violation of NRS 484C.430;
+27 (f) A homicide resulting from driving or being in actual physical
+28 control of a vehicle while under the influence of intoxicating liquor
+29 or a controlled substance or resulting from any other conduct
+30 prohibited by NRS 484C.110, 484C.130 or 484C.430;
+31 (g) A violation of NRS 488.410 that is punishable as a felony
+32 pursuant to NRS 488.427; or
+33 (h) A violation of NRS 488.420 or 488.425.
+34 7. The provisions of paragraph (e) of subsection 1 and
+35 paragraph (d) of subsection 6 must not be construed to preclude a
+36 person from being able to petition the court to seal records of
+37 criminal history relating to a conviction for a violation of NRS
+38 484C.110 or 484C.120 pursuant to this section if the person was
+39 found guilty of a violation of NRS 484C.110 or 484C.120 that is
+40 punishable pursuant to:
+41 (a) Paragraph (b) of subsection 1 of NRS 484C.400; or
+42 (b) Paragraph (c) of subsection 1 of NRS 484C.400 but had a
+43 judgment of conviction entered against him or her for a violation of
+44 paragraph (b) of subsection 1 of NRS 484C.400 because the person
+-
+*AB82*
+
+– 12 –
+1 participated in the statewide sobriety and drug monitoring program
+2 established pursuant to NRS 484C.392.
+3 8. If the court grants a petition for the sealing of records of
+4 criminal history pursuant to this section, upon the request of the
+5 person whose records of criminal history are sealed, the court may
+6 order sealed all records of criminal history of the civil proceeding in
+7 which the records of criminal history were sealed.
+8 9. Notwithstanding any other provision of law, no fee may be
+9 charged by any court or agency of criminal justice in this State
+10 related to a petition for the sealing of records of criminal history
+11 pursuant to this section if, at the time the crime for which the
+12 records of criminal history to be sealed was committed, the
+13 petitioner was being sex trafficked pursuant to NRS 201.300. As
+14 used in this subsection, “fee” includes, without limitation, any fee to
+15 file a petition, obtain fingerprints if provided by a governmental
+16 agency of this State, obtain any records of criminal history, obtain
+17 records of past arrests and convictions or obtain or certify copies of
+18 documents pursuant to NRS 19.013 and any other fee related to the
+19 sealing of records of criminal history pursuant to this section.
+20 10. As used in this section:
+21 (a) “Crime against a child” has the meaning ascribed to it in
+22 NRS 179D.0357.
+23 (b) “Sexual offense” means:
+24 (1) Murder of the first degree committed in the perpetration
+25 or attempted perpetration of sexual assault or of sexual abuse or
+26 sexual molestation of a child less than 14 years of age pursuant to
+27 paragraph (b) of subsection 1 of NRS 200.030.
+28 (2) Sexual assault pursuant to NRS 200.366.
+29 (3) Statutory sexual seduction pursuant to NRS 200.368, if
+30 punishable as a felony.
+31 (4) Battery with intent to commit sexual assault pursuant to
+32 NRS 200.400.
+33 (5) An offense involving the administration of a drug to
+34 another person with the intent to enable or assist the commission of
+35 a felony pursuant to NRS 200.405, if the felony is an offense listed
+36 in this paragraph.
+37 (6) An offense involving the administration of a controlled
+38 substance to another person with the intent to enable or assist the
+39 commission of a crime of violence, if the crime of violence is an
+40 offense listed in this paragraph.
+41 (7) Abuse of a child pursuant to NRS 200.508, if the abuse
+42 involved sexual abuse or sexual exploitation.
+43 (8) An offense involving child sexual abuse material
+44 pursuant to NRS 200.710 to 200.730, inclusive.
+-
+*AB82*
+
+– 13 –
+1 (9) Fertility fraud pursuant to paragraph (a) of subsection 1
+2 of NRS 200.975.
+3 (10) Incest pursuant to NRS 201.180.
+4 (11) Open or gross lewdness pursuant to NRS 201.210, if
+5 punishable as a felony.
+6 (12) Indecent or obscene exposure pursuant to NRS 201.220,
+7 if punishable as a felony.
+8 (13) Lewdness with a child pursuant to NRS 201.230.
+9 (14) Sexual penetration of a dead human body pursuant to
+10 NRS 201.450.
+11 (15) Sexual conduct between certain employees of a school
+12 or volunteers at a school and a pupil pursuant to NRS 201.540.
+13 (16) Sexual conduct between certain employees of a college
+14 or university and a student pursuant to NRS 201.550.
+15 (17) Luring a child or a person with mental illness pursuant
+16 to NRS 201.560, if punishable as a felony.
+17 (18) An attempt to commit an offense listed in this
+18 paragraph.
+19 Sec. 14. NRS 179.247 is hereby amended to read as follows:
+20 179.247 1. If a person has been convicted of any offense
+21 listed in subsection 2, the person may petition the court in which he
+22 or she was convicted or, if the person wishes to file more than one
+23 petition and would otherwise need to file a petition in more than one
+24 court, the district court, for an order:
+25 (a) Vacating the judgment; and
+26 (b) Sealing all documents, papers and exhibits in the person’s
+27 record [,] of criminal history, minute book entries and entries on
+28 dockets, and other documents relating to the case in the custody of
+29 such other agencies and officers as are named in the court’s order.
+30 2. A person may file a petition pursuant to subsection 1 if the
+31 person was convicted of:
+32 (a) A violation of NRS 201.353 or 201.354, for engaging in
+33 prostitution or solicitation for prostitution, provided that the person
+34 was not alleged to be a customer of a prostitute;
+35 (b) A crime under the laws of this State, other than a crime of
+36 violence; or
+37 (c) A violation of a county, city or town ordinance, for loitering
+38 for the purpose of solicitation or prostitution.
+39 3. A petition filed pursuant to subsection 1 must satisfy the
+40 requirements of NRS 179.245.
+41 4. The court may grant a petition filed pursuant to subsection 1
+42 if:
+43 (a) The petitioner was convicted of a violation of an offense
+44 described in subsection 2;
+-
+*AB82*
+
+– 14 –
+1 (b) The participation of the petitioner in the offense was the
+2 result of the petitioner having been a victim of:
+3 (1) Trafficking in persons as described in the Trafficking
+4 Victims Protection Act of 2000, 22 U.S.C. §§ 7101 et seq.; or
+5 (2) Involuntary servitude as described in NRS 200.463 or
+6 200.4631; and
+7 (c) The petitioner files a petition pursuant to subsection 1 with
+8 due diligence after the petitioner has ceased being a victim of
+9 trafficking or involuntary servitude or has sought services for
+10 victims of such trafficking or involuntary servitude.
+11 5. Before the court decides whether to grant a petition filed
+12 pursuant to subsection 1, the court shall:
+13 (a) Notify the Central Repository for Nevada Records of
+14 Criminal History, the Office of the Attorney General and each office
+15 of the district attorney and law enforcement agency in the county in
+16 which the petitioner was convicted and allow the prosecuting
+17 attorney who prosecuted the petitioner for the crime and any person
+18 to testify and present evidence on behalf of any such entity; and
+19 (b) Take into consideration any reasonable concerns for the
+20 safety of the defendant, family members of the defendant or other
+21 victims that may be jeopardized by the granting of the petition.
+22 6. If the prosecuting agency that prosecuted the petitioner for
+23 the crime stipulates to vacating the judgment of the petitioner and
+24 sealing all documents, papers and exhibits related to the case, the
+25 court shall apply the presumption set forth in NRS 179.2445, vacate
+26 the judgment and seal all documents, papers and exhibits related to
+27 the case. If the prosecuting agency does not stipulate to vacating the
+28 judgment of the petitioner and sealing all documents, papers and
+29 exhibits related to the case or does not file a written objection within
+30 30 days after receiving notification pursuant to subsection 5 and the
+31 court makes the findings set forth in subsection 4, the court may
+32 vacate the judgment and seal all documents, papers and exhibits in
+33 accordance with subsection 7 without a hearing. If the court does
+34 not order the sealing of the records of criminal history or the
+35 prosecuting agency files a written objection, a hearing on the
+36 petition must be conducted. At the hearing, unless an objecting party
+37 presents evidence sufficient to rebut the presumption set forth in
+38 NRS 179.2445, the court shall vacate the judgment, apply the
+39 presumption and seal all documents, papers and exhibits related to
+40 the case.
+41 7. If the court grants a petition filed pursuant to subsection 1,
+42 the court shall:
+43 (a) Vacate the judgment and dismiss the accusatory pleading;
+44 and
+-
+*AB82*
+
+– 15 –
+1 (b) Order sealed all documents, papers and exhibits in the
+2 petitioner’s record [,] of criminal history, minute book entries and
+3 entries on dockets, and other documents relating to the case in the
+4 custody of such other agencies and officers as are named in the
+5 court’s order.
+6 8. If a petition filed pursuant to subsection 1 does not satisfy
+7 the requirements of NRS 179.245 or the court determines that the
+8 petition is otherwise deficient with respect to the sealing of the
+9 petitioner’s record [,] of criminal history, the court may enter an
+10 order to vacate the judgment and dismiss the accusatory pleading if
+11 the petitioner satisfies all requirements necessary for the judgment
+12 to be vacated.
+13 9. If the court enters an order pursuant to subsection 8, the
+14 court shall also order sealed the records of criminal history of the
+15 petitioner which relate to the judgment being vacated in accordance
+16 with paragraph (b) of subsection 7, regardless of whether any
+17 records of criminal history relating to other convictions are
+18 ineligible for sealing either by operation of law or because of a
+19 deficiency in the petition.
+20 Sec. 15. NRS 179.255 is hereby amended to read as follows:
+21 179.255 1. If a person has been arrested for alleged criminal
+22 conduct and the charges are dismissed, the prosecuting attorney
+23 having jurisdiction declined prosecution of the charges or such
+24 person is acquitted of the charges, the person may petition:
+25 (a) The court in which the charges were dismissed, at any time
+26 after the date the charges were dismissed;
+27 (b) The court having jurisdiction in which the charges were
+28 declined for prosecution:
+29 (1) Any time after the applicable statute of limitations has
+30 run;
+31 (2) Any time 8 years after the arrest; or
+32 (3) Pursuant to a stipulation between the parties; or
+33 (c) The court in which the acquittal was entered, at any time
+34 after the date of the acquittal,
+35  for the sealing of all records of criminal history relating to the
+36 arrest and the proceedings leading to the dismissal, declination or
+37 acquittal.
+38 2. If the conviction of a person is set aside pursuant to NRS
+39 458A.240, the person may petition the court that set aside the
+40 conviction, at any time after the conviction has been set aside, for
+41 the sealing of all records of criminal history relating to the setting
+42 aside of the conviction.
+43 3. A petition filed pursuant to subsection 1 or 2 must:
+-
+*AB82*
+
+– 16 –
+1 (a) Be accompanied by the petitioner’s current, verified records
+2 of criminal history received from the Central Repository for Nevada
+3 Records of Criminal History;
+4 (b) Except as otherwise provided in paragraph (c), include the
+5 disposition of the proceedings for the records of criminal history to
+6 be sealed;
+7 (c) If the petition references NRS 453.3365, include a certificate
+8 of acknowledgment or the disposition of the proceedings for the
+9 records of criminal history to be sealed from all agencies of
+10 criminal justice which maintain such records [;] of criminal history;
+11 (d) Include a list of any other public or private agency,
+12 company, official and other custodian of records that is reasonably
+13 known to the petitioner to have possession of records of criminal
+14 history of the arrest and of the proceedings leading to the dismissal,
+15 declination or acquittal and to whom the order to seal records [,] of
+16 criminal history, if issued, will be directed; and
+17 (e) Include information that, to the best knowledge and belief of
+18 the petitioner, accurately and completely identifies the records of
+19 criminal history to be sealed, including, without limitation, the:
+20 (1) Date of birth of the petitioner;
+21 (2) Specific charges that were dismissed or of which the
+22 petitioner was acquitted; and
+23 (3) Date of arrest relating to the specific charges that were
+24 dismissed or of which the petitioner was acquitted.
+25 4. Upon receiving a petition pursuant to subsection 1, the court
+26 shall notify the law enforcement agency that arrested the petitioner
+27 for the crime and:
+28 (a) If the charges were dismissed, declined for prosecution or the
+29 acquittal was entered in a district court or justice court, the
+30 prosecuting attorney for the county; or
+31 (b) If the charges were dismissed, declined for prosecution or
+32 the acquittal was entered in a municipal court, the prosecuting
+33 attorney for the city.
+34  The prosecuting attorney and any person having relevant
+35 evidence may testify and present evidence at any hearing on the
+36 petition.
+37 5. Upon receiving a petition pursuant to subsection 2, the court
+38 shall notify:
+39 (a) If the conviction was set aside in a district court or justice
+40 court, the prosecuting attorney for the county; or
+41 (b) If the conviction was set aside in a municipal court, the
+42 prosecuting attorney for the city.
+43  The prosecuting attorney and any person having relevant
+44 evidence may testify and present evidence at any hearing on the
+45 petition.
+-
+*AB82*
+
+– 17 –
+1 6. If the prosecuting agency that prosecuted or declined to
+2 prosecute the petitioner for the crime stipulates to the sealing of the
+3 records [,] of criminal history, the court shall apply the presumption
+4 set forth in NRS 179.2445 and seal the records [.] of criminal
+5 history. If the prosecuting agency does not stipulate to the sealing of
+6 the records of criminal history or does not file a written objection
+7 within 30 days after receiving notification pursuant to subsection 4
+8 or 5 and the court makes the findings set forth in subsection 7 or 8,
+9 as applicable, the court may order the sealing of the records of
+10 criminal history in accordance with subsection 7 or 8, as applicable,
+11 without a hearing. If the court does not order the sealing of the
+12 records of criminal history or the prosecuting agency files a written
+13 objection, a hearing on the petition must be conducted. At the
+14 hearing, unless an objecting party presents evidence sufficient to
+15 rebut the presumption set forth in NRS 179.2445, the court shall
+16 apply the presumption and seal the records [.] of criminal history.
+17 7. If the court finds:
+18 (a) That there has been an acquittal and there is no evidence that
+19 further action will be brought against the person, the court shall
+20 order sealed all records of criminal history of the arrest and of the
+21 proceedings leading to the acquittal which are in the custody of any
+22 agency of criminal justice or any public or private company, agency,
+23 official or other custodian of records in the State of Nevada; or
+24 (b) That prosecution was declined or that the charges were
+25 dismissed and there is no evidence that further action will be
+26 brought against the person, the court may order sealed all records of
+27 criminal history of the arrest and of the proceedings leading to the
+28 declination or dismissal which are in the custody of any agency of
+29 criminal justice or any public or private company, agency, official
+30 or other custodian of records in the State of Nevada.
+31 8. If the court finds that the conviction of the petitioner was set
+32 aside pursuant to NRS 458A.240, the court may order sealed all
+33 records of criminal history relating to the setting aside of the
+34 conviction which are in the custody of any agency of criminal
+35 justice or any public or private company, agency, official or other
+36 custodian of records in the State of Nevada.
+37 9. If the prosecuting attorney having jurisdiction previously
+38 declined prosecution of the charges and the records of criminal
+39 history of the arrest have been sealed pursuant to subsection 7, the
+40 prosecuting attorney may subsequently file the charges at any time
+41 before the running of the statute of limitations for those charges. If
+42 such charges are filed with the court, the court shall order the
+43 inspection of the records of criminal history without the prosecuting
+44 attorney having to petition the court pursuant to NRS 179.295.
+-
+*AB82*
+
+– 18 –
+1 Sec. 16. NRS 179.259 is hereby amended to read as follows:
+2 179.259 1. Except as otherwise provided in subsections 3, 4
+3 and 5, 4 years after an eligible person completes a program for
+4 reentry, the court may order sealed all documents, papers and
+5 exhibits in the eligible person’s record [,] of criminal history,
+6 minute book entries and entries on dockets, and other documents
+7 relating to the case in the custody of such other agencies and
+8 officers as are named in the court’s order. The court may order those
+9 records of criminal history sealed without a hearing unless the
+10 Division of Parole and Probation of the Department of Public Safety
+11 petitions the court, for good cause shown, not to seal the records of
+12 criminal history and requests a hearing thereon.
+13 2. If the court orders sealed the record of criminal history of an
+14 eligible person, the court shall send a copy of the order to each
+15 agency or officer named in the order. Each such agency or officer
+16 shall notify the court in writing of its compliance with the order.
+17 3. A professional licensing board is entitled, for the purpose of
+18 determining suitability for a license or liability to discipline for
+19 misconduct, to inspect and to copy from a record of criminal history
+20 sealed pursuant to this section.
+21 4. The Division of Insurance of the Department of Business
+22 and Industry is entitled, for the purpose of determining suitability
+23 for a license or liability to discipline for misconduct, to inspect and
+24 to copy from a record of criminal history sealed pursuant to this
+25 section.
+26 5. A person may not petition the court to seal records of
+27 criminal history relating to a conviction of a crime against a child or
+28 a sexual offense.
+29 6. As used in this section:
+30 (a) “Crime against a child” has the meaning ascribed to it in
+31 NRS 179D.0357.
+32 (b) “Eligible person” means a person who has:
+33 (1) Successfully completed a program for reentry, which the
+34 person participated in pursuant to NRS 209.4886, 209.4888,
+35 213.625 or 213.632; and
+36 (2) Been convicted of a single offense which was punishable
+37 as a felony and which did not involve the use or threatened use of
+38 force or violence against the victim. For the purposes of this
+39 subparagraph, multiple convictions for an offense punishable as a
+40 felony shall be deemed to constitute a single offense if those
+41 offenses arose out of the same transaction or occurrence.
+42 (c) “Program for reentry” means:
+43 (1) A correctional program for reentry of offenders and
+44 parolees into the community that is established by the Director of
+45 the Department of Corrections pursuant to NRS 209.4887; or
+-
+*AB82*
+
+– 19 –
+1 (2) A judicial program for reentry of offenders and parolees
+2 into the community that is established in a judicial district pursuant
+3 to NRS 209.4883.
+4 (d) “Sexual offense” has the meaning ascribed to it in
+5 NRS 179.245.
+6 Sec. 17. NRS 179.2595 is hereby amended to read as follows:
+7 179.2595 Notwithstanding the procedure established in NRS
+8 179.245, 179.255 or 179.259 or section 9 of this act for the filing of
+9 a petition for the sealing of records:
+10 1. If a person wishes to have more than one record sealed and
+11 would otherwise need to file a petition in more than one court for
+12 the sealing of the records, the person may, instead of filing a petition
+13 in each court, file a petition in district court for the sealing of all
+14 such records.
+15 2. If a person files a petition for the sealing of records in
+16 district court pursuant to subsection 1 or NRS 179.245, 179.255 or
+17 179.259 [,] or section 9 of this act, the district court may order the
+18 sealing of any other records in the justice or municipal courts in
+19 accordance with the provisions of NRS 179.2405 to 179.301,
+20 inclusive [.] , and sections 6 to 9, inclusive, of this act.
+21 3. A district court shall act in accordance with subsection 2
+22 regardless of whether a petition filed pursuant to this section
+23 includes a request for the sealing of a record in a district court.
+24 Sec. 18. NRS 179.265 is hereby amended to read as follows:
+25 179.265 1. A person whose petition is denied under NRS
+26 179.245 or 179.255 or section 9 of this act may petition for a
+27 rehearing not sooner than 2 years after the denial of the previous
+28 petition.
+29 2. A person whose petition is denied may file an appeal.
+30 Sec. 19. NRS 179.275 is hereby amended to read as follows:
+31 179.275 Where the court orders the sealing of a record
+32 pursuant to NRS 34.970, 174.034, 176.211, 176A.245, 176A.265,
+33 176A.295, 179.245, 179.247, 179.255, 179.259, 179.2595, 179.271,
+34 201.354 or 453.3365, or section 9 of this act, a copy of the order
+35 must be sent to:
+36 1. The Central Repository for Nevada Records of Criminal
+37 History; and
+38 2. Each agency of criminal justice and each public or private
+39 company, agency, official or other custodian of records named in
+40 the order, and that person shall seal the records in his or her custody
+41 which relate to the matters contained in the order, shall advise the
+42 court of compliance and shall then seal the order.
+43 Sec. 20. NRS 179.285 is hereby amended to read as follows:
+44 179.285 Except as otherwise provided in NRS 179.301:
+-
+*AB82*
+
+– 20 –
+1 1. If the court orders a record sealed pursuant to NRS 34.970,
+2 174.034, 176.211, 176A.245, 176A.265, 176A.295, 179.245,
+3 179.247, 179.255, 179.259, 179.2595, 179.271, 201.354 or
+4 453.3365 [:] or section 9 of this act:
+5 (a) All proceedings recounted in the record are deemed never to
+6 have occurred, and the person to whom the order pertains may
+7 properly answer accordingly to any inquiry, including, without
+8 limitation, an inquiry relating to an application for employment,
+9 concerning the arrest, conviction, dismissal or acquittal and the
+10 events and proceedings relating to the arrest, conviction, dismissal
+11 or acquittal.
+12 (b) The person is immediately restored to the following civil
+13 rights if the person’s civil rights previously have not been restored:
+14 (1) The right to vote;
+15 (2) The right to hold office; and
+16 (3) The right to serve on a jury.
+17 2. Upon the sealing of the person’s records, a person who is
+18 restored to his or her civil rights pursuant to subsection 1 must be
+19 given:
+20 (a) An official document which demonstrates that the person has
+21 been restored to the civil rights set forth in paragraph (b) of
+22 subsection 1; and
+23 (b) A written notice informing the person that he or she has not
+24 been restored to the right to bear arms, unless the person has
+25 received a pardon and the pardon does not restrict his or her right to
+26 bear arms.
+27 3. A person who has had his or her records sealed in this State
+28 or any other state and whose official documentation of the
+29 restoration of civil rights is lost, damaged or destroyed may file a
+30 written request with a court of competent jurisdiction to restore his
+31 or her civil rights pursuant to this section. Upon verification that the
+32 person has had his or her records sealed, the court shall issue an
+33 order restoring the person to the civil rights to vote, to hold office
+34 and to serve on a jury. A person must not be required to pay a fee to
+35 receive such an order.
+36 4. A person who has had his or her records sealed in this State
+37 or any other state may present official documentation that the person
+38 has been restored to his or her civil rights or a court order restoring
+39 civil rights as proof that the person has been restored to the right to
+40 vote, to hold office and to serve as a juror.
+41 Sec. 21. NRS 179.295 is hereby amended to read as follows:
+42 179.295 1. The person who is the subject of the records that
+43 are sealed pursuant to NRS 34.970, 174.034, 176.211, 176A.245,
+44 176A.265, 176A.295, 179.245, 179.247, 179.255, 179.259,
+45 179.2595, 179.271, 201.354 or 453.3365 or section 9 of this act
+-
+*AB82*
+
+– 21 –
+1 may petition the court that ordered the records sealed to permit
+2 inspection of the records by a person named in the petition, and the
+3 court may order such inspection. Except as otherwise provided in
+4 this section, subsection 9 of NRS 179.255 and NRS 179.259 and
+5 179.301, the court may not order the inspection of the records under
+6 any other circumstances.
+7 2. If a person has been arrested, the charges have been
+8 dismissed and the records of the arrest have been sealed, the court
+9 may order the inspection of the records by a prosecuting attorney
+10 upon a showing that as a result of newly discovered evidence, the
+11 person has been arrested for the same or a similar offense and that
+12 there is sufficient evidence reasonably to conclude that the person
+13 will stand trial for the offense.
+14 3. The court may, upon the application of a prosecuting
+15 attorney or an attorney representing a defendant in a criminal action,
+16 order an inspection of such records for the purpose of obtaining
+17 information relating to persons who were involved in the incident
+18 recorded.
+19 4. This section does not prohibit a court from considering a
+20 proceeding for which records have been sealed pursuant to NRS
+21 174.034, 176.211, 176A.245, 176A.265, 176A.295, 179.245,
+22 179.247, 179.255, 179.259, 179.2595, 179.271, 201.354 or
+23 453.3365 or section 9 of this act in determining whether to grant a
+24 petition pursuant to NRS 176.211, 176A.245, 176A.265, 176A.295,
+25 179.245, 179.255, 179.259, 179.2595 or 453.3365 or section 9 of
+26 this act for a conviction of another offense [.] or another
+27 investigation of alleged criminal conduct.
+28 Sec. 22. Chapter 179A of NRS is hereby amended by adding
+29 thereto the provisions set forth as sections 23, 24 and 25 of this act.
+30 Sec. 23. “Record of criminal investigation” means any
+31 investigative or intelligence information, reports of crime or other
+32 information concerning specific persons collected in the course of
+33 the enforcement of criminal laws.
+34 Sec. 24. Unless the dissemination or disclosure is otherwise
+35 authorized or required by specific statute, a record of criminal
+36 history:
+37 1. Is confidential and not a public book or record within the
+38 meaning of NRS 239.010; and
+39 2. May only be disseminated or disclosed in accordance with
+40 the provisions of this chapter.
+41 Sec. 25. 1. Except as otherwise provided in subsections 2
+42 and 3, an agency of criminal justice shall disseminate a record of
+43 criminal investigation to any person upon request.
+44 2. An agency of criminal justice may deny a request to
+45 disseminate the record of criminal investigation if the agency
+-
+*AB82*
+
+– 22 –
+1 determines that the record of criminal investigation relates to an
+2 active and ongoing criminal investigation or prosecution. If an
+3 agency of criminal justice makes such a determination, the agency
+4 of criminal justice shall provide to the person requesting the
+5 record of criminal investigation a written attestation made under
+6 oath by an officer or employee of the agency of criminal justice
+7 that the record of criminal investigation relates to an active and
+8 ongoing criminal investigation or prosecution.
+9 3. Except as otherwise provided in NRS 217.110, an agency
+10 of criminal justice may redact any confidential information in a
+11 record of criminal investigation pursuant to NRS 239.010.
+12 Sec. 26. NRS 179A.010 is hereby amended to read as follows:
+13 179A.010 As used in this chapter, unless the context otherwise
+14 requires, the words and terms defined in NRS 179A.020 to
+15 179A.073, inclusive, and section 23 of this act have the meanings
+16 ascribed to them in those sections.
+17 Sec. 27. NRS 179A.070 is hereby amended to read as follows:
+18 179A.070 1. “Record of criminal history” means information
+19 contained in records collected and maintained by agencies of
+20 criminal justice, the subject of which is a natural person, consisting
+21 of descriptions which identify the subject and notations of summons
+22 in a criminal action, warrants, arrests, citations for misdemeanors
+23 issued pursuant to NRS 171.1773, citations issued for violations of
+24 NRS 484C.110, 484C.120, 484C.130 and 484C.430, detentions,
+25 decisions of a prosecuting attorney or the Attorney General not to
+26 prosecute the subject, indictments, informations or other formal
+27 criminal charges and dispositions of charges, including, without
+28 limitation, dismissals, acquittals, convictions, sentences, information
+29 set forth in NRS 209.353 concerning an offender in prison, any
+30 postconviction relief, correctional supervision occurring in Nevada,
+31 information concerning the status of an offender on parole or
+32 probation, and information concerning a convicted person who has
+33 registered as such pursuant to chapter 179C of NRS. The term
+34 includes only information contained in a record, maintained in
+35 written or electronic form, of a formal transaction between a person
+36 and an agency of criminal justice in this State, including, without
+37 limitation, the fingerprints and other biometric identifiers of a
+38 person who is arrested and taken into custody and of a person who is
+39 placed on parole or probation and supervised by the Division of
+40 Parole and Probation of the Department.
+41 2. “Record of criminal history” does not include:
+42 (a) [Investigative or intelligence information, reports of crime or
+43 other information concerning specific persons collected in the
+44 course of the enforcement] A record of criminal [laws;]
+45 investigation;
+-
+*AB82*
+
+– 23 –
+1 (b) Information concerning juveniles;
+2 (c) Posters, announcements or lists intended to identify fugitives
+3 or wanted persons and aid in their apprehension;
+4 (d) Original records of entry maintained by agencies of criminal
+5 justice if the records are chronological and not cross-indexed;
+6 (e) Records of application for and issuance, suspension,
+7 revocation or renewal of occupational licenses, including, without
+8 limitation, permits to work in the gaming industry;
+9 (f) Except as otherwise provided in subsection 1, court indexes
+10 and records of public judicial proceedings, court decisions and
+11 opinions, and information disclosed during public judicial
+12 proceedings;
+13 (g) Except as otherwise provided in subsection 1, records of
+14 traffic violations constituting misdemeanors;
+15 (h) Records of traffic offenses maintained by the Department to
+16 regulate the issuance, suspension, revocation or renewal of drivers’
+17 or other operators’ licenses;
+18 (i) Announcements of actions by the State Board of Pardons
+19 Commissioners and the State Board of Parole Commissioners,
+20 except information concerning the status of an offender on parole or
+21 probation; or
+22 (j) Except as otherwise provided in NRS 179A.325, records
+23 which originated in an agency other than an agency of criminal
+24 justice in this State.
+25 Sec. 28. NRS 179A.150 is hereby amended to read as follows:
+26 179A.150 1. [The] Except as otherwise provided in section
+27 25 of this act, the Central Repository and each state, municipal,
+28 county or metropolitan police agency shall permit a person, who is
+29 or believes he or she may be the subject of information relating to
+30 records of criminal history maintained by that agency, to appear in
+31 person during normal business hours of the agency and inspect any
+32 recorded information held by that agency pertaining to that person.
+33 [This right of access does not extend to data contained in
+34 intelligence, investigative or other related files, and does not include
+35 any information other than information contained in a record of
+36 criminal history.]
+37 2. Each such agency shall adopt regulations and make available
+38 necessary forms to permit inspection and review of information
+39 relating to other records of criminal history by those persons who
+40 are the subjects thereof. The regulations must specify:
+41 (a) The reasonable periods during which the records are
+42 available for inspection;
+43 (b) The requirements for proper identification of the persons
+44 seeking access to the records; and
+45 (c) The reasonable charges or fees, if any, for inspecting records.
+-
+*AB82*
+
+– 24 –
+1 3. Each such agency shall procure for and furnish to any person
+2 who requests it and pays a reasonable fee therefor, all of the
+3 information contained in the Central Repository which pertains to
+4 the person making the request.
+5 4. The Director of the Department shall adopt regulations
+6 governing:
+7 (a) All challenges to the accuracy or sufficiency of information
+8 relating to records of criminal history by the person who is the
+9 subject of the allegedly inaccurate or insufficient record;
+10 (b) The correction of any information relating to records of
+11 criminal history found by the Director to be inaccurate, insufficient
+12 or incomplete in any material respect;
+13 (c) The dissemination of corrected information to those persons
+14 or agencies which have previously received inaccurate or
+15 incomplete information; and
+16 (d) A time limit of not more than 90 days within which
+17 inaccurate or insufficient information relating to records of criminal
+18 history must be corrected and the corrected information
+19 disseminated. The corrected information must be sent to each person
+20 who requested the information in the 12 months preceding the date
+21 on which the correction was made, and notice of the correction must
+22 be sent to each person entitled thereto pursuant to federal laws or
+23 regulations, to the address given by each person who requested the
+24 information when the request was made.
+25 Sec. 29. Chapter 239 of NRS is hereby amended by adding
+26 thereto the provisions set forth as sections 30, 31 and 32 of this act.
+27 Sec. 30. 1. A request to inspect, copy or receive a copy of a
+28 public book or record made pursuant to NRS 239.010 must be in
+29 writing and include, without limitation:
+30 (a) The contact information of the person requesting to
+31 inspect, copy or receive a copy of the public book or record,
+32 including, without limitation, a telephone number and an
+33 electronic email address, if any;
+34 (b) A description of the public book or record that is sufficient
+35 to identify the public book or record with reasonable certainty;
+36 and
+37 (c) A signed statement from the person submitting the request
+38 attesting that:
+39 (1) Unless the person is submitting the request for use by a
+40 news medium, the person:
+41 (I) Will not use the public book or record for a
+42 commercial purpose; or
+43 (II) The use of the public book or record for a
+44 commercial purpose is expressly authorized by law or by contract
+45 with a governmental entity; and
+-
+*AB82*
+
+– 25 –
+1 (2) The public book or record will not be used in any
+2 pending litigation or administrative proceeding to which the
+3 requester, or any person on whose behalf the request is made, is a
+4 party.
+5 2. A governmental entity shall deny a request for a public
+6 book or record that will be used:
+7 (a) For a commercial purpose unless such use is expressly
+8 authorized by law or by contract with a governmental entity.
+9 (b) In pending litigation or an administrative proceeding.
+10 Nothing in this section limits the discovery available to a party to
+11 the litigation or administrative proceeding.
+12 3. As used in this section:
+13 (a) “Commercial purpose” means the sale or resale of any
+14 portion of a public book or record, the use of a public book or
+15 record to train an artificial intelligence model or the use of
+16 information from a public book or record to advance the business
+17 interests of the requester in a manner from which the requester
+18 can reasonably expect to make a profit. The term does not include:
+19 (1) Gathering or reporting news;
+20 (2) Gathering information to promote citizen oversight or
+21 further the understanding of the operation or activities of
+22 government; or
+23 (3) Academic, scientific, journalistic or public research or
+24 education.
+25 (b) “News medium” includes, without limitation:
+26 (1) A publisher of books, magazines or other periodicals;
+27 (2) A news agency, newspaper or wire service;
+28 (3) A licensed radio or television station or a network of
+29 such stations, including a station or network that transmits
+30 programming via cable, satellite or any other transmission system,
+31 carrier or channel;
+32 (4) An audio or audiovisual production company; or
+33 (5) An Internet company that disseminates news or
+34 information to the public.
+35 Sec. 31. 1. A governmental entity may deny a request to
+36 inspect, copy or receive a copy of a public book or record if the
+37 governmental entity reasonably believes that:
+38 (a) The request is made for the purpose of data scraping or
+39 constitutes phishing;
+40 (b) The request was submitted by a third-party request
+41 facilitator;
+42 (c) Responding to the request could expose the electronic
+43 systems or data of the governmental entity to unauthorized access
+44 or alteration or otherwise jeopardize their security; or
+-
+*AB82*
+
+– 26 –
+1 (d) The request is a bot request that is one of multiple requests
+2 from the requester to the governmental entity within a 72-hour
+3 period, and the governmental entity establishes that responding to
+4 the multiple requests would cause excessive interference with
+5 other essential functions of the governmental entity.
+6 2. As used in this section:
+7 (a) “Bot request” means a request to inspect, copy or receive a
+8 copy of a public book or record that is automatically generated by
+9 a computer program or script.
+10 (b) “Data scraping” means the use of an automated system to
+11 extract data from an Internet website or other sources that are
+12 accessible from the Internet.
+13 (c) “Phishing” means a method of fraudulently obtaining
+14 information by sending a communication in which the sender
+15 intentionally misrepresents the identity of the sender to induce the
+16 recipient to disclose information or take an action that enables the
+17 sender to access information.
+18 (d) “Third-party request facilitator” means any natural person
+19 or entity, other than the requester or the attorney of the requester,
+20 that, on behalf of another person:
+21 (1) Generates, submits or manages a request to inspect,
+22 copy or receive a copy of a public book or record; or
+23 (2) Receives, stores or publishes a public book or record
+24 provided in response to a request to inspect, copy or receive a copy
+25 of a public book or record, including, without limitation, through
+26 an Internet website or platform.
+27 Sec. 32. 1. A person may file a complaint with the Office of
+28 the Public Access Counselor if:
+29 (a) A request to inspect, copy or receive a copy of a public book
+30 or record is denied or unreasonably delayed;
+31 (b) The person believes that the fee charged by the
+32 governmental entity for providing a copy of a public book or
+33 record is excessive or improper; or
+34 (c) The governmental entity denies the person’s request
+35 pursuant to section 30 or 31 of this act.
+36 2. A complaint must be filed in writing not later than 30 days
+37 after the date of the denial or notice of the fee or, for a request
+38 that is unreasonably delayed, the date by which the governmental
+39 entity was required to respond pursuant to NRS 239.0107. The
+40 complaint must include, without limitation, a copy of the request
+41 and any response from the governmental entity.
+42 3. Upon receipt of a complaint filed pursuant to subsection 1,
+43 the Public Access Counselor shall notify the governmental entity
+44 of the complaint and offer the parties an opportunity to resolve the
+45 complaint through mediation. The Public Access Counselor shall
+-
+*AB82*
+
+– 27 –
+1 prepare a mediation report stating the results and any agreement
+2 reached through mediation.
+3 4. If either party declines mediation or the mediation
+4 conducted pursuant to subsection 3 fails to resolve the complaint,
+5 the Public Access Counselor may initiate an investigation into the
+6 complaint. The governmental entity may submit to the Public
+7 Access Counselor any statement or information concerning the
+8 complaint, including, without limitation, information concerning
+9 the availability or confidentiality of the public book or record. Not
+10 later than 90 days after initiating an investigation, the Public
+11 Access Counselor shall issue a final determination. In the final
+12 determination, the Public Access Counselor may:
+13 (a) Deny the request to inspect, copy or receive a copy of the
+14 public book or record;
+15 (b) Require the governmental entity to permit the requester to
+16 inspect, copy or receive a copy of the public book or record;
+17 (c) Narrow the scope of the request; or
+18 (d) Waive or reduce any fees charged by the governmental
+19 entity for providing a copy of the public book or record.
+20 5. Not later than 30 days after the date of the final
+21 determination, a party aggrieved by the final determination of the
+22 Public Access Counselor may seek judicial review of the final
+23 determination pursuant to NRS 239.011. Unless the aggrieved
+24 party seeks judicial review, the final determination of the Public
+25 Access Counselor is binding on the parties.
+26 6. The period in which a person must apply to a district court
+27 for an order pursuant to NRS 239.011 is tolled while his or her
+28 complaint is pending before the Public Access Counselor.
+29 7. A person is not required to file a complaint pursuant to
+30 subsection 1 before applying to a district court for an order
+31 pursuant to NRS 239.011.
+32 Sec. 33. NRS 239.005 is hereby amended to read as follows:
+33 239.005 As used in this chapter, unless the context otherwise
+34 requires:
+35 1. “Actual cost” means the direct cost incurred by a
+36 governmental entity in the provision of a public record, including,
+37 without limitation, the cost of ink, toner, paper, media and postage.
+38 The term does not include a cost that a governmental entity incurs
+39 regardless of whether or not a person requests a copy of a particular
+40 public record.
+41 2. “Agency of the Executive Department” means an agency,
+42 board, commission, bureau, council, department, division, authority
+43 or other unit of the Executive Department of the State Government.
+44 The term does not include the Nevada System of Higher Education.
+-
+*AB82*
+
+– 28 –
+1 3. “Committee” means the Committee to Approve Schedules
+2 for the Retention and Disposition of Official State Records.
+3 4. “Division” means the Division of State Library, Archives
+4 and Public Records of the Department of Administration.
+5 5. “Governmental entity” means:
+6 (a) An elected or appointed officer of this State or of a political
+7 subdivision of this State;
+8 (b) An institution, board, commission, bureau, council,
+9 department, division, authority or other unit of government of this
+10 State, including, without limitation, an agency of the Executive
+11 Department, or of a political subdivision of this State;
+12 (c) A university foundation, as defined in NRS 396.405;
+13 (d) An educational foundation, as defined in NRS 388.750, to
+14 the extent that the foundation is dedicated to the assistance of public
+15 schools; or
+16 (e) A library foundation, as defined in NRS 379.0056, to the
+17 extent that the foundation is dedicated to the assistance of a public
+18 library.
+19 6. “Legal custody or control”:
+20 (a) Means that a governmental entity has the legal right or
+21 reasonable ability to:
+22 (1) Obtain or retrieve a book or record;
+23 (2) Require another person to preserve or produce the book
+24 or record;
+25 (3) Direct how the book or record is maintained, used,
+26 transferred or destroyed;
+27 (4) Use the book or record to perform a governmental
+28 function or make an official decision; or
+29 (5) Require the return of the book or record upon the
+30 termination of employment, the expiration of a term of office or
+31 the termination or expiration of a contract.
+32 (b) The term does not include the possession of a book or
+33 record solely as a result of:
+34 (1) Backup storage;
+35 (2) Cybersecurity monitoring;
+36 (3) Technical administration;
+37 (4) Incidental receipt of a courtesy copy or temporary
+38 possession solely for transmission;
+39 (5) Receipt as evidence gathered in the course of an
+40 investigation; or
+41 (6) Incidental possession of a book or record belonging to
+42 another governmental entity or person.
+43 7. “Official state record” includes, without limitation:
+44 (a) Papers, unpublished books, maps and photographs;
+-
+*AB82*
+
+– 29 –
+1 (b) Information stored on magnetic tape or computer, laser or
+2 optical disc;
+3 (c) Materials that are capable of being read by a machine,
+4 including, without limitation, microforms and audio and visual
+5 materials; and
+6 (d) Materials that are made or received by a state agency and
+7 preserved by that agency or its successor as evidence of the
+8 organization, operation, policy or any other activity of that agency
+9 or because of the information contained in the material.
+10 [7.] 8. “Person” means a natural person.
+11 9. “Privatization contract” means a contract executed by or on
+12 behalf of a governmental entity which authorizes a private entity to
+13 provide public services that are:
+14 (a) Substantially similar to the services provided by the public
+15 employees of the governmental entity; and
+16 (b) In lieu of the services otherwise authorized or required to be
+17 provided by the governmental entity.
+18 10. “Public Access Counselor” means the Public Access
+19 Counselor appointed pursuant to section 3 of this act.
+20 Sec. 34. NRS 239.008 is hereby amended to read as follows:
+21 239.008 1. The head of each agency of the Executive
+22 Department and each other governmental entity shall designate one
+23 or more employees of the agency or governmental entity to act as
+24 records official for the agency [.] or governmental entity and one or
+25 more employees of the agency or governmental entity to act as
+26 support for the records official. Each agency of the Executive
+27 Department and each other governmental entity shall post at the
+28 principal office of the agency or governmental entity and on the
+29 Internet website of the agency or governmental entity, if any:
+30 (a) The title of the records official designated pursuant to this
+31 subsection;
+32 (b) The contact information for the records official designated
+33 pursuant to this subsection;
+34 (c) The physical location at which a request may be submitted
+35 in person, in addition to any method for submitting a request
+36 online; and
+37 (d) A description of the public books and records maintained
+38 by the governmental entity.
+39 2. A records official designated pursuant to subsection 1 shall
+40 carry out the duties imposed pursuant to this chapter on the agency
+41 of the Executive Department or other governmental entity that
+42 designated him or her with respect to a request to inspect, copy or
+43 receive a copy of a public book or record of the agency [.] or
+44 governmental entity.
+-
+*AB82*
+
+– 30 –
+1 3. The State Library, Archives and Public Records
+2 Administrator, pursuant to NRS 378.255 and in cooperation with the
+3 Attorney General, shall prescribe:
+4 (a) The form for a request by a person to inspect, copy or
+5 receive a copy of a public book or record of an agency of the
+6 Executive Department made pursuant to NRS [239.0107;] 239.010;
+7 (b) The form for the written notice required to be provided by an
+8 agency of the Executive Department made pursuant to paragraph
+9 (b), (c) or (d) of subsection 1 of NRS 239.0107; and
+10 (c) By regulation the procedures with which a records official
+11 must comply in carrying out his or her duties.
+12 4. Each agency of the Executive Department shall make
+13 available on any website maintained by the agency on the Internet or
+14 its successor the forms and procedures prescribed by the State
+15 Library, Archives and Public Records Administrator and the
+16 Attorney General pursuant to subsection 3.
+17 5. Each governmental entity that is not an agency of the
+18 Executive Department may establish the form for a request by a
+19 person to inspect, copy or receive a copy of a public book or record
+20 of an agency of the Executive Department made pursuant to
+21 NRS 239.010.
+22 Sec. 35. NRS 239.010 is hereby amended to read as follows:
+23 239.010 1. Except as otherwise provided in this section and
+24 NRS 1.4683, 1.4687, 1A.110, 3.2203, 41.0397, 41.071, 49.095,
+25 49.293, 62D.420, 62D.440, 62E.516, 62E.620, 62H.025, 62H.030,
+26 62H.170, 62H.220, 62H.320, 75A.100, 75A.150, 76.160, 78.152,
+27 80.113, 81.850, 82.183, 86.246, 86.54615, 87.515, 87.5413,
+28 87A.200, 87A.580, 87A.640, 88.3355, 88.5927, 88.6067, 88A.345,
+29 88A.7345, 89.045, 89.251, 90.703, 90.730, 91.160, 116.757,
+30 116A.270, 116B.880, 118B.026, 119.260, 119.265, 119.267,
+31 119.280, 119A.280, 119A.653, 119A.677, 119B.370, 119B.382,
+32 120A.640, 120A.690, 125.130, 125B.140, 126.141, 126.161,
+33 126.163, 126.730, 127A.160, 127A.230, 127B.370, 127B.750,
+34 127C.420, 127C.870, 127E.120, 128.090, 130.312, 130.712,
+35 136.050, 159.044, 159A.044, 164.041, 172.075, 172.245,
+36 176.01334, 176.01385, 176.015, 176.0625, 176.09129, 176.156,
+37 176A.630, 178.4715, 178.5691, 178.5717, 179.495, 179A.070,
+38 179A.165, 179D.160, 180.600, 200.3771, 200.3772, 200.5095,
+39 200.604, 202.3662, 205.4651, 209.392, 209.3923, 209.3925,
+40 209.419, 209.429, 209.521, 211A.140, 213.010, 213.040, 213.095,
+41 213.131, 217.105, 217.110, 217.464, 217.475, 218A.350, 218F.150,
+42 218G.130, 218G.240, 218G.350, 218G.615, 223.250, 226.462,
+43 226.796, 228.270, 228.380, 228.450, 228.495, 228.570, 231.069,
+44 231.1285, 231.1473, 232.1369, 232.49925, 233.190, 237.300,
+45 239.0105, 239.0113, 239.014, 239B.026, 239B.027, 239B.030,
+-
+*AB82*
+
+– 31 –
+1 239B.040, 239B.050, 239C.140, 239C.210, 239C.230, 239C.250,
+2 239C.270, 239C.420, 240.007, 240A.260, 241.020, 241.029,
+3 241.030, 241.039, 242.105, 242.1289, 242.129, 244.264, 244.335,
+4 244.3635, 247.540, 247.545, 247.550, 247.560, 250.087, 250.130,
+5 250.140, 250.145, 250.150, 268.095, 268.0978, 268.490, 268.910,
+6 269.174, 271A.105, 281.195, 281.805, 281A.350, 281A.680,
+7 281A.685, 281A.750, 281A.755, 281A.780, 284.4068, 284.4086,
+8 286.110, 286.118, 287.0438, 289.025, 289.080, 289.387, 289.830,
+9 293.4855, 293.5002, 293.503, 293.504, 293.558, 293.57697,
+10 293.870, 293.906, 293.908, 293.909, 293.910, 293B.135, 293D.510,
+11 331.110, 332.061, 332.351, 333.333, 333.335, 338.070, 338.1379,
+12 338.1571, 338.1593, 338.1725, 338.1727, 348.420, 349.597,
+13 349.775, 353.205, 353A.049, 353A.085, 353A.100, 353C.240,
+14 353D.250, 360.240, 360.247, 360.255, 360.755, 360.889, 360.890,
+15 360.945, 360.950, 361.044, 361.2242, 361.610, 365.138, 366.160,
+16 368A.180, 370.257, 370.327, 372A.080, 378.290, 378.300,
+17 379.0075, 379.008, 379.1495, 385A.830, 385B.100, 387.626,
+18 387.631, 388.1455, 388.259, 388.501, 388.503, 388.513, 388.750,
+19 388A.247, 388A.249, 391.033, 391.035, 391.0365, 391.120,
+20 391.925, 392.029, 392.147, 392.264, 392.271, 392.315, 392.317,
+21 392.325, 392.327, 392.335, 392.850, 393.045, 394.167, 394.16975,
+22 394.1698, 394.447, 394.460, 394.465, 396.1415, 396.1425, 396.143,
+23 396.159, 396.3295, 396.405, 396.525, 396.535, 396.9685, 398.310,
+24 398A.115, 408.3885, 408.3886, 408.3888, 408.5484, 412.153,
+25 414.280, 416.070, 422.2749, 422.305, 422A.342, 422A.350,
+26 422A.6772, 422A.609, 425.400, 427A.1236, 427A.872, 427A.940,
+27 432.028, 432.205, 432B.175, 432B.280, 432B.290, 432B.4018,
+28 432B.407, 432B.430, 432B.560, 432B.5902, 432C.140, 432C.150,
+29 433.534, 433A.360, 439.4941, 439.4988, 439.5282, 439.840,
+30 439.914, 439A.116, 439A.124, 439B.2839, 439B.420, 439B.754,
+31 439B.760, 439B.845, 440.170, 441A.195, 441A.220, 441A.230,
+32 442.330, 442.395, 442.735, 442.774, 445A.665, 445B.570,
+33 445B.7773, 449.209, 449.245, 449A.112, 449B.180, 449B.480,
+34 449B.580, 450.140, 450B.188, 450B.805, 453.164, 453.720,
+35 458.055, 458.280, 459.050, 459.3866, 459.555, 459.7056, 459.846,
+36 463.120, 463.15993, 463.240, 463.3403, 463.3407, 463.790,
+37 467.1005, 480.535, 480.545, 481.063, 481.091, 481.093, 482.170,
+38 482.368, 482.5536, 483.340, 483.363, 483.575, 483.659, 483.800,
+39 484A.469, 484B.830, 484B.833, 484E.070, 485.316, 489.431,
+40 501.344, 503.452, 522.040, 534A.031, 561.285, 571.160, 584.655,
+41 587.877, 598.0964, 598.098, 598A.110, 598A.420, 599B.090,
+42 603.070, 603A.210, 604A.303, 604A.710, 604D.500, 604D.600,
+43 612.265, 616B.012, 616B.015, 616B.315, 616B.350, 618.341,
+44 618.425, 622.238, 622.310, 623.131, 623A.137, 624.110, 624.265,
+45 624.327, 625.425, 625A.185, 628.418, 628B.230, 628B.760,
+-
+*AB82*
+
+– 32 –
+1 629.043, 629.047, 629.069, 630.133, 630.2671, 630.2672, 630.2673,
+2 630.2687, 630.30665, 630.336, 630A.327, 630A.555, 631.332,
+3 631.368, 632.121, 632.125, 632.3415, 632.3423, 632.405, 633.283,
+4 633.301, 633.427, 633.4715, 633.4716, 633.4717, 633.524, 634.055,
+5 634.1303, 634.214, 634A.169, 634A.185, 634B.730, 635.111,
+6 635.158, 636.262, 636.342, 637.085, 637.145, 637B.192, 637B.248,
+7 637B.288, 638.087, 638.089, 639.183, 639.2485, 639.570, 640.075,
+8 640.152, 640.154, 640A.185, 640A.220, 640B.405, 640B.730,
+9 640C.580, 640C.600, 640C.620, 640C.745, 640C.760, 640D.135,
+10 640D.190, 640E.225, 640E.340, 641.090, 641.221, 641.2215,
+11 641A.191, 641A.217, 641A.262, 641A.305, 641B.170, 641B.281,
+12 641B.282, 641C.455, 641C.760, 641D.260, 641D.320, 642.524,
+13 643.189, 644A.870, 645.180, 645.625, 645A.050, 645A.082,
+14 645B.060, 645B.092, 645C.220, 645C.225, 645D.130, 645D.135,
+15 645G.510, 645H.320, 645H.330, 647.0945, 647.0947, 648.033,
+16 648.197, 649.065, 649.067, 652.126, 652.228, 653.900, 654.110,
+17 656.105, 657A.510, 661.115, 665.130, 665.133, 669.275, 669.285,
+18 669A.310, 670B.680, 671.365, 671.415, 673.450, 673.480, 675.380,
+19 676A.340, 676A.370, 677.243, 678A.470, 678C.800, 679B.122,
+20 679B.124, 679B.152, 679B.159, 679B.190, 679B.285, 679B.480,
+21 679B.690, 680A.270, 681A.440, 681B.260, 681B.410, 681B.540,
+22 683A.0873, 685A.077, 686A.289, 686B.170, 686C.306, 687A.060,
+23 687A.115, 687B.404, 687C.010, 688C.230, 688C.480, 688C.490,
+24 689A.696, 692A.117, 692C.190, 692C.3507, 692C.3536,
+25 692C.3538, 692C.354, 692C.420, 693A.480, 693A.615, 696B.550,
+26 696C.120, 703.196, 704B.325, 706.1725, 706A.230, 710.159,
+27 711.600, sections 35, 38 and 41 of chapter 478, Statutes of Nevada
+28 2011 and section 2 of chapter 391, Statutes of Nevada 2013 , and
+29 sections 8, 24, 25, 30 and 31 of this act, and unless otherwise
+30 declared by law to be confidential, all public books and public
+31 records of a governmental entity must be open at all times during
+32 office hours to inspection by any person, and may be fully copied or
+33 an abstract or memorandum may be prepared from those public
+34 books and public records. Any such copies, abstracts or memoranda
+35 may be used to supply the general public with copies, abstracts or
+36 memoranda of the records or may be used in any other way to the
+37 advantage of the governmental entity or of the general public. This
+38 section does not supersede or in any manner affect the federal laws
+39 governing copyrights or enlarge, diminish or affect in any other
+40 manner the rights of a person in any written book or record which is
+41 copyrighted pursuant to federal law.
+42 2. A governmental entity may not reject a book or record
+43 which is copyrighted solely because it is copyrighted.
+44 3. A governmental entity that has legal custody or control of a
+45 public book or record shall not deny a request made pursuant to
+-
+*AB82*
+
+– 33 –
+1 subsection 1 to inspect or copy or receive a copy of a public book or
+2 record on the basis that the requested public book or record contains
+3 information that is confidential if the governmental entity can
+4 redact, delete, conceal or separate, including, without limitation,
+5 electronically, the confidential information from the information
+6 included in the public book or record that is not otherwise
+7 confidential.
+8 4. If requested, a governmental entity shall provide a copy of a
+9 public record in an electronic format by means of an electronic
+10 medium. Nothing in this subsection requires a governmental entity
+11 to provide a copy of a public record in an electronic format or by
+12 means of an electronic medium if:
+13 (a) The public record:
+14 (1) Was not created or prepared in an electronic format; and
+15 (2) Is not available in an electronic format; or
+16 (b) Providing the public record in an electronic format or by
+17 means of an electronic medium would:
+18 (1) Give access to proprietary software; or
+19 (2) Require the production of information that is confidential
+20 and that cannot be redacted, deleted, concealed or separated from
+21 information that is not otherwise confidential.
+22 5. An officer, employee or agent of a governmental entity who
+23 has legal custody or control of a public record:
+24 (a) Shall not refuse to provide a copy of that public record in the
+25 medium that is requested because the officer, employee or agent has
+26 already prepared or would prefer to provide the copy in a different
+27 medium.
+28 (b) Shall not refuse a request that contains the information
+29 required by section 30 of this act solely because the request is not
+30 submitted on the form prescribed or established pursuant to
+31 NRS 293.008.
+32 (c) Except as otherwise provided in NRS 239.030, shall, upon
+33 request, prepare the copy of the public record and shall not require
+34 the person who has requested the copy to prepare the copy himself
+35 or herself.
+36 Sec. 36. NRS 239.0107 is hereby amended to read as follows:
+37 239.0107 1. Not later than the end of the fifth business day
+38 after the date on which the person who has legal custody or control
+39 of a public book or record of a governmental entity receives a
+40 written [or oral] request from a person to inspect, copy or receive a
+41 copy of the public book or record, a governmental entity shall do
+42 one of the following, as applicable:
+43 (a) Except as otherwise provided in subsection 2, allow the
+44 person to inspect or copy the public book or record or, if the request
+-
+*AB82*
+
+– 34 –
+1 is for the person to receive a copy of the public book or record,
+2 provide such a copy to the person.
+3 (b) If the governmental entity does not have legal custody or
+4 control of the public book or record, provide to the person, in
+5 writing:
+6 (1) Notice of the fact that it does not have legal custody or
+7 control of the public book or record; and
+8 (2) The name and address of the governmental entity that has
+9 legal custody or control of the public book or record, if known.
+10 (c) Except as otherwise provided in paragraph (d), if the
+11 governmental entity is unable to make the public book or record
+12 available by the end of the fifth business day after the date on which
+13 the person who has legal custody or control of the public book or
+14 record received the request:
+15 (1) Provide to the person, in writing, notice of the fact that it
+16 is unable to make the public book or record available by that date
+17 and the earliest date and time after which the governmental entity
+18 reasonably believes the public book or record will be available for
+19 the person to inspect or copy or after which a copy of the public
+20 book or record will be available to the person. If the public book or
+21 record or the copy of the public book or record is not available to
+22 the person by that date and time, the governmental entity shall
+23 provide to the person, in writing, an explanation of the reason the
+24 public book or record is not available and a date and time after
+25 which the governmental entity reasonably believes the public book
+26 or record will be available for the person to inspect or copy or after
+27 which a copy of the public book or record will be available to the
+28 person.
+29 (2) Make a reasonable effort to assist the requester to focus
+30 the request in such a manner as to maximize the likelihood the
+31 requester will be able to inspect, copy or receive a copy of the
+32 public book or record as expeditiously as possible.
+33 (d) If the governmental entity must deny the person’s request
+34 because the public book or record, or a part thereof, is confidential
+35 [,] or for a reason set forth in section 30 or 31 of this act, provide
+36 to the person, in writing:
+37 (1) Notice of that fact; and
+38 (2) A citation to the specific statute or other legal authority
+39 that makes the public book or record, or a part thereof, confidential
+40 [.] or that authorizes the denial.
+41 2. If a public book or record of a governmental entity is readily
+42 available for inspection or copying, the person who has legal
+43 custody or control of the public book or record shall allow a person
+44 who has submitted a request to inspect, copy or receive a copy of a
+45 public book or record as expeditiously as practicable.
+-
+*AB82*
+
+– 35 –
+1 Sec. 37. NRS 239.011 is hereby amended to read as follows:
+2 239.011 1. If a request for inspection, copying or copies of a
+3 public book or record open to inspection and copying is denied or
+4 unreasonably delayed , [or] if a person who requests a copy of a
+5 public book or record believes that the fee charged by the
+6 governmental entity for providing the copy of the public book or
+7 record is excessive or improper [,] or, subject to the deadline set
+8 forth in section 32 of this act, if the requester is aggrieved by the
+9 final determination of the Public Access Counselor issued
+10 pursuant to section 32 of this act, the requester may apply to the
+11 district court in the county in which the book or record is located for
+12 an order:
+13 (a) Permitting the requester to inspect or copy the book or
+14 record;
+15 (b) Requiring the person who has legal custody or control of the
+16 public book or record to provide a copy to the requester; or
+17 (c) Providing relief relating to the amount of the fee,
+18  as applicable.
+19 2. If a governmental entity is aggrieved by the final
+20 determination of the Public Access Counselor issued pursuant to
+21 section 32 of this act, the governmental entity may apply to the
+22 district court in the county in which the book or record is located
+23 for an order:
+24 (a) Denying the request to inspect or copy the book or record;
+25 or
+26 (b) Approving the amount of the fee charged by the
+27 governmental entity for providing a copy of the public book or
+28 record.
+29 3. The court shall give [this matter] a proceeding initiated
+30 pursuant to subsection 1 or 2 priority over other civil matters to
+31 which priority is not given by other statutes. If the requester
+32 prevails, the requester is entitled to recover from the governmental
+33 entity that has legal custody or control of the record his or her costs
+34 and reasonable attorney’s fees in the proceeding.
+35 [3.] 4. If the governmental entity appeals the decision of the
+36 district court and the decision is affirmed in whole or in part, the
+37 requester is entitled to recover from the governmental entity that has
+38 legal custody or control of the record his or her costs and reasonable
+39 attorney’s fees for the appeal.
+40 [4.] 5. The rights and remedies recognized by this section are
+41 in addition to any other rights or remedies that may exist in law or in
+42 equity.
+43 Sec. 38. NRS 239.014 is hereby amended to read as follows:
+44 239.014 1. Except as otherwise provided in subsection 3, the
+45 following records or portions of a record are confidential if the
+-
+*AB82*
+
+– 36 –
+1 governmental entity determines that the disclosure of the record or
+2 portion thereof or personally identifiable information contained in
+3 the record or portion thereof could potentially create negative
+4 consequences, including, without limitation, financial loss,
+5 stigmatization, harm to reputation, anxiety, embarrassment, fear
+6 or other physical or emotional harm, for the person to whom the
+7 information pertains, if a record or portion of a record [that
+8 contains] :
+9 (a) Is part of an investigation relating to a pending criminal
+10 action;
+11 (b) Is part of a personnel file of a public employee maintained
+12 by the governmental entity which employs that public employee;
+13 (c) Contains personally identifiable information collected by
+14 automated means over the Internet or other digital network by a
+15 governmental entity as part of the electronic collection of
+16 information from the general public [is confidential if the
+17 governmental entity determines that the disclosure of the personally
+18 identifiable information could potentially create negative
+19 consequences, including, without limitation, financial loss,
+20 stigmatization, harm to reputation, anxiety, embarrassment, fear or
+21 other physical or emotional harm, for the person to whom the
+22 information pertains.] ; or
+23 (d) Was created for law enforcement purposes, to the extent
+24 that disclosure could reasonably be expected to result in one of the
+25 following negative consequences:
+26 (1) Interference with an active or ongoing law enforcement
+27 proceeding; or
+28 (2) Disclosure of techniques, procedures or guidelines for
+29 law enforcement investigations or prosecutions.
+30 2. Each governmental entity shall maintain a list of records and
+31 portions of records determined to be confidential pursuant to
+32 subsection 1. The list must describe each record or portion of a
+33 record without revealing any personally identifiable information
+34 contained in the record.
+35 3. Except if the disclosure is otherwise prohibited by state or
+36 federal law, a governmental entity shall grant a request pursuant to
+37 NRS 239.010 to inspect or copy a record or portion of a record
+38 determined to be confidential pursuant to subsection 1 if the
+39 requester demonstrates a compelling operational, administrative,
+40 legal or educational justification for inspecting or copying the record
+41 or portion of a record, as applicable, that, in the determination of the
+42 governmental entity, outweighs the risk of potential negative
+43 consequences of the disclosure of the record or to the person to
+44 whom the record pertains.
+-
+*AB82*
+
+– 37 –
+1 4. On or before February 15 of each year, a governmental
+2 entity shall:
+3 (a) Prepare a report that provides a detailed description of each
+4 record or portion of a record determined to be confidential pursuant
+5 to subsection 1 and an explanation of the reasons for that
+6 determination. The report must not include any personally
+7 identifiable information.
+8 (b) Submit the report to the Director of the Legislative Counsel
+9 Bureau for transmittal to:
+10 (1) If the Legislature is in session, the standing committees
+11 of the Legislature which have jurisdiction of the subject matter; or
+12 (2) If the Legislature is not in session, the Legislative
+13 Commission.
+14 5. As used in this section, “personally identifiable information”
+15 means information that, alone or in combination with other
+16 information, may be used to identify a person or an electronic
+17 device used by the person. The term includes, without limitation, the
+18 name, physical and electronic mailing address, telephone number,
+19 date of birth [and] , social security number, taxpayer identification
+20 number, financial account number, directory information , precise
+21 geolocation data, any medical, biometric or genetic information,
+22 authentication credentials or security questions or answers to
+23 security questions of a person [.] and any information that
+24 identifies a person who is a minor or whose address is
+25 confidential. The term does not include any information that may
+26 be used to identify a person and which is necessary to evaluate
+27 government expenditures, governmental contracts and vendors,
+28 public compensation, official decisions and votes, lobbying or
+29 campaign activity or governmental findings of misconduct.
+30 Sec. 39. NRS 241.015 is hereby amended to read as follows:
+31 241.015 As used in this chapter, unless the context otherwise
+32 requires:
+33 1. “Action” means:
+34 (a) A decision made by a majority of the voting members
+35 present, whether in person, by use of a remote technology system or
+36 by means of electronic communication, during a meeting of a public
+37 body;
+38 (b) A commitment or promise made by a majority of the voting
+39 members present, whether in person, by use of a remote technology
+40 system or by means of electronic communication, during a meeting
+41 of a public body;
+42 (c) If a public body may have a member who is not an elected
+43 official, an affirmative vote taken by a majority of the voting
+44 members present, whether in person, by use of a remote technology
+-
+*AB82*
+
+– 38 –
+1 system or by means of electronic communication, during a meeting
+2 of the public body; or
+3 (d) If all the members of a public body must be elected officials,
+4 an affirmative vote taken by a majority of all the members of the
+5 public body.
+6 2. “Administrative action against a person” means an action
+7 that is uniquely personal to the person and includes, without
+8 limitation, the potential for a negative change in circumstances to
+9 the person. The term does not include the denial of any application
+10 where the denial does not change the present circumstance or
+11 situation of the person.
+12 3. “Deliberate” means collectively to examine, weigh and
+13 reflect upon the reasons for or against the action. The term includes,
+14 without limitation, the collective discussion or exchange of facts
+15 preliminary to the ultimate decision.
+16 4. “Meeting”:
+17 (a) Except as otherwise provided in paragraphs (b) and (c),
+18 means:
+19 (1) The gathering of members of a public body at which a
+20 quorum is present, whether in person, by use of a remote technology
+21 system or by means of electronic communication, to deliberate
+22 toward a decision or to take action on any matter over which the
+23 public body has supervision, control, jurisdiction or advisory power.
+24 (2) Any series of gatherings of members of a public body at
+25 which:
+26 (I) Less than a quorum is present, whether in person, by
+27 use of a remote technology system or by means of electronic
+28 communication, at any individual gathering;
+29 (II) The members of the public body attending one or
+30 more of the gatherings collectively constitute a quorum; and
+31 (III) The series of gatherings was held with the specific
+32 intent to avoid the provisions of this chapter.
+33 (b) Does not include any gathering or series of gatherings of
+34 members of a public body if the members do not deliberate toward a
+35 decision or take action on any matter over which the public body
+36 has supervision, control, jurisdiction or advisory power.
+37 (c) Does not include a gathering or series of gatherings of
+38 members of a public body at which a quorum is actually or
+39 collectively present, whether in person, by use of a remote
+40 technology system or by means of electronic communication, to
+41 receive legal advice from the attorney employed or retained by the
+42 public body regarding a matter over which the public body has
+43 supervision, control, jurisdiction or advisory power and to deliberate
+44 on the matter, provided such deliberation is limited to the legal
+45 advice.
+-
+*AB82*
+
+– 39 –
+1 5. “Public Access Counselor” means the Public Access
+2 Counselor appointed by the Attorney General pursuant to section
+3 3 of this act.
+4 6. Except as otherwise provided in NRS 241.016, “public
+5 body” means:
+6 (a) Any administrative, advisory, executive or legislative body
+7 of the State or a local government consisting of at least two persons
+8 which expends or disburses or is supported in whole or in part by
+9 tax revenue or which advises or makes recommendations to any
+10 entity which expends or disburses or is supported in whole or in part
+11 by tax revenue, including, but not limited to, any board,
+12 commission, committee, subcommittee or other subsidiary thereof
+13 and includes a library foundation as defined in NRS 379.0056 and
+14 an educational foundation as defined in subsection 3 of NRS
+15 388.750, if the administrative, advisory, executive or legislative
+16 body is created by:
+17 (1) The Constitution of this State;
+18 (2) Any statute of this State;
+19 (3) A city charter and any city ordinance which has been
+20 filed or recorded as required by the applicable law;
+21 (4) The Nevada Administrative Code;
+22 (5) A resolution or other formal designation by such a body
+23 created by a statute of this State or an ordinance of a local
+24 government;
+25 (6) An executive order issued by the Governor; or
+26 (7) A resolution or an action by the governing body of a
+27 political subdivision of this State;
+28 (b) Any board, commission or committee consisting of at least
+29 two persons appointed by:
+30 (1) The Governor or a public officer who is under the
+31 direction of the Governor, if the board, commission or committee
+32 has at least two members who are not employees of the Executive
+33 Department of the State Government;
+34 (2) An entity in the Executive Department of the State
+35 Government, if the board, commission or committee otherwise
+36 meets the definition of a public body pursuant to this subsection; or
+37 (3) A public officer who is under the direction of an agency
+38 or other entity in the Executive Department of the State
+39 Government, if the board, commission or committee has at least two
+40 members who are not employed by the public officer or entity;
+41 (c) A limited-purpose association that is created for a rural
+42 agricultural residential common-interest community as defined in
+43 subsection 6 of NRS 116.1201;
+-
+*AB82*
+
+– 40 –
+1 (d) A subcommittee or working group consisting of at least two
+2 persons who are appointed by a public body described in paragraph
+3 (a), (b) or (c) if:
+4 (1) A majority of the membership of the subcommittee or
+5 working group are members or staff members of the public body
+6 that appointed the subcommittee; or
+7 (2) The subcommittee or working group is authorized by the
+8 public body to make a recommendation to the public body for the
+9 public body to take any action; and
+10 (e) A university foundation as defined in subsection 3 of
+11 NRS 396.405.
+12 [6.] 7. “Quorum” means a simple majority of the voting
+13 membership of a public body or another proportion established by
+14 law.
+15 [7.] 8. “Remote technology system” means any system or
+16 other means of communication which uses any electronic, digital or
+17 other similar technology to enable a person from a remote location
+18 to attend, participate, vote or take any other action in a meeting,
+19 even though the person is not physically present at the meeting. The
+20 term includes, without limitation, teleconference and
+21 videoconference systems.
+22 [8.] 9. “Supporting material” means material that is provided
+23 to at least a quorum of the members of a public body by a member
+24 of or staff to the public body and that the members of the public
+25 body would reasonably rely on to deliberate or take action on a
+26 matter contained in a published agenda. The term includes, without
+27 limitation, written records, audio recordings, video recordings,
+28 photographs and digital data.
+29 [9.] 10. “Working day” means every day of the week except
+30 Saturday, Sunday and any day declared to be a legal holiday
+31 pursuant to NRS 236.015.
+32 Sec. 40. NRS 241.035 is hereby amended to read as follows:
+33 241.035 1. Each public body shall keep written minutes of
+34 each of its meetings, including:
+35 (a) The date, time and place of the meeting.
+36 (b) Those members of the public body who were present,
+37 whether in person, by use of a remote technology system or by
+38 means of electronic communication, and those who were absent.
+39 (c) The substance of all matters proposed, discussed or decided
+40 and, at the request of any member, a record of each member’s vote
+41 on any matter decided by vote.
+42 (d) The substance of remarks made by any member of the
+43 general public who addresses the public body if the member of the
+44 general public requests that the minutes reflect those remarks or, if
+45 the member of the general public has prepared written remarks, a
+-
+*AB82*
+
+– 41 –
+1 copy of the prepared remarks if the member of the general public
+2 submits a copy for inclusion.
+3 (e) Any other information which any member of the public body
+4 requests to be included or reflected in the minutes.
+5  Unless good cause is shown, a public body shall approve the
+6 minutes of a meeting within 45 days after the meeting or at the next
+7 meeting of the public body, whichever occurs later.
+8 2. Minutes of public meetings are public records. Minutes or an
+9 audio recording of a meeting made in accordance with subsection 4
+10 must be made available for inspection by the public within 30
+11 working days after adjournment of the meeting. A copy of the
+12 minutes or audio recording must be made available to a member of
+13 the public upon request at no charge. The minutes shall be deemed
+14 to have permanent value and must be retained by the public body for
+15 at least 5 years. Thereafter, the minutes may be transferred for
+16 archival preservation in accordance with NRS 239.080 to 239.125,
+17 inclusive. Minutes of meetings closed pursuant to:
+18 (a) Paragraph (a) of subsection 1 of NRS 241.030 become
+19 public records when the public body determines that the matters
+20 discussed no longer require confidentiality and the person whose
+21 character, conduct, competence or health was considered has
+22 consented to their disclosure. That person is entitled to a copy of the
+23 minutes upon request whether or not they become public records.
+24 (b) Paragraph (b) of subsection 1 of NRS 241.030 become
+25 public records when the public body determines that the matters
+26 discussed no longer require confidentiality.
+27 (c) Paragraph (c) of subsection 1 of NRS 241.030 become
+28 public records when the public body determines that the matters
+29 considered no longer require confidentiality and the person who
+30 appealed the results of the examination has consented to their
+31 disclosure, except that the public body shall remove from the
+32 minutes any references to the real name of the person who appealed
+33 the results of the examination. That person is entitled to a copy of
+34 the minutes upon request whether or not they become public
+35 records.
+36 3. All or part of any meeting of a public body may be recorded
+37 on audiotape or any other means of sound or video reproduction by
+38 a member of the general public if it is a public meeting so long as
+39 this in no way interferes with the conduct of the meeting.
+40 4. Except as otherwise provided in subsection 8, a public body
+41 shall, for each of its meetings, whether public or closed, record the
+42 meeting on audiotape or another means of sound reproduction or
+43 cause the meeting to be transcribed by a court reporter who is
+44 certified pursuant to chapter 656 of NRS. If a public body makes an
+-
+*AB82*
+
+– 42 –
+1 audio recording of a meeting or causes a meeting to be transcribed
+2 pursuant to this subsection, the audio recording or transcript:
+3 (a) Must be retained by the public body for at least 3 years after
+4 the adjournment of the meeting at which it was recorded or
+5 transcribed;
+6 (b) Except as otherwise provided in this section, is a public
+7 record and must be made available for inspection by the public
+8 during the time the recording or transcript is retained; and
+9 (c) Must be made available to the Attorney General or Public
+10 Access Counselor upon request.
+11 5. The requirement set forth in subsection 2 that a public body
+12 make available a copy of the minutes or audio recording of a
+13 meeting to a member of the public upon request at no charge does
+14 not prohibit a court reporter who is certified pursuant to chapter 656
+15 of NRS from charging a fee to the public body for any services
+16 relating to the transcription of a meeting.
+17 6. A court reporter who transcribes a meeting is not required to
+18 provide a copy of any transcript, minutes or audio recording of the
+19 meeting prepared by the court reporter directly to a member of the
+20 public at no charge.
+21 7. Except as otherwise provided in subsection 8, any portion of
+22 a public meeting which is closed must also be recorded or
+23 transcribed and the recording or transcript must be retained and
+24 made available for inspection pursuant to the provisions of
+25 subsection 2 relating to records of closed meetings. Any recording
+26 or transcript made pursuant to this subsection must be made
+27 available to the Attorney General or Public Access Counselor upon
+28 request.
+29 8. If a public body makes a good faith effort to comply with the
+30 provisions of subsections 4 and 7 but is prevented from doing so
+31 because of factors beyond the public body’s reasonable control,
+32 including, without limitation, a power outage, a mechanical failure
+33 or other unforeseen event, such failure does not constitute a
+34 violation of the provisions of this chapter.
+35 Sec. 41. NRS 241.039 is hereby amended to read as follows:
+36 241.039 1. A complaint that alleges a violation of this
+37 chapter may be filed with the Office of the [Attorney General.]
+38 Public Access Counselor. The Office of the [Attorney General]
+39 Public Access Counselor shall notify a public body identified in a
+40 complaint of the alleged violation not more than 14 days after the
+41 complaint is filed.
+42 2. Except as otherwise provided in subsection 3 , [and NRS
+43 241.0365,] the [Attorney General:] Public Access Counselor:
+44 (a) Shall investigate [and prosecute] any violation of this chapter
+45 alleged in a complaint filed not later than 120 days after the alleged
+-
+*AB82*
+
+– 43 –
+1 violation with the Office of the [Attorney General.] Public Access
+2 Counselor.
+3 (b) Except as otherwise provided in paragraph (c), shall not
+4 investigate [and prosecute] any violation of this chapter alleged in a
+5 complaint filed with the Office of the [Attorney General] Public
+6 Access Counselor later than 120 days after the alleged violation.
+7 (c) May, at his or her discretion, investigate [and prosecute] any
+8 violation of this chapter alleged in a complaint filed more than 120
+9 days after the alleged violation with the Office of the [Attorney
+10 General] Public Access Counselor if:
+11 (1) The alleged violation was not discoverable at the time
+12 that the alleged violation occurred; and
+13 (2) The complaint is filed not more than 1 year after the
+14 alleged violation with the Office of the [Attorney General.] Public
+15 Access Counselor.
+16 (d) Shall refer a matter to the Attorney General for
+17 prosecution or other appropriate action if the Public Access
+18 Counselor determines that a violation of this chapter may have
+19 occurred.
+20 3. The [Attorney General] Public Access Counselor is not
+21 required to investigate [or] , and the Attorney General is not
+22 required to prosecute , any alleged violation of this chapter if the
+23 Public Access Counselor or Attorney General , as applicable,
+24 determines that the interests of the person who filed the complaint
+25 are not significantly affected by the action of the public body that is
+26 alleged to violate this chapter. For purposes of this subsection, the
+27 interests of the person who filed the complaint are not significantly
+28 affected by the action of the public body that is alleged to violate
+29 this chapter unless:
+30 (a) The person who filed the complaint would have standing to
+31 challenge the action of the public body in a court of law; or
+32 (b) The person who filed the complaint:
+33 (1) Is a natural person and resides within the geographic area
+34 over which the public body has jurisdiction; or
+35 (2) Is any form of business, a social organization, a labor
+36 organization or any other nongovernmental legal entity in this State
+37 that has a mission or purpose to foster or protect democratic
+38 principles or promote transparency in government.
+39 4. Except as otherwise provided in subsection 7 and NRS
+40 239.0115, all documents and other information compiled as a result
+41 of an investigation conducted pursuant to subsection 2 are
+42 confidential until the investigation is closed.
+43 5. In any investigation conducted pursuant to subsection 2, the
+44 [Attorney General] Public Access Counselor may issue subpoenas
+45 for the production of any relevant documents, records or materials.
+-
+*AB82*
+
+– 44 –
+1 6. A person who willfully fails or refuses to comply with a
+2 subpoena issued pursuant to this section is guilty of a misdemeanor.
+3 7. The following are public records:
+4 (a) A complaint filed pursuant to subsection 1.
+5 (b) Every finding of fact or conclusion of law made by the
+6 [Attorney General] Public Access Counselor relating to a complaint
+7 filed pursuant to subsection 1.
+8 (c) Any document or information compiled as a result of an
+9 investigation conducted pursuant to subsection 2 that may be
+10 requested pursuant to NRS 239.0107 from a governmental entity
+11 other than the Office of the [Attorney General.] Public Access
+12 Counselor.
+13 8. Upon completion of an investigation conducted pursuant to
+14 subsection 2, the [Attorney General] Public Access Counselor shall
+15 inform the public body that is the subject of the investigation and
+16 issue, as applicable:
+17 (a) A finding that no violation of this chapter occurred; or
+18 (b) A finding that a violation of this chapter occurred, along
+19 with findings of fact and conclusions of law that support the finding
+20 that a violation of this chapter occurred.
+21 9. A public body or, if authorized by the public body, an
+22 attorney employed or retained by the public body, shall submit a
+23 response to the [Attorney General] Public Access Counselor not
+24 later than 30 days after receipt of any finding that the public body
+25 violated this chapter. If the [Attorney General] Public Access
+26 Counselor does not receive a response within 30 days after receipt
+27 of the finding, it shall be deemed that the public body disagrees with
+28 the finding of the [Attorney General.] Public Access Counselor.
+29 Sec. 42. NRS 241.0395 is hereby amended to read as follows:
+30 241.0395 1. If the [Attorney General] Public Access
+31 Counselor makes findings of fact and conclusions of law that a
+32 public body has violated any provision of this chapter, the public
+33 body must include an item on the next agenda posted for a meeting
+34 of the public body which acknowledges the existence of the findings
+35 of fact and conclusions of law. The opinion of the [Attorney
+36 General] Public Access Counselor must be treated as supporting
+37 material for the item on the agenda for the purposes of
+38 NRS 241.020.
+39 2. The inclusion of an item on the agenda for a meeting of a
+40 public body pursuant to subsection 1 is not an admission of
+41 wrongdoing for the purposes of a civil action, criminal prosecution
+42 or injunctive relief.
+43 Sec. 43. The provisions of NRS 354.599 do not apply to any
+44 additional expenses of a local government that are related to the
+45 provisions of this act.
+-
+*AB82*
+
+– 45 –
+1 Sec. 44. This act becomes effective on July 1, 2027.
+H
+-
+*AB82*

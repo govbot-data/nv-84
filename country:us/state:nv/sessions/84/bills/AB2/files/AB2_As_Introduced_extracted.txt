@@ -1,0 +1,82 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 2
+ASSEMBLY BILL NO. 2–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE DIVISION OF HUMAN
+RESOURCE MANAGEMENT OF THE
+DEPARTMENT OF ADMINISTRATION)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to screening tests for
+certain applicants for public employment.
+(BDR 23-129)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public employment; revising provisions relating
+to screening tests for applicants for positions of
+employment that affect the public safety; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law prohibits an appointing authority from hiring an applicant for a
+2 position of employment that affects the public safety unless the applicant submits to
+3 a screening test to detect the general presence of a controlled substance. Existing
+4 law requires each appointing authority to determine, subject to the approval of the
+5 Human Resources Commission, which of its positions of employment affect the
+6 public safety. (NRS 284.4066) Section 1 of this bill instead requires each
+7 appointing authority to obtain the approval of the Administrator of the Division of
+8 Human Resource Management of the Department of Administration when
+9 determining which positions of employment affect the public safety.
+-
+*AB2*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 284.4066 is hereby amended to read as
+2 follows:
+3 284.4066 1. Each appointing authority shall, subject to the
+4 approval of the [Commission,] Administrator, determine whether
+5 each of its positions of employment affects the public safety. The
+6 appointing authority shall not hire an applicant for such a position
+7 unless the applicant submits to a screening test to detect the general
+8 presence of a controlled substance. Notice of the provisions of this
+9 section must be given to each applicant for such a position at or
+10 before the time of application.
+11 2. An appointing authority shall consider the results of a
+12 screening test in determining whether to employ an applicant. If
+13 those results indicate the presence of a controlled substance other
+14 than cannabis, the appointing authority shall not hire the applicant
+15 unless the applicant provides, within 72 hours after being requested,
+16 proof that the applicant had taken the controlled substance as
+17 directed pursuant to a current and lawful prescription issued in the
+18 applicant’s name.
+19 3. An appointing authority shall, at the request of an applicant,
+20 provide the applicant with the results of the applicant’s screening
+21 test.
+22 4. If the results of a screening test indicate the presence of a
+23 controlled substance, the appointing authority shall:
+24 (a) Provide the Administrator with the results of the applicant’s
+25 screening test.
+26 (b) If applicable, inform the Administrator whether the applicant
+27 holds a valid registry identification card to engage in the medical
+28 use of cannabis pursuant to chapter 678C of NRS.
+29 5. The Commission may adopt regulations relating to an
+30 applicant for a position which affects the public safety who tests
+31 positive for cannabis and holds a valid registry identification card to
+32 engage in the medical use of cannabis pursuant to chapter 678C of
+33 NRS.
+34 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*AB2*

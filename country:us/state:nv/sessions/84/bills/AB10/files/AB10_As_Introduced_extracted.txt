@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 10
+ASSEMBLY BILL NO. 10–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE STATE TREASURER)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to certain reports.
+(BDR 18-558)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the State Treasurer; revising the deadline for
+the submission of an annual report on the operations of
+the Office of the State Treasurer to the Governor and the
+Legislative Commission; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the State Treasurer to submit an annual report of the
+2 operations of his or her office to the Governor and the Legislative Commission
+3 within 60 working days after the later of: (1) the close of a fiscal year; or (2) the
+4 latest date established by the Legislature to close accounts for that fiscal year. (NRS
+5 226.120) Section 1 of this bill changes the time for the submission of this annual
+6 report to be on or before December 1 of each year.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 226.120 is hereby amended to read as follows:
+2 226.120 The State Treasurer shall:
+3 1. Provide information to either house of the Legislature,
+4 whenever required, upon any subject connected with the Treasury or
+5 any duty of his or her office.
+-
+*AB10*
+
+– 2 –
+1 2. [Prepare] On or before December 1 of each year, prepare
+2 and submit an annual report of the operations of his or her office
+3 during the immediately preceding fiscal year to the Governor and
+4 the Legislative Commission . [within 60 working days after:
+5 (a) The close of a fiscal year; or
+6 (b) The latest date established by the Legislature to close
+7 accounts for a fiscal year,
+8  whichever occurs later for that fiscal year.]
+9 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*AB10*

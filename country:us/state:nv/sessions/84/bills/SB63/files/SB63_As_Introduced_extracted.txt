@@ -1,0 +1,769 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 63
+SENATE BILL NO. 63–COMMITTEE ON
+REVENUE AND ECONOMIC DEVELOPMENT
+(ON BEHALF OF THE OFFICE OF ECONOMIC DEVELOPMENT
+IN THE OFFICE OF THE GOVERNOR)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Revenue and
+Economic Development
+SUMMARY—Creates a new partial abatement of certain taxes for
+certain businesses involved in processing minerals
+for the purpose of extracting critical minerals from
+certain mine waste or tailings. (BDR 32-137)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to economic development; authorizing the Office
+of Economic Development to approve a partial abatement
+of certain taxes for a person who intends to locate or
+expand in this State a mineral processing business that
+extracts critical minerals from certain mine waste or
+tailings; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the Office of Economic Development to approve
+2 abatements or partial abatements of certain property taxes, business taxes and sales
+3 and use taxes for new or expanding businesses that satisfy certain criteria. (NRS
+4 274.320, 274.330, 360.750, 360.753, 360.754, 360.889) Sections 1 and 6-8 of this
+5 bill authorize a person who intends to locate or expand in this State a business that
+6 extracts critical minerals from certain mine waste or tailings to apply to the Office
+7 for a partial abatement of personal property taxes, business taxes and sales and use
+8 taxes. Section 1 authorizes the Office to approve an application for a partial
+9 abatement if the Office makes certain determinations. Sections 6-8 establish the
+10 limits on the amount and duration of any partial abatement approved pursuant to
+11 section 1. Section 2 of this bill requires the Department of Taxation to investigate
+12 whether a person meets the eligibility requirements for the partial abatement
+-
+*SB63*
+
+– 2 –
+13 created by section 1 during the course of certain other investigations. Sections 1
+14 and 3 of this bill require a person, to be eligible for the partial abatement, to enter
+15 into an agreement with the Office that contains certain provisions. Section 4 of this
+16 bill requires the Office to provide certain notice and take action at a public meeting
+17 on an application for the partial abatement created by section 1. If the Office
+18 approves a partial abatement of sales and use tax pursuant to section 1, section 5 of
+19 this bill requires the Office to issue to the business a document certifying the partial
+20 abatement. Section 9 of this bill exempts the partial abatement created by section 1
+21 from provisions excluding certain provisions of the Local School Support Tax Law
+22 from being subject to abatements on taxation which the Office is authorized to
+23 approve. Sections 10 and 13 of this bill add the partial abatement created by
+24 section 1 to the list of economic development incentives for which the Office is
+25 required to submit certain reports. Sections 11 and 12 of this bill provide that
+26 businesses that receive the partial abatement created by section 1 are not eligible to
+27 receive certain tax credits that are authorized under existing law for businesses that
+28 meet criteria to be a qualified active low-income community business or impact a
+29 qualified active low-income community business.
+30 Section 6 of Article 10 of the Nevada Constitution prohibits the Legislature
+31 from enacting an exemption from an ad valorem tax on property or excise tax on
+32 the sale, storage, use or consumption of tangible personal property sold at retail
+33 unless the Legislature makes certain findings regarding the effect of the exemption.
+34 Additionally, in enacting such an exemption, the Legislature is required to provide
+35 a specific date on which the exemption will cease to be effective. (Nev. Const. Art.
+36 10, § 6) Section 15 of this bill sets forth the required legislative findings regarding
+37 the partial abatement created by section 1. Section 16 of this bill makes the
+38 provisions of sections 1 and 6-8 expire by limitation on June 30, 2047.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 360 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. A person who intends to locate or expand a mineral
+4 processing business in this State may apply to the Office of
+5 Economic Development pursuant to this section for a partial
+6 abatement of one or more of the taxes imposed on the new or
+7 expanded business pursuant to chapter 361, 363B or 374 of NRS.
+8 2. The Office of Economic Development may approve an
+9 application for a partial abatement pursuant to this section if the
+10 Office makes the following determinations:
+11 (a) The application is consistent with the State Plan for
+12 Economic Development developed by the Executive Director of the
+13 Office of Economic Development pursuant to subsection 2 of NRS
+14 231.053 and any guidelines adopted by the Executive Director of
+15 the Office to implement the State Plan for Economic Development.
+16 (b) Not later than 1 year after the date on which the
+17 application was received by the Office, the applicant has executed
+18 an agreement with the Office of Economic Development which
+19 must:
+-
+*SB63*
+
+– 3 –
+1 (1) Comply with the requirements of NRS 360.755;
+2 (2) State the date on which the partial abatement becomes
+3 effective, as agreed to by the applicant and the Office of Economic
+4 Development, which must not be earlier than the date on which
+5 the Office received the application and not later than 1 year after
+6 the date on which the Office approves the application;
+7 (3) State that the business will, after the date on which the
+8 partial abatement becomes effective, continue in operation in this
+9 State for a period specified by the Office of Economic
+10 Development, which must be at least 10 years, and will continue to
+11 meet the eligibility requirements set forth in this subsection; and
+12 (4) Bind the successors in interest of the applicant for the
+13 specified period.
+14 (c) The applicant is registered pursuant to the laws of this
+15 State or the applicant commits to obtain a valid business license
+16 and all other permits required by each county, city or town in
+17 which the business operates.
+18 (d) The business is primarily engaged in the business of
+19 extracting critical minerals from mine waste or tailings which
+20 remain after the processing of ore by a mine that has been
+21 dormant for at least 10 years and the business is not:
+22 (1) Engaged in the business of operating a mine; or
+23 (2) An affiliate of a business that operates a mine.
+24 (e) Establishing or expanding the business will require the
+25 business to make, by not later than the date which is 5 years after
+26 the date on which the abatement becomes effective, a cumulative
+27 new capital investment in this State of at least $10,000,000.
+28 (f) The average hourly wage that will be paid by the business
+29 to its employees in this State during the period of the partial
+30 abatement is not less than 100 percent of the average statewide
+31 hourly wage as established by the Employment Security Division
+32 of the Department of Employment, Training and Rehabilitation on
+33 July 1 of each fiscal year.
+34 (g) The business will, by the eighth calendar quarter following
+35 the calendar quarter in which the partial abatement becomes
+36 effective, offer a health insurance plan for all employees that
+37 includes an option for health insurance coverage for dependents
+38 of the employees, and the health care benefits will meet the
+39 minimum requirements for health care benefits established by the
+40 Office of Economic Development.
+41 (h) If the business is:
+42 (1) A new business, that it will have five or more full-time
+43 employees on the payroll of the business within 1 year after
+44 receiving its certificate of eligibility for a partial abatement; or
+-
+*SB63*
+
+– 4 –
+1 (2) An existing business, that it will increase its number of
+2 full-time employees on the payroll of the business in this State by 3
+3 percent or three employees, whichever is greater, within 1 year
+4 after receiving its certificate of eligibility for a partial abatement.
+5 (i) If the applicant is seeking a partial abatement of the taxes
+6 imposed by the Local School Support Tax Law, the application
+7 has been approved by a vote of at least two-thirds of the members
+8 of the Board of Economic Development created by NRS 231.033.
+9 3. Notwithstanding the provisions of subsection 2, the Office
+10 of Economic Development may, if the Office determines that such
+11 action is necessary:
+12 (a) Approve an application for a partial abatement pursuant to
+13 this section by a business that does not meet the requirements set
+14 forth in paragraph (f), (g) or (h) of subsection 2;
+15 (b) Make the requirements set forth in paragraph (f), (g) or (h)
+16 of subsection 2 more stringent; or
+17 (c) Add additional requirements that a business must meet to
+18 qualify for a partial abatement pursuant to this section, including,
+19 without limitation, requiring the business to:
+20 (1) Report information regarding exploration or operations
+21 conducted by the business; or
+22 (2) Remain in compliance with any reporting requirement
+23 to which it is subject pursuant to title 46 of NRS.
+24 4. The Office of Economic Development:
+25 (a) Shall approve or deny an application submitted pursuant to
+26 this section and notify the applicant of its decision not later than
+27 45 days after receiving the application.
+28 (b) Must not consider an application for a partial abatement
+29 unless the Office has requested a letter of acknowledgment of the
+30 request for the partial abatement from any affected county, school
+31 district, city or town and has complied with the requirements of
+32 NRS 360.757.
+33 5. If the Office of Economic Development approves an
+34 application for a partial abatement pursuant to this section, the
+35 Office shall immediately forward a certificate of eligibility for the
+36 partial abatement to:
+37 (a) The Department;
+38 (b) The Nevada Tax Commission; and
+39 (c) If the partial abatement is from personal property taxes, the
+40 appropriate county treasurer.
+41 6. An applicant for a partial abatement pursuant to this
+42 section or an existing business whose partial abatement is in effect
+43 shall, upon the request of the Executive Director of the Office of
+44 Economic Development, furnish the Executive Director with
+-
+*SB63*
+
+– 5 –
+1 copies of all records necessary to verify that the applicant meets
+2 the requirements of subsection 2.
+3 7. If an applicant for a partial abatement pursuant to this
+4 section fails to execute the agreement described in paragraph (b)
+5 of subsection 2 within 1 year after the date on which the
+6 application was received by the Office of Economic Development,
+7 the applicant shall not be approved for a partial abatement
+8 pursuant to this section unless the applicant submits a new
+9 application.
+10 8. If a business whose partial abatement has been approved
+11 pursuant to this section and whose partial abatement is in effect
+12 ceases:
+13 (a) To meet the requirements set forth in subsection 2 or any
+14 additional requirements imposed pursuant to subsection 3; or
+15 (b) Operation before the time specified in the agreement
+16 described in paragraph (b) of subsection 2,
+17  the business shall repay to the Department or, if the partial
+18 abatement was from personal property taxes, to the appropriate
+19 county treasurer, the amount of the partial abatement that was
+20 allowed pursuant to this section before the failure of the business
+21 to comply, unless the Nevada Tax Commission determines that the
+22 business has substantially complied with the requirements of this
+23 section. Except as otherwise provided in NRS 360.232 and
+24 360.320, the business shall, in addition to the amount of the
+25 partial abatement required to be repaid pursuant to this
+26 subsection, pay interest on the amount due at the rate most
+27 recently established pursuant to NRS 99.040 for each month, or
+28 portion thereof, from the last day of the month following the
+29 period for which the payment would have been made had the
+30 partial abatement not been approved until the date of payment of
+31 the tax.
+32 9. The Office of Economic Development may adopt such
+33 regulations as the Office determines to be necessary to carry out
+34 the provisions of this section.
+35 10. The Nevada Tax Commission may adopt such regulations
+36 as the Commission determines are necessary to carry out the
+37 provisions of this section.
+38 11. As used in this section:
+39 (a) “Critical mineral” means a mineral, element, substance or
+40 material:
+41 (1) Which is essential to the economic or national security
+42 of the United States;
+43 (2) The supply chain of which is vulnerable to disruption,
+44 including, without limitation, due to restrictions associated with
+45 foreign political risk, abrupt demand growth, military conflict,
+-
+*SB63*
+
+– 6 –
+1 violent unrest, anticompetitive or protectionist behaviors or other
+2 risks throughout the supply chain; and
+3 (3) Which serves an essential function in the
+4 manufacturing of a product, the absence of which would have
+5 significant consequences for the economic or national security of
+6 the United States.
+7 (b) “Mineral processing business” means a business that
+8 separates commercially valuable minerals from mine waste or
+9 tailings.
+10 Sec. 2. NRS 360.225 is hereby amended to read as follows:
+11 360.225 1. During the course of an investigation undertaken
+12 pursuant to NRS 360.130 of a person claiming:
+13 (a) A partial abatement of property taxes pursuant to
+14 NRS 361.0687;
+15 (b) An exemption from taxes pursuant to NRS 363B.120;
+16 (c) A deferral of the payment of taxes on the sale of eligible
+17 property pursuant to NRS 372.397 or 374.402;
+18 (d) An abatement of taxes on the gross receipts from the sale,
+19 storage, use or other consumption of eligible machinery or
+20 equipment pursuant to NRS 374.357;
+21 (e) A partial abatement of taxes pursuant to NRS 360.754 on or
+22 before December 31, 2056;
+23 (f) A partial abatement of taxes pursuant to NRS 360.890 on or
+24 before June 30, 2032; [or]
+25 (g) A partial abatement of taxes pursuant to section 1 of this
+26 act on or before June 30, 2047; or
+27 (h) An abatement of taxes pursuant to NRS 360.950 on or
+28 before June 30, 2036,
+29  the Department shall investigate whether the person meets the
+30 eligibility requirements for the abatement, partial abatement,
+31 exemption or deferral that the person is claiming.
+32 2. If the Department finds that the person does not meet the
+33 eligibility requirements for the abatement, exemption or deferral
+34 which the person is claiming, the Department shall report its
+35 findings to the Office of Economic Development and take any other
+36 necessary actions.
+37 Sec. 3. NRS 360.755 is hereby amended to read as follows:
+38 360.755 1. If the Office of Economic Development approves
+39 an application by a business for an abatement of taxes pursuant to
+40 NRS 360.950 or a partial abatement pursuant to NRS 360.750,
+41 360.753, 360.754 or 360.890, or section 1 of this act, the agreement
+42 with the Office must provide that the business:
+43 (a) Agrees to allow the Department to conduct audits of the
+44 business to determine whether the business is in full compliance
+45 with the requirements for the abatement or partial abatement; and
+-
+*SB63*
+
+– 7 –
+1 (b) Consents to the disclosure of the audit reports in the manner
+2 set forth in this section.
+3 2. If the Department conducts an audit of the business to
+4 determine whether the business is in full compliance with the
+5 requirements for the abatement or partial abatement, the Department
+6 shall, upon request, provide the audit report to the Office of
+7 Economic Development.
+8 3. Until the business has exhausted all appeals to the
+9 Department and the Nevada Tax Commission relating to the audit,
+10 the information contained in the audit report provided to the Office
+11 of Economic Development:
+12 (a) Is confidential proprietary information of the business;
+13 (b) Is not a public record; and
+14 (c) Must not be disclosed to any person who is not an officer or
+15 employee of the Office of Economic Development unless the
+16 business consents to the disclosure.
+17 4. After the business has exhausted all appeals to the
+18 Department and the Nevada Tax Commission relating to the audit:
+19 (a) The audit report provided to the Office of Economic
+20 Development is a public record; and
+21 (b) Upon request by any person, the Executive Director of the
+22 Office of Economic Development shall disclose the audit report to
+23 the person who made the request, except for any information in the
+24 audit report that is protected from disclosure pursuant to
+25 subsection 5.
+26 5. Before the Executive Director of the Office of Economic
+27 Development discloses the audit report to the public, the business
+28 may submit a request to the Executive Director to protect from
+29 disclosure any information in the audit report which, under
+30 generally accepted business practices, would be considered a trade
+31 secret or other confidential proprietary information of the business.
+32 After consulting with the business, the Executive Director shall
+33 determine whether to protect the information from disclosure. The
+34 decision of the Executive Director is final and is not subject to
+35 judicial review. If the Executive Director determines to protect the
+36 information from disclosure, the protected information:
+37 (a) Is confidential proprietary information of the business;
+38 (b) Is not a public record;
+39 (c) Must be redacted by the Executive Director from any audit
+40 report that is disclosed to the public; and
+41 (d) Must not be disclosed to any person who is not an officer or
+42 employee of the Office of Economic Development unless the
+43 business consents to the disclosure.
+-
+*SB63*
+
+– 8 –
+1 Sec. 4. NRS 360.757 is hereby amended to read as follows:
+2 360.757 1. The Office of Economic Development shall not
+3 take any action on an application for any abatement of taxes
+4 pursuant to NRS 274.310, 274.320, 274.330, 360.750, 360.753 or
+5 360.754 or section 1 of this act or any other specific statute unless
+6 the Office:
+7 (a) Takes that action at a public meeting conducted for that
+8 purpose; and
+9 (b) At least 30 days before the meeting, provides notice of the
+10 application to:
+11 (1) The governing body of the county, the board of trustees
+12 of the school district and the governing body of the city or town, if
+13 any, in which the pertinent business is or will be located;
+14 (2) The governing body of any other political subdivision
+15 that could be affected by the abatement; and
+16 (3) The general public.
+17 2. The notice required by this section must set forth the date,
+18 time and location of the meeting at which the Office of Economic
+19 Development will consider the application.
+20 3. The Office of Economic Development shall adopt
+21 regulations relating to the notice required by this section.
+22 Sec. 5. NRS 360.7575 is hereby amended to read as follows:
+23 360.7575 1. If the Office of Economic Development
+24 approves an application for an abatement of sales and use taxes
+25 pursuant to NRS 360.950 or a partial abatement of any sales and use
+26 taxes pursuant to NRS 274.310, 274.320, 274.330, 360.750,
+27 360.753, 360.754 or 360.890, or section 1 of this act, the
+28 Department shall issue to the business a document certifying the
+29 abatement or partial abatement which can be presented to retailers at
+30 the time of purchase. The document must clearly state that the
+31 business is not required to pay sales and use taxes or the rate of sales
+32 and use tax that the business is required to pay.
+33 2. If the Department has issued to a business a document
+34 pursuant to subsection 1 and the business pays an amount of sales
+35 and use taxes for which the business was entitled to an abatement
+36 because the business fails to present the document, the business may
+37 apply to the Department for a refund of the amount of sales and use
+38 tax paid for which the business was entitled to an abatement. If the
+39 Department has issued to a business a document pursuant to
+40 subsection 1 and the failure of the business to present the document
+41 results in the business paying the full amount of sales and use tax on
+42 50 percent or more of the purchases for which the business was
+43 eligible for the abatement, the Department shall impose on the
+44 business a penalty equal to 10 percent of the total amount of the
+45 abatement. The Department shall distribute the proceeds of any
+-
+*SB63*
+
+– 9 –
+1 penalty imposed pursuant to this subsection to each local
+2 government affected by a refund issued pursuant to this subsection
+3 in proportion to the amount of the refunds for which the affected
+4 local government is responsible.
+5 3. If, after submitting an application for an abatement of sales
+6 and use taxes pursuant to NRS 360.950 or a partial abatement of any
+7 sales and use taxes pursuant to NRS 360.750, 360.753, 360.754 or
+8 360.890 or section 1 of this act and before receiving the document
+9 issued pursuant to subsection 1, a business pays an amount of sales
+10 and use tax for which the business is entitled to an abatement, the
+11 business may apply to the Department for a refund of the amount of
+12 sales and use tax which the applicant paid for which the business is
+13 entitled to an abatement.
+14 4. Notwithstanding any other provision of law, no interest is
+15 allowed on a refund made pursuant to subsection 2 or 3.
+16 Sec. 6. Chapter 361 of NRS is hereby amended by adding
+17 thereto a new section to read as follows:
+18 1. A person who intends to locate or expand a mineral
+19 processing business in this State may, pursuant to section 1 of this
+20 act, apply to the Office of Economic Development for a partial
+21 abatement from the taxes imposed by this chapter on personal
+22 property.
+23 2. If a partial abatement from the taxes imposed by this
+24 chapter on personal property located on the premises of the
+25 mineral processing business is approved by the Office of
+26 Economic Development pursuant to section 1 of this act:
+27 (a) The partial abatement must:
+28 (1) Be for a duration of at least 1 year but not more than 10
+29 years;
+30 (2) Not exceed 50 percent of the taxes payable by the
+31 mineral processing business each year pursuant to this chapter on
+32 personal property located on the premises of the mineral
+33 processing business; and
+34 (3) Be administered and carried out in the manner set forth
+35 in section 1 of this act.
+36 (b) The Executive Director of the Office of Economic
+37 Development shall notify the county assessor of the county in
+38 which the business is or will be located of the approval of the
+39 partial abatement, including, without limitation, the duration and
+40 percentage of the partial abatement that the Office granted. The
+41 Executive Director shall, on or before April 15 of each year,
+42 advise the county assessor of each county in which a business
+43 qualified for a partial abatement during the current fiscal year as
+44 to whether the business is still eligible for the partial abatement in
+45 the next succeeding fiscal year.
+-
+*SB63*
+
+– 10 –
+1 3. As used in this section, “mineral processing business” has
+2 the meaning ascribed to it in section 1 of this act.
+3 Sec. 7. Chapter 363B of NRS is hereby amended by adding
+4 thereto a new section to read as follows:
+5 1. An employer who intends to locate or expand a mineral
+6 processing business in this State may, pursuant to section 1 of this
+7 act, apply to the Office of Economic Development for a partial
+8 abatement of the taxes otherwise due pursuant to NRS 363B.110.
+9 2. If a partial abatement from the taxes otherwise due
+10 pursuant to NRS 363B.110 is approved by the Office of Economic
+11 Development pursuant to section 1 of this act, the partial
+12 abatement must:
+13 (a) Be for a duration of at least 1 year but not more than 10
+14 years;
+15 (b) Not exceed 50 percent of the amount of tax otherwise due
+16 pursuant to NRS 363B.110; and
+17 (c) Be administered and carried out in the manner set forth in
+18 section 1 of this act.
+19 3. As used in this section, “mineral processing business” has
+20 the meaning ascribed to it in section 1 of this act.
+21 Sec. 8. Chapter 374 of NRS is hereby amended by adding
+22 thereto a new section to read as follows:
+23 1. A person who expands or intends to locate a mineral
+24 processing business in this State may, pursuant to section 1 of this
+25 act, apply to the Office of Economic Development for a partial
+26 abatement from the taxes imposed by this chapter on the gross
+27 receipts from the sale, and the storage, use or other consumption,
+28 of eligible machinery or equipment for use by a mineral
+29 processing business which has been approved for a partial
+30 abatement pursuant to section 1 of this act.
+31 2. If an application for a partial abatement is approved
+32 pursuant to section 1 of this act, the partial abatement must be:
+33 (a) For a duration of at least 1 year but not more than 5 years.
+34 (b) Administered and carried out in the manner set forth in
+35 section 1 of this act.
+36 3. As used in this section:
+37 (a) “Eligible machinery or equipment” means machinery or
+38 equipment for which a deduction is authorized pursuant to 26
+39 U.S.C. § 179. The term does not include:
+40 (1) Buildings or the structural components of buildings;
+41 (2) Equipment used by a public utility;
+42 (3) Equipment used for medical treatment;
+43 (4) Machinery or equipment used in mining; or
+44 (5) Machinery or equipment used in gaming.
+-
+*SB63*
+
+– 11 –
+1 (b) “Mineral processing business” has the meaning ascribed to
+2 it in section 1 of this act.
+3 Sec. 9. NRS 218D.355 is hereby amended to read as follows:
+4 218D.355 1. Except as otherwise provided in NRS 360.753,
+5 360.754, 360.893 and 360.965, and section 1 of this act, any state
+6 legislation enacted on or after July 1, 2012, which authorizes or
+7 requires the Office of Economic Development to approve any
+8 abatement of taxes or increases the amount of any abatement of
+9 taxes which the Office is authorized or required to approve:
+10 (a) Expires by limitation 10 years after the effective date of that
+11 legislation.
+12 (b) Does not apply to:
+13 (1) Any taxes imposed pursuant to NRS 374.110 and
+14 374.111 or 374.190 and 374.191; or
+15 (2) Any entity that receives:
+16 (I) Any funding from a governmental entity, other than
+17 any private activity bonds as defined in 26 U.S.C. § 141; or
+18 (II) Any real or personal property from a governmental
+19 entity at no cost or at a reduced cost.
+20 (c) Requires each recipient of the abatement to submit to the
+21 Department of Taxation, on or before the last day of each even-
+22 numbered year, a report on whether the recipient is in compliance
+23 with the terms of the abatement. The Department of Taxation shall
+24 establish a form for the report and may adopt such regulations as it
+25 determines to be appropriate to carry out this paragraph. The report
+26 must include, without limitation:
+27 (1) The date the recipient commenced operation in this State;
+28 (2) The number of employees actually employed by the
+29 recipient and the average hourly wage of those employees;
+30 (3) An accounting of any fees paid by the recipient to the
+31 State and to local governmental entities;
+32 (4) An accounting of the property taxes paid by the recipient
+33 and the amount of those taxes that would have been due if not for
+34 the abatement;
+35 (5) An accounting of the sales and use taxes paid by the
+36 recipient and the amount of those taxes that would have been due if
+37 not for the abatement;
+38 (6) An accounting of the total capital investment made in
+39 connection with the project to which the abatement applies; and
+40 (7) An accounting of the total investment in personal
+41 property made in connection with the project to which the
+42 abatement applies.
+43 2. On or before January 15 of each odd-numbered year, the
+44 Department of Taxation shall:
+-
+*SB63*
+
+– 12 –
+1 (a) Based upon the information submitted to the Department of
+2 Taxation pursuant to paragraph (c) of subsection 1, prepare a written
+3 report of its findings regarding whether the costs of the abatement
+4 exceed the benefits of the abatement; and
+5 (b) Submit the report to the Director for transmittal to the
+6 Legislature.
+7 Sec. 10. NRS 231.0685 is hereby amended to read as follows:
+8 231.0685 The Office shall, on or before January 15 of each
+9 odd-numbered year, prepare and submit to the Director of the
+10 Legislative Counsel Bureau for transmission to the Legislature a
+11 report concerning the abatements from taxation that the Office
+12 approved pursuant to NRS 274.310, 274.320, 274.330, 360.750,
+13 360.753 or 360.754 [.] or section 1 of this act. The report must set
+14 forth, for each abatement from taxation that the Office approved
+15 during the fiscal years which are 3 fiscal years and 6 fiscal years
+16 immediately preceding the submission of the report:
+17 1. The dollar amount of the abatement;
+18 2. The location of the business for which the abatement was
+19 approved;
+20 3. The value of infrastructure included as an incentive for the
+21 business;
+22 4. If applicable, the number of employees that the business for
+23 which the abatement was approved employs or will employ;
+24 5. Whether the business for which the abatement was approved
+25 is a new business or an existing business;
+26 6. The economic sector in which the business operates, the
+27 number of primary jobs related to the business, the average wage
+28 paid to employees of the business and the assessed values of
+29 personal property and real property of the business;
+30 7. Any information concerning whether the business for which
+31 the abatement was approved participates or has participated in a
+32 program of workforce development, as defined in NRS 231.146,
+33 implemented by the Executive Director; and
+34 8. Any other information that the Office determines to be
+35 useful.
+36 Sec. 11. NRS 231A.155 is hereby amended to read as follows:
+37 231A.155 1. For the purposes of NRS 231A.0753, an impact
+38 qualified active low-income community business is limited to those
+39 businesses which have their principal business operations in this
+40 State and:
+41 (a) Whose primary North American Industry Classification
+42 System classification is within sector 31, 32 or 33 or sector 44 or 45;
+43 or
+44 (b) Are businesses that have 51 percent or more of its ownership
+45 interest held by women, disabled veterans, persons who are lesbian,
+-
+*SB63*
+
+– 13 –
+1 gay, bisexual or transgender or members of a racial or ethnic
+2 minority group.
+3 2. A business must be considered an impact qualified active
+4 low-income community business for the duration of the impact
+5 qualified community development entity’s investment in, or loan to,
+6 the business if the entity reasonably expects, at the time it makes the
+7 investment or loan, that the business will continue to satisfy the
+8 requirements for being an impact qualified active low-income
+9 community business throughout the entire period of the investment
+10 or loan.
+11 3. Except as otherwise provided in this subsection, the
+12 businesses limited by this section do not include any business that
+13 derives or projects to derive 15 percent or more of its annual
+14 revenue from the rental or sale of real estate. This exclusion does
+15 not apply to a business that is controlled by, or under common
+16 control with, another business if the second business:
+17 (a) Does not derive or project to derive 15 percent or more of its
+18 annual revenue from the rental or sale of real estate; and
+19 (b) Is the primary tenant of the real estate leased from the first
+20 business.
+21 4. Except as otherwise provided in subsection 5, the following
+22 businesses are not impact qualified active low-income community
+23 businesses:
+24 (a) A business that has received an abatement from taxation
+25 pursuant to NRS 274.310, 274.320, 274.330, 360.750, 360.753 or
+26 360.754 [.] or section 1 of this act.
+27 (b) An entity that has liability for insurance premium tax on a
+28 premium tax report filed pursuant to NRS 680B.030.
+29 (c) A business engaged in banking or lending.
+30 (d) A massage parlor.
+31 (e) A bath house.
+32 (f) A tanning salon.
+33 (g) A country club.
+34 (h) A business operating under a nonrestricted license for
+35 gaming issued pursuant to NRS 463.170.
+36 (i) A liquor store.
+37 (j) A golf course.
+38 5. A business that has received an abatement from taxation
+39 pursuant to NRS 274.310, 274.320, 274.330, 360.750, 360.753 or
+40 360.754 or section 1 of this act is an impact qualified active low-
+41 income community business if the business elects to waive the
+42 abatement and provides written notice of the waiver of the
+43 abatement to the Office of Economic Development not later than
+44 the due date of the first payment of any tax which would be abated
+-
+*SB63*
+
+– 14 –
+1 if the abatement became effective. If the business provides the
+2 written notice to the Office of Economic Development:
+3 (a) Within the period required by this subsection:
+4 (1) Any agreement entered into by the business and the
+5 Office of Economic Development pursuant to NRS 274.310,
+6 274.320, 274.330, 360.750, 360.753 or 360.754 or section 1 of this
+7 act is void; and
+8 (2) The Office of Economic Development must forward a
+9 copy of the written notice to the Department and each governmental
+10 entity or official to whom a copy of the certificate of eligibility for
+11 the abatement was forwarded.
+12 (b) After the period required by this subsection has expired, the
+13 Office of Economic Development must provide written notice to the
+14 Department and the business that the abatement has not been waived
+15 and the business is not an impact qualified active low-income
+16 community business.
+17 Sec. 12. NRS 231A.170 is hereby amended to read as follows:
+18 231A.170 1. For the purpose of NRS 231A.110, a qualified
+19 active low-income community business is limited to those
+20 businesses meeting the Small Business Administration size
+21 eligibility standards established in 13 C.F.R. §§ 121.101 to 201,
+22 inclusive, at the time the qualified low-income community
+23 investment is made. A business must be considered a qualified
+24 active low-income community business for the duration of the
+25 qualified community development entity’s investment in, or loan to,
+26 the business if the entity reasonably expects, at the time it makes the
+27 investment or loan, that the business will continue to satisfy the
+28 requirements for being a qualified active low-income community
+29 business, other than the Small Business Administration size
+30 standards, throughout the entire period of the investment or loan.
+31 2. Except as otherwise provided in this subsection, the
+32 businesses limited by this section do not include any business that
+33 derives or projects to derive 15 percent or more of its annual
+34 revenue from the rental or sale of real estate. This exclusion does
+35 not apply to a business that is controlled by, or under common
+36 control with, another business if the second business:
+37 (a) Does not derive or project to derive 15 percent or more of its
+38 annual revenue from the rental or sale of real estate; and
+39 (b) Is the primary tenant of the real estate leased from the first
+40 business.
+41 3. Except as otherwise provided in subsection 4, the following
+42 businesses are not qualified active low-income community
+43 businesses:
+-
+*SB63*
+
+– 15 –
+1 (a) A business that has received an abatement from taxation
+2 pursuant to NRS 274.310, 274.320, 274.330, 360.750, 360.753 or
+3 360.754 [.] or section 1 of this act.
+4 (b) An entity that has liability for insurance premium tax on a
+5 premium tax report filed pursuant to NRS 680B.030.
+6 (c) A business engaged in banking or lending.
+7 (d) A massage parlor.
+8 (e) A bath house.
+9 (f) A tanning salon.
+10 (g) A country club.
+11 (h) A business operating under a nonrestricted license for
+12 gaming issued pursuant to NRS 463.170.
+13 (i) A liquor store.
+14 (j) A golf course.
+15 4. A business that has received an abatement from taxation
+16 pursuant to NRS 274.310, 274.320, 274.330, 360.750, 360.753 or
+17 360.754 or section 1 of this act is a qualified active low-income
+18 community business if the business elects to waive the abatement
+19 and provides written notice of the waiver of the abatement to the
+20 Office of Economic Development not later than the due date of the
+21 first payment of any tax which would be abated if the abatement
+22 became effective. If the business provides the written notice to the
+23 Office of Economic Development:
+24 (a) Within the period required by this subsection:
+25 (1) Any agreement entered into by the business and the
+26 Office of Economic Development pursuant to NRS 274.310,
+27 274.320, 274.330, 360.750, 360.753 or 360.754 or section 1 of this
+28 act is void; and
+29 (2) The Office of Economic Development must forward a
+30 copy of the written notice to the Department and each governmental
+31 entity or official to whom a copy of the certificate of eligibility for
+32 the abatement was forwarded.
+33 (b) After the period required by this subsection has expired, the
+34 Office of Economic Development must provide written notice to the
+35 Department and the business that the abatement has not been waived
+36 and the business is not a qualified active low-income community
+37 business.
+38 Sec. 13. NRS 353.207 is hereby amended to read as follows:
+39 353.207 1. The Chief shall:
+40 (a) Require the Office of Economic Development and the Office
+41 of Energy each periodically to conduct an analysis of the relative
+42 costs and benefits of each incentive for economic development
+43 previously approved by the respective office and in effect during the
+44 immediately preceding 2 fiscal years, including, without limitation,
+45 any abatement of taxes approved by the Office of Economic
+-
+*SB63*
+
+– 16 –
+1 Development pursuant to NRS 274.310, 274.320, 274.330, 360.750,
+2 360.753, 360.754, 360.890, 360.950, 361.0687, 374.357 or
+3 701A.210, or section 1 of this act, to assist the Governor and the
+4 Legislature in determining whether the economic benefits of the
+5 incentive have accomplished the purposes of the statute pursuant to
+6 which the incentive was approved and warrant additional incentives
+7 of that kind;
+8 (b) Require each office to report in writing to the Chief the
+9 results of the analysis conducted by the office pursuant to paragraph
+10 (a); and
+11 (c) Establish a schedule for performing and reporting the results
+12 of the analysis required by paragraph (a) which ensures that the
+13 results of the analysis reported by each office are included in the
+14 proposed budget prepared pursuant to NRS 353.205, as required by
+15 that section.
+16 2. Each report prepared for the Chief pursuant to this section is
+17 a public record and is open to inspection pursuant to the provisions
+18 of NRS 239.010.
+19 Sec. 14. The provisions of NRS 218D.380 do not apply to any
+20 provision of this act which adds or revises a requirement to submit a
+21 report to the Legislature.
+22 Sec. 15. The Legislature hereby finds that each abatement
+23 provided by this act from any ad valorem tax on property or excise
+24 tax on the sale, storage, use or other consumption of tangible
+25 personal property sold at retail:
+26 1. Will achieve a bona fide social or economic purpose and the
+27 benefits of the abatement are expected to exceed any adverse effect
+28 of the abatement on the provision of services to the public by the
+29 State or a local government that would otherwise receive revenue
+30 from the tax from which the abatement would be granted; and
+31 2. Will not impair adversely the ability of the State or a local
+32 government to pay, when due, all interest and principal on any
+33 outstanding bonds or any other obligations for which revenue from
+34 the tax from which the abatement would be granted was pledged.
+35 Sec. 16. 1. This act becomes effective on July 1, 2027.
+36 2. Sections 1, 6, 7 and 8 of this act expire by limitation on
+37 June 30, 2047.
+H
+-
+*SB63*

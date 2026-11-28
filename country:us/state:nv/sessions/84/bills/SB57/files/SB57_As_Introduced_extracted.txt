@@ -1,0 +1,288 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 57
+SENATE BILL NO. 57–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE NORTHERN REGIONAL
+BEHAVIORAL HEALTH POLICY BOARD)
+PREFILED NOVEMBER 12, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to mental health crises.
+(BDR 39-495)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to mental health; clarifying the conditions under
+which a person may be subject to certain involuntary
+mental health treatment; authorizing certain additional
+providers of behavioral health care to complete certain
+certificates relating to a mental health crisis hold and the
+emergency admission of a person to a mental health
+facility or hospital; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes: (1) the placement of a person on a mental health crisis
+2 hold if there is probable cause to believe that the person is a person in a mental
+3 health crisis; (2) the emergency admission of a person to a mental health facility or
+4 hospital if the person has been placed on a mental health crisis hold and certain
+5 providers of health care determine that the person is a person in a mental health
+6 crisis; and (3) a court to order a person in a mental health crisis to be admitted to a
+7 mental health facility or assisted outpatient treatment on a long-term basis. (NRS
+8 433A.145-433A.345) Existing law defines “person in a mental health crisis” to
+9 mean any person: (1) who has a mental illness; and (2) whose capacity to exercise
+10 self-control, judgment and discretion in the conduct of the person’s affairs and
+11 social relations or to care for his or her personal needs is diminished, as a result of
+12 the mental illness, to the extent that the person presents a substantial likelihood of
+13 serious harm to himself or herself or others. Existing law clarifies that a person
+14 whose capacity is diminished by epilepsy, intellectual disability, dementia,
+-
+*SB57*
+
+– 2 –
+15 delirium, brief periods of intoxication caused by alcohol or drugs, or dependence
+16 upon or addiction to alcohol or other substances is not a person in a mental health
+17 crisis unless a diagnosable mental illness is also present which contributes to the
+18 diminished capacity of the person. (NRS 433A.0175) Section 1 of this bill further
+19 clarifies that a person may be determined to be a person in a mental health crisis if
+20 the person’s capacity is diminished by both: (1) a mental illness; and (2) epilepsy,
+21 intellectual disability, dementia, delirium, brief periods of intoxication caused by
+22 alcohol or drugs, or dependence upon or addiction to alcohol or other substances.
+23 Section 1 thus clarifies that such a person is subject to placement on a mental
+24 health crisis hold, emergency admission and involuntary court-ordered admission
+25 or assisted outpatient treatment.
+26 Existing law establishes certain requirements for a public or private mental
+27 health facility or hospital to admit a person who has been placed on a mental health
+28 crisis hold under an emergency admission, including the completion of a certificate
+29 by certain providers of health care stating that the provider examined the person
+30 and has concluded that the person is a person in a mental health crisis. (NRS
+31 433A.162, 433A.170) Existing law also authorizes certain licensed physicians to
+32 release a person from a mental health crisis hold upon the completion of a
+33 certificate by certain providers of health care stating that the provider examined the
+34 person and has concluded that the person is not a person in a mental health crisis.
+35 (NRS 433A.195) Sections 2-4 of this bill additionally authorize clinical
+36 professional counselors and marriage and family therapists with certain psychiatric
+37 training and experience to complete such certificates. Section 5 of this bill makes
+38 conforming changes to subject clinical professional counselors and marriage and
+39 family therapists to certain existing requirements and limitations relating to such
+40 certificates.
+41 Section 6 of this bill requires the Board of Examiners for Marriage and Family
+42 Therapists and Clinical Professional Counselors to adopt regulations prescribing the
+43 psychiatric training and experience necessary before a clinical professional
+44 counselor or marriage and family therapist may complete such certificates.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 433A.0175 is hereby amended to read as
+2 follows:
+3 433A.0175 1. “Person in a mental health crisis” means any
+4 person:
+5 (a) Who has a mental illness; and
+6 (b) Whose capacity to exercise self-control, judgment and
+7 discretion in the conduct of the person’s affairs and social relations
+8 or to care for his or her personal needs is diminished, as a result of
+9 the mental illness, to the extent that the person presents a substantial
+10 likelihood of serious harm to himself or herself or others, as
+11 determined pursuant to NRS 433A.0195.
+12 2. The term does not include any person in whom that capacity
+13 is diminished by epilepsy, intellectual disability, dementia, delirium,
+14 brief periods of intoxication caused by alcohol or drugs, or
+15 dependence upon or addiction to alcohol or other substances, unless
+16 a mental illness that can be diagnosed is also present which
+-
+*SB57*
+
+– 3 –
+1 contributes to the diminished capacity of the person. The provisions
+2 of this subsection do not preclude a determination that a person
+3 who satisfies the conditions set forth in subsection 1 is a person in
+4 a mental health crisis where the capacity of the person is
+5 diminished by both:
+6 (a) A mental illness; and
+7 (b) Epilepsy, intellectual disability, dementia, delirium, brief
+8 periods of intoxication caused by alcohol or drugs, or dependence
+9 upon or addiction to alcohol or other substances.
+10 Sec. 2. NRS 433A.162 is hereby amended to read as follows:
+11 433A.162 1. A public or private mental health facility or
+12 hospital may admit a person who has been placed on a mental health
+13 crisis hold under an emergency admission if:
+14 (a) After conducting an examination pursuant to NRS 433A.165,
+15 a physician, physician assistant or advanced practice registered
+16 nurse determines that the person does not have a medical condition,
+17 other than a psychiatric condition, which requires immediate
+18 treatment;
+19 (b) A psychologist, a physician, a physician assistant under the
+20 supervision of a psychiatrist, a clinical social worker who has the
+21 psychiatric training and experience prescribed by the Board of
+22 Examiners for Social Workers pursuant to NRS 641B.160 , a
+23 clinical professional counselor or marriage and family therapist
+24 who has the psychiatric training and experience prescribed by the
+25 Board of Examiners for Marriage and Family Therapists and
+26 Clinical Professional Counselors pursuant to NRS 641A.160 or an
+27 advanced practice registered nurse who has the psychiatric training
+28 and experience prescribed by the State Board of Nursing pursuant to
+29 NRS 632.120, who is employed by the public or private mental
+30 health facility or hospital completes a certificate pursuant to
+31 NRS 433A.170;
+32 (c) A psychiatrist or a psychologist or, if a psychiatrist or a
+33 psychologist is not available, a physician or an advanced practice
+34 registered nurse who has the training and experience prescribed by
+35 the State Board of Nursing pursuant to NRS 632.120, evaluates the
+36 person at the time of admission and determines that the person is a
+37 person in a mental health crisis; and
+38 (d) A psychiatrist approves the admission.
+39 2. The provisions of subsections 2 and 3 of NRS 433A.150
+40 continue to apply to a person who is admitted to a public or private
+41 mental health facility or hospital under an emergency admission
+42 pursuant to this section.
+43 Sec. 3. NRS 433A.170 is hereby amended to read as follows:
+44 433A.170 Except as otherwise provided in this section, the
+45 administrative officer of a facility operated by the Division or of any
+-
+*SB57*
+
+– 4 –
+1 other public or private mental health facility or hospital shall not
+2 accept a person for an emergency admission under NRS 433A.162
+3 unless a psychologist, a physician, a physician assistant under the
+4 supervision of a psychiatrist, a clinical social worker who has the
+5 psychiatric training and experience prescribed by the Board of
+6 Examiners for Social Workers pursuant to NRS 641B.160 , a
+7 clinical professional counselor or marriage and family therapist
+8 who has the psychiatric training and experience prescribed by the
+9 Board of Examiners for Marriage and Family Therapists and
+10 Clinical Professional Counselors pursuant to NRS 641A.160 or an
+11 advanced practice registered nurse who has the psychiatric training
+12 and experience prescribed by the State Board of Nursing pursuant to
+13 NRS 632.120 completes a certificate stating that he or she has
+14 examined the person alleged to be a person in a mental health crisis
+15 and that he or she has concluded that the person is a person in a
+16 mental health crisis. The certificate required by this section may be
+17 obtained from a psychologist, physician, physician assistant, clinical
+18 social worker , clinical professional counselor, marriage and
+19 family therapist or advanced practice registered nurse who is
+20 employed by the public or private mental health facility or hospital
+21 to which the person alleged to be a person in a mental health crisis is
+22 to be admitted.
+23 Sec. 4. NRS 433A.195 is hereby amended to read as follows:
+24 433A.195 1. A licensed physician on the medical staff of a
+25 facility operated by the Division or of any other public or private
+26 mental health facility or hospital may release a person from a mental
+27 health crisis hold upon completion of a certificate which meets the
+28 requirements of NRS 433A.197 signed by a licensed physician on
+29 the medical staff of the facility or hospital, a physician assistant
+30 under the supervision of a psychiatrist, a psychologist, a clinical
+31 social worker who has the psychiatric training and experience
+32 prescribed by the Board of Examiners for Social Workers pursuant
+33 to NRS 641B.160 , a clinical professional counselor or marriage
+34 and family therapist who has the psychiatric training and
+35 experience prescribed by the Board of Examiners for Marriage
+36 and Family Therapists and Clinical Professional Counselors
+37 pursuant to NRS 641A.160 or an advanced practice registered nurse
+38 who has the psychiatric training and experience prescribed by the
+39 State Board of Nursing pursuant to NRS 632.120 stating that he or
+40 she has personally observed and examined the person and that he or
+41 she has concluded that the person is not a person in a mental health
+42 crisis.
+43 2. A psychologist, a physician, a physician assistant under the
+44 supervision of a psychiatrist, a clinical social worker who has the
+45 psychiatric training and experience prescribed by the Board of
+-
+*SB57*
+
+– 5 –
+1 Examiners for Social Workers pursuant to NRS 641B.160 , a
+2 clinical professional counselor or marriage and family therapist
+3 who has the psychiatric training and experience prescribed by the
+4 Board of Examiners for Marriage and Family Therapists and
+5 Clinical Professional Counselors pursuant to NRS 641A.160 or an
+6 advanced practice registered nurse who has the psychiatric training
+7 and experience prescribed by the State Board of Nursing pursuant to
+8 NRS 632.120 on the medical staff of a facility operated by the
+9 Division or of any other public or private mental health facility or
+10 hospital who has personally assessed an unemancipated person who
+11 is less than 18 years of age after the person was placed on a mental
+12 health crisis hold may release the person from the hold if the parent
+13 or guardian of the person agrees to treatment or accepts physical
+14 custody of the person.
+15 Sec. 5. NRS 433A.197 is hereby amended to read as follows:
+16 433A.197 1. A form or certificate authorized under
+17 subsection 1 of NRS 433A.160 or NRS 433A.170 or 433A.195 must
+18 not be accepted or considered if made by a psychologist, physician,
+19 physician assistant, clinical social worker , clinical professional
+20 counselor, marriage and family therapist or advanced practice
+21 registered nurse who is related by blood or marriage within the
+22 second degree of consanguinity or affinity to the person alleged to
+23 be a person in a mental health crisis, or who is financially interested
+24 in the facility in which the person alleged to be a person in a mental
+25 health crisis is to be detained.
+26 2. An application or certificate of any examining person
+27 authorized under NRS 433A.170 must not be considered unless it is
+28 based on personal observation and examination of the person
+29 alleged to be a person in a mental health crisis made by such
+30 examining person not more than 72 hours prior to the making of the
+31 application or certificate. The certificate required pursuant to NRS
+32 433A.170 must set forth in detail the facts and reasons on which the
+33 examining person based his or her opinions and conclusions.
+34 3. A certificate authorized pursuant to NRS 433A.195 must not
+35 be considered unless it is based on personal observation and
+36 examination of the person alleged to be a person in a mental health
+37 crisis made by the examining physician, physician assistant,
+38 psychologist, clinical social worker , clinical professional
+39 counselor, marriage and family therapist or advanced practice
+40 registered nurse. The certificate authorized pursuant to NRS
+41 433A.195 must describe in detail the facts and reasons on which the
+42 examining physician, physician assistant, psychologist, clinical
+43 social worker , clinical professional counselor, marriage and
+44 family therapist or advanced practice registered nurse based his or
+45 her opinions and conclusions.
+-
+*SB57*
+
+– 6 –
+1 Sec. 6. NRS 641A.160 is hereby amended to read as follows:
+2 641A.160 1. The Board shall adopt regulations not
+3 inconsistent with the provisions of this chapter governing its
+4 procedure, the examination and licensing of applicants, the granting,
+5 refusal, revocation or suspension of licenses, and the practice of
+6 marriage and family therapy and the practice of clinical professional
+7 counseling as those practices apply to this chapter.
+8 2. The regulations adopted pursuant to subsection 1 must:
+9 (a) Prescribe uniform standards concerning the locations at
+10 which interns provide services;
+11 (b) Authorize the remote supervision, including, without
+12 limitation, electronic supervision, of interns working at remote sites
+13 and prescribe standards concerning such remote supervision; [and]
+14 (c) Prescribe a manner by which the qualifications for the
+15 issuance or renewal of a license under the provisions of this chapter
+16 will be made available to the public such that those qualifications
+17 are clearly defined and easily understood [.] ; and
+18 (d) Establish reasonable standards for the psychiatric training
+19 and experience necessary for a clinical professional counselor and
+20 a marriage and family therapist to be authorized to make the
+21 certifications described in NRS 433A.162, 433A.170 and
+22 433A.195.
+23 3. On the date that the Board gives notice pursuant to NRS
+24 233B.060 of its intent to adopt, amend or repeal a regulation, the
+25 Board shall submit the regulation to the Commission on Behavioral
+26 Health for review. The Commission shall review the regulation and
+27 make recommendations to the Board concerning the advisability of
+28 adopting, amending or repealing the regulation and any changes that
+29 the Commission deems advisable.
+30 Sec. 7. 1. This section becomes effective upon passage and
+31 approval.
+32 2. Sections 1 to 6, inclusive, of this act become effective:
+33 (a) Upon passage and approval for the purpose of adopting any
+34 regulations and performing any other preparatory administrative
+35 tasks that are necessary to carry out the provisions of this act; and
+36 (b) On October 1, 2027, for all other purposes.
+H
+-
+*SB57*

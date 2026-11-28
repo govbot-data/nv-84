@@ -1,0 +1,176 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 21
+ASSEMBLY BILL NO. 21–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE DIVISION OF HUMAN
+RESOURCE MANAGEMENT OF THE
+DEPARTMENT OF ADMINISTRATION)
+PREFILED NOVEMBER 2, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to sick leave for certain
+state employees. (BDR 23-290)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to state employees; revising provisions governing
+unused sick leave for employees of the Executive
+Department of State Government; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides for requirements and procedures for collective bargaining
+2 between the Executive Department of State Government and certain classified
+3 employees of the Executive Department over certain terms and conditions of
+4 employment. (NRS 288.400-288.630) Under existing law, employees of the
+5 Executive Department in the unclassified service and certain other specified
+6 employees of the Executive Department are not eligible to engage in such
+7 collective bargaining. (NRS 288.425) Existing law establishes certain mandatory
+8 subjects of bargaining in the negotiation of such a collective bargaining agreement,
+9 including sick leave. (NRS 288.150, 288.500)
+10 Under existing law, with certain exceptions, employees of the Executive
+11 Department in the classified and unclassified service are entitled to sick leave and
+12 to payment for a certain amount of unused sick leave in the circumstances of the
+13 employee’s retirement, termination through no fault of his or her own or death
+14 while in public employment. Existing law prescribes a four-tiered schedule of
+15 graduated maximum payments for such unused sick leave based on the employee’s
+16 years of service, with a minimum of 10 years of service required for any such
+17 payment. (NRS 284.355) However, under existing law, with certain exceptions, the
+18 statutes governing employees of the Executive Department, including the statutes
+-
+*AB21*
+
+– 2 –
+19 relating to sick leave, do not apply to any terms and conditions properly within the
+20 scope and subject to an enforceable collective bargaining agreement or
+21 supplemental bargaining agreement to the extent that: (1) those statutes are
+22 inconsistent or conflicting with the agreement; and (2) an appropriation, if required,
+23 has been made to implement the relevant part of the agreement. (Nev. Const. Art. 4,
+24 § 19; NRS 284.013, 288.505) Section 1 of this bill provides a separate payment
+25 schedule for unused sick leave in the circumstances prescribed in existing law for
+26 an employee of the Executive Department who is not eligible to engage in
+27 collective bargaining. Under the five-tiered payment schedule for such employees
+28 set forth in section 1: (1) the minimum years of service required for such a payment
+29 is lowered to 5 years; and (2) as a result of the new initial tier, the graduated
+30 payment amounts are increased from the amounts in existing law for employees
+31 eligible to engage in collective bargaining.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 284.355 is hereby amended to read as follows:
+2 284.355 1. Except as otherwise provided in this section, all
+3 employees in the public service, whether in the classified or
+4 unclassified service, are entitled to sick and disability leave with pay
+5 of 1 1/4 working days for each month of service, which may be
+6 cumulative from year to year. After an employee has accumulated
+7 90 working days of sick leave, the amount of additional unused sick
+8 leave which the employee is entitled to carry forward from 1 year to
+9 the next is limited to one-half of the unused sick leave accrued
+10 during that year, but the Commission may by regulation provide for
+11 subsequent use of unused sick leave accrued but not carried forward
+12 because of this limitation in cases where the employee is suffering
+13 from a long-term or chronic illness and has used all sick leave
+14 otherwise available to the employee.
+15 2. An employee who is entitled to receive paid family leave
+16 pursuant to NRS 284.356 may use his or her accrued sick leave for
+17 any purpose set forth in subsection 1 of NRS 284.356.
+18 3. Upon the retirement of an employee, the employee’s
+19 termination through no fault of the employee or the employee’s
+20 death while in public employment, the employee or the
+21 employee’s beneficiaries are entitled to payment:
+22 (a) [For] Except as otherwise provided in paragraph (b), for the
+23 employee’s unused sick leave in excess of 30 days, exclusive of any
+24 unused sick leave accrued but not carried forward, according to the
+25 employee’s number of years of public service, except service with a
+26 political subdivision of the State, as follows:
+27 (1) For 10 years of service or more but less than 15 years, not
+28 more than $2,500.
+29 (2) For 15 years of service or more but less than 20 years, not
+30 more than $4,000.
+-
+*AB21*
+
+– 3 –
+1 (3) For 20 years of service or more but less than 25 years, not
+2 more than $6,000.
+3 (4) For 25 years of service, not more than $8,000.
+4 (b) If the employee is in the unclassified service or a person
+5 described in subsection 2 of NRS 288.425, for the employee’s
+6 unused sick leave in excess of 30 days, exclusive of any unused
+7 sick leave accrued but not carried forward, according to the
+8 employee’s number of years of public service, except service with a
+9 political subdivision of the State, as follows:
+10 (1) For 5 years of service or more but less than 10 years,
+11 not more than $2,500.
+12 (2) For 10 years of service or more but less than 15 years,
+13 not more than $4,000.
+14 (3) For 15 years of service or more but less than 20 years,
+15 not more than $6,000.
+16 (4) For 20 years of service or more but less than 25 years,
+17 not more than $8,000.
+18 (5) For 25 years of service, not more than $10,000.
+19 (c) For the employee’s unused sick leave accrued but not carried
+20 forward, an amount equal to one-half of the sum of:
+21 (1) The employee’s hours of unused sick leave accrued but
+22 not carried forward; and
+23 (2) An additional 120 hours.
+24 4. The Commission may by regulation provide for additional
+25 sick and disability leave for long-term employees and for prorated
+26 sick and disability leave for part-time employees.
+27 5. An employee entitled to payment for unused sick leave
+28 pursuant to subsection 3 may elect to receive the payment in any
+29 one or more of the following forms:
+30 (a) A lump-sum payment.
+31 (b) An advanced payment of the premiums or contributions for
+32 insurance coverage for which the employee is otherwise eligible
+33 pursuant to chapter 287 of NRS. If the insurance coverage is
+34 terminated and the money advanced for premiums or contributions
+35 pursuant to this subsection exceeds the amount which is payable for
+36 premiums or contributions for the period for which the former
+37 employee was actually covered, the unused portion of the advanced
+38 payment must be paid promptly to the former employee or, if the
+39 employee is deceased, to the employee’s beneficiary.
+40 (c) The purchase of additional retirement credit, if the employee
+41 is otherwise eligible pursuant to chapter 286 of NRS.
+42 6. Officers and members of the faculty of the Nevada System
+43 of Higher Education are entitled to sick and disability leave as
+44 provided by the regulations adopted pursuant to subsection 2 of
+45 NRS 284.345.
+-
+*AB21*
+
+– 4 –
+1 7. The Commission may by regulation provide policies
+2 concerning employees with mental or emotional disorders which:
+3 (a) Use a liberal approach to the granting of sick leave or leave
+4 without pay to such an employee if it is necessary for the employee
+5 to be absent for treatment or temporary hospitalization.
+6 (b) Provide for the retention of the job of such an employee for a
+7 reasonable period of absence, and if an extended absence
+8 necessitates separation or retirement, provide for the reemployment
+9 of such an employee if at all possible after recovery.
+10 (c) Protect employee benefits, including, without limitation,
+11 retirement, life insurance and health benefits.
+12 8. The Commission shall establish by regulation a schedule for
+13 the accrual of sick leave for employees who regularly work more
+14 than 40 hours per week or 80 hours biweekly. The schedule must
+15 provide for the accrual of sick leave at the same rate proportionately
+16 as employees who work a 40-hour week accrue sick leave.
+17 9. The Division may investigate any instance in which it
+18 believes that an employee has taken sick or disability leave to which
+19 the employee was not entitled. If, after notice to the employee and a
+20 hearing, the Commission determines that the employee has taken
+21 sick or disability leave to which the employee was not entitled, the
+22 Commission may order the forfeiture of all or part of the employee’s
+23 accrued sick leave.
+24 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*AB21*

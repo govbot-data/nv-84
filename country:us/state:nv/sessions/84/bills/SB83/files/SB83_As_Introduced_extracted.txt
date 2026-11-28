@@ -1,0 +1,917 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 83
+SENATE BILL NO. 83–COMMITTEE ON
+GROWTH AND INFRASTRUCTURE
+(ON BEHALF OF THE REGIONAL TRANSPORTATION
+COMMISSION OF WASHOE COUNTY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Growth and Infrastructure
+SUMMARY—Authorizes the imposition of an additional fee in
+certain counties for the registration of electric and
+hybrid electric vehicles. (BDR 43-555)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: May have Fiscal
+Impact.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to vehicles; authorizing the board of county
+commissioners of certain counties to impose an additional
+registration fee on passenger cars that are electric and
+hybrid electric vehicles under certain circumstances;
+providing for the administration, collection, disbursement
+and use of such fees; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 This bill carries out Washoe County Ballot Question No. 1, which was an
+2 advisory question approved by the voters of the county at the 2026 General
+3 Election and expresses the support of the voters of Washoe County for the
+4 imposition in the county of fees on passenger cars that are electric or hybrid electric
+5 vehicles to approximate the taxes on fuel paid by owners of gasoline-powered
+6 vehicles. In particular, section 3 of this bill authorizes the board of county
+7 commissioners of a county whose population is 100,000 or more but less than
+8 700,000 and in which a regional transportation commission has been created and a
+9 county tax is imposed on motor vehicle fuel (currently only Washoe County) to
+10 impose: (1) an additional fee upon the registration of a passenger car that is an
+11 electric vehicle or a hybrid electric vehicle, which would be collected at the same
+12 time as other fees and taxes for the registration of the vehicle are collected; and (2)
+13 annual increases to that fee based upon increases in the Producer Price Index for
+-
+*SB83*
+
+– 2 –
+14 Highway and Street Construction, an index published by the United States
+15 Department of Labor which measures inflation in the costs of such construction.
+16 Sections 4-7, 14 and 15 of this bill require the disbursement and use of these fees
+17 in the same manner as certain existing fuel taxes in the county, including, without
+18 limitation, the use of the fees to pay the cost of street and highway construction in
+19 the county or the principal and interest on bonds or other securities issued to
+20 finance street and highway construction in the county, or both. Sections 8-13 of this
+21 bill provide for the administration of the fee by the Department of Motor Vehicles
+22 in the same manner as the collection and administration of other fees and taxes
+23 collected upon the registration of a passenger car. Section 2 of this bill defines a
+24 term for the purposes of the fee.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 482 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 7, inclusive, of this
+3 act.
+4 Sec. 2. As used in sections 2 to 7, inclusive, of this act,
+5 “commission” means a regional transportation commission
+6 created pursuant to NRS 277A.170.
+7 Sec. 3. 1. In a county whose population is 100,000 or more
+8 but less than 700,000 and in which a commission has been created
+9 and a tax is imposed pursuant to NRS 373.030 and 373.066, the
+10 board of county commissioners of the county may impose by
+11 ordinance one or more of the following fees:
+12 (a) For each stock passenger car and each reconstructed or
+13 specially constructed passenger car, regardless of weight or
+14 number of passenger capacity, that is an electric vehicle and is
+15 based in the county:
+16 (1) A fee for registration of $250; and
+17 (2) An annual increase in the fee imposed pursuant to this
+18 paragraph, on the first day of each fiscal year following the fiscal
+19 year in which that fee becomes effective, in the amount
+20 determined by multiplying $250 by one plus the lesser of 7.8
+21 percent or the adjusted average street and highway construction
+22 inflation index for the fiscal year in which the increase becomes
+23 effective.
+24 (b) For each stock passenger car and each reconstructed or
+25 specially constructed passenger car, regardless of weight or
+26 number of passenger capacity, that is a hybrid electric vehicle and
+27 is based in the county:
+28 (1) A fee for registration of $125; and
+29 (2) An annual increase in the fee imposed pursuant to this
+30 paragraph, on the first day of each fiscal year following the fiscal
+31 year in which that fee becomes effective, in the amount
+-
+*SB83*
+
+– 3 –
+1 determined by multiplying $125 by one plus the lesser of 7.8
+2 percent or the adjusted average street and highway construction
+3 inflation index for the fiscal year in which the increase becomes
+4 effective.
+5 2. Any ordinance authorized by this section may be adopted
+6 in combination with any other ordinance authorized by this
+7 section, and a single ordinance may be adopted pursuant to this
+8 section which imposes all or any combination of the taxes
+9 authorized by this section. Upon the adoption of an ordinance
+10 authorized by this section, no further action by the board of county
+11 commissioners is necessary to effectuate the annual increases in
+12 each tax imposed by the ordinance.
+13 3. Any ordinance enacted pursuant to this section:
+14 (a) Must provide that the fee will become effective on the first
+15 day of the second calendar month following the enactment of the
+16 ordinance; and
+17 (b) Is not affected by any changes in the population of the
+18 county after the adoption of the ordinance.
+19 4. As used in this section:
+20 (a) “Adjusted average street and highway construction
+21 inflation index” means:
+22 (1) For the first fiscal year following the fiscal year in
+23 which the ordinance becomes effective, the percentage obtained by
+24 adding the average street and highway construction inflation
+25 index for that fiscal year to:
+26 (I) If the average street and highway construction
+27 inflation index for the preceding fiscal year is greater than 7.8
+28 percent, the remainder obtained by subtracting 7.8 percent from
+29 the average street and highway construction inflation index for
+30 the preceding fiscal year; or
+31 (II) If the average street and highway construction
+32 inflation index for the preceding fiscal year is less than or equal to
+33 7.8 percent, zero; and
+34 (2) For each fiscal year following the fiscal year described
+35 in subparagraph (1), the percentage obtained by adding the
+36 average street and highway construction inflation index for that
+37 fiscal year to:
+38 (I) If the adjusted average street and highway
+39 construction inflation index for the preceding fiscal year is greater
+40 than 7.8 percent, the remainder obtained by subtracting 7.8
+41 percent from the adjusted average street and highway construction
+42 inflation index for the preceding fiscal year; or
+43 (II) If the adjusted average street and highway
+44 construction inflation index for the preceding fiscal year is less
+45 than or equal to 7.8 percent, zero.
+-
+*SB83*
+
+– 4 –
+1 (b) “Average street and highway construction inflation index”
+2 for a fiscal year means the average percentage increase in the
+3 street and highway construction inflation index for the 10
+4 calendar years preceding the beginning of that fiscal year.
+5 (c) “Electric vehicle” has the meaning ascribed to it in 40
+6 C.F.R. § 86.1803-01.
+7 (d) “Hybrid electric vehicle” has the meaning ascribed to it in
+8 40 C.F.R. § 86.1803-01.
+9 (e) “Street and highway construction inflation index” means
+10 the Producer Price Index for Highway and Street Construction or,
+11 if that index ceases to be published by the United States
+12 Department of Labor, the published index that most closely
+13 measures inflation in the costs of street and highway construction,
+14 as determined by the Department.
+15 Sec. 4. Any ordinance adopted pursuant to section 3 of this
+16 act must require the commission:
+17 1. To review, at the public meeting required to be conducted
+18 by the commission pursuant to paragraph (b) of subsection 2 of
+19 NRS 373.067:
+20 (a) The amount of the annual increase in the fee and the
+21 accuracy of its calculation;
+22 (b) The amounts of any annual increases imposed by the
+23 ordinance in previous years and the revenue collected pursuant to
+24 those increases;
+25 (c) Any improvements to the regional system of transportation
+26 resulting from revenue collected pursuant to any annual increases
+27 imposed by the ordinance in previous years; and
+28 (d) Any other information relevant to the effect of the annual
+29 increases on the public; and
+30 2. To submit to the board of county commissioners any
+31 information the commission receives suggesting that the annual
+32 increase should be adjusted.
+33 Sec. 5. 1. Any ordinance adopted pursuant to section 3 of
+34 this act must provide that the fee is due on the first day of the
+35 registration year for the vehicle concerned and must be paid at the
+36 same time as, and in conjunction with, the registration or renewal
+37 of registration of the vehicle.
+38 2. Any ordinance adopted pursuant to section 3 of this act
+39 must include provisions in substance as follows:
+40 (a) Provisions exempting from any fee imposed pursuant to the
+41 ordinance any stock passenger car or reconstructed or specially
+42 constructed passenger car that is exempt from the fees for
+43 registration set forth in NRS 482.480.
+-
+*SB83*
+
+– 5 –
+1 (b) Provisions imposing the penalties set forth in subsections 2
+2 and 3 of NRS 482.515 for any delinquency in the payment of the
+3 fee imposed by the ordinance.
+4 (c) A provision that any amendment to add or remove an
+5 exemption from the fees for registration set forth in NRS 482.480
+6 for any stock passenger car or reconstructed or specially
+7 constructed passenger car, and any amendment to the penalties
+8 imposed pursuant to subsection 2 or 3 of NRS 482.515 for any
+9 delinquency in the payment of such a fee, automatically become
+10 part of the ordinance adopted pursuant to section 3 of this act,
+11 (d) A provision that the county shall contract before the
+12 effective date of the ordinance with the Department to perform all
+13 functions incident to the administration or operation of the
+14 ordinance of the county, including, the calculation of each annual
+15 increase in the tax imposed pursuant to the ordinance.
+16 3. Any ordinance amending an ordinance adopted pursuant
+17 to section 3 of this act must include a provision in substance that
+18 the county shall amend the contract made under subsection 2 by a
+19 contract made between the county and the State acting by and
+20 through the Department before the effective date of such
+21 amendatory ordinance, unless the county determines with the
+22 written concurrence of the commission that no such amendment
+23 of the contract is necessary or desirable.
+24 Sec. 6. 1. The Department shall collect any fee imposed
+25 pursuant to an ordinance adopted pursuant to section 3 of this act
+26 in accordance with the contract entered into by the county and the
+27 Department and issue to each person who pays the fee a receipt
+28 that sufficiently identifies the vehicle upon which the fee is paid.
+29 2. All proceeds of a fee imposed pursuant to an ordinance
+30 adopted pursuant to section 3 of this act collected during any
+31 month by the Department pursuant to a contract with a county
+32 must be transmitted each month by the Department to the county
+33 and the Department shall, in accordance with the terms of the
+34 contract, charge the county for the services of the Department
+35 specified in this section, except that the charge must not exceed 1
+36 percent of the fee collected by the Department.
+37 3. The Department may redistribute any fee, penalty or
+38 interest distributed to a county other than the county entitled
+39 thereto, but no such redistribution may be made as to amounts
+40 originally distributed more than 6 months before the date on
+41 which the Department obtains knowledge of the improper
+42 distribution.
+43 Sec. 7. 1. All the net proceeds of any fee imposed pursuant
+44 to the provisions of an ordinance adopted pursuant to section 3 of
+45 this act must be deposited by the county treasurer in the regional
+-
+*SB83*
+
+– 6 –
+1 street and highway fund in the county treasury, and disbursed
+2 only in accordance with the provisions of sections 2 to 7, inclusive,
+3 of this act and chapters 277A and 373 of NRS.
+4 2. The commission shall use the proceeds of a fee imposed
+5 pursuant to an ordinance adopted pursuant to section 3 of this act
+6 that are deposited in the regional street and highway fund in the
+7 county treasury pursuant to subsection 1 to pay the cost of a
+8 project by direct distribution from the regional street and highway
+9 fund or, subject to any pledges, liens and other contractual
+10 limitations made pursuant to the provisions of sections 2 to 7,
+11 inclusive, of this act and chapters 277A and 373 of NRS, or to pay
+12 the principal and interest on revenue bonds or other securities
+13 issued pursuant to subsection 2 of NRS 373.131, or both.
+14 3. As used in this section, “cost of a project” has the meaning
+15 ascribed to it in NRS 373.024.
+16 Sec. 8. NRS 482.180 is hereby amended to read as follows:
+17 482.180 1. The Motor Vehicle Fund is hereby created as an
+18 agency fund. Except as otherwise provided in subsection 4 or by a
+19 specific statute, all money received or collected by the Department
+20 must be deposited in the State Treasury for credit to the Motor
+21 Vehicle Fund.
+22 2. The interest and income on the money in the Motor Vehicle
+23 Fund, after deducting any applicable charges, must be credited to
+24 the State Highway Fund.
+25 3. Any check accepted by the Department in payment of the
+26 governmental services tax or any other fee required to be collected
+27 pursuant to this chapter must, if it is dishonored upon presentation
+28 for payment, be charged back against the Motor Vehicle Fund or the
+29 county to which the payment was credited pursuant to this section or
+30 NRS 482.181 [,] or section 3 of this act, in the proper proportion.
+31 4. Except as otherwise provided in subsection 6, all money
+32 received or collected by the Department for the basic governmental
+33 services tax must be distributed in the manner set forth in NRS
+34 482.181 and 482.182.
+35 5. Money for the administration of the provisions of this
+36 chapter must be provided by direct legislative appropriation from
+37 the State Highway Fund or other legislative authorization, upon the
+38 presentation of budgets in the manner required by law. Out of the
+39 appropriation or authorization, the Department shall pay every item
+40 of expense.
+41 6. The Department shall withhold 6 percent from the amount of
+42 the governmental services tax collected by the Department as a
+43 commission. From the amount of the governmental services tax
+44 collected by a county assessor, the State Controller shall credit 1
+45 percent to the Department as a commission and remit 5 percent to
+-
+*SB83*
+
+– 7 –
+1 the county for credit to its general fund as commission for the
+2 services of the county assessor. All money withheld by or credited
+3 to the Department pursuant to this subsection must be used only for
+4 the administration of this chapter as authorized by the Legislature
+5 pursuant to subsection 5.
+6 7. All money received or collected by the Department for a fee
+7 imposed pursuant to section 3 of this act must be distributed in the
+8 manner set forth in section 6 of this act.
+9 8. When the requirements of this section and NRS 482.181 and
+10 482.182 and section 6 of this act have been met, and when directed
+11 by the Department, the State Controller shall transfer monthly to the
+12 State Highway Fund any balance in the Motor Vehicle Fund.
+13 [8.] 9. If a statute requires that any money in the Motor
+14 Vehicle Fund be transferred to another fund or account, the
+15 Department shall direct the State Controller to transfer the money in
+16 accordance with the statute.
+17 Sec. 9. NRS 482.2085 is hereby amended to read as follows:
+18 482.2085 1. The Department shall establish a vehicle
+19 registration program for short-term lessors that have a fleet of
+20 vehicles registered in this State to allow the short-term lessors which
+21 satisfy the requirements for eligibility established by the Department
+22 to submit to the Department:
+23 (a) Applications for initial registration of vehicles added to the
+24 fleet, which must include, without limitation, the information
+25 required by NRS 482.295.
+26 (b) Applications for the renewal of the registration of vehicles in
+27 the fleet, including, without limitation, the information required by
+28 NRS 482.295.
+29 (c) Payment of the registration fees and governmental services
+30 taxes due for the initial registration and renewal of vehicles in the
+31 fleet, including, without limitation, any sales or use tax due pursuant
+32 to NRS 482.225 [.] and any fees due pursuant to section 3 of this
+33 act.
+34 2. The Department shall issue for each vehicle in the fleet of a
+35 short-term lessor that is registered pursuant to this section a:
+36 (a) Certificate of registration; and
+37 (b) Decal indicating the registration status of the vehicle
+38 pursuant to the program, which must be affixed to the license plate
+39 of each vehicle.
+40 3. A certificate of registration and decal issued pursuant to this
+41 section are valid for the vehicle until the vehicle is no longer a part
+42 of the fleet of the short-term lessor, unless the short-term lessor fails
+43 to renew the registration. The short-term lessor must not be required
+44 to display on the license plate of a vehicle registered pursuant to this
+45 section the month and year on which the registration expires.
+-
+*SB83*
+
+– 8 –
+1 4. The Department shall provide to a short-term lessor that
+2 participates in the program established pursuant to subsection 1
+3 electronic notice of the required renewal of registration for a vehicle
+4 in the fleet, which must be sent at least 30 days before payment is
+5 due. Notification sent pursuant to this subsection must include the
+6 information required pursuant to subsection 3 of NRS 482.280 for
+7 other renewals.
+8 5. A short-term lessor that participates in the program
+9 established pursuant to subsection 1 must:
+10 (a) Pay annually the renewal fees , [and] governmental services
+11 taxes and any fee pursuant to section 3 of this act required for each
+12 fleet vehicle registered in this State.
+13 (b) Upon removing a vehicle from the fleet, notify the
+14 Department.
+15 6. Any vehicle having a declared gross weight in excess of
+16 26,000 pounds is not eligible to be registered as part of a fleet
+17 pursuant to this section.
+18 7. The Department shall adopt regulations necessary to carry
+19 out the provisions of this section. The regulations must include,
+20 without limitation, the number of vehicles that a short-term lessor
+21 must possess as part of the fleet to participate in the program.
+22 Sec. 10. NRS 482.215 is hereby amended to read as follows:
+23 482.215 1. Except as otherwise provided in NRS 482.2085
+24 and 482.2155, all applications for registration, except applications
+25 for renewal of registration, must be made as provided in this section.
+26 2. Except as otherwise provided in NRS 482.294, applications
+27 for all registrations, except renewals of registration, must be made in
+28 person, if practicable, to any office or agent of the Department or to
+29 a registered dealer.
+30 3. Each application must be made upon the appropriate form
+31 furnished by the Department and contain:
+32 (a) The signature of the owner, except as otherwise provided in
+33 subsection 2 of NRS 482.294, if applicable.
+34 (b) The owner’s residential address.
+35 (c) The owner’s declaration of the county where he or she
+36 intends the vehicle to be based, unless the vehicle is deemed to have
+37 no base. The Department shall use this declaration to determine the
+38 county to which the governmental services tax is to be paid [.] and
+39 the county to which any fee is owed pursuant to section 6 of this
+40 act.
+41 (d) If required pursuant to NRS 482.2177, the mileage shown on
+42 the odometer of the vehicle at the time of application and any other
+43 information required by the Department.
+44 (e) A brief description of the vehicle to be registered, including
+45 the name of the maker, the engine, identification or serial number,
+-
+*SB83*
+
+– 9 –
+1 whether new or used, and the last license number, if known, and the
+2 state in which it was issued, and upon the registration of a new
+3 vehicle, the date of sale by the manufacturer or franchised and
+4 licensed dealer in this State for the make to be registered to the
+5 person first purchasing or operating the vehicle.
+6 (f) Except as otherwise provided in this paragraph, if the
+7 applicant is not an owner of a fleet of vehicles or a person described
+8 in subsection 5:
+9 (1) Proof satisfactory to the Department or registered dealer
+10 that the applicant carries insurance on the vehicle provided by an
+11 insurance company licensed by the Division of Insurance of the
+12 Department of Business and Industry and approved to do business in
+13 this State as required by NRS 485.185; and
+14 (2) A declaration signed by the applicant that he or she will
+15 maintain the insurance required by NRS 485.185 during the period
+16 of registration. If the application is submitted by electronic means
+17 pursuant to NRS 482.294, the applicant is not required to sign the
+18 declaration required by this subparagraph.
+19 (g) If the applicant is an owner of a fleet of vehicles or a person
+20 described in subsection 5, evidence of insurance provided by an
+21 insurance company licensed by the Division of Insurance of the
+22 Department of Business and Industry and approved to do business in
+23 this State as required by NRS 485.185:
+24 (1) In the form of a certificate of insurance on a form
+25 approved by the Commissioner of Insurance;
+26 (2) In the form of a card issued pursuant to NRS 690B.023
+27 which identifies the vehicle or the registered owner of the vehicle;
+28 or
+29 (3) In another form satisfactory to the Department, including,
+30 without limitation, an electronic format authorized by
+31 NRS 690B.023.
+32  The Department may file that evidence, return it to the applicant
+33 or otherwise dispose of it.
+34 (h) If required, evidence of the applicant’s compliance with
+35 controls over emission.
+36 (i) If the application for registration is submitted via the Internet,
+37 a statement which informs the applicant that he or she may make a
+38 nonrefundable monetary contribution of $2 for each vehicle
+39 registered for the Complete Streets Program, if any, created pursuant
+40 to NRS 244.2643, 277A.285 or 403.575, as applicable, based on the
+41 declaration made pursuant to paragraph (c). The application form
+42 must state in a clear and conspicuous manner that a contribution for
+43 a Complete Streets Program is nonrefundable and voluntary and is
+44 in addition to any fees required for registration, and must include a
+-
+*SB83*
+
+– 10 –
+1 method by which the applicant must indicate his or her intention to
+2 opt in or opt out of making such a contribution.
+3 4. The application must contain such other information as is
+4 required by the Department or registered dealer and must be
+5 accompanied by proof of ownership satisfactory to the Department.
+6 5. For purposes of the evidence required by paragraph (g) of
+7 subsection 3:
+8 (a) Vehicles which are subject to the fee for a license and the
+9 requirements of registration of the Interstate Highway User Fee
+10 Apportionment Act, and which are based in this State, may be
+11 declared as a fleet by the registered owner thereof on his or her
+12 original application for or application for renewal of a proportional
+13 registration. The owner may file a single certificate of insurance
+14 covering that fleet.
+15 (b) Other fleets composed of 10 or more vehicles based in this
+16 State or vehicles insured under a blanket policy which does not
+17 identify individual vehicles may each be declared annually as a fleet
+18 by the registered owner thereof for the purposes of an application
+19 for his or her original or any renewed registration. The owner may
+20 file a single certificate of insurance covering that fleet.
+21 (c) A person who qualifies as a self-insurer pursuant to the
+22 provisions of NRS 485.380 may file a copy of his or her certificate
+23 of self-insurance.
+24 (d) A person who qualifies for an operator’s policy of liability
+25 insurance pursuant to the provisions of NRS 485.186 and 485.3091
+26 may file or provide electronic evidence of that insurance.
+27 Sec. 11. NRS 482.260 is hereby amended to read as follows:
+28 482.260 1. When registering a vehicle, the Department and
+29 its agents or a registered dealer shall:
+30 (a) Collect the fees for license plates and registration as
+31 provided for in this chapter.
+32 (b) Collect the governmental services tax on the vehicle, as
+33 agent for the State and for the county where the applicant intends to
+34 base the vehicle for the period of registration, unless the vehicle is
+35 deemed to have no base.
+36 (c) Collect the applicable taxes imposed pursuant to chapters
+37 372, 374, 377 and 377A of NRS.
+38 (d) Collect any fee imposed pursuant to section 3 of this act by
+39 the county where the applicant intends to base the vehicle for the
+40 period of registration, if applicable.
+41 (e) Except as otherwise provided in NRS 482.2085, issue a
+42 certificate of registration.
+43 [(e)] (f) If the registration is performed by the Department, issue
+44 the regular license plate or plates.
+-
+*SB83*
+
+– 11 –
+1 [(f)] (g) If the registration is performed by a registered dealer,
+2 provide information to the owner regarding the manner in which the
+3 regular license plate or plates will be made available to the owner.
+4 2. Upon proof of ownership satisfactory to the Director or as
+5 otherwise provided in NRS 482.2605, the Director shall cause to be
+6 issued a certificate of title as provided in this chapter.
+7 3. For the purposes of subsection 2, if a manufacturer described
+8 in paragraph (a) of subsection 2 of NRS 482.36349 operates one or
+9 more of its fully autonomous vehicles for the purpose of providing
+10 delivery services, the Director shall accept as proof of ownership the
+11 manufacturer’s certificate of origin or the manufacturer’s statement
+12 of origin issued for the fully autonomous vehicle. As used in this
+13 paragraph, “fully autonomous vehicle” has the meaning ascribed to
+14 it in NRS 482A.036.
+15 4. Except as otherwise provided in NRS 371.070 and
+16 subsections 7, 8 and 9, every vehicle being registered for the first
+17 time in Nevada must be taxed for the purposes of the governmental
+18 services tax for a 12-month period.
+19 5. The Department shall deduct and withhold 2 percent of the
+20 taxes collected pursuant to paragraph (c) of subsection 1 and remit
+21 the remainder to the Department of Taxation.
+22 6. A registered dealer shall forward all fees and taxes collected
+23 for the registration of vehicles to the Department.
+24 7. A trailer being registered pursuant to NRS 482.2065 must be
+25 taxed for the purposes of the governmental services tax for a 3-year
+26 period.
+27 8. A full trailer or semitrailer being registered pursuant to
+28 subsection 3 of NRS 482.483 must be taxed for the purposes of the
+29 governmental services tax in the amount of $86. The governmental
+30 services tax paid pursuant to this subsection is nontransferable and
+31 nonrefundable.
+32 9. A moped being registered pursuant to NRS 482.2155 must
+33 be taxed for the purposes of the governmental services tax for only
+34 the 12-month period following the registration. The governmental
+35 services tax paid pursuant to this subsection is nontransferable and
+36 nonrefundable.
+37 Sec. 12. NRS 482.280 is hereby amended to read as follows:
+38 482.280 1. Except as otherwise provided in NRS 482.2155,
+39 the registration of every vehicle expires at midnight on the day
+40 specified on the receipt of registration, unless the day specified falls
+41 on a Saturday, Sunday or legal holiday. If the day specified on the
+42 receipt of registration is a Saturday, Sunday or legal holiday, the
+43 registration of the vehicle expires at midnight on the next judicial
+44 day. Except as otherwise provided in NRS 482.2085, the
+45 Department shall mail to each holder of a certificate of registration a
+-
+*SB83*
+
+– 12 –
+1 notification for renewal of registration for the following period of
+2 registration. The notifications must be mailed by the Department in
+3 sufficient time to allow all applicants to mail the notifications to the
+4 Department or to renew the certificate of registration at a kiosk or
+5 authorized inspection station or via the Internet or an interactive
+6 response system and to receive new certificates of registration and
+7 license plates, stickers, tabs or other suitable devices by mail before
+8 the expiration of their registrations. An applicant may present or
+9 submit the notification to any agent or office of the Department.
+10 2. A notification:
+11 (a) Mailed or presented to the Department or to a county
+12 assessor pursuant to the provisions of this section;
+13 (b) Submitted to the Department pursuant to NRS 482.294; or
+14 (c) Presented to an authorized inspection station or authorized
+15 station pursuant to the provisions of NRS 482.281,
+16  must include, if required, evidence of compliance with standards
+17 for the control of emissions.
+18 3. The Department shall include with each notification mailed
+19 pursuant to subsection 1:
+20 (a) The amount of the governmental services tax to be collected
+21 pursuant to the provisions of NRS 482.260.
+22 (b) The amount set forth in a notice of nonpayment filed with
+23 the Department by a local authority pursuant to NRS 484B.527.
+24 (c) A statement which informs the applicant:
+25 (1) That, pursuant to NRS 485.185, the applicant is legally
+26 required to maintain insurance during the period in which the motor
+27 vehicle is registered which must be provided by an insurance
+28 company licensed by the Division of Insurance of the Department of
+29 Business and Industry and approved to do business in this State; and
+30 (2) Of any other applicable requirements set forth in chapter
+31 485 of NRS and any regulations adopted pursuant thereto.
+32 (d) A statement which informs the applicant that, if the applicant
+33 is required to report the mileage or any other information required
+34 by the Department pursuant to NRS 482.2177, the applicant must
+35 submit to the Department the mileage shown on the odometer of the
+36 vehicle at the time of application for renewal and any other
+37 information required by the Department.
+38 (e) A statement which informs the applicant that, if the applicant
+39 renews a certificate of registration at a kiosk or via the Internet, he
+40 or she may make a nonrefundable monetary contribution of $2 for
+41 each vehicle registration renewed for the Complete Streets Program,
+42 if any, created pursuant to NRS 244.2643, 277A.285 or 403.575, as
+43 applicable, based on the declaration made pursuant to paragraph (c)
+44 of subsection 3 of NRS 482.215. The notification must state in a
+45 clear and conspicuous manner that a contribution for a Complete
+-
+*SB83*
+
+– 13 –
+1 Streets Program is nonrefundable and voluntary and is in addition to
+2 any fees required for registration.
+3 (f) The amount, if any, of the fee imposed pursuant to section
+4 3 of this act to be collected if the vehicle remains based in the
+5 same county as in the preceding period of registration.
+6 4. An application for renewal of a certificate of registration
+7 submitted at a kiosk or via the Internet must include a statement
+8 which informs the applicant that he or she may make a
+9 nonrefundable monetary contribution of $2, for each vehicle
+10 registration which is renewed at a kiosk or via the Internet, for the
+11 Complete Streets Program, if any, created pursuant to NRS
+12 244.2643, 277A.285 or 403.575, as applicable, based on the
+13 declaration made pursuant to paragraph (c) of subsection 3 of NRS
+14 482.215. The application must state in a clear and conspicuous
+15 manner that a contribution for a Complete Streets Program is
+16 nonrefundable and voluntary and is in addition to any fees required
+17 for registration, and must include a method by which the applicant
+18 must indicate his or her intention to opt in or opt out of making such
+19 a contribution.
+20 5. Except as otherwise provided in NRS 482.2918, an owner
+21 who has made proper application for renewal of registration before
+22 the expiration of the current registration but who has not received
+23 the license plate or plates or card of registration for the ensuing
+24 period of registration is entitled to operate or permit the operation of
+25 that vehicle upon the highways upon displaying thereon the license
+26 plate or plates issued for the preceding period of registration for
+27 such a time as may be prescribed by the Department as it may find
+28 necessary for the issuance of the new plate or plates or card of
+29 registration.
+30 Sec. 13. NRS 482.399 is hereby amended to read as follows:
+31 482.399 1. Upon the transfer of the ownership of or interest
+32 in any vehicle by any holder of a valid registration, or upon
+33 destruction of the vehicle, the registration expires.
+34 2. Except as otherwise provided in NRS 482.2155 and
+35 subsection 3 of NRS 482.483, the holder of the original registration
+36 may transfer the registration to another vehicle to be registered by
+37 the holder and use the same regular license plate or plates or special
+38 license plate or plates issued pursuant to NRS 482.3667 to
+39 482.3823, inclusive, or 482.384, on the vehicle from which the
+40 registration is being transferred, if the license plate or plates are
+41 appropriate for the second vehicle, upon filing an application for
+42 transfer of registration and upon paying the transfer registration fee ,
+43 any fee imposed pursuant to section 3 of this act, if applicable, and
+44 the excess, if any, of the registration fee and governmental services
+45 tax on the vehicle to which the registration is transferred over the
+-
+*SB83*
+
+– 14 –
+1 total registration fee and governmental services tax paid on all
+2 vehicles from which he or she is transferring ownership or interest.
+3 Except as otherwise provided in NRS 482.294, an application for
+4 transfer of registration must be made in person, if practicable, to any
+5 office or agent of the Department or to a registered dealer, and the
+6 license plate or plates may not be used upon a second vehicle until
+7 registration of that vehicle is complete.
+8 3. In computing the governmental services tax, the
+9 Department, its agent or the registered dealer shall credit the portion
+10 of the tax paid on the first vehicle attributable to the remainder of
+11 the current registration period or calendar year on a pro rata monthly
+12 basis against the tax due on the second vehicle or on any other
+13 vehicle of which the person is the registered owner. If any person
+14 transfers ownership or interest in two or more vehicles, the
+15 Department or the registered dealer shall credit the portion of the tax
+16 paid on all of the vehicles attributable to the remainder of the
+17 current registration period or calendar year on a pro rata monthly
+18 basis against the tax due on the vehicle to which the registration is
+19 transferred or on any other vehicle of which the person is the
+20 registered owner. The certificates of registration and unused license
+21 plates of the vehicles from which a person transfers ownership or
+22 interest must be submitted before credit is given against the tax due
+23 on the vehicle to which the registration is transferred or on any other
+24 vehicle of which the person is the registered owner.
+25 4. In computing the registration fee, the Department or its
+26 agent or the registered dealer shall credit the portion of the
+27 registration fee paid on each vehicle attributable to the remainder of
+28 the current calendar year or registration period on a pro rata basis
+29 against the registration fee due on the vehicle to which registration
+30 is transferred.
+31 5. If the amount owed on the registration fee or governmental
+32 services tax on the vehicle to which registration is transferred is less
+33 than the credit on the total registration fee or governmental services
+34 tax paid on all vehicles from which a person transfers ownership or
+35 interest, the person may apply the unused portion of the credit to the
+36 registration of any other vehicle owned by the person. Any unused
+37 portion of such a credit expires on the date the registration of the
+38 vehicle from which the person transferred the registration was due
+39 to expire.
+40 6. If the license plate or plates are not appropriate for the
+41 second vehicle, the plate or plates must be surrendered to the
+42 Department or registered dealer and an appropriate plate or plates
+43 must be issued by the Department. The Department shall not reissue
+44 the surrendered plate or plates until the next succeeding licensing
+45 period.
+-
+*SB83*
+
+– 15 –
+1 7. If application for transfer of registration is not made within
+2 60 days after the destruction or transfer of ownership of or interest
+3 in any vehicle, the license plate or plates must be surrendered to the
+4 Department on or before the 60th day for cancellation of the
+5 registration.
+6 8. Except as otherwise provided in subsection 2 of NRS
+7 371.040, NRS 482.2155, subsections 8 and 9 of NRS 482.260 and
+8 subsection 3 of NRS 482.483, if a person cancels his or her
+9 registration and surrenders to the Department the license plates for a
+10 vehicle, the Department shall:
+11 (a) In accordance with the provisions of subsection 9, issue to
+12 the person a refund of the portion of the registration fee , other than
+13 any fee imposed pursuant to section 3 of this act, and governmental
+14 services tax paid on the vehicle attributable to the remainder of the
+15 current calendar year or registration period on a pro rata basis; or
+16 (b) If the person does not qualify for a refund in accordance with
+17 the provisions of subsection 9, issue to the person a credit in the
+18 amount of the portion of the registration fee and governmental
+19 services tax paid on the vehicle attributable to the remainder of the
+20 current calendar year or registration period on a pro rata basis. Such
+21 a credit may be applied by the person to the registration of any other
+22 vehicle owned by the person. Any unused portion of the credit
+23 expires on the date the registration of the vehicle from which the
+24 person obtained a refund was due to expire.
+25 9. The Department shall issue a refund pursuant to subsection 8
+26 only if the request for a refund is made at the time the registration is
+27 cancelled and the license plates are surrendered, the person
+28 requesting the refund is a resident of Nevada, the amount eligible
+29 for refund exceeds $100, and evidence satisfactory to the
+30 Department is submitted that reasonably proves the existence of
+31 extenuating circumstances. For the purposes of this subsection, the
+32 term “extenuating circumstances” means circumstances wherein:
+33 (a) The person has recently relinquished his or her driver’s
+34 license and has sold or otherwise disposed of his or her vehicle.
+35 (b) The vehicle has been determined to be inoperable and the
+36 person does not transfer the registration to a different vehicle.
+37 (c) The owner of the vehicle is seriously ill or has died and the
+38 guardians or survivors have sold or otherwise disposed of the
+39 vehicle.
+40 (d) Any other event occurs which the Department, by regulation,
+41 has defined to constitute an “extenuating circumstance” for the
+42 purposes of this subsection.
+43 Sec. 14. NRS 373.131 is hereby amended to read as follows:
+44 373.131 1. Money for the payment of the cost of a project
+45 within the area embraced by a regional plan for transportation
+-
+*SB83*
+
+– 16 –
+1 established pursuant to NRS 277A.210 may be obtained by the
+2 issuance of revenue bonds and other revenue securities as provided
+3 in subsection 2 or, subject to any pledges, liens and other contractual
+4 limitations made pursuant to the provisions of this chapter and
+5 chapter 277A of NRS, may be obtained by direct distribution from
+6 the regional street and highway fund, except to the extent any such
+7 use is prevented by the provisions of NRS 373.150, or may be
+8 obtained both by the issuance of such securities and by such direct
+9 distribution, as the board may determine. Money for street and
+10 highway construction outside the area embraced by the plan may be
+11 distributed directly from the regional street and highway fund as
+12 provided in NRS 373.150.
+13 2. The board or, in a county whose population is 100,000 or
+14 more, a commission, may, after the enactment of any ordinance
+15 authorized or required by the provisions of NRS 373.030 or
+16 373.062, paragraph (d) of subsection 1 of NRS 373.065, paragraphs
+17 (d) to (m), inclusive, of subsection 1 of NRS 373.066 or paragraphs
+18 (d) to (m), inclusive, of subsection 1 of NRS 373.0663, or section 3
+19 of this act, issue revenue bonds and other revenue securities, on the
+20 behalf and in the name of the county or the commission, as the case
+21 may be:
+22 (a) The total of all of which, issued and outstanding at any one
+23 time, must not be in an amount requiring a total debt service in
+24 excess of the estimated receipts to be derived from the taxes
+25 imposed pursuant to the provisions of NRS 373.030 or 373.062,
+26 paragraph (d) of subsection 1 of NRS 373.065, paragraphs (d) to
+27 (m), inclusive, of subsection 1 of NRS 373.066 and paragraphs (d)
+28 to (m), inclusive, of subsection 1 of NRS 373.0663 and section 3 of
+29 this act and, with respect to notes, warrants or interim debentures
+30 described in paragraphs (a) and (b) of subsection 6, the proceeds of
+31 bonds or interim debentures;
+32 (b) Which must not be general obligations of the county or the
+33 commission or a charge on any real estate within the county; and
+34 (c) Which may be secured as to principal and interest by a
+35 pledge authorized by this chapter of the receipts from the fuel taxes
+36 designated in this chapter, except such portion of the receipts as may
+37 be required for the direct distributions authorized by NRS 373.150.
+38 3. A county or a commission as provided in subsection 2 is
+39 authorized to issue bonds or other securities without the necessity of
+40 their being authorized at any election in such manner and with such
+41 terms as provided in this chapter.
+42 4. Subject to the provisions of this chapter and chapter 277A of
+43 NRS, for any project authorized therein, the board of any county
+44 may, on the behalf and in the name of the county, or, in a county
+45 whose population is 100,000 or more, a commission may, on behalf
+-
+*SB83*
+
+– 17 –
+1 and in the name of the commission, borrow money, otherwise
+2 become obligated, and evidence obligations by the issuance of
+3 bonds and other county or commission securities, and in connection
+4 with the undertaking or project, the board or the commission, as the
+5 case may be, may otherwise proceed as provided in the Local
+6 Government Securities Law.
+7 5. All such securities constitute special obligations payable
+8 from the net receipts of the fuel taxes designated in this chapter
+9 except as otherwise provided in NRS 373.150, and the pledge of
+10 revenues to secure the payment of the securities must be limited to
+11 those net receipts.
+12 6. Except for:
+13 (a) Any notes or warrants which are funded with the proceeds of
+14 interim debentures or bonds;
+15 (b) Any interim debentures which are funded with the proceeds
+16 of bonds;
+17 (c) Any temporary bonds which are exchanged for definitive
+18 bonds;
+19 (d) Any bonds which are reissued or which are refunded; and
+20 (e) The use of any profit from any investment and reinvestment
+21 for the payment of any bonds or other securities issued pursuant to
+22 the provisions of this chapter,
+23  all bonds and other securities issued pursuant to the provisions of
+24 this chapter must be payable solely from the proceeds of fuel taxes
+25 collected by or remitted to the county pursuant to chapter 365 of
+26 NRS, as supplemented by this chapter. Receipts of the taxes levied
+27 in NRS 365.180 and 365.190 and pursuant to the provisions of
+28 paragraphs (a) and (b) of subsection 1 of NRS 373.065, paragraphs
+29 (a) and (b) of subsection 1 of NRS 373.066 and paragraphs (a) and
+30 (b) of subsection 1 of NRS 373.0663 may be used by the county for
+31 the payment of securities issued pursuant to the provisions of this
+32 chapter and may be pledged therefor. Such taxes may also be used
+33 by a commission in a county whose population is 100,000 or more
+34 for the payment of bonds or other securities issued pursuant to the
+35 provisions of this chapter and may be pledged therefor if the board
+36 of the county consents to such use. If during any period any
+37 securities payable from these tax proceeds are outstanding, the tax
+38 receipts must not be used directly for the construction, maintenance
+39 and repair of any streets, roads or other highways nor for any
+40 purchase of equipment therefor, and the receipts of the tax levied in
+41 NRS 365.190 must not be apportioned pursuant to subsection 2 of
+42 NRS 365.560 unless, at any time the tax receipts are so apportioned,
+43 provision has been made in a timely manner for the payment of such
+44 outstanding securities as to the principal of, any prior redemption
+45 premiums due in connection with, and the interest on the securities
+-
+*SB83*
+
+– 18 –
+1 as they become due, as provided in the securities, the ordinance, in
+2 the case of securities issued by a county, or the resolution, in the
+3 case of securities issued by a commission, authorizing their issuance
+4 and any other instrument appertaining to the securities.
+5 7. The ordinance, in the case of securities issued by a county,
+6 or the resolution, in the case of securities issued by a commission,
+7 authorizing the issuance of any bond or other revenue security under
+8 this section must describe the purpose for which it is issued at least
+9 in general terms and may describe the purpose in detail. This section
+10 does not require the purpose so stated to be set forth in the detail in
+11 which the project approved by the commission pursuant to
+12 subsection 2 of NRS 373.140 is stated, or prevent the modification
+13 by the board or commission, as the case may be, of details as to the
+14 purpose stated in the ordinance authorizing the issuance of any bond
+15 or other security after its issuance, subject to approval by the
+16 commission of the project as so modified, if such bond or other
+17 security is issued by the county and not the commission.
+18 8. Notwithstanding any other provision of this chapter, no
+19 commission has authority to issue bonds or other securities pursuant
+20 to this chapter unless the commission has executed an interlocal
+21 agreement with the county relating to the issuance of bonds or other
+22 securities by the commission. Any such interlocal agreement must
+23 include an acknowledgment of the authority of the commission to
+24 issue bonds and other securities and contain provisions relating to
+25 the pledge of revenues for the repayment of the bonds or other
+26 securities, the lien priority of the pledge of revenues securing the
+27 bonds or other securities, and related matters.
+28 Sec. 15. NRS 373.160 is hereby amended to read as follows:
+29 373.160 1. The ordinance or ordinances, or the resolution or
+30 resolutions, providing for the issuance of any bonds or other
+31 securities issued under this chapter payable from the receipts from
+32 the fuel excise taxes designated in this chapter , or from the fee
+33 imposed pursuant to section 3 of this act, may at the discretion of
+34 the board or, in the case of bonds or other securities issued by a
+35 commission, the commission, in addition to covenants and other
+36 provisions authorized in the Local Government Securities Law,
+37 contain covenants or other provisions as to the pledge of and the
+38 creation of a lien upon the receipts of the taxes collected for the
+39 county pursuant to the provisions of NRS 373.030 or 373.062,
+40 paragraph (d) of subsection 1 of NRS 373.065, paragraphs (d) to
+41 (m), inclusive, of subsection 1 of NRS 373.066 and paragraphs (d)
+42 to (m), inclusive, of subsection 1 of NRS 373.0663, excluding any
+43 tax proceeds to be distributed directly under the provisions of NRS
+44 373.150, or receipts of fees collected for the county pursuant to
+45 section 3 of this act or the proceeds of the bonds or other securities
+-
+*SB83*
+
+– 19 –
+1 pending their application to defray the cost of the project, or [both]
+2 all such tax proceeds , fee proceeds and security proceeds, to secure
+3 the payment of revenue bonds or other securities issued under this
+4 chapter.
+5 2. If the board or, in the case of bonds or other securities issued
+6 by a commission, the commission, determines in any ordinance or
+7 resolution authorizing the issuance of any bonds or other securities
+8 under this chapter that the proceeds of the taxes levied and collected
+9 pursuant to the provisions of NRS 373.030 or 373.062, paragraph
+10 (d) of subsection 1 of NRS 373.065, paragraphs (d) to (m),
+11 inclusive, of subsection 1 of NRS 373.066 and paragraphs (d) to
+12 (m), inclusive, of subsection 1 of NRS 373.0663 , and the proceeds
+13 of the fees imposed and collected pursuant to section 3 of this act,
+14 are sufficient to pay all bonds and securities, including the proposed
+15 issue, from the proceeds thereof, the board or, in the case of bonds
+16 or other securities issued by a commission, the commission with the
+17 consent of the board as provided in subsection 6 of NRS 373.131,
+18 may additionally secure the payment of any bonds or other
+19 securities issued pursuant to the ordinance or resolution under this
+20 chapter by a pledge of and the creation of a lien upon not only the
+21 proceeds of any fuel tax and any fee imposed pursuant to section 3
+22 of this act authorized at the time of the issuance of such securities to
+23 be used for such payment in subsection 6 of NRS 373.131, but also
+24 the proceeds of any such tax or fee thereafter authorized to be used
+25 or pledged, or used and pledged, for the payment of such securities,
+26 whether such tax or fee be levied or collected by the county, the
+27 State of Nevada, or otherwise, or be levied in at least an equivalent
+28 value in lieu of any such tax or fee existing at the time of the
+29 issuance of such securities or be levied in supplementation thereof.
+30 3. The pledges and liens authorized by subsections 1 and 2
+31 extend to the proceeds of any tax collected for use by the county on
+32 any fuel or any fee imposed pursuant to section 3 of this act so
+33 long as any bonds or other securities issued under this chapter
+34 remain outstanding and are not limited to any type or types of fuel in
+35 use when the bonds or other securities are issued.
+36 Sec. 16. This act becomes effective on July 1, 2027.
+H
+-
+*SB83*

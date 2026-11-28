@@ -1,0 +1,342 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 64
+SENATE BILL NO. 64–COMMITTEE ON
+REVENUE AND ECONOMIC DEVELOPMENT
+(ON BEHALF OF THE OFFICE OF ECONOMIC DEVELOPMENT
+IN THE OFFICE OF THE GOVERNOR)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Revenue and
+Economic Development
+SUMMARY—Revises provisions relating to transferable tax credits
+for film and other productions. (BDR 32-135)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to economic development; revising the eligibility
+requirements for transferable tax credits for film and other
+productions; revising provisions governing the calculation
+of the amount of transferable tax credits issued to an
+eligible production company; expanding the pending legal
+actions for which such transferable tax credits may be
+withheld; revising the deadline by which principal
+photography of qualified production must commence; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law establishes a program for the issuance of transferable tax credits
+2 by the Office of Economic Development to the production company of a motion
+3 picture or other qualified production, based upon qualified direct production
+4 expenditures made for the purchase of personal property or services from a Nevada
+5 business. (NRS 360.758-360.7598) Under existing law, to be eligible for the
+6 transferable tax credits, a production company is required to satisfy certain criteria,
+7 including, without limitation, providing proof satisfactory to the Office that at least
+8 60 percent of the direct production expenditures for certain phases of the
+9 production will be incurred in this State as qualified direct production expenditures.
+10 (NRS 360.759) Section 1 of this bill authorizes a production company,
+11 alternatively, to provide proof that 60 percent of the filming days of the qualified
+12 production will occur within this State.
+-
+*SB64*
+
+– 2 –
+13 Existing law further requires the production company to enter into a written
+14 agreement with the Office to include in the qualified production an indication or
+15 acknowledgment that the filming or production of the qualified production occurred
+16 within this State. (NRS 360.759) Section 1 authorizes, as an alternative, that the
+17 agreement may provide that the production company will implement a marketing
+18 strategy acceptable to the Office to publicize that the qualified production was
+19 filmed or otherwise produced in Nevada.
+20 Existing law governs the calculation of a base amount of transferable tax
+21 credits and certain additional amounts for the employment of Nevada residents in
+22 certain roles and for conducting more than 50 percent of the filming days of the
+23 qualified production in a county in which, in the preceding 2 years, qualified
+24 productions incurred less than $10,000,000 of qualified direct production
+25 expenditures. (NRS 360.7592) Section 2 of this bill increases the base amount of
+26 transferable tax credits for qualified productions from 15 percent to 20 percent of
+27 qualified direct production expenditures. Section 2 also revises the types
+28 of qualified productions which are eligible for additional amounts of transferable
+29 tax credits to include qualified productions for which more than 50 percent of the
+30 filming days of the qualified production occurred in: (1) a city whose population is
+31 less than 60,000; or (2) certain areas of a county whose population is 100,000 or
+32 more (currently Clark and Washoe Counties) within the geographic boundaries of a
+33 rural area that is at least 20 miles from any urban area, as designated by the United
+34 State Department of Agriculture. Finally, section 2 authorizes the Office to
+35 withhold transferable tax credits until any legal action in any state against the
+36 production company or involving the qualified production is resolved rather than
+37 only authorizing such action until any legal action in this State is resolved.
+38 Existing law requires the principal photography of a qualified production to
+39 begin not more than 90 days after the date on which an application for the
+40 transferable tax credits is approved. (NRS 360.7595) Section 3 of this bill extends
+41 this deadline to not more than 180 days after the application is approved.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 360.759 is hereby amended to read as follows:
+2 360.759 1. A production company that produces a qualified
+3 production in this State in whole or in part may apply to the Office
+4 of Economic Development for a certificate of eligibility for
+5 transferable tax credits for any qualified direct production
+6 expenditures. The transferable tax credits may be applied to:
+7 (a) Any tax imposed by chapters 363A and 363B of NRS;
+8 (b) The gaming license fees imposed by the provisions of
+9 NRS 463.370;
+10 (c) Any tax imposed pursuant to chapter 680B of NRS; or
+11 (d) Any combination of the fees and taxes described in
+12 paragraphs (a), (b) and (c).
+13 2. The Office may approve an application for a certificate of
+14 eligibility for transferable tax credits if the Office finds that the
+15 production company producing the qualified production qualifies for
+16 the transferable tax credits pursuant to subsection 3. If the Office
+-
+*SB64*
+
+– 3 –
+1 approves the application, the Office shall calculate the estimated
+2 amount of the transferable tax credits pursuant to NRS 360.7592,
+3 360.7593 and 360.7594.
+4 3. To be eligible for transferable tax credits pursuant to this
+5 section, a production company must:
+6 (a) Submit an application that meets the requirements of
+7 subsection 4;
+8 (b) Provide proof satisfactory to the Office that the qualified
+9 production is in the economic interest of the State;
+10 (c) Provide proof satisfactory to the Office that 70 percent or
+11 more of the funding for the qualified production has been obtained;
+12 (d) Provide proof satisfactory to the Office that at least 60
+13 percent of the [direct] :
+14 (1) Direct production expenditures for:
+15 [(1)] (I) Preproduction;
+16 [(2)] (II) Production; and
+17 [(3)] (III) If any direct production expenditures for
+18 postproduction will be incurred in this State, postproduction,
+19  of the qualified production will be incurred in this State as
+20 qualified direct production expenditures; or
+21 (2) Filming days of the qualified production will occur in
+22 this State;
+23 (e) Not later than 270 days after the completion of principal
+24 photography of the qualified production or, if any direct production
+25 expenditures for postproduction will be incurred in this State, not
+26 later than 270 days after the completion of postproduction, unless
+27 the Office agrees to extend this period by not more than 90 days,
+28 provide the Office with an audit of the qualified production that
+29 includes an itemized report of qualified direct production
+30 expenditures which:
+31 (1) Shows that the qualified production incurred qualified
+32 direct production expenditures of $500,000 or more; and
+33 (2) Is certified by an independent certified public accountant
+34 in this State who is approved by the Office;
+35 (f) Pay the cost of the audit required by paragraph (e);
+36 (g) Enter into a written agreement with the Office that requires
+37 the production company to : [include:]
+38 (1) [In] Include in the end screen credits of the qualified
+39 production, a logo of this State provided by the Office which
+40 indicates that the qualified production was filmed or otherwise
+41 produced in Nevada; or
+42 (2) If the qualified production does not have end screen
+43 credits, include another acknowledgment in the final version of the
+44 qualified production which indicates that the qualified production
+45 was filmed or otherwise produced in Nevada [;] or implement an
+-
+*SB64*
+
+– 4 –
+1 alternative marketing strategy acceptable to the Office to publicize
+2 that the qualified production was filmed or otherwise produced in
+3 Nevada; and
+4 (h) Meet any other requirements prescribed by regulation
+5 pursuant to this section.
+6 4. An application submitted pursuant to subsection 3 must
+7 contain:
+8 (a) A script, storyboard or synopsis of the qualified production;
+9 (b) The names of the production company, producer, director
+10 and proposed cast;
+11 (c) An estimated timeline to complete the qualified production;
+12 (d) A summary of the budgeted expenditures for the entire
+13 production, including projected expenditures to be incurred outside
+14 of Nevada;
+15 (e) Details regarding the financing of the project, including,
+16 without limitation, any information relating to a binding financing
+17 commitment, loan application, commitment letter or investment
+18 letter;
+19 (f) An insurance certificate, binder or quote for general liability
+20 insurance of $1,000,000 or more;
+21 (g) The business address of the production company;
+22 (h) Proof that the qualified production meets any applicable
+23 requirements relating to workers’ compensation insurance;
+24 (i) Proof that the production company has secured all licenses
+25 and registrations required to do business in each location in this
+26 State at which the qualified production will be produced; and
+27 (j) Any other information required by regulations adopted by the
+28 Office pursuant to subsection 8.
+29 5. If the Office approves an application for a certificate of
+30 eligibility for transferable tax credits pursuant to this section, the
+31 Office shall immediately forward a copy of the certificate of
+32 eligibility which identifies the estimated amount of the tax credits
+33 available pursuant to NRS 360.7592 to:
+34 (a) The applicant;
+35 (b) The Department; and
+36 (c) The Nevada Gaming Control Board.
+37 6. Within 60 business days after receipt of an audit provided by
+38 a production company pursuant to paragraph (e) of subsection 3 and
+39 any other accountings or other information required by the Office,
+40 the Office shall determine whether to certify the audit and make a
+41 final determination of whether a certificate of transferable tax
+42 credits will be issued. If the Office certifies the audit, determines
+43 that all other requirements for the transferable tax credits have been
+44 met and determines that a certificate of transferable tax credits will
+45 be issued, the Office shall notify the production company that the
+-
+*SB64*
+
+– 5 –
+1 transferable tax credits will be issued. Within 30 days after the
+2 receipt of the notice, the production company shall make an
+3 irrevocable declaration of the amount of transferable tax credits that
+4 will be applied to each fee or tax set forth in subsection 1, thereby
+5 accounting for all of the credits which will be issued. Upon receipt
+6 of the declaration, the Office shall issue to the production company
+7 a certificate of transferable tax credits in the amount approved by
+8 the Office for the fees or taxes included in the declaration of the
+9 production company. The production company shall notify the
+10 Office upon transferring any of the transferable tax credits. The
+11 Office shall notify the Department and the Nevada Gaming Control
+12 Board of all transferable tax credits issued, segregated by each fee
+13 or tax set forth in subsection 1, and the amount of any transferable
+14 tax credits transferred.
+15 7. An applicant for transferable tax credits pursuant to this
+16 section shall, upon the request of the Executive Director of the
+17 Office, furnish the Executive Director with copies of all records
+18 necessary to verify that the applicant meets the requirements of
+19 subsection 3.
+20 8. The Office:
+21 (a) Shall adopt regulations prescribing:
+22 (1) Any additional requirements to receive transferable tax
+23 credits;
+24 (2) Any additional qualified expenditures or production costs
+25 that may serve as the basis for transferable tax credits pursuant to
+26 NRS 360.7591;
+27 (3) Any additional information that must be included with an
+28 application pursuant to subsection 4;
+29 (4) The application review process;
+30 (5) Any type of qualified production which, due to obscene
+31 or sexually explicit material, is not eligible for transferable tax
+32 credits; and
+33 (6) The requirements for notice pursuant to NRS 360.7595;
+34 and
+35 (b) May adopt any other regulations that are necessary to carry
+36 out the provisions of NRS 360.758 to 360.7598, inclusive.
+37 9. The Nevada Tax Commission and the Nevada Gaming
+38 Commission:
+39 (a) Shall adopt regulations prescribing the manner in which
+40 transferable tax credits will be administered.
+41 (b) May adopt any other regulations that are necessary to carry
+42 out the provisions of NRS 360.758 to 360.7598, inclusive.
+43 Sec. 2. NRS 360.7592 is hereby amended to read as follows:
+44 360.7592 1. Except as otherwise provided in subsection 4
+45 and NRS 360.7593 and 360.7594, the base amount of transferable
+-
+*SB64*
+
+– 6 –
+1 tax credits issued to an eligible production company pursuant to
+2 NRS 360.759 must equal [15] 20 percent of the qualified direct
+3 production expenditures.
+4 2. Except as otherwise provided in subsections 3 and 4 and
+5 NRS 360.7594, in addition to the base amount calculated pursuant
+6 to subsection 1, transferable tax credits issued to an eligible
+7 production company pursuant to NRS 360.759 must include credits
+8 in an amount equal to:
+9 (a) An additional 5 percent of the qualified direct production
+10 expenditures if more than 50 percent of the below-the-line personnel
+11 of the qualified production are Nevada residents; and
+12 (b) An additional 5 percent of the qualified direct production
+13 expenditures if more than 50 percent of the filming days of the
+14 qualified production occurred in [a] :
+15 (1) A county in this State in which, in each of the 2 years
+16 immediately preceding the date of application, qualified productions
+17 incurred less than $10,000,000 of qualified direct production
+18 expenditures [.] ;
+19 (2) An area of a county whose population is 100,000 or
+20 more that is located within the geographic boundaries of an area
+21 that is designated as rural by the United States Department of
+22 Agriculture and at least 20 miles outside of the geographic
+23 boundaries of an area designated as urban by the United States
+24 Department of Agriculture; or
+25 (3) A city whose population is less than 60,000.
+26 3. For the purposes of paragraph (a) of subsection 2:
+27 (a) Except as otherwise provided in paragraph (b) of this
+28 subsection, the percentage of the below-the-line personnel who are
+29 Nevada residents must be determined by dividing the number of
+30 workdays worked by Nevada residents by the number of workdays
+31 worked by all below-the-line personnel.
+32 (b) Any work performed by an extra must not be considered in
+33 determining the percentage of the below-the-line personnel who are
+34 Nevada residents.
+35 4. The Office may:
+36 (a) Reduce the cumulative amount of transferable tax credits that
+37 are calculated pursuant to this section by an amount equal to any
+38 damages incurred by the State or any political subdivision of the
+39 State as a result of a qualified production that is produced in this
+40 State; or
+41 (b) Withhold the transferable tax credits, in whole or in part:
+42 (1) Until any pending legal action [in this State] against a
+43 production company or involving a qualified production is resolved.
+44 (2) If a production company violates any state or local law.
+-
+*SB64*
+
+– 7 –
+1 (3) If a production company is found to have submitted any
+2 false statement, representation or certification in any document
+3 submitted for the purpose of obtaining transferable tax credits.
+4 Sec. 3. NRS 360.7595 is hereby amended to read as follows:
+5 360.7595 1. If the Office of Economic Development receives
+6 an application for transferable tax credits pursuant to NRS 360.759,
+7 the Office shall, not later than 10 days before a hearing on the
+8 application, provide notice of the hearing to:
+9 (a) The applicant;
+10 (b) The Department; and
+11 (c) The Nevada Gaming Control Board.
+12 2. The notice required by this section must set forth the date,
+13 time and location of the hearing on the application. The date of the
+14 hearing must be not later than 60 days after the Office receives the
+15 completed application.
+16 3. The Office shall issue a decision on the application not later
+17 than 30 days after the conclusion of the hearing on the application.
+18 4. Except as otherwise provided in this subsection, if the
+19 application is approved, principal photography of the qualified
+20 production must begin not more than [90] 180 days after the date on
+21 which the decision on the application is issued. The Office of
+22 Economic Development:
+23 (a) Shall prescribe by regulation the procedure for determining
+24 the date of commencement of qualified productions that do not
+25 include photography for the purposes of this section.
+26 (b) May extend by not more than 90 days the period otherwise
+27 prescribed by this subsection.
+28 5. A production company that produces a qualified production
+29 shall submit the audit required by NRS 360.759 and all other
+30 required information to the Office and the Department within the
+31 time required by paragraph (e) of subsection 3 of NRS 360.759.
+32 Production of the qualified production must be completed within 18
+33 months after the date of commencement of principal photography. If
+34 the Office or the Department determines that information submitted
+35 pursuant to this subsection is incomplete, the production company
+36 shall, not later than 30 days after receiving notice that the
+37 information is incomplete, provide to the Office or the Department,
+38 as applicable, all additional information required by the Office or
+39 the Department.
+40 6. The Office shall give priority to the approval and processing
+41 of an application relating to a qualified production that promotes
+42 tourism in the State of Nevada.
+43 Sec. 4. This act becomes effective on July 1, 2027.
+H
+-
+*SB64*

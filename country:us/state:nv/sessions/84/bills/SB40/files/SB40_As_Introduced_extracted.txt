@@ -1,0 +1,2016 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 40
+SENATE BILL NO. 40–SENATOR DALY
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to the use of apprentices
+on certain construction projects. (BDR 28-78)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: May have Fiscal
+Impact.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to apprentices; requiring the use of apprentices on
+certain construction projects that are not public works or
+are not part of a contract to which a public body of this
+State is a party; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets forth general provisions applicable to public works, including
+2 provisions requiring: (1) the payment of prevailing wage on public works; and (2)
+3 the use of apprentices on public works. (NRS 338.01165, 338.013-338.090)
+4 Existing law further makes the prevailing wage requirements applicable to certain
+5 construction projects that are not: (1) public works; or (2) part of a contract to
+6 which a public body of this State is a party. (NRS 226.826, 244.286, 244A.058,
+7 244A.763, 268.568, 271.710, 271.800, 271A.130, 277B.399, 278C.240, 279.500,
+8 318.140, 318.144, 321.416, 332.390, 333A.120, 338.0182, 338.075, 349.670,
+9 349.956, 349.981, 350.091, 353.545, 353.590, 354.745, 379.025, 379.105,
+10 388A.635, 408.3886, 414.460, 543.545; Las Vegas City Charter § 2.145; Boulder
+11 City Bypass Toll Road Demonstration Project Act § 47; Interstate 80 Progressive
+12 Design-Build Project Act § 12; Reno-Tahoe Airport Auth. Act § 9.5; Southern
+13 Nevada Tourism Improvements Act § 48; Tahoe-Douglas Visitor’s Auth. Act § 33)
+14 Sections 2-38 of this bill apply the requirements for the use of apprentices on
+15 public works to such construction projects.
+16 Existing law exempts from certain provisions of law governing public works, a
+17 contract under which a private developer constructs a water or sewer line extension
+18 and any related appurtenances that qualify as a public work if the developer is not
+19 responsible for paying the initial construction costs of the project. However,
+20 existing law applies the requirements for the payment of prevailing wage to such
+21 contracts. (NRS 338.0115) Section 1 of this bill also applies the requirements for
+22 the use of apprentices on public works to such contracts.
+-
+*SB40*
+
+– 2 –
+23 Section 39 of this bill requires each agency and governing body whose
+24 regulations or ordinances, as applicable, conflict or are inconsistent with the
+25 provisions of sections 1-38 to revise such regulations or ordinances to conform
+26 with those provisions.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 338.0115 is hereby amended to read as
+2 follows:
+3 338.0115 1. Except as otherwise provided in subsection 2,
+4 the provisions of this chapter and chapters 332 and 339 of NRS do
+5 not apply to a contract under which a private developer, for the
+6 benefit of a private development, constructs a water or sewer line
+7 extension and any related appurtenances:
+8 (a) Which qualify as a public work pursuant to NRS 338.010;
+9 and
+10 (b) For which the developer will receive a monetary contribution
+11 or refund from a public body as reimbursement for a portion of the
+12 costs of the project.
+13 2. If, pursuant to the provisions of such a contract, the
+14 developer is not responsible for paying all of the initial construction
+15 costs of the project, the provisions of NRS 338.01165, 338.0117,
+16 338.013 to 338.090, inclusive, and 338.1373 to 338.148, inclusive,
+17 apply to the contract.
+18 Sec. 2. NRS 338.0182 is hereby amended to read as follows:
+19 338.0182 1. Except as otherwise provided in subsection 2,
+20 the provisions of NRS 338.01165 and 338.013 to 338.090,
+21 inclusive, apply to any contract for construction work awarded by a
+22 public utility to a contractor or subcontractor on a significant
+23 operational or capital requirement project when the construction
+24 work does not qualify as a public work as defined in NRS 338.010.
+25 2. The provisions of subsection 1 do not apply to a contract
+26 awarded by an electric utility where the primary construction work
+27 will be performed by a contractor with:
+28 (a) A collective bargaining agreement;
+29 (b) A project labor agreement; or
+30 (c) A worksite agreement that provides for the construction of a
+31 significant operational or capital requirement project, or for the
+32 maintenance of, or other ongoing work to be performed upon
+33 completion of, a significant operational or capital requirement
+34 project.
+35 3. As used in this section:
+36 (a) “Electric utility” has the meaning ascribed to it in
+37 NRS 704.7571.
+-
+*SB40*
+
+– 3 –
+1 (b) “Public utility” means a utility that purchases natural gas for
+2 retail or an electric utility.
+3 (c) “Significant operational or capital requirement project”
+4 means:
+5 (1) The replacement of a natural gas pipeline approved in a
+6 plan submitted pursuant to NRS 704.991; or
+7 (2) The construction of a new generation electric utility
+8 facility of not less than 50 megawatts and that is approved in a plan
+9 submitted pursuant to NRS 704.741.
+10 Sec. 3. NRS 338.075 is hereby amended to read as follows:
+11 338.075 The provisions of NRS 338.01165 and 338.020 to
+12 338.090, inclusive, apply to any contract for construction work of
+13 the Nevada System of Higher Education for which the estimated
+14 cost exceeds $100,000 even if the construction work does not
+15 qualify as a public work, as defined in NRS 338.010.
+16 Sec. 4. NRS 226.826 is hereby amended to read as follows:
+17 226.826 1. To the extent possible, the provisions of NRS
+18 226.700 to 226.832, inclusive, are intended to supplement other
+19 statutory provisions governing the development, construction,
+20 repair, improvement, maintenance, decommissioning, operation and
+21 ownership of transportation facilities, utility infrastructure, water
+22 and wastewater infrastructure, renewable energy infrastructure,
+23 recycling and sustainability infrastructure, digital infrastructure, K-
+24 12 school facilities, social infrastructure or other infrastructure
+25 related to economic development and the issuance of bonds and
+26 other securities by this State or a political subdivision thereof, and
+27 such other provisions must be given effect to the extent that those
+28 provisions do not conflict with the provisions of NRS 226.700 to
+29 226.832, inclusive. If there is a conflict between such other
+30 provisions and the provisions of NRS 226.700 to 226.832, inclusive,
+31 the provisions of NRS 226.700 to 226.832, inclusive, control.
+32 2. The provisions of NRS 338.01165 and 338.013 to 338.090,
+33 inclusive, apply to any contract for construction work on a qualified
+34 project if all or part of the costs of the qualified project are paid for
+35 using a loan or other financial assistance from the Bank. The Bank,
+36 the qualified borrower, any contractor who is awarded a contract or
+37 enters into an agreement to perform construction work on the
+38 qualified project, and any subcontractor who performs any portion
+39 of the construction work shall comply with the provisions of NRS
+40 338.01165 and 338.013 to 338.090, inclusive, in the same manner
+41 as if a public body had undertaken the qualified project or had
+42 awarded the contract.
+43 Sec. 5. NRS 244.286 is hereby amended to read as follows:
+44 244.286 1. The board of county commissioners of any county
+45 may enter into an agreement with a person whereby the person
+-
+*SB40*
+
+– 4 –
+1 agrees to construct or remodel a building or facility according to
+2 specifications adopted by the board of county commissioners and
+3 thereupon enter into a lease or a lease-purchase agreement with the
+4 board of county commissioners for that building or facility.
+5 2. The board of county commissioners may convey property to
+6 a person where the purpose of the conveyance is the entering into of
+7 an agreement contemplated by subsection 1.
+8 3. The person who enters into an agreement for the actual
+9 construction or remodeling of a building or facility pursuant to
+10 subsection 1 shall include in the agreement the contractual
+11 provisions and stipulations that are required to be included in a
+12 contract for a public work pursuant to the provisions of NRS
+13 338.01165 and 338.013 to 338.090, inclusive.
+14 4. The board of county commissioners, the contractor who is
+15 awarded the contract or entered into the agreement to perform the
+16 construction or remodeling and any subcontractor on the project
+17 shall comply with the provisions of NRS 338.01165 and 338.013 to
+18 338.090, inclusive, in the same manner as if the board of county
+19 commissioners had undertaken the project or had awarded the
+20 contract.
+21 Sec. 6. NRS 244A.058 is hereby amended to read as follows:
+22 244A.058 1. A board that has adopted an ordinance imposing
+23 a fee pursuant to NRS 244A.810 may, on behalf of the county and in
+24 its name:
+25 (a) Acquire, lease, improve, equip, operate and maintain within
+26 the county a minor league baseball stadium project.
+27 (b) Subject to the provisions of chapter 350 of NRS, issue
+28 revenue bonds of the county to acquire, lease, improve or equip, or
+29 any combination thereof, within the county a minor league baseball
+30 stadium project.
+31 2. Bonds issued pursuant to this section must be payable from
+32 the proceeds of the fee imposed by the county pursuant to NRS
+33 244A.810 and may be additionally secured by and payable from the
+34 gross or net revenues of the minor league baseball stadium project,
+35 including, without limitation, amounts received from any minor
+36 league baseball team pursuant to a contract with that team, fees,
+37 rates and charges for the use of the stadium by a minor league
+38 baseball team or any other uses of the stadium, and related uses,
+39 including, without limitation, parking and concessions, surcharges
+40 on tickets in an amount approved by the board, grants, whether
+41 conditional or unconditional, made for the payment of debt service
+42 or otherwise for the purposes of the minor league baseball stadium
+43 project, and any and all other sources of revenue attributable to the
+44 minor league baseball stadium project as provided by the board in
+-
+*SB40*
+
+– 5 –
+1 the ordinance authorizing the issuance of bonds or any instrument
+2 supplemental or appertaining thereto.
+3 3. The provisions of chapters 332, 338 and 339 of NRS do not
+4 apply to a contract entered into by a county and a private developer
+5 pursuant to which the private developer constructs a minor league
+6 baseball stadium project, except that the contract must include a
+7 provision stating that the requirements of NRS 338.01165 and
+8 338.013 to 338.090, inclusive, apply to any construction work to be
+9 performed under the contract. The board, the private developer and
+10 any contractor and subcontractor on the minor league baseball
+11 stadium project shall comply with the provisions of NRS 338.01165
+12 and 338.013 to 338.090, inclusive, in the same manner as if the
+13 board had undertaken the minor league baseball stadium project or
+14 had awarded the contract.
+15 Sec. 7. NRS 244A.763 is hereby amended to read as follows:
+16 244A.763 1. NRS 244A.669 to 244A.763, inclusive, without
+17 reference to other statutes of this State, constitute full authority for
+18 the exercise of powers granted in those sections, including, but not
+19 limited to, the authorization and issuance of bonds.
+20 2. No other act or law with regard to the authorization or
+21 issuance of bonds that provides for an election, requires an approval,
+22 or in any way impedes or restricts the carrying out of the acts
+23 authorized in NRS 244A.669 to 244A.763, inclusive, to be done,
+24 applies to any proceedings taken or acts done pursuant to those
+25 sections, except for laws to which reference is expressly made in
+26 those sections or by necessary implication of those sections.
+27 3. The provisions of no other law, either general or local,
+28 except as provided in NRS 244A.669 to 244A.763, inclusive, apply
+29 to the doing of the things authorized in those sections to be done,
+30 and no board, agency, bureau, commission or official not designated
+31 in those sections has any authority or jurisdiction over the doing of
+32 any of the acts authorized in those sections to be done, except:
+33 (a) As otherwise provided in those sections.
+34 (b) That a project for the generation and transmission of
+35 electricity is subject to review and approval by the state regulatory
+36 agencies which have jurisdiction of the matters involved, including,
+37 without limitation, the Public Utilities Commission of Nevada, the
+38 State Environmental Commission and the State Department of
+39 Conservation and Natural Resources.
+40 4. No notice, consent or approval by any public body or officer
+41 thereof may be required as a prerequisite to the sale or issuance of
+42 any bonds, the making of any contract or lease, or the exercise of
+43 any other power under NRS 244A.669 to 244A.763, inclusive,
+44 except as provided in those sections.
+-
+*SB40*
+
+– 6 –
+1 5. A project is not subject to any requirements relating to
+2 public buildings, structures, ground works or improvements
+3 imposed by the statutes of this State or any other similar
+4 requirements which may be lawfully waived by this section, and any
+5 requirement of competitive bidding or other restriction imposed on
+6 the procedure for award of contracts for such purpose or the lease,
+7 sale or other disposition of property of the counties is not applicable
+8 to any action taken pursuant to NRS 244A.669 to 244A.763,
+9 inclusive, except that the provisions of NRS 338.01165 and 338.013
+10 to 338.090, inclusive, apply to any contract for new construction,
+11 repair or reconstruction for which tentative approval for financing is
+12 granted on or after January 1, 1992, by the county for work to be
+13 done in a project. The board of county commissioners, the lessee,
+14 purchaser or obligor or designee thereof, any contractor who is
+15 awarded a contract or entered into an agreement to perform the
+16 construction, repair or reconstruction and any subcontractor who
+17 performs any portion of the construction, repair or reconstruction
+18 shall comply with the provisions of NRS 338.01165 and 338.013 to
+19 338.090, inclusive, in the same manner as if the board of county
+20 commissioners had undertaken the project or had awarded the
+21 contract.
+22 6. Any bank or trust company located within or without this
+23 State may be appointed and act as a trustee with respect to bonds
+24 issued and projects financed pursuant to NRS 244A.669 to
+25 244A.763, inclusive, without the necessity of associating with any
+26 other person or entity as cofiduciary except that such association is
+27 not prohibited.
+28 7. The powers conferred by NRS 244A.669 to 244A.763,
+29 inclusive, are in addition and supplemental to, and not in
+30 substitution for, and the limitations imposed by those sections do
+31 not affect the powers conferred by any other law.
+32 8. No part of NRS 244A.669 to 244A.763, inclusive, repeals or
+33 affects any other law or part thereof, except to the extent that those
+34 sections are inconsistent with any other law, it being intended that
+35 those sections provide a separate method of accomplishing its
+36 objectives, and not an exclusive one.
+37 Sec. 8. NRS 268.568 is hereby amended to read as follows:
+38 268.568 1. NRS 268.512 to 268.568, inclusive, without
+39 reference to other statutes of the State, constitute full authority for
+40 the exercise of powers granted in those sections, including, but not
+41 limited to, the authorization and issuance of bonds.
+42 2. No other act or law with regard to the authorization or
+43 issuance of bonds that provides for an election, requires an approval,
+44 or in any way impedes or restricts the carrying out of the acts
+45 authorized in NRS 268.512 to 268.568, inclusive, to be done,
+-
+*SB40*
+
+– 7 –
+1 including, without limitation, the charter of any city, applies to any
+2 proceedings taken or acts done pursuant to those sections, except for
+3 laws to which reference is expressly made in those sections.
+4 3. The provisions of no other law, either general or local,
+5 except as provided in NRS 268.512 to 268.568, inclusive, apply to
+6 the doing of the things authorized in NRS 268.512 to 268.568,
+7 inclusive, to be done, and no board, agency, bureau, commission or
+8 official not designated in those sections has any authority or
+9 jurisdiction over the doing of any of the acts authorized in those
+10 sections to be done, except as otherwise provided in those sections.
+11 4. No notice, consent or approval by any public body or officer
+12 thereof may be required as a prerequisite to the sale or issuance of
+13 any bonds, the making of any contract or lease, or the exercise of
+14 any other power under NRS 268.512 to 268.568, inclusive, except
+15 as provided in those sections.
+16 5. A project is not subject to any requirements relating to
+17 public buildings, structures, ground works or improvements
+18 imposed by the statutes of this state or any other similar
+19 requirements which may be lawfully waived by this section, and any
+20 requirement of competitive bidding or other restriction imposed on
+21 the procedure for award of contracts for such purpose or the lease,
+22 sale or other disposition of property of the cities is not applicable to
+23 any action taken pursuant to NRS 268.512 to 268.568, inclusive,
+24 except that the provisions of NRS 338.01165 and 338.013 to
+25 338.090, inclusive, apply to any contract for new construction,
+26 repair or reconstruction for which tentative approval for financing is
+27 granted on or after January 1, 1992, by the city for work to be done
+28 in a project. The governing body, the lessee, purchaser or obligor or
+29 designee thereof, any contractor who is awarded a contract or enters
+30 into an agreement to perform the construction, repair or
+31 reconstruction in a project and any subcontractor who performs any
+32 portion of the construction, repair or reconstruction in a project shall
+33 comply with the provisions of NRS 338.01165 and 338.013 to
+34 338.090, inclusive, in the same manner as if the governing body had
+35 undertaken the project or had awarded the contract.
+36 6. Notwithstanding the provisions of NRS 662.245 or any other
+37 specific statute to the contrary, any bank or trust company located
+38 within or without this state may be appointed and act as a trustee
+39 with respect to bonds issued and projects financed pursuant to NRS
+40 268.512 to 268.568, inclusive, without meeting the qualifications set
+41 forth in NRS 662.245.
+42 7. The powers conferred by NRS 268.512 to 268.568,
+43 inclusive, are in addition and supplemental to, and not in
+44 substitution for, and the limitations imposed by those sections do
+45 not affect the powers conferred by, any other law.
+-
+*SB40*
+
+– 8 –
+1 8. No part of NRS 268.512 to 268.568, inclusive, repeals or
+2 affects any other law or part thereof, except to the extent that those
+3 sections are inconsistent with any other law, it being intended that
+4 those sections provide a separate method of accomplishing its
+5 objectives, and not an exclusive one.
+6 Sec. 9. NRS 271.710 is hereby amended to read as follows:
+7 271.710 1. A governing body may adopt an ordinance
+8 pursuant to NRS 271.325 creating a district and ordering a project to
+9 be acquired or improved and may contract with a person to construct
+10 or improve a project, issue bonds or otherwise finance the cost of
+11 the project and levy assessments, without complying with the
+12 provisions of NRS 271.305 to 271.320, inclusive, 271.330 to
+13 271.345, inclusive, 271.380 and 271.385 and, except as otherwise
+14 provided in this section, the provisions of any law requiring public
+15 bidding or otherwise imposing requirements on any public contract,
+16 project, works or improvements, including, without limitation,
+17 chapters 332, 338 and 339 of NRS, if the governing body has
+18 entered into a written agreement with the owners of all of the
+19 assessable property within the district which states that:
+20 (a) The governing body agrees to enter into a contract for the
+21 acquisition, construction or improvement of the project or projects
+22 in the district which includes:
+23 (1) A provision stating that the requirements of NRS
+24 338.01165 and 338.013 to 338.090, inclusive, apply to any
+25 construction work to be performed under the contract; and
+26 (2) The price, stated as a lump sum or as unit prices, which
+27 the governing body agrees to pay for the project if the project meets
+28 all requirements and specifications in the contract.
+29 (b) The owners of the assessable property agree that if the rate
+30 of interest on any assessment levied for the district is determined
+31 from time to time as provided in NRS 271.487, the owners will
+32 provide written notice to the governing body in a timely manner
+33 when a parcel of the assessable property in the district is sold to a
+34 person who intends to occupy a dwelling unit on the parcel as his or
+35 her residence.
+36 (c) The owners of the assessable property agree that the
+37 governing body may create the district, levy the assessments and for
+38 all other purposes relating to the district proceed pursuant to the
+39 provisions of this section.
+40 2. If an ordinance is adopted and the agreement entered into
+41 pursuant to subsection 1 so states:
+42 (a) The governing body may amend the ordinance creating the
+43 district, change the assessment roll and redistribute the assessments
+44 required by NRS 271.390 in the same manner in which these actions
+45 were originally taken to add additional property to the district. The
+-
+*SB40*
+
+– 9 –
+1 assessments may be redistributed between the assessable property
+2 originally in the district and the additional assessable property if:
+3 (1) The owners of additional assessable property also consent
+4 in writing to inclusion of their property in the district and to the
+5 amount of the assessment against their property; and
+6 (2) The redistribution of the assessments is not prohibited by
+7 any covenants made for the benefit of the owners of any bonds or
+8 interim warrants issued for the district.
+9 (b) The governing body may amend the ordinance creating the
+10 district, change the assessment roll and redistribute the assessments
+11 required by NRS 271.390 in the same manner in which these actions
+12 were originally taken to remove assessable property from the
+13 district. The assessments may be redistributed among the assessable
+14 property remaining in the district if:
+15 (1) The owners of the remaining assessable property consent
+16 in writing to the amount of the revised assessment on their property;
+17 and
+18 (2) The redistribution of the assessments is not prohibited by
+19 any covenants made for the benefit of the owners of any bonds or
+20 interim warrants issued for the district.
+21 (c) The governing body may adopt any ordinance pertaining to
+22 the district including the ordinance creating the district required by
+23 NRS 271.325, the ordinance authorizing interim warrants required
+24 by NRS 271.355, the ordinance levying assessments required by
+25 NRS 271.390, the ordinance authorizing bonds required by NRS
+26 271.475 or any ordinance amending those ordinances after a single
+27 reading and without holding a hearing thereon, as if an emergency
+28 exists, upon an affirmative vote of not less than two-thirds of all
+29 voting members of the governing body, excluding from any
+30 computation any vacancy on the governing body and any members
+31 thereon who may vote to break a tie vote, and provide that the
+32 ordinances become effective at the time an emergency ordinance
+33 would have become effective. The provisions of NRS 271.308 do
+34 not apply to any such ordinance.
+35 (d) The governing body may provide for a reserve fund, letter of
+36 credit, surety bond or other collateral for payment of any interim
+37 warrants or bonds issued for the district and include all or any
+38 portion of the costs thereof in the amounts assessed against the
+39 property in the district and in the amount of bonds issued for the
+40 district. The governing body may provide for the disposition of
+41 interest earned on the reserve fund and other bond proceeds, for
+42 the disposition of unexpended bond proceeds after completion of the
+43 project and for the disposition of the unexpended balance in the
+44 reserve fund after payment in full of the bonds for the district.
+-
+*SB40*
+
+– 10 –
+1 3. If the governing body of a municipality forms a district
+2 pursuant to the provisions of this section, the governing body:
+3 (a) Is not required to adopt the resolutions required pursuant to
+4 the provisions of NRS 271.280, 271.310, 271.360 and 271.390.
+5 (b) Shall be deemed to have adopted the resolution required
+6 pursuant to the provisions of NRS 271.325 if the plans and
+7 specifications are sufficiently specific to allow a competent
+8 contractor with the assistance of a competent engineer to estimate
+9 the cost of constructing the project and to construct the project.
+10 4. The governing body, the owners of the assessable property,
+11 any contractor who is awarded a contract or enters into an
+12 agreement to perform the construction work on a project pursuant to
+13 this section, and any subcontractor who performs any portion of the
+14 construction work on the project shall comply with the provisions of
+15 NRS 338.01165 and 338.013 to 338.090, inclusive, in the same
+16 manner as if the governing body had undertaken the project or had
+17 awarded the contract.
+18 Sec. 10. NRS 271.800 is hereby amended to read as follows:
+19 271.800 1. A governing body may, pursuant to NRS 271.275
+20 or 271.710, establish a district to finance an underground conversion
+21 project. Before the governing body may adopt an ordinance
+22 pursuant to NRS 271.325 to establish such a district, each service
+23 provider that owns the overhead service facilities to be converted to
+24 underground facilities must submit its written approval of the
+25 project to the governing body. The governing body shall not
+26 establish a district to finance an underground conversion project
+27 without receiving the written approval of each such service provider
+28 pursuant to this subsection.
+29 2. Before initiating the establishment of a district pursuant to
+30 this section, the governing body must request in writing and receive
+31 from each service provider that owns the overhead service facilities
+32 to be converted in the proposed improvement district a written
+33 estimate of the cost to convert those facilities to underground
+34 facilities. The service provider shall provide its estimate of the cost
+35 of the conversion to the governing body not later than 120 days after
+36 the service provider receives the request from the governing body.
+37 3. If a district already exists for the location for which the
+38 underground conversion project is proposed, the governing body
+39 may, pursuant to NRS 271.295, combine the underground
+40 conversion project with other projects in that district.
+41 4. An underground conversion project must be constructed by
+42 one or more of the service providers that own the overhead service
+43 facilities to be converted, pursuant to a written agreement between
+44 the governing body and each service provider that will engage in the
+45 construction. Such a project must be constructed in accordance with
+-
+*SB40*
+
+– 11 –
+1 the standard underground practices and procedures approved by the
+2 Public Utilities Commission of Nevada.
+3 5. The provisions of any law requiring public bidding or
+4 otherwise imposing requirements on any public contract, project,
+5 works or improvements, including, without limitation, the
+6 provisions of chapters 332, 338 and 339 of NRS, do not apply to a
+7 contract entered into by a municipality and a service provider
+8 pursuant to this section, except that the contract must include a
+9 provision stating that the requirements of NRS 338.01165 and
+10 338.013 to 338.090, inclusive, apply to any construction work to be
+11 performed under the contract. The governing body, the service
+12 provider, any contractor who is awarded a contract or enters into an
+13 agreement to perform the construction work on an underground
+14 conversion project, and any subcontractor who performs any portion
+15 of the construction work on an underground conversion project shall
+16 comply with the provisions of NRS 338.01165 and 338.013 to
+17 338.090, inclusive, in the same manner as if the governing body had
+18 undertaken the underground conversion project or had awarded the
+19 contract.
+20 6. Construction on an underground conversion project
+21 approved pursuant to this chapter may not commence until:
+22 (a) An ordinance creating a district is adopted pursuant to
+23 NRS 271.325;
+24 (b) The time for filing an appeal pursuant to NRS 271.315 has
+25 expired, or if such an appeal has been timely filed, a final,
+26 nonappealable judgment upholding the validity of the ordinance has
+27 been rendered;
+28 (c) Arrangements for the financing of the construction have been
+29 completed through the issuance of bonds or interim warrants; and
+30 (d) The service provider has obtained all applicable permits,
+31 easements and licenses necessary to convert the facilities.
+32 Sec. 11. NRS 271A.130 is hereby amended to read as follows:
+33 271A.130 1. Except as otherwise provided in this section and
+34 NRS 271A.140 and notwithstanding any other law to the contrary,
+35 any contract or other agreement relating to or providing for the
+36 construction, improvement, repair, demolition, reconstruction, other
+37 acquisition, equipment, operation or maintenance of any project
+38 financed in whole or in part pursuant to this chapter is exempt from
+39 any law requiring competitive bidding or otherwise specifying
+40 procedures for the award of contracts for construction or other
+41 contracts, or specifying procedures for the procurement of goods or
+42 services. The governing body of the municipality shall require a
+43 quarterly report on the demography of the workers employed by any
+44 contractor or subcontractor for each such project.
+-
+*SB40*
+
+– 12 –
+1 2. The provisions of subsection 1 do not apply to any project
+2 which is constructed or maintained by a governmental entity on any
+3 property while the governmental entity owns that property.
+4 3. Except as otherwise provided in subsection 4, a person who
+5 enters into any contract or other agreement for the construction,
+6 improvement, repair, demolition or reconstruction of any project
+7 that is paid for in whole or in part:
+8 (a) From the proceeds of bonds or notes issued pursuant to
+9 paragraph (a) of subsection 1 of NRS 271A.120; or
+10 (b) Pursuant to an agreement for reimbursement entered into
+11 pursuant to paragraph (b) of subsection 1 of NRS 271A.120,
+12  shall include in the contract or other agreement the contractual
+13 provisions and stipulations that are required to be included in a
+14 contract for a public work pursuant to the provisions of NRS
+15 338.01165 and 338.013 to 338.090, inclusive. The governing body
+16 of the municipality, the contractor who is awarded the contract or
+17 enters into the agreement to perform the construction, improvement,
+18 repair, demolition or reconstruction, and any subcontractor who
+19 performs any portion of the contract or agreement shall comply with
+20 the provisions of NRS 338.01165 and 338.013 to 338.090,
+21 inclusive, in the same manner as if the governing body of the
+22 municipality had undertaken the project or had awarded the
+23 contract.
+24 4. The provisions of subsection 3 do not apply to a contract or
+25 other agreement for the construction, improvement, repair,
+26 demolition or reconstruction of any improvement to a building
+27 leased to a tenant that is paid for, in whole or in part, or which
+28 benefits from the proceeds of bonds or notes issued pursuant to
+29 paragraph (a) of subsection 1 of NRS 271A.120 or pursuant to an
+30 agreement for reimbursement entered into pursuant to paragraph (b)
+31 of subsection 1 of NRS 271A.120 and which is entered into after
+32 completion of the original construction:
+33 (a) For any subsequent improvement to the building by the
+34 original tenant or a subsequent tenant.
+35 (b) For any improvement to the building by the original tenant
+36 which is undertaken more than 60 months after the building is first
+37 made available for lease.
+38 5. The provisions of NRS 338.01165 and 338.013 to 338.090,
+39 inclusive, apply to a contract or other agreement for the construction
+40 of, improvement of, repair to, demolition of or reconstruction of an
+41 improvement to any building that will be leased to a tenant who has
+42 entered into an agreement to receive financing or reimbursement
+43 pursuant to NRS 271A.120. The owner of the building or proposed
+44 building and the contractor who is awarded the contract or enters
+45 into the agreement to perform the construction, improvement, repair,
+-
+*SB40*
+
+– 13 –
+1 demolition or reconstruction shall include in the contract or other
+2 agreement the contractual provisions and stipulations that are
+3 required to be included in a contract for a public work pursuant to
+4 the provisions of NRS 338.01165 and 338.013 to 338.090,
+5 inclusive. The owner of the building or proposed building and the
+6 contractor who is awarded the contract or enters into the agreement
+7 to perform the construction, improvement, repair, demolition or
+8 reconstruction, and any subcontractor who performs any portion of
+9 the contract or agreement, shall comply with the provisions of NRS
+10 338.01165 and 338.013 to 338.090, inclusive, in the same manner
+11 as if the governing body of a municipality had undertaken the
+12 construction, improvement, repair, demolition or reconstruction or
+13 had awarded the contract. The tenant shall ensure that the owner and
+14 each contractor and developer to whom the provisions of NRS
+15 271A.140 apply complies with those provisions.
+16 6. Except as otherwise provided in subsection 5, the governing
+17 body of the municipality shall ensure that each contractor and
+18 developer to whom the provisions of NRS 271A.140 apply complies
+19 with those provisions.
+20 7. As used in this section:
+21 (a) “Original construction” means any contract or other
+22 agreement for the construction, improvement, repair, demolition or
+23 reconstruction of a project paid for, in whole or in part, or which
+24 benefits:
+25 (1) From the proceeds of bonds or notes issued pursuant to
+26 paragraph (a) of subsection 1 of NRS 271A.120; or
+27 (2) Pursuant to an agreement for reimbursement entered into
+28 pursuant to paragraph (b) of subsection 1 of NRS 271A.120.
+29 (b) “Original tenant” means the first tenant of any leased
+30 property after the property is first made available for lease.
+31 Sec. 12. NRS 277B.399 is hereby amended to read as follows:
+32 277B.399 The provisions of NRS 338.01165 and 338.013 to
+33 338.090, inclusive, apply to any construction work to be performed
+34 under any contract or other agreement related to any undertaking
+35 pursuant to this chapter. With respect to the undertaking, the
+36 participating entity, the owner of any property within a tax
+37 increment area created pursuant to this chapter, the developer, any
+38 contractor who is awarded the contract or enters into the agreement
+39 to perform the construction work and any subcontractor who
+40 performs any portion of the construction work related to such an
+41 undertaking shall comply with the provisions of NRS 338.01165
+42 and 338.013 to 338.090, inclusive, in the same manner as if the
+43 participating entity had undertaken the undertaking or had awarded
+44 the contract.
+-
+*SB40*
+
+– 14 –
+1 Sec. 13. NRS 278C.240 is hereby amended to read as follows:
+2 278C.240 The provisions of NRS 338.01165 and 338.013 to
+3 338.090, inclusive, apply to any construction work to be performed
+4 under any contract or other agreement related to an undertaking
+5 ordered by a governing body pursuant to this chapter. The governing
+6 body, the developer, any contractor who is awarded the contract or
+7 enters into the agreement to perform the construction work and any
+8 subcontractor who performs any portion of the construction work
+9 related to such an undertaking shall comply with the provisions of
+10 NRS 338.01165 and 338.013 to 338.090, inclusive, in the same
+11 manner as if the governing body had undertaken the undertaking or
+12 had awarded the contract.
+13 Sec. 14. NRS 279.500 is hereby amended to read as follows:
+14 279.500 1. The provisions of NRS 338.01165 and 338.013 to
+15 338.090, inclusive, apply to any contract for new construction,
+16 repair or reconstruction which is awarded on or after October 1,
+17 1991, by an agency for work to be done in a project.
+18 2. If an agency:
+19 (a) Provides property for development at less than the fair
+20 market value of the property;
+21 (b) Provides a loan to a small business pursuant to NRS 279.700
+22 to 279.730, inclusive; or
+23 (c) Provides financial incentives to a developer with a value of
+24 more than $100,000,
+25  regardless of whether the project is publicly or privately owned,
+26 the agency must provide in the loan agreement with the small
+27 business or the agreement with the developer, as applicable, that the
+28 development project is subject to the provisions of NRS 338.01165
+29 and 338.013 to 338.090, inclusive, to the same extent as if the
+30 agency had awarded the contract for the project. The agency, the
+31 small business or the developer, as applicable, any contractor who is
+32 awarded the contract or enters into the agreement to perform the
+33 project, and any subcontractor who performs any portion of the
+34 project shall comply with the provisions of NRS 338.01165 and
+35 338.013 to 338.090, inclusive, in the same manner as if the agency
+36 had undertaken the project or had awarded the contract. This
+37 subsection applies only to the project covered by the loan agreement
+38 between the agency and the small business or the agreement
+39 between the agency and the developer, as applicable. This
+40 subsection does not apply to future development of the property
+41 unless an additional loan, or additional financial incentives with a
+42 value of more than $100,000, are provided to the small business or
+43 developer, as applicable.
+-
+*SB40*
+
+– 15 –
+1 Sec. 15. NRS 318.140 is hereby amended to read as follows:
+2 318.140 In the case of a district created wholly or in part for
+3 acquiring sanitary sewer improvements:
+4 1. The board may:
+5 (a) Construct, reconstruct, improve or extend the sanitary sewer
+6 system or any part thereof, including, without limitation, mains,
+7 laterals, wyes, tees, meters and collection, treatment and disposal
+8 plants.
+9 (b) Sell any product or by-product thereof and acquire the
+10 appropriate outlets within or without the district and extend the
+11 sewer lines of the district thereto.
+12 (c) Enter into and perform, without any election, contracts or
+13 agreements for a term not to exceed 50 years with any person or a
+14 public agency, to provide the services, equipment or supplies
+15 necessary or appropriate to conduct tests of the discharge of
+16 pollutants into the state’s water and to report the results of those
+17 tests as required by chapter 445A of NRS or the regulations adopted
+18 thereunder. For the purposes of this paragraph, “public agency” has
+19 the meaning ascribed to it in NRS 277.100.
+20 2. The provisions of chapters 332 and 339 of NRS do not apply
+21 to a contract under which a private developer extends a sewer main
+22 to his or her development or installs any appurtenances to that
+23 extension. Except as otherwise provided in this subsection, the
+24 provisions of chapter 338 of NRS do not apply to such a contract. If
+25 the developer does not pay all of the initial construction costs of the
+26 extension, the provisions of NRS 338.01165 and 338.013 to
+27 338.090, inclusive, apply to the contract. The board, the developer,
+28 any contractor who is awarded a contract or enters into an
+29 agreement to perform the extension or installation of appurtenances
+30 to the extension, and any subcontractor who performs any portion of
+31 the extension or installation of appurtenances to the extension shall
+32 comply with the provisions of NRS 338.01165 and 338.013 to
+33 338.090, inclusive, in the same manner as if the board had
+34 undertaken the extension or had awarded the contract.
+35 Sec. 16. NRS 318.144 is hereby amended to read as follows:
+36 318.144 1. The board may acquire, construct, reconstruct,
+37 improve, extend or better a works, system or facilities for the
+38 supply, storage and distribution of water for private and public
+39 purposes.
+40 2. The provisions of chapters 332 and 339 of NRS do not apply
+41 to a contract under which a private developer constructs water
+42 facilities for his or her development. Except as otherwise provided
+43 in this subsection, the provisions of chapter 338 of NRS do not
+44 apply to such a contract. If the developer does not pay all of
+45 the initial construction costs of the facility, the provisions of
+-
+*SB40*
+
+– 16 –
+1 NRS 338.01165 and 338.013 to 338.090, inclusive, apply to the
+2 contract. The board, the developer, any contractor who is awarded a
+3 contract or enters into an agreement to perform the construction of
+4 the facility, and any subcontractor who performs any portion of the
+5 construction of the facility shall comply with the provisions of NRS
+6 338.01165 and 338.013 to 338.090, inclusive, in the same manner
+7 as if the board had undertaken the construction or had awarded the
+8 contract.
+9 Sec. 17. NRS 321.416 is hereby amended to read as follows:
+10 321.416 1. The provisions of chapters 333, 338 and 341 of
+11 NRS do not apply to a public-private partnership, except the
+12 provisions of NRS 338.01165 and 338.013 to 338.090, inclusive,
+13 apply to a contract to perform work in connection with the
+14 preservation, rehabilitation, restoration, reconstruction or adaptive
+15 use of a historic building pursuant to a public-private partnership.
+16 The private partner and a contractor who is awarded the contract or
+17 enters into the agreement to perform the preservation, rehabilitation,
+18 restoration, reconstruction or adaptive use of the historic building
+19 shall include in the contract or other agreement the contractual
+20 provisions and stipulations that are required to be included in a
+21 contract for a public work pursuant to the provisions of NRS
+22 338.01165 and 338.013 to 338.090, inclusive. The State Land
+23 Registrar, the private partner, any contractor who is awarded a
+24 contract or enters into an agreement to perform such work on the
+25 historic building project and any subcontractor who performs work
+26 on the historic building project shall comply with the provisions of
+27 NRS 338.01165 and 338.013 to 338.090, inclusive, in the same
+28 manner as if a public body had undertaken the project or had
+29 awarded the contract.
+30 2. The Deputy Administrator of the Public Works -
+31 Compliance and Code Enforcement Section of the State Public
+32 Works Division of the Department of Administration shall serve as
+33 the building official on the work performed in connection with the
+34 preservation, rehabilitation, restoration, reconstruction or adaptive
+35 use of a historic building pursuant to a public-private partnership.
+36 Sec. 18. NRS 332.390 is hereby amended to read as follows:
+37 332.390 1. If a performance contract entered into pursuant to
+38 NRS 332.300 to 332.440, inclusive, requires the employment of
+39 skilled mechanics, skilled workers, semiskilled mechanics,
+40 semiskilled workers or unskilled labor to perform the performance
+41 contract, the performance contract must include [a provision]
+42 provisions relating to the use of apprentices and the prevailing
+43 wage as required pursuant to NRS 338.01165 and 338.013 to
+44 338.090, inclusive. The local government, the qualified service
+45 company, any contractor who is awarded a contract or enters into an
+-
+*SB40*
+
+– 17 –
+1 agreement to perform the work for the performance contract, and
+2 any subcontractor who performs any portion of that work shall
+3 comply with the provisions of NRS 338.01165 and 338.013 to
+4 338.090, inclusive, in the same manner as if the local government
+5 had undertaken the work or had awarded the contract.
+6 2. Before a qualified service company enters into a
+7 performance contract pursuant to NRS 332.300 to 332.440,
+8 inclusive, that exceeds $100,000, the qualified service company
+9 must furnish to the contracting body any bonds required pursuant to
+10 NRS 339.025. The provisions of chapter 339 of NRS apply to any
+11 performance contract described in this subsection.
+12 Sec. 19. NRS 333A.120 is hereby amended to read as follows:
+13 333A.120 If a performance contract entered into pursuant to
+14 this chapter requires the employment of skilled mechanics, skilled
+15 workers, semiskilled mechanics, semiskilled workers or unskilled
+16 labor to perform the performance contract, the performance contract
+17 must include [a provision] provisions relating to the use of
+18 apprentices and the prevailing wage as required pursuant to NRS
+19 338.01165 and 338.013 to 338.090, inclusive. The using agency, the
+20 qualified service company, any contractor who is awarded a contract
+21 or enters into an agreement to perform the work for the performance
+22 contract, and any subcontractor who performs any portion of that
+23 work shall comply with the provisions of NRS 338.01165 and
+24 338.013 to 338.090, inclusive, in the same manner as if the using
+25 agency had undertaken the work or had awarded the contract.
+26 Sec. 20. NRS 349.670 is hereby amended to read as follows:
+27 349.670 1. NRS 349.400 to 349.670, inclusive, without
+28 reference to other statutes of the State, constitute full authority for
+29 the exercise of powers granted in those sections, including but not
+30 limited to the authorization and issuance of bonds.
+31 2. No other act or law with regard to the authorization or
+32 issuance of bonds that provides for an election, requires an approval,
+33 or in any way impedes or restricts the carrying out of the acts
+34 authorized in NRS 349.400 to 349.670, inclusive, to be done,
+35 applies to any proceedings taken or acts done pursuant to those
+36 sections, except for laws to which reference is expressly made in
+37 those sections or by necessary implication of those sections.
+38 3. The provisions of no other law, either general or local,
+39 except as provided in NRS 349.400 to 349.670, inclusive, apply to
+40 the doing of the things authorized in those sections to be done, and
+41 no board, agency, bureau, commission or official not designated in
+42 those sections has any authority or jurisdiction over the doing of any
+43 of the acts authorized in those sections to be done, except as
+44 otherwise provided in those sections.
+-
+*SB40*
+
+– 18 –
+1 4. A project is not subject to any requirements relating to
+2 public buildings, structures, ground works or improvements
+3 imposed by the statutes of this state or any other similar
+4 requirements which may be lawfully waived by this section, and any
+5 requirement of competitive bidding or other restriction imposed on
+6 the procedure for award of contracts for such purpose or the lease,
+7 sale or other disposition of property is not applicable to any action
+8 taken pursuant to NRS 349.400 to 349.670, inclusive, except that
+9 the provisions of NRS 338.01165 and 338.013 to 338.090,
+10 inclusive, apply to any contract for new construction, repair or
+11 reconstruction for which tentative approval for financing is granted
+12 on or after January 1, 1992, by the Director for work to be done in a
+13 project. The Director, the lessee, purchaser, obligor or other
+14 enterprise, any contractor who is awarded a contract or enters into
+15 an agreement to perform the construction, repair or reconstruction
+16 for a project, and any subcontractor who performs any portion of
+17 such construction, repair or reconstruction shall comply with the
+18 provisions of NRS 338.01165 and 338.013 to 338.090, inclusive, in
+19 the same manner as if a public body had undertaken the project or
+20 had awarded the contract.
+21 5. Any bank or trust company located within or without this
+22 state may be appointed and act as a trustee with respect to bonds
+23 issued and projects financed pursuant to NRS 349.400 to 349.670,
+24 inclusive, without the necessity of associating with any other person
+25 or entity as cofiduciary, but such an association is not prohibited.
+26 6. The powers conferred by NRS 349.400 to 349.670,
+27 inclusive, are in addition and supplemental to, and not in
+28 substitution for, and the limitations imposed by those sections do
+29 not affect the powers conferred by any other law.
+30 7. No part of NRS 349.400 to 349.670, inclusive, repeals or
+31 affects any other law or part thereof, except to the extent that those
+32 sections are inconsistent with any other law, it being intended that
+33 those sections provide a separate method of accomplishing its
+34 objectives, and not an exclusive one.
+35 8. The Director or a person designated by the Director may
+36 take any actions and execute and deliver any instruments, contracts,
+37 certificates and other documents, including the bonds, necessary or
+38 appropriate for the sale and issuance of the bonds or accomplishing
+39 the purposes of NRS 349.400 to 349.670, inclusive, without the
+40 assistance or intervention of any other officer.
+41 Sec. 21. NRS 349.956 is hereby amended to read as follows:
+42 349.956 A water project is not subject to any requirements
+43 relating to public buildings, structures, ground works or
+44 improvements imposed by the statutes of this state or any other
+45 similar requirements which may be lawfully waived by this section,
+-
+*SB40*
+
+– 19 –
+1 and any requirement of competitive bidding or other restriction
+2 imposed on the procedure for award of contracts for such purpose or
+3 the lease, sale or other disposition of property is not applicable to
+4 any action taken pursuant to NRS 349.935 to 349.961, inclusive,
+5 except that the provisions of NRS 338.01165 and 338.013 to
+6 338.090, inclusive, apply to any contract for new construction,
+7 repair or reconstruction for which tentative approval for financing is
+8 granted on or after January 1, 1992, by the Director or a
+9 municipality for work to be done in a water project. The Director or
+10 municipality, the lessee, purchaser or other obligor, any contractor
+11 who is awarded a contract or enters into an agreement to perform
+12 the construction, repair or reconstruction for a water project, and
+13 any subcontractor who performs any portion of such construction,
+14 repair or reconstruction shall comply with the provisions of NRS
+15 338.01165 and 338.013 to 338.090, inclusive, in the same manner
+16 as if a public body had undertaken the water project or had awarded
+17 the contract.
+18 Sec. 22. NRS 349.981 is hereby amended to read as follows:
+19 349.981 1. There is hereby established a program to provide
+20 grants of money to:
+21 (a) A purveyor of water to pay for costs of capital improvements
+22 to publicly owned community water systems and publicly owned
+23 nontransient water systems required or made necessary by the State
+24 Environmental Commission pursuant to NRS 445A.800 to
+25 445A.955, inclusive, or made necessary by the Safe Drinking Water
+26 Act, 42 U.S.C. §§ 300f et seq., and the regulations adopted pursuant
+27 thereto.
+28 (b) An eligible recipient to pay for the cost of improvements to
+29 conserve water, including, without limitation:
+30 (1) Piping or lining of an irrigation canal;
+31 (2) Recovering or recycling wastewater or tailwater;
+32 (3) Scheduling of irrigation;
+33 (4) Measuring or metering the use of water;
+34 (5) Improving the efficiency of irrigation operations;
+35 (6) Improving the efficiency of the operation of a facility for
+36 the storage of water, including, without limitation, efficiency in
+37 diverting water to such a facility;
+38 (7) Removing grass and replacing grass with water-efficient
+39 landscaping, if the removal of the grass is secured by a conservation
+40 easement; and
+41 (8) Permanently retiring groundwater rights pursuant to NRS
+42 534.115 to:
+43 (I) Protect the natural resources of this State;
+44 (II) Address declining levels of groundwater; or
+-
+*SB40*
+
+– 20 –
+1 (III) Address conflicts with existing rights or with
+2 protectable interests in existing domestic wells.
+3 (c) An eligible recipient to pay the following costs associated
+4 with connecting a domestic well or well with a revocable permit to a
+5 municipal water system, if the well was in existence on or before
+6 October 1, 1999, and the well is located in an area designated by the
+7 State Engineer pursuant to NRS 534.120 as an area where the
+8 groundwater basin is being depleted:
+9 (1) Any local or regional fee for connection to the municipal
+10 water system.
+11 (2) The cost of any capital improvement that is required to
+12 comply with a decision or regulation of the State Engineer.
+13 (d) An eligible recipient to pay the following costs associated
+14 with abandoning an individual sewage disposal system and
+15 connecting the property formerly served by the abandoned
+16 individual sewage disposal system to a community sewage disposal
+17 system, if the Division of Environmental Protection requires the
+18 individual sewage disposal system to be abandoned and the property
+19 upon which the individual sewage disposal system was located to be
+20 connected to a community sewage disposal system pursuant to the
+21 provisions of NRS 445A.300 to 445A.730, inclusive, or any
+22 regulations adopted pursuant thereto:
+23 (1) Any local or regional fee for connection to the
+24 community sewage disposal system.
+25 (2) The cost of any capital improvement that is required to
+26 comply with a statute of this State or a decision, directive, order or
+27 regulation of the Division of Environmental Protection.
+28 (e) An eligible recipient to pay the following costs associated
+29 with abandoning an individual sewage disposal system and
+30 connecting the property formerly served by the abandoned
+31 individual sewage disposal system to a community sewage disposal
+32 system, if the Division of Environmental Protection approves a
+33 program or project for the protection of groundwater quality
+34 developed by the State or a local government that provides for the
+35 abandonment of an individual sewage disposal system and the
+36 connection of the property upon which the individual sewage
+37 disposal system was located to a community sewage disposal
+38 system pursuant to the provisions of NRS 445A.300 to 445A.730,
+39 inclusive, or any regulations adopted pursuant thereto:
+40 (1) Any local or regional fee for connection to the
+41 community sewage disposal system.
+42 (2) The cost of any capital improvement that is required to
+43 comply with a statute of this State or a decision, directive, order or
+44 regulation of the Division of Environmental Protection.
+-
+*SB40*
+
+– 21 –
+1 (f) An eligible recipient to pay the following costs associated
+2 with plugging and abandoning a well and connecting the property
+3 formerly served by the well to a municipal water system, if the State
+4 Engineer requires the plugging of the well pursuant to subsection 3
+5 of NRS 534.180 or if the quality of the water of the well fails to
+6 comply with the standards of the Safe Drinking Water Act, 42
+7 U.S.C. §§ 300f et seq., and the regulations adopted pursuant thereto:
+8 (1) Any local or regional fee for connection to the municipal
+9 water system.
+10 (2) The cost of any capital improvement that is required for
+11 the water quality in the area where the well is located to comply
+12 with the standards of the Safe Drinking Water Act, 42 U.S.C. §§
+13 300f et seq., and the regulations adopted pursuant thereto.
+14 (3) The cost of plugging and abandoning a well and
+15 connecting the property formerly served by the well to a municipal
+16 water system.
+17 (g) A governing body to pay the costs associated with
+18 developing and maintaining a water resource plan.
+19 2. Except as otherwise provided in NRS 349.983, the
+20 determination of who is to receive a grant is solely within the
+21 discretion of the Board.
+22 3. For any construction work paid for in whole or in part by a
+23 grant provided pursuant to this section to a nonprofit association or
+24 nonprofit cooperative corporation that is an eligible recipient, the
+25 provisions of NRS 338.01165 and 338.013 to 338.090, inclusive,
+26 apply to:
+27 (a) Require the nonprofit association or nonprofit cooperative
+28 corporation to include in the contract for the construction work the
+29 contractual provisions and stipulations that are required to be
+30 included in a contract for a public work pursuant to those statutory
+31 provisions.
+32 (b) Require the nonprofit association or nonprofit cooperative
+33 corporation to comply with those statutory provisions in the same
+34 manner as if it was a public body that had undertaken the project or
+35 had awarded the contract.
+36 (c) Require the contractor who is awarded the contract for the
+37 construction work, or a subcontractor on the project, to comply with
+38 those statutory provisions in the same manner as if he or she was a
+39 contractor or subcontractor, as applicable, engaged on a public
+40 work.
+41 4. As used in this section:
+42 (a) “Eligible recipient” means:
+43 (1) A political subdivision of this State, including, without
+44 limitation, a city, county, unincorporated town, water authority,
+-
+*SB40*
+
+– 22 –
+1 conservation district, irrigation district, water district or water
+2 conservancy district.
+3 (2) A nonprofit association or nonprofit cooperative
+4 corporation that provides water service only to its members.
+5 (b) “Governing body” has the meaning ascribed to it in
+6 NRS 278.015.
+7 (c) “Water resource plan” means a water resource plan created
+8 pursuant to NRS 278.0228.
+9 Sec. 23. NRS 350.091 is hereby amended to read as follows:
+10 350.091 1. Whenever the governing body of any local
+11 government is authorized to enter into a medium-term obligation or
+12 installment-purchase agreement as provided in NRS 280.266 or
+13 350.089 that is intended to finance a capital project, the governing
+14 body shall update its plan for capital improvement in the same
+15 manner as is required for general obligation debt pursuant to
+16 NRS 350.013.
+17 2. Whenever the governing body of any local government is
+18 authorized to enter into a medium-term obligation as provided in
+19 NRS 350.089, the governing body may issue, as evidence thereof,
+20 negotiable notes or medium-term negotiable bonds that, except as
+21 otherwise provided in subsection 5 of NRS 496.155:
+22 (a) Must mature not later than 10 years after the date of
+23 issuance;
+24 (b) Must bear interest at a rate or rates which do not exceed by
+25 more than 3 percent the Index of Twenty Bonds which was most
+26 recently published before the bids are received or a negotiated offer
+27 is accepted; and
+28 (c) May, at the option of the local government, contain a
+29 provision which allows redemption of the notes or bonds before
+30 maturity, upon such terms as the governing body determines.
+31 3. Whenever the governing body of any local government is
+32 authorized to enter into an installment-purchase agreement as
+33 provided in NRS 280.266 or 350.089, the governing body may
+34 issue, as evidence thereof, an installment-purchase agreement, lease
+35 or other evidence of a transaction described in NRS 350.800. An
+36 installment-purchase agreement, lease or other evidence of a
+37 transaction described in NRS 350.800 issued pursuant to this
+38 subsection:
+39 (a) Must have a term that is 30 years or less;
+40 (b) Must bear interest at a rate or rates that do not exceed by
+41 more than 3 percent the Index of Revenue Bonds which was most
+42 recently published before the local government enters into the
+43 installment-purchase agreement; and
+-
+*SB40*
+
+– 23 –
+1 (c) May, at the option of the local government, contain a
+2 provision that allows prepayment of the purchase price upon such
+3 terms as are provided in the agreement.
+4 4. If the term of the medium-term obligation or installment-
+5 purchase agreement is more than 5 years, the weighted average term
+6 of the medium-term obligation or installment-purchase agreement
+7 may not exceed the estimated weighted average useful life of the
+8 assets being financed with the medium-term obligation or
+9 installment-purchase agreement. For the purposes of this subsection,
+10 the Committee on Local Government Finance may adopt regulations
+11 that provide guidelines for the useful life of various types of assets
+12 and for calculation of the weighted average useful life of assets.
+13 5. If a lease-purchase or installment-purchase agreement
+14 pursuant to NRS 280.266 or 350.089 involves the construction,
+15 alteration, repair or remodeling of an improvement:
+16 (a) The person or entity that executes one or more contracts or
+17 agreements for the actual construction, alteration, repair or
+18 remodeling of the improvement shall include in such a contract
+19 or agreement the contractual provisions and stipulations that are
+20 required to be included in a contract for a public work pursuant to
+21 the provisions of NRS 338.01165 and 338.013 to 338.090,
+22 inclusive.
+23 (b) The governing body, the contractor who is awarded the
+24 contract or entered into the agreement to perform the construction,
+25 alteration, repair or remodeling of the improvement and any
+26 subcontractor on the project shall comply with the provisions of
+27 NRS 338.01165 and 338.013 to 338.090, inclusive, in the same
+28 manner as if the governing body had undertaken the project or had
+29 awarded the contract.
+30 Sec. 24. NRS 353.545 is hereby amended to read as follows:
+31 353.545 The Legislature hereby finds and declares that:
+32 1. The authority provided by other specific statutes for the
+33 government of this State and the political subdivisions of this State
+34 to use lease-purchase and installment-purchase agreements provides
+35 an important and valuable option for these governmental entities
+36 and, when this authority is used properly, provides great benefit to
+37 the residents of this State.
+38 2. The statutory provisions governing the use of lease-purchase
+39 and installment-purchase agreements should be interpreted to allow
+40 the process of entering into and carrying out these agreements to be
+41 as streamlined and efficient as possible.
+42 3. The government of this State and the political subdivisions
+43 of this State should not use lease-purchase and installment-purchase
+44 agreements to:
+45 (a) Engage in or allow bid-shopping; or
+-
+*SB40*
+
+– 24 –
+1 (b) Avoid or circumvent any requirement regarding the payment
+2 of prevailing wages for public works.
+3 4. When using lease-purchase and installment-purchase
+4 agreements, the government of this State and the political
+5 subdivisions of this State should provide for the preferential hiring
+6 of Nevada residents to the extent otherwise required by law.
+7 5. If a lease-purchase or installment-purchase agreement
+8 involves the construction, alteration, repair or remodeling of an
+9 improvement:
+10 (a) The person or entity that executes one or more contracts or
+11 agreements for the actual construction, alteration, repair or
+12 remodeling of the improvement shall include in such a contract
+13 or agreement the contractual provisions and stipulations that are
+14 required to be included in a contract for a public work pursuant to
+15 the provisions of NRS 338.01165 and 338.013 to 338.090,
+16 inclusive.
+17 (b) The government of this State or a political subdivision of
+18 this State, the contractor who is awarded the contract or entered into
+19 the agreement to perform the construction, alteration, repair or
+20 remodeling of the improvement and any subcontractor on the project
+21 shall comply with the provisions of NRS 338.01165 and 338.013 to
+22 338.090, inclusive, in the same manner as if the government of this
+23 State or a political subdivision of this State had undertaken the
+24 project or had awarded the contract.
+25 Sec. 25. NRS 353.590 is hereby amended to read as follows:
+26 353.590 If an agreement pursuant to NRS 353.500 to 353.630,
+27 inclusive, involves the construction, alteration, repair or remodeling
+28 of an improvement:
+29 1. Except as otherwise provided in this section, the
+30 construction, alteration, repair or remodeling of the improvement
+31 may be conducted as specified in the agreement without complying
+32 with the provisions of:
+33 (a) Any law requiring competitive bidding; or
+34 (b) Chapter 341 of NRS.
+35 2. The person or entity that enters into the agreement for the
+36 actual construction, alteration, repair or remodeling of the
+37 improvement shall include in the agreement the contractual
+38 provisions and stipulations that are required to be included in a
+39 contract for a public work pursuant to the provisions of NRS
+40 338.01165 and 338.013 to 338.090, inclusive.
+41 3. The State or a state agency, the contractor who is awarded
+42 the contract or entered into the agreement to perform the
+43 construction, alteration, repair or remodeling of the improvement
+44 and any subcontractor on the project shall comply with the
+45 provisions of NRS 338.01165 and 338.013 to 338.090, inclusive, in
+-
+*SB40*
+
+– 25 –
+1 the same manner as if the State or a state agency had undertaken the
+2 project or had awarded the contract.
+3 4. The provisions of:
+4 (a) Paragraph (b) of subsection 9 of NRS 341.100; and
+5 (b) NRS 341.105,
+6  apply to the construction, alteration, repair or remodeling of the
+7 improvement.
+8 Sec. 26. NRS 354.745 is hereby amended to read as follows:
+9 354.745 If a local government enters into a lease or lease-
+10 purchase or installment-purchase agreement which involves the
+11 construction, alteration, repair or remodeling of an improvement:
+12 1. The person or entity that executes one or more contracts or
+13 agreements for the actual construction, alteration, repair or
+14 remodeling of the improvement shall include in such a contract
+15 or agreement the contractual provisions and stipulations that are
+16 required to be included in a contract for a public work pursuant to
+17 the provisions of NRS 338.01165 and 338.013 to 338.090,
+18 inclusive.
+19 2. The local government, the contractor who is awarded the
+20 contract or entered into the agreement to perform the construction,
+21 alteration, repair or remodeling of the improvement and any
+22 subcontractor on the project shall comply with the provisions of
+23 NRS 338A.01165 and 338.013 to 338.090, inclusive, in the same
+24 manner as if the local government had undertaken the project or had
+25 awarded the contract.
+26 Sec. 27. NRS 379.025 is hereby amended to read as follows:
+27 379.025 1. Except as otherwise provided in subsection 2, the
+28 trustees of any consolidated, county, district, town or other public
+29 library, and their successors, shall:
+30 (a) Establish, supervise and maintain a library.
+31 (b) Appoint, evaluate the performance of and, if necessary,
+32 dismiss a librarian or, in the case of a consolidated library district,
+33 an executive director.
+34 (c) In the case of a consolidated library district that serves a
+35 population of more than 1,000,000:
+36 (1) Establish the educational qualifications of the executive
+37 director, which may include, without limitation, holding a master’s
+38 degree in library and information science.
+39 (2) Appoint, evaluate the performance of and, if necessary,
+40 dismiss an internal auditor.
+41 (d) Hold and possess the property and effects of the library in
+42 trust for the public.
+43 (e) In the case of a county library, submit annual budgets to the
+44 board of county commissioners, containing detailed estimates of the
+-
+*SB40*
+
+– 26 –
+1 amount of money necessary for the operation and management of
+2 the library for the next succeeding year.
+3 (f) In the case of a consolidated, district or town library, prepare
+4 annual budgets in accordance with NRS 354.470 to 354.626,
+5 inclusive.
+6 (g) In the case of a consolidated library district:
+7 (1) Administer any separate account established pursuant to
+8 NRS 354.603.
+9 (2) Annually submit a budget to the board of county
+10 commissioners and governing body of the city for joint review
+11 and recommendation, which must contain detailed priorities and
+12 estimates of the amount of money necessary for the operation and
+13 management of the consolidated library district for the next
+14 succeeding year. Unless a majority of the members of the board of
+15 county commissioners and a majority of the members of the
+16 governing body of the city reject the budget within 21 days after it is
+17 submitted to them, the trustees shall cause copies of the final budget
+18 to be submitted to the board of county commissioners for
+19 attachment to the copy of the final budget for the county which is
+20 filed pursuant to NRS 354.59801, and to the governing body of the
+21 city for attachment to the copy of the final budget for the city which
+22 is filed pursuant to NRS 354.59801. If the budget is so rejected, the
+23 trustees shall resubmit a revised budget for joint review pursuant to
+24 this subparagraph.
+25 (3) Submit quarterly reports to the board of county
+26 commissioners and governing body of the city concerning the
+27 budget and the programs of the library, and provide any additional
+28 information requested by either governing body as soon as is
+29 reasonably practicable after receiving the request.
+30 (h) In the case of a district library, administer any separate
+31 account established pursuant to NRS 354.603.
+32 (i) Establish bylaws and regulations for the management of the
+33 library and their own management.
+34 (j) Manage all the property, real and personal, of the library.
+35 (k) Acquire and hold real and personal property, by gift,
+36 purchase or bequest, for the library.
+37 (l) Administer any trust declared or created for the library.
+38 (m) Maintain or defend any action in reference to the property or
+39 affairs of the library.
+40 2. The trustees may:
+41 (a) Make purchases and secure rooms.
+42 (b) Authorize the merger or, subject to the limitations in NRS
+43 379.0221, the consolidation of a town or city library with a county
+44 library district.
+-
+*SB40*
+
+– 27 –
+1 (c) Invest the money in the appropriate library fund in
+2 accordance with the provisions of chapter 355 of NRS.
+3 (d) Enter into a lease or lease-purchase agreement respecting
+4 real or personal property.
+5 (e) Convey property to a person where the purpose of the
+6 conveyance is the entering into of an agreement contemplated by
+7 paragraph (d).
+8 (f) Do all acts necessary for the orderly and efficient
+9 management and control of the library.
+10 3. If a lease or lease-purchase agreement entered into pursuant
+11 to paragraph (d) of subsection 2 involves the construction,
+12 alteration, repair or remodeling of an improvement:
+13 (a) Any person or entity that executes one or more contracts or
+14 agreements for the actual construction, alteration, repair or
+15 remodeling of the improvement shall include in such a contract
+16 or agreement the contractual provisions and stipulations that are
+17 required to be included in a contract for a public work pursuant to
+18 the provisions of NRS 338.01165 and 338.013 to 338.090,
+19 inclusive.
+20 (b) The trustees, the owner of the improvement or proposed
+21 improvement, any contractor who is awarded a contract or entered
+22 into an agreement to perform the construction, alteration, repair or
+23 remodeling of the improvement and any subcontractor on the project
+24 shall comply with the provisions of NRS 338.01165 and 338.013 to
+25 338.090, inclusive, in the same manner as if the trustees had
+26 undertaken the project or had awarded the contract.
+27 4. The trustees shall, as a primary goal of the consolidated
+28 library district, provide the library facilities, resources and trained
+29 staff to meet the informational needs of all residents of the district.
+30 Sec. 28. NRS 379.105 is hereby amended to read as follows:
+31 379.105 1. The governing body of the city shall determine
+32 whether:
+33 (a) To constitute itself the governing authority of the city
+34 library; or
+35 (b) To appoint a board of trustees as such governing authority.
+36 2. If library trustees are appointed, they and their successors
+37 shall:
+38 (a) Establish, supervise and maintain a library.
+39 (b) Appoint a librarian.
+40 (c) Hold and possess the property and effects of the library in
+41 trust for the public.
+42 (d) Submit annual budgets to the governing body of the city,
+43 containing detailed estimates of the amount of money necessary for
+44 the operation and management of the library for the next succeeding
+45 year.
+-
+*SB40*
+
+– 28 –
+1 (e) Establish bylaws and regulations for the management of the
+2 library and their own management.
+3 (f) Manage all the property, real and personal, of the library.
+4 (g) Acquire and hold real and personal property, by gift,
+5 purchase or bequest, for the library.
+6 (h) Administer any trust declared or created for the library.
+7 (i) Maintain or defend any action in reference to the property or
+8 affairs of the library.
+9 3. If appointed, the library trustees may:
+10 (a) Make purchases and secure rooms.
+11 (b) Authorize the merger of a city library with a county library
+12 district.
+13 (c) Enter into a lease or lease-purchase agreement respecting
+14 real or personal property.
+15 (d) Convey property to a person where the purpose of the
+16 conveyance is the entering into of an agreement contemplated by
+17 paragraph (c).
+18 (e) Do all acts necessary for the orderly and efficient
+19 management and control of the library.
+20 4. If a lease or lease-purchase agreement entered into pursuant
+21 to paragraph (c) of subsection 3 involves the construction, alteration,
+22 repair or remodeling of an improvement:
+23 (a) Any person or entity that executes one or more contracts or
+24 agreements for the actual construction, alteration, repair or
+25 remodeling of the improvement shall include in such a contract
+26 or agreement the contractual provisions and stipulations that are
+27 required to be included in a contract for a public work pursuant to
+28 the provisions of NRS 338.01165 and 338.013 to 338.090,
+29 inclusive.
+30 (b) The library trustees, the owner of the improvement or
+31 proposed improvement, any contractor who is awarded a contract or
+32 entered into an agreement to perform the construction, alteration,
+33 repair or remodeling of the improvement and any subcontractor on
+34 the project shall comply with the provisions of NRS 338.01165 and
+35 338.013 to 338.090, inclusive, in the same manner as if the library
+36 trustees had undertaken the project or had awarded the contract.
+37 5. The governing authority has all the powers and duties with
+38 respect to the city library that district library trustees have with
+39 respect to a district library.
+40 Sec. 29. NRS 388A.635 is hereby amended to read as follows:
+41 388A.635 1. NRS 388A.550 to 388A.695, inclusive, without
+42 reference to other statutes of this State, constitute full authority for
+43 the exercise of powers granted in those sections, including, without
+44 limitation, the authorization and issuance of bonds.
+-
+*SB40*
+
+– 29 –
+1 2. No other act or law with regard to the authorization or
+2 issuance of bonds that provides for an election, requires an approval,
+3 or in any way impedes or restricts the carrying out of the acts
+4 authorized by NRS 388A.550 to 388A.695, inclusive, to be done,
+5 applies to any proceedings taken or acts done pursuant to those
+6 sections, except for laws to which reference is expressly made in
+7 those sections or by necessary implication of those sections.
+8 3. The provisions of no other law, either general or local,
+9 except as provided in NRS 388A.550 to 388A.695, inclusive, apply
+10 to the doing of the things authorized in those sections to be done,
+11 and no board, agency, bureau, commission or official not designated
+12 in those sections has any authority or jurisdiction over the doing of
+13 any of the acts authorized in those sections to be done, except as
+14 otherwise provided in those sections.
+15 4. A project is not subject to any requirements relating to
+16 public buildings, structures, ground works or improvements
+17 imposed by the statutes of this State or any other similar
+18 requirements which may be lawfully waived by this section, and any
+19 requirement of competitive bidding or other restriction imposed on
+20 the procedure for award of contracts for such purpose or the lease,
+21 sale or other disposition of property is not applicable to any action
+22 taken pursuant to NRS 388A.550 to 388A.695, inclusive, except
+23 that the provisions of NRS 338.01165 and 338.013 to 338.090,
+24 inclusive, apply to any contract for new construction, repair or
+25 reconstruction for which tentative approval for financing is granted
+26 on or after July 1, 2019, by the Director of the Department of
+27 Business and Industry. The Director, the lessee, purchaser or other
+28 obligor, any contractor who is awarded a contract or enters into an
+29 agreement to perform the construction, repair or reconstruction for
+30 the project, and any subcontractor who performs any portion of such
+31 construction, repair or reconstruction shall comply with the
+32 provisions of NRS 338.01165 and 338.013 to 338.090, inclusive, in
+33 the same manner as if a public body had undertaken the project or
+34 had awarded the contract.
+35 5. Any bank or trust company located within or without this
+36 State may be appointed and act as a trustee with respect to bonds
+37 issued and projects financed pursuant to NRS 388A.550 to
+38 388A.695, inclusive, without the necessity of associating with any
+39 other person or entity as cofiduciary, but such an association is not
+40 prohibited.
+41 6. The powers conferred by NRS 388A.550 to 388A.695,
+42 inclusive, are in addition and supplemental to, and not in
+43 substitution for, and the limitations imposed by those sections do
+44 not affect, the powers conferred by any other law.
+-
+*SB40*
+
+– 30 –
+1 7. No part of NRS 388A.550 to 388A.695, inclusive, repeals or
+2 affects any other law or part thereof, except to the extent that those
+3 sections are inconsistent with any other law, it being intended that
+4 those sections provide a separate method of accomplishing its
+5 objectives, and not an exclusive one.
+6 8. The Director of the Department of Business and Industry or
+7 a person designated by the Director of the Department of Business
+8 and Industry may take any actions and execute and deliver any
+9 instruments, contracts, certificates and other documents, including
+10 the bonds, necessary or appropriate for the sale and issuance of the
+11 bonds or accomplishing the purposes of NRS 388A.550 to
+12 388A.695, inclusive, without the assistance or intervention of any
+13 other officer.
+14 Sec. 30. NRS 408.3886 is hereby amended to read as follows:
+15 408.3886 1. After selecting the finalists pursuant to NRS
+16 408.3885, the Department shall provide to each finalist a request for
+17 final proposals for the project. The request for final proposals must:
+18 (a) Set forth the factors that the Department will use to select a
+19 design-build team to design and construct the project, including the
+20 relative weight to be assigned to each factor; and
+21 (b) Set forth the date by which final proposals must be
+22 submitted to the Department.
+23 2. Except as otherwise provided in this subsection, in assigning
+24 the relative weight to each factor for selecting a design-build team
+25 pursuant to subsection 1, the Department shall assign, without
+26 limitation, a relative weight of 5 percent to the design-build team’s
+27 possession of both a certificate of eligibility to receive a preference
+28 in bidding on public works by the prime contractor on the design-
+29 build team, if the design-build team submits a signed affidavit that
+30 meets the requirements of subsection 1 of NRS 338.0117, and a
+31 certificate of eligibility to receive a preference when competing for
+32 public works by all persons who hold a certificate of registration to
+33 practice architecture or a license as a professional engineer on the
+34 design-build team, and a relative weight of at least 30 percent for the
+35 proposed cost of design and construction of the project. If any
+36 federal statute or regulation precludes the granting of federal
+37 assistance or reduces the amount of that assistance for a particular
+38 project because of the provisions of this subsection relating to a
+39 preference in bidding on public works or a preference when
+40 competing for public works, those provisions of this subsection do
+41 not apply insofar as their application would preclude or reduce
+42 federal assistance for that project.
+43 3. A final proposal submitted by a design-build team pursuant
+44 to this section must be prepared thoroughly, be responsive to the
+45 criteria that the Department will use to select a design-build team to
+-
+*SB40*
+
+– 31 –
+1 design and construct the project described in subsection 1 and
+2 comply with the provisions of NRS 338.141.
+3 4. After receiving the final proposals for the project, the
+4 Department shall:
+5 (a) Select the most cost-effective and responsive final proposal,
+6 using the criteria set forth pursuant to subsections 1 and 2;
+7 (b) Reject all the final proposals; or
+8 (c) Request best and final offers from all finalists in accordance
+9 with subsection 5.
+10 5. If the Department determines that no final proposal received
+11 is cost-effective or responsive and the Department further
+12 determines that requesting best and final offers pursuant to this
+13 subsection will likely result in the submission of a satisfactory offer,
+14 the Department may prepare and provide to each finalist a request
+15 for best and final offers for the project. In conjunction with
+16 preparing a request for best and final offers pursuant to this
+17 subsection, the Department may alter the scope of the project, revise
+18 the estimates of the costs of designing and constructing the project,
+19 and revise the selection factors and relative weights described in
+20 paragraph (a) of subsection 1. A request for best and final offers
+21 prepared pursuant to this subsection must set forth the date by which
+22 best and final offers must be submitted to the Department. After
+23 receiving the best and final offers, the Department shall:
+24 (a) Select the most cost-effective and responsive best and final
+25 offer, using the criteria set forth in the request for best and final
+26 offers; or
+27 (b) Reject all the best and final offers.
+28 6. If the Department selects a final proposal pursuant to
+29 paragraph (a) of subsection 4 or selects a best and final offer
+30 pursuant to paragraph (a) of subsection 5, the Department shall hold
+31 a public meeting to:
+32 (a) Review and ratify the selection.
+33 (b) Partially reimburse the unsuccessful finalists if partial
+34 reimbursement was provided for in the request for preliminary
+35 proposals pursuant to paragraph (f) of subsection 3 of NRS
+36 408.3883. The amount of reimbursement must not exceed, for each
+37 unsuccessful finalist, 3 percent of the total amount to be paid to the
+38 design-build team as set forth in the design-build contract.
+39 (c) Make available to the public a summary setting forth the
+40 factors used by the Department to select the successful design-build
+41 team and the ranking of the design-build teams who submitted final
+42 proposals and, if applicable, best and final offers. The Department
+43 shall not release to a third party, or otherwise make public, financial
+44 or proprietary information submitted by a design-build team.
+45 7. A contract awarded pursuant to this section:
+-
+*SB40*
+
+– 32 –
+1 (a) Must comply with the provisions of NRS 338.01165 and
+2 338.013 to 338.090, inclusive; and
+3 (b) Must specify:
+4 (1) An amount that is the maximum amount that the
+5 Department will pay for the performance of all the work required by
+6 the contract, excluding any amount related to costs that may be
+7 incurred as a result of unexpected conditions or occurrences as
+8 authorized by the contract;
+9 (2) An amount that is the maximum amount that the
+10 Department will pay for the performance of the professional
+11 services required by the contract; and
+12 (3) A date by which performance of the work required by the
+13 contract must be completed.
+14 8. The Department, the design-build team, any contractor who
+15 is awarded a contract or enters into an agreement to perform work
+16 on the project, and any subcontractor who performs work on the
+17 project shall comply with the provisions of NRS 338.01165 and
+18 338.013 to 338.090, inclusive, in the same manner as if the
+19 Department had undertaken the project or had awarded the contract.
+20 9. A design-build team to whom a contract is awarded pursuant
+21 to this section shall:
+22 (a) Assume overall responsibility for ensuring that the design
+23 and construction of the project is completed in a satisfactory
+24 manner; and
+25 (b) Use the workforce of the prime contractor on the design-
+26 build team to construct at least 15 percent of the project.
+27 Sec. 31. NRS 414.460 is hereby amended to read as follows:
+28 414.460 1. The Office shall develop and carry out a program
+29 for an eligible recipient to apply for a loan from the Account for the
+30 purpose of financing a hazard mitigation project. Any loan of money
+31 from the Account to an eligible recipient must be made in
+32 compliance with any applicable requirement set forth in the STORM
+33 Act.
+34 2. In carrying out the program, the Office shall:
+35 (a) Prioritize approving loans for hazard mitigation projects that
+36 the Office determines will have the greatest impact on mitigating
+37 hazards in this State; and
+38 (b) Except as otherwise prohibited by federal law, require as a
+39 condition of a loan of money from the Account to fund all or part of
+40 the costs of a hazard mitigation project, an eligible entity to comply
+41 with the provisions of NRS 338.01165 and 338.013 to 338.090,
+42 inclusive, and the competitive bidding requirements of chapter 338
+43 of NRS.
+44 3. The Office may provide technical assistance to eligible
+45 recipients in applying for and administering loans from the Account.
+-
+*SB40*
+
+– 33 –
+1 Sec. 32. NRS 543.545 is hereby amended to read as follows:
+2 543.545 1. Except as otherwise provided in this section, the
+3 provisions of any law requiring public bidding or otherwise
+4 imposing requirements on any public contract, project, works or
+5 improvements, including, without limitation, the provisions of
+6 chapters 332, 338 and 339 of NRS, do not apply to any contract
+7 entered into by a flood control district for the construction of a flood
+8 control facility pursuant to the master plan, if a majority of the
+9 construction costs are paid by a private developer and the written
+10 agreement:
+11 (a) Complies with the requirements of subsection 1 of
+12 NRS 543.360;
+13 (b) Clearly sets forth the computation of the construction costs,
+14 and includes the terms and conditions of the contract; and
+15 (c) Contains a provision stating that the requirements of NRS
+16 338.01165 and 338.013 to 338.090, inclusive, apply to any
+17 construction work performed pursuant to the contract.
+18 2. The board, the developer, any contractor who is awarded a
+19 contract or enters into an agreement to perform the construction
+20 work, and any subcontractor who performs any portion of the
+21 construction work shall comply with the provisions of NRS
+22 338.01165 and 338.013 to 338.090, inclusive, in the same manner
+23 as if the board had undertaken the construction work or had awarded
+24 the contract.
+25 Sec. 33. Section 2.145 of the Charter of the City of Las Vegas,
+26 being chapter 244, Statutes of Nevada 2007, as amended by chapter
+27 385, Statutes of Nevada 2009, at page 2073, is hereby amended to
+28 read as follows:
+29 Sec. 2.145 Powers of City Council: Lease or lease-
+30 purchase agreement for construction or remodeling of
+31 building or facility; conveyance of property; applicability of
+32 certain provisions to agreement for construction or
+33 remodeling of building or facility.
+34 1. The City Council may enter into an agreement with a
+35 person whereby the person agrees to construct or remodel a
+36 building or facility according to specifications adopted by the
+37 City Council and thereupon enter into a lease or a lease-
+38 purchase agreement with the City Council for that building or
+39 facility.
+40 2. The City Council may convey property to a person
+41 where the purpose of the conveyance is the entering into of an
+42 agreement contemplated by subsection 1.
+43 3. The person who enters into an agreement for the
+44 actual construction or remodeling of a building or facility
+45 pursuant to subsection 1 shall include in the agreement the
+-
+*SB40*
+
+– 34 –
+1 contractual provisions and stipulations that are required to be
+2 included in a contract for a public work pursuant to the
+3 provisions of NRS 338.01165 and 338.013 to 338.090,
+4 inclusive.
+5 4. The City Council, the contractor who is awarded
+6 the contract or entered into the agreement to perform the
+7 construction or remodeling and any subcontractor on the
+8 project shall comply with the provisions of NRS 338.01165
+9 and 338.013 to 338.090, inclusive, in the same manner as if
+10 the City Council had undertaken the project or had awarded
+11 the contract.
+12 Sec. 34. Section 47 of the Boulder City Bypass Toll Road
+13 Demonstration Project Act, being chapter 478, Statutes of Nevada
+14 2011, at page 2932, is hereby amended as follows:
+15 Sec. 47. 1. A private partner who enters into a
+16 contract for construction work pursuant to a public-private
+17 partnership shall:
+18 (a) Award contracts using competitive bidding in
+19 accordance with the provisions of chapter 338 of NRS, and
+20 solely for the purposes of those provisions regarding
+21 competitive bidding, the demonstration project shall be
+22 deemed to be a public work and the private partner shall be
+23 deemed to be a public body awarding the contracts for the
+24 demonstration project; [and]
+25 (b) Pay the prevailing wage required pursuant to NRS
+26 338.013 to 338.090, inclusive, and solely for the purposes of
+27 those provisions, the demonstration project shall be deemed
+28 to be a public work and the Commission shall be deemed to
+29 be a party to the contract and to be the public body
+30 advertising for bids for the demonstration project and
+31 awarding the construction contract for the demonstration
+32 project [.] ; and
+33 (c) Use apprentices as required pursuant to NRS
+34 338.01165 and solely for the purpose of those provisions,
+35 the demonstration project shall be deemed to be a public
+36 work and the Commission shall be deemed a party to the
+37 contract and to be a public body.
+38 2. Nothing in this section requires the Commission to
+39 use competitive bidding in accordance with the provisions of
+40 chapter 338 of NRS to award a public-private partnership to a
+41 private partner.
+-
+*SB40*
+
+– 35 –
+1 Sec. 35. Section 12 of the Interstate 80 Progressive Design-
+2 Build Project Act, being chapter 86, Statutes of Nevada 2025, at
+3 page 454, is hereby amended as follows:
+4 Sec. 12. 1. A progressive design-build contract or
+5 contract amendment entered into by the Department with a
+6 progressive design-build team pursuant to section 11 of this
+7 act must:
+8 (a) Comply with the provisions of NRS 338.01165 and
+9 338.013 to 338.090, inclusive; and
+10 (b) Specify:
+11 (1) An amount that is the maximum amount that the
+12 Department will pay for the performance of all the work
+13 required by the contract, excluding any amount related to
+14 costs that may be incurred as a result of unexpected
+15 conditions or occurrences or change orders as authorized by
+16 the contract;
+17 (2) An amount that is the maximum amount that the
+18 Department will pay for the performance of the professional
+19 services required by the contract; and
+20 (3) A date or duration by which performance of the
+21 work required by the contract must be completed.
+22 2. The Department, the progressive design-build team,
+23 any contractor who is awarded a contract or enters into an
+24 agreement to perform work on the project and any
+25 subcontractor who performs work on the project shall comply
+26 with the provisions of NRS 338.01165 and 338.013 to
+27 338.090, inclusive, in the same manner as if the Department
+28 had undertaken the project or had awarded the contract.
+29 3. A progressive design-build team to whom a
+30 progressive design-build contract is awarded pursuant to
+31 section 11 of this act shall:
+32 (a) Assume overall responsibility for ensuring that the
+33 design and construction of the project is completed in a
+34 satisfactory manner; and
+35 (b) Use the workforce of the prime contractor on the
+36 progressive design-build team to construct at least 30 percent
+37 of the project.
+38 Sec. 36. Section 9.5 of the Reno-Tahoe Airport Authority Act,
+39 being chapter 369, Statutes of Nevada 2005, as last amended by
+40 chapter 132, Statutes of Nevada 2019, at page 719, is hereby
+41 amended to read as follows:
+42 Sec. 9.5. 1. Except as otherwise determined by the
+43 Board or provided in subsection 2, the provisions of any law
+44 requiring public bidding or otherwise imposing requirements
+45 on any public contract, project, acquisition, works or
+-
+*SB40*
+
+– 36 –
+1 improvements, including, without limitation, the provisions
+2 of chapters 332, 338 and 339 of NRS, do not apply to any
+3 contract entered into by the Board if the Board:
+4 (a) Complies with the provisions of subsection 3; and
+5 (b) Finances the contract, project, acquisition, works or
+6 improvement by means of:
+7 (1) Revenue bonds issued by the Authority; or
+8 (2) An installment obligation of the Authority in a
+9 transaction in which:
+10 (I) The Authority acquires real or personal property
+11 and another person acquires or retains a security interest in
+12 that or other property; and
+13 (II) The obligation by its terms is extinguished by
+14 failure of the Board to appropriate money for the ensuing
+15 fiscal year for payment of the amounts then due.
+16 2. A contract entered into by the Board pursuant to this
+17 section must:
+18 (a) Contain a provision stating that the requirements of
+19 NRS 338.01165 and 338.013 to 338.090, inclusive, apply to
+20 any construction work performed pursuant to the contract;
+21 and
+22 (b) If the contract is with a design professional who is not
+23 a member of a design-build team, comply with the provisions
+24 of NRS 338.155. As used in this paragraph, “design
+25 professional” has the meaning ascribed to it in NRS 338.010.
+26 3. For contracts entered into pursuant to this section that
+27 are exempt from the provisions of chapters 332, 338 and 339
+28 of NRS pursuant to subsection 1, the Board shall adopt
+29 regulations pursuant to subsection 5 which establish:
+30 (a) One or more competitive procurement processes for
+31 letting such a contract; and
+32 (b) A method by which a bid on such a contract will be
+33 adjusted to give a 5 percent preference to a contractor who
+34 would qualify for a preference pursuant to NRS 338.147, if:
+35 (1) The estimated cost of the contract exceeds
+36 $250,000; and
+37 (2) Price is a factor in determining the successful bid
+38 on the contract.
+39 4. The Board, any contractor who is awarded a contract
+40 or enters into an agreement to perform the construction work,
+41 and any subcontractor who performs any portion of the
+42 construction work shall comply with the provisions of NRS
+43 338.01165 and 338.013 to 338.090, inclusive, in the same
+44 manner as if the Board had undertaken the construction work
+45 or had awarded the contract.
+-
+*SB40*
+
+– 37 –
+1 5. The Board:
+2 (a) Shall, before adopting, amending or repealing a
+3 permanent or temporary regulation pursuant to subsection 3,
+4 give at least 30 days’ notice of its intended action. The notice
+5 must:
+6 (1) Include:
+7 (I) A statement of the need for and purpose of the
+8 proposed regulation.
+9 (II) Either the terms or substance of the proposed
+10 regulation or a description of the subjects and issues involved.
+11 (III) The estimated cost to the Board for
+12 enforcement of the proposed regulation.
+13 (IV) The time when, the place where and the
+14 manner in which interested persons may present their views
+15 regarding the proposed regulation.
+16 (V) A statement indicating whether the regulation
+17 establishes a new fee or increases an existing fee.
+18 (2) State each address at which the text of the
+19 proposed regulation may be inspected and copied.
+20 (3) Be mailed to all persons who have requested in
+21 writing that they be placed upon a mailing list, which must be
+22 kept by the Authority for that purpose.
+23 (b) May adopt, if it has adopted a temporary regulation
+24 after notice and the opportunity for a hearing as provided in
+25 this subsection, after providing a second notice and the
+26 opportunity for a hearing, a permanent regulation.
+27 (c) Shall, in addition to distributing the notice to each
+28 recipient of the Board’s regulations, solicit comment
+29 generally from the public and from businesses to be affected
+30 by the proposed regulation.
+31 (d) Shall, before conducting a workshop pursuant to
+32 paragraph (g), determine whether the proposed regulation is
+33 likely to impose a direct and significant economic burden
+34 upon a small business or directly restrict the formation,
+35 operation or expansion of a small business. If the Board
+36 determines that such an impact is likely to occur, the Board
+37 shall:
+38 (1) Insofar as practicable, consult with owners and
+39 officers of small businesses that are likely to be affected by
+40 the proposed regulation.
+41 (2) Consider methods to reduce the impact of the
+42 proposed regulation on small businesses.
+43 (3) Prepare a small business impact statement and
+44 make copies of the statement available to the public at the
+-
+*SB40*
+
+– 38 –
+1 workshop conducted pursuant to paragraph (g) and the public
+2 hearing held pursuant to paragraph (h).
+3 (e) Shall ensure that a small business impact statement
+4 prepared pursuant to subparagraph (3) of paragraph (d) sets
+5 forth the following information:
+6 (1) A description of the manner in which comment
+7 was solicited from affected small businesses, a summary of
+8 their response and an explanation of the manner in which
+9 other interested persons may obtain a copy of the summary.
+10 (2) The estimated economic effect of the proposed
+11 regulation on the small businesses which it is to regulate,
+12 including, without limitation:
+13 (I) Both adverse and beneficial effects; and
+14 (II) Both direct and indirect effects.
+15 (3) A description of the methods that the Board
+16 considered to reduce the impact of the proposed regulation on
+17 small businesses and a statement regarding whether the Board
+18 actually used any of those methods.
+19 (4) The estimated cost to the Board for enforcement of
+20 the proposed regulation.
+21 (5) If the proposed regulation provides a new fee or
+22 increases an existing fee, the total annual amount the Board
+23 expects to collect and the manner in which the money will be
+24 used.
+25 (f) Shall afford a reasonable opportunity for all interested
+26 persons to submit data, views or arguments upon the
+27 proposed regulation, orally or in writing.
+28 (g) Shall, before holding a public hearing pursuant to
+29 paragraph (h), conduct at least one workshop to solicit
+30 comments from interested persons on the proposed
+31 regulation. Not less than 15 days before the workshop, the
+32 Board shall provide notice of the time and place set for the
+33 workshop:
+34 (1) In writing to each person who has requested to be
+35 placed on a mailing list; and
+36 (2) In any other manner reasonably calculated to
+37 provide such notice to the general public and any business
+38 that may be affected by a proposed regulation which
+39 addresses the general topics to be considered at the workshop.
+40 (h) Shall set a time and place for an oral public hearing,
+41 but if no one appears who will be directly affected by the
+42 proposed regulation and requests an oral hearing, the Board
+43 may proceed immediately to act upon any written
+44 submissions. The Board shall consider fully all written and
+45 oral submissions respecting the proposed regulation.
+-
+*SB40*
+
+– 39 –
+1 (i) Shall keep, retain and make available for public
+2 inspection written minutes of each public hearing held
+3 pursuant to paragraph (h) in the manner provided in
+4 subsections 1 and 2 of NRS 241.035. A copy of the minutes
+5 must be made available to a member of the public upon
+6 request at no charge pursuant to NRS 241.035.
+7 (j) May record each public hearing held pursuant to
+8 paragraph (h) and make those recordings available for public
+9 inspection in the manner provided in subsection 4 of NRS
+10 241.035. A copy of the audio recordings must be made
+11 available to a member of the public upon request at no charge
+12 pursuant to NRS 241.035.
+13 (k) Shall ensure that a small business which is aggrieved
+14 by a regulation adopted pursuant to this subsection may
+15 object to all or a part of the regulation by filing a petition with
+16 the Board within 90 days after the date on which the
+17 regulation was adopted. Such petition may be based on the
+18 following:
+19 (1) The Board failed to prepare a small business
+20 impact statement as required pursuant to subparagraph (3) of
+21 paragraph (d); or
+22 (2) The small business impact statement prepared by
+23 the Board did not consider or significantly underestimated the
+24 economic effect of the regulation on small businesses.
+25  After receiving a petition pursuant to this paragraph, the
+26 Board shall determine whether the petition has merit. If the
+27 Board determines that the petition has merit, the Board may,
+28 pursuant to this subsection, take action to amend the
+29 regulation to which the small business objected.
+30 6. The determinations made by the Board pursuant to
+31 this section are conclusive unless it is shown that the Board
+32 acted with fraud or a gross abuse of discretion.
+33 Sec. 37. Section 48 of the Southern Nevada Tourism
+34 Improvements Act, being chapter 2, Statutes of Nevada 2016, 30th
+35 Special Session at page 48, as amended by chapter 276, Statutes of
+36 Nevada 2019, at page 1583, is hereby amended to read as follows:
+37 Sec. 48. 1. Except as otherwise provided in sections
+38 39 to 52, inclusive, of this act and notwithstanding any other
+39 provision of law to the contrary:
+40 (a) Any contract, lease, sublease, lease-purchase
+41 agreement, management agreement or other agreement
+42 entered into pursuant to sections 39 to 52, inclusive, of this
+43 act by the Campus Improvement Authority, the System or any
+44 related entity relating to the college football stadium project
+45 financed in whole or in part pursuant to sections 39 to 52,
+-
+*SB40*
+
+– 40 –
+1 inclusive, of this act, and any contract, lease, sublease, lease-
+2 purchase agreement, management agreement or other
+3 agreement that provides for the design, acquisition,
+4 construction, improvement, repair, demolition,
+5 reconstruction, equipment, financing, promotion, leasing,
+6 subleasing, management, operation or maintenance, or any
+7 combination thereof, of the college football stadium project
+8 or any portion thereof, or the provision of materials or
+9 services for the college football stadium project are exempt
+10 from any law:
+11 (1) Requiring competitive bidding or otherwise
+12 specifying procedures for the award of agreements of a type
+13 described in this paragraph;
+14 (2) Specifying procedures for the procurement of
+15 goods or services; or
+16 (3) Limiting the term of any agreement of a type
+17 described in this paragraph.
+18 (b) The provisions of chapter 341 of NRS do not apply to
+19 the college football stadium project financed in whole or in
+20 part pursuant to sections 39 to 52, inclusive, of this act or to
+21 any agreement of a type described in paragraph (a).
+22 (c) The provisions of chapter 338 of NRS do not apply to
+23 the college football stadium project financed in whole or in
+24 part pursuant to sections 39 to 52, inclusive, of this act or to
+25 any agreement of a type described in paragraph (a), except
+26 that:
+27 (1) The provisions of NRS 338.01165 and 338.013 to
+28 338.090, inclusive, apply to any construction work to be
+29 performed under any contract or other agreement pertaining
+30 to the project even if the estimated cost of the construction
+31 work is not greater than $250,000 or the construction work
+32 does not qualify as a public work, as defined in NRS 338.010;
+33 (2) Any person or entity that executes one or more
+34 contracts or agreements for the actual construction, alteration,
+35 repair or remodeling of the project shall include in such a
+36 contract or agreement the contractual provisions and
+37 stipulations that are required to be included in a contract for a
+38 public work pursuant to the provisions of NRS 338.01165
+39 and 338.013 to 338.090, inclusive; and
+40 (3) The Campus Improvement Authority, any
+41 contractor who is awarded a contract or enters into an
+42 agreement to perform the construction, alteration, repair or
+43 remodeling of the college football stadium project and any
+44 subcontractor on the college football stadium project shall
+45 comply with the provisions of NRS 338.01165 and 338.013
+-
+*SB40*
+
+– 41 –
+1 to 338.090, inclusive, in the same manner as if the State had
+2 undertaken the project or had awarded the contract.
+3 2. The Campus Improvement Authority and any prime
+4 contractor, construction manager or project manager selected
+5 by the Campus Improvement Authority shall competitively
+6 bid all subcontracts involving construction which the Campus
+7 Improvement Authority determines can be competitively bid
+8 without affecting the quality of the college football stadium
+9 project. Any determination by the Campus Improvement
+10 Authority that such a subcontract can or cannot be
+11 competitively bid without affecting the quality of the project
+12 is conclusive in the absence of fraud or a gross abuse of
+13 discretion. The Campus Improvement Authority shall
+14 establish one or more procedures for competitive bidding
+15 which:
+16 (a) Must prohibit bidders from engaging in bid-shopping;
+17 (b) Must not permit subcontractors to avoid or circumvent
+18 the provisions of paragraph (c) of subsection 1; and
+19 (c) Must, in addition to the requirements of section 48.5
+20 of this act, provide a preference for Nevada subcontractors in
+21 a manner that is similar to, and with a preference that is
+22 equivalent to, the preference provided in NRS 338.1389.
+23 3. Any determination by the Campus Improvement
+24 Authority regarding the establishment of one or more
+25 procedures for competitive bidding, and any determination by
+26 the Authority or its prime contractor, construction manager or
+27 project manager regarding the award of a contract to any
+28 bidder is conclusive in the absence of fraud or a gross abuse
+29 of discretion.
+30 Sec. 38. Section 33 of the Tahoe-Douglas Visitor’s Authority
+31 Act, being chapter 375, Statutes of Nevada 2019, at page 2364, is
+32 hereby amended to read as follows:
+33 Sec. 33. If a project that is financed by the Authority or
+34 is otherwise undertaken by the Authority, including, without
+35 limitation, pursuant to a lease, lease-purchase agreement or
+36 installment-purchase agreement:
+37 1. Requires the employment of skilled mechanics,
+38 skilled workers, semiskilled mechanics, semiskilled workers
+39 or unskilled labor to perform the project; and
+40 2. Does not qualify as a public work, as defined in
+41 NRS 338.010,
+42  the contract or agreement for the project must include [a
+43 provision] provisions requiring the use of apprentices and
+44 the payment of prevailing wages in compliance with the
+45 provisions of NRS 338.01165 and 338.013 to 338.090,
+-
+*SB40*
+
+– 42 –
+1 inclusive, in the same manner as if the Authority had
+2 undertaken the project or had awarded the contract or
+3 agreement.
+4 Sec. 39. 1. As soon as practicable, each agency or governing
+5 body whose regulations or ordinances, as applicable, conflict or are
+6 inconsistent with provisions of sections 1 to 38, inclusive, of this act
+7 shall amend or repeal such regulations or ordinances.
+8 2. As used in this section:
+9 (a) “Agency” has the meaning ascribed to it in NRS 233B.031.
+10 (b) “Governing body” means a city council, city commission,
+11 board of county commissioners, board of trustees, board of
+12 directors, board of supervisors or other legislative body of a public
+13 body in which legislative powers of the public body are vested. In
+14 the case of an unincorporated town, the term means the board of
+15 county commissioners or town board, as applicable.
+16 Sec. 40. The amendatory provisions of this act apply only to a
+17 contract entered into on or after October 1, 2027.
+18 Sec. 41. 1. This section becomes effective upon passage and
+19 approval.
+20 2. Sections 1 to 40, inclusive, of this act become effective:
+21 (a) Upon passage and approval for the purpose of adopting any
+22 regulations and performing any other preparatory administrative
+23 tasks that are necessary to carry out the provisions of this act; and
+24 (b) On October 1, 2027, for all other purposes.
+H
+-
+*SB40*

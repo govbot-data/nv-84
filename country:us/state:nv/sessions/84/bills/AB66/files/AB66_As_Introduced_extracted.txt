@@ -1,0 +1,402 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 66
+ASSEMBLY BILL NO. 66–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to labor. (BDR 18-535)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to labor; creating the Worker Protection Unit in
+the Office of the Attorney General; authorizing the Unit
+to investigate and prosecute certain violations of law,
+bring civil actions and intervene in certain proceedings;
+authorizing the Attorney General to act as parens patriae
+on behalf of certain persons; authorizing the Unit to issue
+subpoenas; setting forth the procedures for the
+enforcement of such subpoenas; authorizing certain
+remedies and the recovery of certain penalties; requiring
+certain agencies to provide information to the Unit;
+providing for the confidentiality, use and disclosure of
+certain information; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law establishes certain specialized units and offices within the Office
+2 of the Attorney General to investigate and prosecute certain violations of law. (NRS
+3 228.265, 228.410, 228.412, 228.420, 432.157) Upon referral by the Labor
+4 Commissioner, existing law requires the Attorney General to prosecute certain
+5 valid and enforceable claims and certain criminal violations. (NRS 607.160,
+6 607.220)
+7 Section 3 of this bill creates the Worker Protection Unit within the Office and
+8 requires the Attorney General to appoint or designate deputy attorneys general to
+9 serve in the Unit and employ such other personnel as the Attorney General
+10 determines are necessary to carry out the duties of the Unit. For the purpose of the
+-
+*AB66*
+
+– 2 –
+11 provisions of law relating to the Unit, section 2 of this bill defines the term “Unit”
+12 to mean the Unit created by section 3.
+13 Section 4 of this bill authorizes the Attorney General, acting through the Unit,
+14 to investigate alleged violations, bring civil actions in the name of the State,
+15 prosecute criminal violations and intervene in civil actions or administrative
+16 proceedings to enforce the laws and regulations of this State relating to the payment
+17 of wages, the safety of the workplace or fair employment practices. Section 4 also
+18 authorizes the Unit to act without a referral, request or complaint from another
+19 officer or agency and without requiring an affected person to file or exhaust an
+20 individual claim and provides certain other power and authority related to the Unit.
+21 Section 4 further authorizes the Unit to commence an investigation and file a
+22 criminal action without leave of court and provides the Unit exclusive charge of the
+23 prosecution.
+24 Section 5 of this bill authorizes the Attorney General to act as parens patriae on
+25 behalf of one or more affected persons and seek relief without requiring an affected
+26 person to be named as a plaintiff or other individual claimant. Section 5 also
+27 authorizes relief without regard to citizenship, immigration status or authorization
+28 to work in the United States. Finally, section 5 authorizes this State to recover
+29 aggregate damages without separately proving the individual claims of each person,
+30 provides for certain methods of proving such damages and establishes requirements
+31 for the distribution, allocation or payment of the amounts recovered. Section 6 of
+32 this bill requires an investigation before initiating an action or proceeding and
+33 provides for investigative procedures, subpoenas and judicial enforcement of
+34 subpoenas.
+35 Section 7 of this bill authorizes equitable and monetary relief and certain civil
+36 penalties in civil actions and administrative proceedings, as authorized by law.
+37 Section 7 also prohibits duplicative monetary recovery and requires credit for
+38 previous recoveries to the extent necessary to prevent a duplicative recovery.
+39 Section 8 of this bill requires certain state agencies, upon the request of the
+40 Unit, to provide to the Unit any relevant materials, documents or information.
+41 Sections 8 and 9 of this bill provide that records retain their confidential and
+42 nonpublic status when transferred from a state agency to the Unit. (NRS 239.010)
+43 Section 8 also limits the use of information received by the Unit to law
+44 enforcement purposes only and authorizes the Unit to share such information with
+45 other law enforcement officers or agencies, subject to applicable restrictions
+46 governing disclosure and requirements governing confidentiality.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 228 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 8, inclusive, of this
+3 act.
+4 Sec. 2. As used in sections 3 to 8, inclusive, of this act, unless
+5 the context otherwise requires, “Unit” means the Worker
+6 Protection Unit created by section 3 of this act.
+7 Sec. 3. 1. The Worker Protection Unit is hereby created
+8 within the Office of the Attorney General.
+9 2. The Attorney General shall appoint or designate deputy
+10 attorneys general to serve in the Unit and employ such other
+-
+*AB66*
+
+– 3 –
+1 personnel as the Attorney General determines are necessary to
+2 carry out the duties of the Unit.
+3 Sec. 4. 1. Whenever the Attorney General determines that
+4 action is necessary to protect the rights and interests of workers or
+5 businesses in this State, the Attorney General, acting through the
+6 Unit, may take any of the following actions to enforce any law of
+7 this State or any regulation adopted pursuant thereto relating to
+8 the payment of wages, the safety of the workplace or fair
+9 employment practices:
+10 (a) Investigate any alleged violation;
+11 (b) Bring a civil action in the name of the State in a court of
+12 competent jurisdiction;
+13 (c) Prosecute any criminal violation; and
+14 (d) Intervene in a civil action or administrative proceeding.
+15 2. The Unit may take any action described in subsection 1
+16 without a referral, request or complaint from another officer or
+17 agency and without requiring an affected person to file or exhaust
+18 an individual claim.
+19 3. When acting pursuant to this section, the Unit may
+20 commence an investigation and file a criminal action without
+21 leave of court and has exclusive charge of the conduct of the
+22 prosecution.
+23 4. This section shall not be construed to limit the authority of
+24 any agency or political subdivision of the State or any right or
+25 remedy otherwise available to a person.
+26 Sec. 5. 1. In exercising the authority granted by section 4
+27 of this act, the Attorney General may act as parens patriae on
+28 behalf of one or more affected persons. In an action or proceeding
+29 pursuant to section 4 of this act, the Attorney General may seek
+30 relief without requiring an affected person to be named as a
+31 plaintiff or other individual claimant.
+32 2. The Attorney General may seek relief pursuant to section 4
+33 of this act without regard to citizenship or immigration status of a
+34 person or whether the person is authorized to work in the United
+35 States. The Attorney General may seek relief for persons of
+36 different citizenship, immigration status or authorization to work
+37 in the United States in the same action or proceeding.
+38 3. In a civil action in which the Attorney General acts as
+39 parens patriae pursuant to subsection 1, this State:
+40 (a) May recover the aggregate damage sustained by the
+41 persons on whose behalf this State sues, without separately
+42 proving the individual claims of each such person. Proof of such
+43 damages must be based on:
+44 (1) Statistical or sampling methods; or
+-
+*AB66*
+
+– 4 –
+1 (2) Such other reasonable system of estimating aggregate
+2 damages as the court may permit.
+3 (b) Shall distribute, allocate or otherwise pay the amounts so
+4 recovered in accordance with state law, or in the absence of any
+5 applicable state law, as the district court may authorize, subject to
+6 the requirement that any distribution procedure adopted affords
+7 each person on whose behalf this State sues a reasonable
+8 opportunity individually to secure the pro rata portion of such
+9 recovery attributable to his, her or its respective claims for
+10 damages, less litigation and administrative costs, including
+11 attorney’s fees, before any of the recovery is escheated.
+12 Sec. 6. 1. Before initiating an action or proceeding
+13 pursuant to section 4 of this act, the Unit shall investigate the
+14 alleged violation.
+15 2. In conducting an investigation pursuant to this section, the
+16 Unit may:
+17 (a) Require a person to file a statement or report in writing,
+18 under oath or otherwise, concerning information that the Unit
+19 considers necessary for the investigation;
+20 (b) Examine under oath any person alleged to have
+21 participated in or have knowledge of the alleged violation; and
+22 (c) Conduct hearings in aid of the investigation.
+23 3. In conducting an investigation pursuant to this section, the
+24 Unit may issue a subpoena to compel a person to:
+25 (a) Produce documents, records, materials or other tangible
+26 evidence;
+27 (b) Appear and be examined under oath;
+28 (c) Answer written interrogatories under oath; or
+29 (d) Perform any combination of the actions described in
+30 paragraphs (a), (b) and (c).
+31 4. If a person fails or refuses to comply with a subpoena
+32 issued pursuant to this section, the Unit may petition the district
+33 court in any county in which the person resides, has a principal
+34 place of business or has an agent for service of process, or in
+35 which any portion of the alleged violation has occurred. Upon the
+36 filing of such a petition, the court shall set a time for a hearing on
+37 the petition and provide notice of the petition and hearing to the
+38 parties.
+39 5. Except as otherwise provided in subsection 6, the court
+40 shall enter an order compelling compliance with the subpoena if,
+41 at the hearing, the court finds that:
+42 (a) The subpoena was properly issued;
+43 (b) There is reasonable cause to believe that a violation of a
+44 law or regulation of this State described in subsection 1 of section
+45 4 of this act has occurred or is occurring; and
+-
+*AB66*
+
+– 5 –
+1 (c) The document, record, material, other tangible evidence,
+2 testimony or answer is relevant to the investigation of the Unit.
+3 6. The court may, on motion by the person upon whom the
+4 subpoena was served and upon a showing of good cause, modify
+5 the order issued pursuant to subsection 5 or issue any further
+6 order that justice may require to protect the person from
+7 unreasonable annoyance, embarrassment, oppression, burden or
+8 expense.
+9 7. A subpoena issued pursuant to this section must include a
+10 copy of the provisions of subsections 1 to 6, inclusive.
+11 Sec. 7. 1. In a civil action or administrative proceeding
+12 brought or intervened in pursuant to section 4 of this act, the Unit
+13 may obtain, as authorized by law, any of the following relief:
+14 (a) A temporary restraining order, a preliminary or permanent
+15 injunction, or other appropriate equitable relief;
+16 (b) Monetary damages for injury to the State;
+17 (c) Monetary relief to or on behalf of affected persons; and
+18 (d) Other monetary relief, including, without limitation, civil
+19 penalties, if authorized by the law or regulation violated.
+20 2. Except as otherwise provided by specific law or regulation,
+21 neither the State nor an aggrieved person may recover duplicative
+22 monetary relief, including, without limitation, civil penalties, for
+23 the same violation. The court or administrative agency, as
+24 applicable, shall credit any monetary relief previously recovered
+25 for the same violation to the extent necessary to prevent a
+26 duplicative recovery.
+27 Sec. 8. 1. A state agency that administers or enforces a law
+28 or regulation of this State described in subsection 1 of section 4 of
+29 this act shall, upon the request of the Unit, provide to the Unit any
+30 relevant materials, documents or information already in the
+31 possession of the state agency.
+32 2. If a record received by the Unit pursuant to this section is
+33 confidential and not a public record when in the custody or
+34 control of the state agency, the record is confidential and not a
+35 public record when in the custody or control of the Unit.
+36 3. The Unit may use information received pursuant to this
+37 section only for law enforcement purposes and may share the
+38 information with other law enforcement officers or state agencies
+39 for those purposes, subject to any applicable law governing
+40 disclosure. Confidential information shared pursuant to this
+41 subsection must remain confidential.
+42 Sec. 9. NRS 239.010 is hereby amended to read as follows:
+43 239.010 1. Except as otherwise provided in this section and
+44 NRS 1.4683, 1.4687, 1A.110, 3.2203, 41.0397, 41.071, 49.095,
+45 49.293, 62D.420, 62D.440, 62E.516, 62E.620, 62H.025, 62H.030,
+-
+*AB66*
+
+– 6 –
+1 62H.170, 62H.220, 62H.320, 75A.100, 75A.150, 76.160, 78.152,
+2 80.113, 81.850, 82.183, 86.246, 86.54615, 87.515, 87.5413,
+3 87A.200, 87A.580, 87A.640, 88.3355, 88.5927, 88.6067, 88A.345,
+4 88A.7345, 89.045, 89.251, 90.703, 90.730, 91.160, 116.757,
+5 116A.270, 116B.880, 118B.026, 119.260, 119.265, 119.267,
+6 119.280, 119A.280, 119A.653, 119A.677, 119B.370, 119B.382,
+7 120A.640, 120A.690, 125.130, 125B.140, 126.141, 126.161,
+8 126.163, 126.730, 127A.160, 127A.230, 127B.370, 127B.750,
+9 127C.420, 127C.870, 127E.120, 128.090, 130.312, 130.712,
+10 136.050, 159.044, 159A.044, 164.041, 172.075, 172.245,
+11 176.01334, 176.01385, 176.015, 176.0625, 176.09129, 176.156,
+12 176A.630, 178.4715, 178.5691, 178.5717, 179.495, 179A.070,
+13 179A.165, 179D.160, 180.600, 200.3771, 200.3772, 200.5095,
+14 200.604, 202.3662, 205.4651, 209.392, 209.3923, 209.3925,
+15 209.419, 209.429, 209.521, 211A.140, 213.010, 213.040, 213.095,
+16 213.131, 217.105, 217.110, 217.464, 217.475, 218A.350, 218F.150,
+17 218G.130, 218G.240, 218G.350, 218G.615, 223.250, 226.462,
+18 226.796, 228.270, 228.380, 228.450, 228.495, 228.570, 231.069,
+19 231.1285, 231.1473, 232.1369, 232.49925, 233.190, 237.300,
+20 239.0105, 239.0113, 239.014, 239B.026, 239B.027, 239B.030,
+21 239B.040, 239B.050, 239C.140, 239C.210, 239C.230, 239C.250,
+22 239C.270, 239C.420, 240.007, 240A.260, 241.020, 241.029,
+23 241.030, 241.039, 242.105, 242.1289, 242.129, 244.264, 244.335,
+24 244.3635, 247.540, 247.545, 247.550, 247.560, 250.087, 250.130,
+25 250.140, 250.145, 250.150, 268.095, 268.0978, 268.490, 268.910,
+26 269.174, 271A.105, 281.195, 281.805, 281A.350, 281A.680,
+27 281A.685, 281A.750, 281A.755, 281A.780, 284.4068, 284.4086,
+28 286.110, 286.118, 287.0438, 289.025, 289.080, 289.387, 289.830,
+29 293.4855, 293.5002, 293.503, 293.504, 293.558, 293.57697,
+30 293.870, 293.906, 293.908, 293.909, 293.910, 293B.135, 293D.510,
+31 331.110, 332.061, 332.351, 333.333, 333.335, 338.070, 338.1379,
+32 338.1571, 338.1593, 338.1725, 338.1727, 348.420, 349.597,
+33 349.775, 353.205, 353A.049, 353A.085, 353A.100, 353C.240,
+34 353D.250, 360.240, 360.247, 360.255, 360.755, 360.889, 360.890,
+35 360.945, 360.950, 361.044, 361.2242, 361.610, 365.138, 366.160,
+36 368A.180, 370.257, 370.327, 372A.080, 378.290, 378.300,
+37 379.0075, 379.008, 379.1495, 385A.830, 385B.100, 387.626,
+38 387.631, 388.1455, 388.259, 388.501, 388.503, 388.513, 388.750,
+39 388A.247, 388A.249, 391.033, 391.035, 391.0365, 391.120,
+40 391.925, 392.029, 392.147, 392.264, 392.271, 392.315, 392.317,
+41 392.325, 392.327, 392.335, 392.850, 393.045, 394.167, 394.16975,
+42 394.1698, 394.447, 394.460, 394.465, 396.1415, 396.1425, 396.143,
+43 396.159, 396.3295, 396.405, 396.525, 396.535, 396.9685, 398.310,
+44 398A.115, 408.3885, 408.3886, 408.3888, 408.5484, 412.153,
+45 414.280, 416.070, 422.2749, 422.305, 422A.342, 422A.350,
+-
+*AB66*
+
+– 7 –
+1 422A.6772, 422A.609, 425.400, 427A.1236, 427A.872, 427A.940,
+2 432.028, 432.205, 432B.175, 432B.280, 432B.290, 432B.4018,
+3 432B.407, 432B.430, 432B.560, 432B.5902, 432C.140, 432C.150,
+4 433.534, 433A.360, 439.4941, 439.4988, 439.5282, 439.840,
+5 439.914, 439A.116, 439A.124, 439B.2839, 439B.420, 439B.754,
+6 439B.760, 439B.845, 440.170, 441A.195, 441A.220, 441A.230,
+7 442.330, 442.395, 442.735, 442.774, 445A.665, 445B.570,
+8 445B.7773, 449.209, 449.245, 449A.112, 449B.180, 449B.480,
+9 449B.580, 450.140, 450B.188, 450B.805, 453.164, 453.720,
+10 458.055, 458.280, 459.050, 459.3866, 459.555, 459.7056, 459.846,
+11 463.120, 463.15993, 463.240, 463.3403, 463.3407, 463.790,
+12 467.1005, 480.535, 480.545, 481.063, 481.091, 481.093, 482.170,
+13 482.368, 482.5536, 483.340, 483.363, 483.575, 483.659, 483.800,
+14 484A.469, 484B.830, 484B.833, 484E.070, 485.316, 489.431,
+15 501.344, 503.452, 522.040, 534A.031, 561.285, 571.160, 584.655,
+16 587.877, 598.0964, 598.098, 598A.110, 598A.420, 599B.090,
+17 603.070, 603A.210, 604A.303, 604A.710, 604D.500, 604D.600,
+18 612.265, 616B.012, 616B.015, 616B.315, 616B.350, 618.341,
+19 618.425, 622.238, 622.310, 623.131, 623A.137, 624.110, 624.265,
+20 624.327, 625.425, 625A.185, 628.418, 628B.230, 628B.760,
+21 629.043, 629.047, 629.069, 630.133, 630.2671, 630.2672, 630.2673,
+22 630.2687, 630.30665, 630.336, 630A.327, 630A.555, 631.332,
+23 631.368, 632.121, 632.125, 632.3415, 632.3423, 632.405, 633.283,
+24 633.301, 633.427, 633.4715, 633.4716, 633.4717, 633.524, 634.055,
+25 634.1303, 634.214, 634A.169, 634A.185, 634B.730, 635.111,
+26 635.158, 636.262, 636.342, 637.085, 637.145, 637B.192, 637B.248,
+27 637B.288, 638.087, 638.089, 639.183, 639.2485, 639.570, 640.075,
+28 640.152, 640.154, 640A.185, 640A.220, 640B.405, 640B.730,
+29 640C.580, 640C.600, 640C.620, 640C.745, 640C.760, 640D.135,
+30 640D.190, 640E.225, 640E.340, 641.090, 641.221, 641.2215,
+31 641A.191, 641A.217, 641A.262, 641A.305, 641B.170, 641B.281,
+32 641B.282, 641C.455, 641C.760, 641D.260, 641D.320, 642.524,
+33 643.189, 644A.870, 645.180, 645.625, 645A.050, 645A.082,
+34 645B.060, 645B.092, 645C.220, 645C.225, 645D.130, 645D.135,
+35 645G.510, 645H.320, 645H.330, 647.0945, 647.0947, 648.033,
+36 648.197, 649.065, 649.067, 652.126, 652.228, 653.900, 654.110,
+37 656.105, 657A.510, 661.115, 665.130, 665.133, 669.275, 669.285,
+38 669A.310, 670B.680, 671.365, 671.415, 673.450, 673.480, 675.380,
+39 676A.340, 676A.370, 677.243, 678A.470, 678C.800, 679B.122,
+40 679B.124, 679B.152, 679B.159, 679B.190, 679B.285, 679B.480,
+41 679B.690, 680A.270, 681A.440, 681B.260, 681B.410, 681B.540,
+42 683A.0873, 685A.077, 686A.289, 686B.170, 686C.306, 687A.060,
+43 687A.115, 687B.404, 687C.010, 688C.230, 688C.480, 688C.490,
+44 689A.696, 692A.117, 692C.190, 692C.3507, 692C.3536,
+45 692C.3538, 692C.354, 692C.420, 693A.480, 693A.615, 696B.550,
+-
+*AB66*
+
+– 8 –
+1 696C.120, 703.196, 704B.325, 706.1725, 706A.230, 710.159,
+2 711.600, and section 8 of this act, sections 35, 38 and 41 of chapter
+3 478, Statutes of Nevada 2011 and section 2 of chapter 391, Statutes
+4 of Nevada 2013 and unless otherwise declared by law to be
+5 confidential, all public books and public records of a governmental
+6 entity must be open at all times during office hours to inspection by
+7 any person, and may be fully copied or an abstract or memorandum
+8 may be prepared from those public books and public records. Any
+9 such copies, abstracts or memoranda may be used to supply the
+10 general public with copies, abstracts or memoranda of the records or
+11 may be used in any other way to the advantage of the governmental
+12 entity or of the general public. This section does not supersede or in
+13 any manner affect the federal laws governing copyrights or enlarge,
+14 diminish or affect in any other manner the rights of a person in any
+15 written book or record which is copyrighted pursuant to federal law.
+16 2. A governmental entity may not reject a book or record
+17 which is copyrighted solely because it is copyrighted.
+18 3. A governmental entity that has legal custody or control of a
+19 public book or record shall not deny a request made pursuant to
+20 subsection 1 to inspect or copy or receive a copy of a public book or
+21 record on the basis that the requested public book or record contains
+22 information that is confidential if the governmental entity can
+23 redact, delete, conceal or separate, including, without limitation,
+24 electronically, the confidential information from the information
+25 included in the public book or record that is not otherwise
+26 confidential.
+27 4. If requested, a governmental entity shall provide a copy of a
+28 public record in an electronic format by means of an electronic
+29 medium. Nothing in this subsection requires a governmental entity
+30 to provide a copy of a public record in an electronic format or by
+31 means of an electronic medium if:
+32 (a) The public record:
+33 (1) Was not created or prepared in an electronic format; and
+34 (2) Is not available in an electronic format; or
+35 (b) Providing the public record in an electronic format or by
+36 means of an electronic medium would:
+37 (1) Give access to proprietary software; or
+38 (2) Require the production of information that is confidential
+39 and that cannot be redacted, deleted, concealed or separated from
+40 information that is not otherwise confidential.
+41 5. An officer, employee or agent of a governmental entity who
+42 has legal custody or control of a public record:
+43 (a) Shall not refuse to provide a copy of that public record in the
+44 medium that is requested because the officer, employee or agent has
+-
+*AB66*
+
+– 9 –
+1 already prepared or would prefer to provide the copy in a different
+2 medium.
+3 (b) Except as otherwise provided in NRS 239.030, shall, upon
+4 request, prepare the copy of the public record and shall not require
+5 the person who has requested the copy to prepare the copy himself
+6 or herself.
+H
+-
+*AB66*

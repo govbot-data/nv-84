@@ -1,0 +1,69 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 18
+ASSEMBLY BILL NO. 18–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE STATE CONTROLLER)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to state financial
+administration. (BDR 31-398)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to state financial administration; requiring the
+State Controller to adopt regulations requiring the
+provision of certain training relating to the use of
+the central accounting system of this State; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 The State Accounting Procedures Law establishes a system of accounting for
+2 the State. (NRS 353.291-353.3245) Existing law requires the State Controller to
+3 administer the provisions of the Law. (NRS 353.319) Under existing law, agencies
+4 of the Executive Department of the State Government are required to record certain
+5 financial transactions in the central accounting system of this State. (NRS
+6 353.3235) Section 1 of this bill requires the State Controller to: (1) adopt
+7 regulations requiring the provision of training in the use of the central accounting
+8 system to certain officers and employees of the Executive Department of the State
+9 Government; and (2) include in the regulations requirements for initial and
+10 subsequent periodic completion of such training.
+-
+*AB18*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 353 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. The State Controller shall adopt regulations requiring the
+4 provision of training in the use of the central accounting system of
+5 this State to each officer or employee of the Executive Department
+6 of the State Government whose duties require the officer or
+7 employee to use the system. The training must include, without
+8 limitation, instruction in the procedures for recording financial
+9 transactions in the system.
+10 2. The regulations adopted pursuant to subsection 1 must
+11 include, without limitation, the requirements for initial and
+12 subsequent periodic completion of such training.
+13 Sec. 2. NRS 353.291 is hereby amended to read as follows:
+14 353.291 NRS 353.291 to 353.3245, inclusive, and section 1 of
+15 this act may be cited as the State Accounting Procedures Law.
+16 Sec. 3. 1. This section becomes effective upon passage and
+17 approval.
+18 2. Sections 1 and 2 of this act become effective:
+19 (a) Upon passage and approval for the purpose of adopting any
+20 regulations and performing any other preparatory administrative
+21 tasks that are necessary to carry out the provisions of this act; and
+22 (b) On July 1, 2027, for all other purposes.
+H
+-
+*AB18*

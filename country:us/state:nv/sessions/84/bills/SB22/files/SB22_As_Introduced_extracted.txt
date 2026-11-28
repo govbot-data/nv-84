@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 22
+SENATE BILL NO. 22–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA SUPREME COURT)
+PREFILED NOVEMBER 2, 2026
+____________
+Referred to Committee on Finance
+SUMMARY—Makes an appropriation to the Supreme Court of
+Nevada for costs related to certain statewide
+technological systems. (BDR S-563)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: Contains Appropriation from the
+State General Fund not included in Executive Budget.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT making an appropriation to the Supreme Court of Nevada
+for costs related to certain statewide technological
+systems; and providing other matters properly relating
+thereto.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. 1. There is hereby appropriated from the State
+2 General Fund to the Supreme Court of Nevada the sum of
+3 $1,927,600 for the Administrative Office of the Courts budget
+4 account for the costs of the implementation and maintenance of the
+5 statewide trial court case management and electronic filing systems.
+6 2. Any remaining balance of the appropriation made by
+7 subsection 1 must not be committed for expenditure after June 30,
+8 2029, by the entity to which the appropriation is made or any entity
+9 to which money from the appropriation is granted or otherwise
+10 transferred in any manner, and any portion of the appropriated
+11 money remaining must not be spent for any purpose after
+12 September 21, 2029, by either the entity to which the money was
+13 appropriated or the entity to which the money was subsequently
+-
+*SB22*
+
+– 2 –
+1 granted or transferred, and must be reverted to the State General
+2 Fund on or before September 21, 2029.
+3 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*SB22*

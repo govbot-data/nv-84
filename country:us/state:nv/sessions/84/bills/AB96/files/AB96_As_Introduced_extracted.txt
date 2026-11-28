@@ -1,0 +1,380 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 96
+ASSEMBLY BILL NO. 96–ASSEMBLYMEMBER GONZÁLEZ
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to domestic violence.
+(BDR 3-604)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to orders for protection; revising provisions
+relating to temporary and extended orders for protection
+against domestic violence; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes a court to grant a temporary or extended order for
+2 protection against domestic violence. (NRS 33.020) Section 1 of this bill requires a
+3 court that denies an application for a temporary or extended order to state the
+4 specific reasons for the denial in writing or on the record at the hearing. Sections 2
+5 and 4 of this bill make conforming changes to reflect the renumbering of
+6 subsections made by section 1.
+7 Existing law requires a court to order the appropriate law enforcement agency
+8 to personally serve an adverse party with a temporary order for protection against
+9 domestic violence. (NRS 33.060) Section 3 of this bill additionally authorizes a
+10 court to direct a bailiff or deputy marshal to serve a temporary order on an adverse
+11 party who is present at the courthouse. Section 3 also eliminates the requirement
+12 for service by a law enforcement agency if the adverse party has already been
+13 served at the courthouse.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 33.020 is hereby amended to read as follows:
+2 33.020 1. If it appears to the satisfaction of the court from
+3 specific facts shown by a verified application that an act of domestic
+4 violence has occurred or there exists a threat of domestic violence,
+-
+*AB96*
+
+– 2 –
+1 the court may grant a temporary or extended order. A court shall
+2 only consider whether the act of domestic violence or the threat
+3 thereof satisfies the requirements of NRS 33.018 without
+4 considering any other factor in its determination to grant the
+5 temporary or extended order.
+6 2. A temporary or extended order must not be granted to the
+7 applicant or the adverse party unless the applicant or the adverse
+8 party has requested the order and has filed a verified application that
+9 an act of domestic violence has occurred or there exists a threat of
+10 domestic violence. If the applicant reasonably believes that
+11 disclosing his or her address and contact information in the
+12 application would jeopardize his or her safety, the applicant may
+13 decline to disclose his or her address and contact information in the
+14 application. If the applicant declines to disclose his or her address
+15 and contact information in the application, then such information:
+16 (a) Must be disclosed to the court and, for criminal justice
+17 purposes, to any other authorized agency of criminal justice to allow
+18 the agency of criminal justice to carry out any duty required
+19 pursuant to NRS 33.017 to 33.100, inclusive;
+20 (b) Must be maintained in a separate, confidential, electronic
+21 document or database which is not publicly accessible; and
+22 (c) Must not be released, disclosed or made accessible to the
+23 public, except as authorized by the court.
+24 3. The court may require the applicant or the adverse party, or
+25 both, to appear before the court before determining whether to grant
+26 the temporary or extended order.
+27 4. A temporary order may be granted with or without notice to
+28 the adverse party. An extended order may only be granted after
+29 notice to the adverse party and a hearing on the application.
+30 5. A hearing on an application for an extended order must be
+31 held within 45 days after the date on which the application for the
+32 extended order is filed. If the adverse party has not been served
+33 pursuant to NRS 33.060 or 33.065 and fails to appear at the hearing,
+34 the court may, upon a showing that law enforcement, after due
+35 diligence, has been unable to serve the adverse party or that the
+36 adverse party has sought to avoid service by concealment, set a date
+37 for a second hearing which must be held within 90 days after the
+38 date on which the first hearing was scheduled.
+39 6. If the adverse party has not been served pursuant to NRS
+40 33.060 or 33.065 and fails to appear on the date set for a second
+41 hearing on an application for an extended order pursuant to
+42 subsection 5, the court may, upon a showing that law enforcement,
+43 after due diligence, has been unable to serve the adverse party or
+44 that the adverse party has sought to avoid service by concealment,
+-
+*AB96*
+
+– 3 –
+1 set a date for a third hearing which must be held within 90 days after
+2 the date on which the second hearing was scheduled.
+3 7. The court shall rule upon an application for a temporary
+4 order within 1 judicial day after it is filed.
+5 8. If a court denies an application for a temporary or
+6 extended order, the court shall state the specific reasons for the
+7 denial in writing or on the record at the hearing.
+8 9. If it appears to the satisfaction of the court from specific
+9 facts communicated by electronic means to the court by an alleged
+10 victim that an act of domestic violence has occurred and the alleged
+11 perpetrator of the domestic violence has been arrested and is
+12 presently in custody pursuant to NRS 171.137, the court may grant a
+13 temporary order. Before approving an order under such
+14 circumstances, the court shall confirm with the appropriate law
+15 enforcement agency that the applicant is an alleged victim and that
+16 the alleged perpetrator is in custody. Upon approval by the court, the
+17 signed order may be transmitted to the facility where the alleged
+18 perpetrator is in custody by electronic or telephonic transmission to
+19 a facsimile machine. If such an order is received by the facility
+20 holding the alleged perpetrator while the alleged perpetrator is still
+21 in custody, the order must be personally served by an authorized
+22 employee of the facility before the alleged perpetrator is released.
+23 The court shall mail a copy of each order issued pursuant to this
+24 subsection to the alleged victim named in the order and cause the
+25 original order to be filed with the court clerk on the first judicial day
+26 after it is issued.
+27 [9.] 10. In a county whose population is 52,000 or more, the
+28 court shall be available 24 hours a day, 7 days a week, including
+29 nonjudicial days and holidays, to receive electronic communications
+30 and for the issuance of a temporary order pursuant to subsection
+31 [8.] 9.
+32 [10.] 11. In a county whose population is less than 52,000, the
+33 court may be available 24 hours a day, 7 days a week, including
+34 nonjudicial days and holidays, to receive electronic communications
+35 and for the issuance of a temporary order pursuant to subsection
+36 [8.] 9.
+37 [11.] 12. The clerk of the court shall inform the protected party
+38 upon the successful transfer of information concerning the
+39 registration to the Central Repository for Nevada Records of
+40 Criminal History as required pursuant to NRS 33.095.
+41 [12.] 13. As used in this section, “agency of criminal justice”
+42 has the meaning ascribed to it in NRS 179A.030.
+43 Sec. 2. NRS 33.030 is hereby amended to read as follows:
+44 33.030 1. The court by a temporary order may:
+-
+*AB96*
+
+– 4 –
+1 (a) Enjoin the adverse party from threatening, physically
+2 injuring or harassing the applicant or minor child, either directly or
+3 through an agent;
+4 (b) Exclude the adverse party from the applicant’s place of
+5 residence;
+6 (c) Prohibit the adverse party from entering the residence,
+7 school or place of employment of the applicant or minor child and
+8 order the adverse party to stay away from any specified place
+9 frequented regularly by them;
+10 (d) If it has jurisdiction under chapter 125A of NRS, grant
+11 temporary custody of the minor child to the applicant;
+12 (e) Enjoin the adverse party from physically injuring,
+13 threatening to injure or taking possession of any animal that is
+14 owned or kept by the applicant or minor child, either directly or
+15 through an agent;
+16 (f) Enjoin the adverse party from physically injuring or
+17 threatening to injure or taking possession of any animal that is
+18 owned or kept by the adverse party, either directly or through an
+19 agent; and
+20 (g) Order such other relief as it deems necessary in an
+21 emergency situation.
+22 2. The court by an extended order may grant any relief
+23 enumerated in subsection 1 and:
+24 (a) Specify arrangements for visitation of the minor child by the
+25 adverse party and require supervision of that visitation by a third
+26 party if necessary;
+27 (b) Specify arrangements for the possession and care of any
+28 animal owned or kept by the adverse party, applicant or minor child;
+29 and
+30 (c) Order the adverse party to:
+31 (1) Avoid or limit communication with the applicant or
+32 minor child;
+33 (2) Pay rent or make payments on a mortgage on the
+34 applicant’s place of residence;
+35 (3) Pay for the support of the applicant or minor child,
+36 including, without limitation, support of a minor child for whom a
+37 guardian has been appointed pursuant to chapter 159A of NRS or a
+38 minor child who has been placed in protective custody pursuant to
+39 chapter 432B of NRS, if the adverse party is found to have a duty to
+40 support the applicant or minor child;
+41 (4) Pay all costs and fees incurred by the applicant in
+42 bringing the action; and
+43 (5) Pay monetary compensation to the applicant for lost
+44 earnings and expenses incurred as a result of the applicant attending
+45 any hearing concerning an application for an extended order.
+-
+*AB96*
+
+– 5 –
+1 3. If an extended order is issued by a justice court, an
+2 interlocutory appeal lies to the district court, which may affirm,
+3 modify or vacate the order in question. The appeal may be taken
+4 without bond, but its taking does not stay the effect or enforcement
+5 of the order.
+6 4. A temporary or extended order must specify, as applicable,
+7 the county and city, if any, in which the residence, school, child care
+8 facility or other provider of child care, and place of employment of
+9 the applicant or minor child are located.
+10 5. A temporary or extended order must provide notice that:
+11 (a) Responding to a communication initiated by the applicant
+12 may constitute a violation of the protective order; and
+13 (b) A person who is arrested for violating the order will not be
+14 admitted to bail sooner than 12 hours after the person’s arrest if:
+15 (1) The arresting officer determines that such a violation is
+16 accompanied by a direct or indirect threat of harm;
+17 (2) The person has previously violated a temporary or
+18 extended order for protection; or
+19 (3) At the time of the violation or within 2 hours after the
+20 violation, the person has:
+21 (I) A concentration of alcohol of 0.08 or more in the
+22 person’s blood or breath; or
+23 (II) An amount of a prohibited substance in the person’s
+24 blood or urine, as applicable, that is equal to or greater than the
+25 amount set forth in subsection 3 or 4 of NRS 484C.110.
+26 6. In addition to the requirements prescribed by subsection 5, if
+27 an application for an extended order is filed at the same time as a
+28 temporary order issued pursuant to subsection [8] 9 of NRS 33.020,
+29 the temporary order must:
+30 (a) Advise the incarcerated adverse party that if the incarcerated
+31 adverse party is still in custody on the date of the hearing on the
+32 application for an extended order, the incarcerated adverse party
+33 may contest the application by filing a written response with the
+34 court. The written response must:
+35 (1) Be filed with the court not later than 14 calendar days
+36 after the date on which the incarcerated adverse party receives
+37 service of the temporary order for protection at the facility where the
+38 incarcerated adverse party is in custody;
+39 (2) Consist solely of a statement indicating whether the
+40 incarcerated adverse party contests the issuance of an extended
+41 order; and
+42 (3) Be filed with the court in accordance with the procedures
+43 established by the facility where the incarcerated adverse party is in
+44 custody.
+-
+*AB96*
+
+– 6 –
+1 (b) Notify the incarcerated adverse party that if the incarcerated
+2 adverse party does not file the written response described in
+3 paragraph (a) within 14 calendar days after the date on which the
+4 incarcerated adverse party receives service of the temporary order
+5 for protection, the court may:
+6 (1) Hold a hearing on the extended order in the absence of
+7 the incarcerated adverse party; and
+8 (2) Grant an extended order without further input from the
+9 incarcerated adverse party.
+10 Sec. 3. NRS 33.060 is hereby amended to read as follows:
+11 33.060 1. The court shall transmit, by the end of the next
+12 business day after the order is issued, a copy of the temporary or
+13 extended order to the appropriate law enforcement agency which
+14 has jurisdiction over the residence, school, child care facility or
+15 other provider of child care, or place of employment of the applicant
+16 or the minor child.
+17 2. The court may direct a bailiff or deputy marshal to
+18 personally serve a temporary order upon an adverse party who is
+19 present at the courthouse. A bailiff or deputy marshal who serves
+20 a temporary order pursuant to this subsection shall file proof of
+21 service with the clerk of the court.
+22 3. Unless the adverse party has been personally served with
+23 the temporary order pursuant to subsection 2, the court shall order
+24 the appropriate law enforcement agency to serve, without charge,
+25 the adverse party personally with the temporary order. If after due
+26 diligence, the law enforcement agency has attempted and been
+27 unable to personally serve the adverse party with the temporary
+28 order, the law enforcement agency shall leave a notice in a
+29 conspicuous place at the last known address of the adverse party.
+30 The notice must include, without limitation, a statement that
+31 contains the following information:
+32 (a) That the adverse party must contact the law enforcement
+33 agency within 24 hours of the attempted personal service and the
+34 exact time in which the 24-hour period expires; and
+35 (b) The contact information for the law enforcement agency,
+36 including, without limitation, the phone number of the law
+37 enforcement agency.
+38 [3.] 4. If the adverse party responds to the notice pursuant to
+39 subsection [2,] 3, the law enforcement agency must obtain the
+40 necessary information from the adverse party to serve the adverse
+41 party personally with the temporary order.
+42 [4.] 5. If after due diligence, the law enforcement agency has
+43 attempted and been unable to serve the adverse party with personal
+44 service of the temporary order three times and the adverse party has
+45 not responded to the notices pursuant to subsection [2,] 3, the
+-
+*AB96*
+
+– 7 –
+1 applicant may petition the court to order the law enforcement
+2 agency to serve the adverse party with the temporary order at his or
+3 her place of employment, if applicable. The petition must include,
+4 without limitation, affidavits, declarations or other evidence setting
+5 forth specific facts demonstrating:
+6 (a) That the law enforcement agency, with due diligence,
+7 attempted to locate and personally serve the adverse party three
+8 times and left corresponding notices at his or her place of residence
+9 after each attempted service pursuant to subsection [2;] 3; and
+10 (b) The contact information of the adverse party, including,
+11 without limitation, the known or last known phone number and
+12 residential address of the adverse party and the name and
+13 commercial address of his or her place of employment.
+14 [5.] 6. If the adverse party is unemployed or after due
+15 diligence, the law enforcement agency has attempted and been
+16 unable to serve the adverse party with the temporary order at his or
+17 her place of employment pursuant to subsection [4,] 5, the applicant
+18 may petition the court to order the law enforcement agency to serve
+19 the adverse party by an alternative service method pursuant to the
+20 Nevada Rules of Civil Procedure.
+21 [6.] 7. Except as otherwise provided in subsection [7,] 8,
+22 service of an application for an extended order and the notice of any
+23 hearing thereon must be served upon the adverse party:
+24 (a) Pursuant to the Nevada Rules of Civil Procedure; or
+25 (b) In the manner provided in NRS 33.065.
+26 [7.] 8. If the applicant files an application for an extended order
+27 at the same time as his or her application for a temporary order or
+28 before [such time that a law enforcement agency is able to
+29 successfully serve] the temporary order is served on the adverse
+30 party, the application for the extended order and notice of the
+31 hearing thereon must be served with the temporary order in
+32 accordance with the procedures set forth in subsections 1 to [5,] 6,
+33 inclusive, regardless of whether [the law enforcement agency has
+34 commenced] service of the temporary order has commenced
+35 pursuant to subsections 1 to [5,] 6, inclusive.
+36 [8.] 9. A law enforcement agency shall enforce a temporary or
+37 extended order without regard to the county in which the order was
+38 issued.
+39 [9.] 10. The clerk of the court shall issue, without fee, a copy
+40 of the temporary or extended order to the applicant and the adverse
+41 party.
+42 Sec. 4. NRS 1.130 is hereby amended to read as follows:
+43 1.130 1. No court except a justice court or a municipal court
+44 shall be opened nor shall any judicial business be transacted except
+45 by a justice court or municipal court on Sunday, or on any day
+-
+*AB96*
+
+– 8 –
+1 declared to be a legal holiday according to the provisions of NRS
+2 236.015, except for the following purposes:
+3 (a) To give, upon their request, instructions to a jury then
+4 deliberating on their verdict.
+5 (b) To receive a verdict or discharge a jury.
+6 (c) For the exercise of the power of a magistrate in a criminal
+7 action or in a proceeding of a criminal nature.
+8 (d) To receive electronic communications related to the issuance
+9 of:
+10 (1) A temporary order pursuant to subsection [8] 9 of NRS
+11 33.020; or
+12 (2) An emergency order for protection against high-risk
+13 behavior pursuant to NRS 33.570.
+14 (e) For the issuance of any temporary or emergency order listed
+15 in paragraph (d).
+16 (f) For the issue of a writ of attachment, which may be issued on
+17 each and all of the days above enumerated upon the plaintiff, or
+18 some person on behalf of the plaintiff, setting forth in the affidavit
+19 required by law for obtaining the writ the additional averment as
+20 follows:
+21
+22 That the affiant has good reason to believe, and does
+23 believe, that it will be too late for the purpose of acquiring a
+24 lien by the writ to wait until subsequent day for the issuance
+25 of the same.
+26
+27 All proceedings instituted, and all writs issued, and all official acts
+28 done on any of the days above specified, under and by virtue of this
+29 section, shall have all the validity, force and effect of proceedings
+30 commenced on other days, whether a lien be obtained or a levy
+31 made under and by virtue of the writ.
+32 2. Nothing herein contained shall affect private transactions of
+33 any nature whatsoever.
+34 3. As used in this section, “electronic communication”
+35 includes, without limitation, communication made by telephone,
+36 wireless phone or electronic mail or through the use of an Internet or
+37 network site.
+38 Sec. 5. This act becomes effective on July 1, 2027.
+H
+-
+*AB96*

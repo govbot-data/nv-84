@@ -1,0 +1,142 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 38
+SENATE BILL NO. 38–SENATOR DALY
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to court reporters and
+court reporting firms. (BDR 54-75)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to court reporting; establishing requirements and
+restrictions concerning the provision by a certified court
+reporter or court reporting firm of a transcript of a
+proceeding to a person who is not a party to the
+proceeding; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets forth the Nevada Certified Court Reporters’ and Licensed
+2 Court Reporting Firms’ Law, which provides for the certification and regulation of
+3 certified court reporters and the licensure and regulation of court reporting firms by
+4 the Certified Court Reporters’ Board of Nevada. (Chapter 656 of NRS) This bill
+5 sets forth circumstances under which a certified court reporter and court reporting
+6 firm are authorized or prohibited from providing a transcript of a proceeding to a
+7 person who is not a party to the proceeding. Under this bill, a person who is not a
+8 party to a proceeding is authorized to request a copy of a transcript of that
+9 proceeding from the certified court reporter or court reporting firm with possession
+10 of the transcript. Upon receipt of such a request, the certified court reporter or court
+11 reporting firm is required to: (1) provide certain notice to each party in the
+12 proceeding concerning the third-party requester; (2) if the transcript is of the
+13 testimony of an expert witness and the third-party requester is involved in litigation
+14 in which the expert witness is also involved, provide a copy of the transcript to the
+15 third-party requester unless a court order prohibiting the provision of the transcript
+16 is served within 60 days after the notice is provided; and (3) if the transcript is any
+17 other transcript, including, without limitation, the transcript of the testimony of an
+18 expert witness who is not involved in litigation with the third-party requester,
+19 provide a copy of the transcript to the third-party requester unless a party objects, in
+20 which case the certified court reporter or court reporting firm is prohibited from
+21 providing the transcript unless a court order authorizing the provision of the
+22 transcript is served. This bill requires the court to consider certain factors before
+-
+*SB38*
+
+– 2 –
+23 issuing any of those orders. In all cases, this bill requires the third-party requester to
+24 pay a certified court reporter or court reporting firm a reasonable fee prescribed by
+25 the reporter or firm to obtain the transcript.
+26 Finally, this bill additionally requires the Board to adopt regulations which
+27 address the redaction of confidential information from any transcript before a copy
+28 is provided to a third-party requester.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 656 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Each party to a proceeding is entitled, upon payment of a
+4 reasonable fee, to a copy of a transcript of the proceeding.
+5 2. Any person who is not a party to a proceeding may request
+6 a copy of a transcript of the proceeding from the certified court
+7 reporter or court reporting firm with possession of the transcript.
+8 3. Upon receipt of a request described in subsection 2, the
+9 certified court reporter or court reporting firm shall notify each
+10 party to the proceeding or the attorney of each party to the
+11 proceeding of the following:
+12 (a) That a copy of the transcript is being sought by a third-
+13 party requester; and
+14 (b) The name of the third-party requester.
+15 4. If the request is for a copy of:
+16 (a) The transcript of the testimony of an expert witness,
+17 whether or not the expert was required to produce a written report
+18 pursuant to N.R.C.P. 16.1, 16.2 or 16.205, and the third-party
+19 requester is involved in litigation in which the expert witness is
+20 also involved, unless a court order prohibiting the provision of the
+21 transcript to the third-party requester is served on the certified
+22 court reporter or court reporting firm not later than 60 days after
+23 providing the notification described in subsection 3, the certified
+24 court reporter or court reporting firm shall, upon receipt of a
+25 reasonable fee prescribed pursuant to subsection 5, provide a copy
+26 of the requested transcript to the third-party requester.
+27 (b) Any transcript other than a transcript described in
+28 paragraph (a), including, without limitation, the transcript of the
+29 testimony of an expert witness who is not involved in litigation in
+30 which the third-party requester is involved, any party to the
+31 proceeding may object to the provision of the transcript, not later
+32 than 60 days after receipt of the notification described in
+33 subsection 3, by providing written notice to the certified court
+34 reporter or court reporting firm, each party to the proceeding or
+35 the attorney of each party and the third-party requester. If no
+-
+*SB38*
+
+– 3 –
+1 party objects within the time required by this paragraph, the
+2 certified court reporter or court reporting firm shall, upon receipt
+3 of a reasonable fee prescribed pursuant to subsection 5, provide a
+4 copy of the requested transcript to the third-party requester. If a
+5 party objects within the time required by this paragraph, the
+6 certified court reporter or court reporting firm shall not provide a
+7 copy of the requested transcript to the third-party requester unless
+8 a court order authorizing the provision of the transcript is served
+9 on the certified court reporter or court reporting firm and the
+10 third-party requester pays a reasonable fee prescribed pursuant to
+11 subsection 5.
+12 5. The third-party requester must pay to the certified court
+13 reporter or court reporting firm a reasonable fee prescribed by the
+14 certified court reporter or court reporting firm before the
+15 furnishing of any copy of a transcript which is authorized
+16 pursuant to this section.
+17 6. The Board shall adopt regulations which address the
+18 redaction of confidential information from any transcript before a
+19 copy is provided to a third-party requester pursuant to this section.
+20 7. Before issuing any order pursuant to subsection 4, a court
+21 must consider the existence of any non-disclosure agreement,
+22 confidential settlement agreement or similar agreement of
+23 confidentiality between the parties.
+24 8. The provisions of this section do not apply to any portion
+25 of a transcript of a proceeding which is part of a public court
+26 record and not sealed, redacted or otherwise confidential.
+27 9. As used in this section:
+28 (a) “Litigation” means:
+29 (1) Any suit at law or in equity; or
+30 (2) Any arbitration that is subject to judicial review.
+31 (b) “Proceeding” means any hearing or other matter that is
+32 conducted or considered during litigation, including, without
+33 limitation:
+34 (1) Any final decision of an agency that is subject to
+35 judicial review pursuant to chapter 233B of NRS;
+36 (2) Any examination, deposition or other hearing relating
+37 to discovery as provided by statute or the Nevada Rules of Civil
+38 Procedure; and
+39 (3) Any other matters subject to judicial review.
+H
+-
+*SB38*

@@ -1,0 +1,136 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 48
+SENATE BILL NO. 48–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE CITY OF LAS VEGAS)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to the taxation of
+property. (BDR 31-556)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to taxation; authorizing the governing body of a
+local government to continue to levy a property tax rate
+approved by the voters for certain purposes related to fire
+protection; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 With certain exceptions, existing law imposes a limit on the amount of money
+2 that local governments are authorized to receive from certain property taxes. (NRS
+3 354.59811) Existing law also provides for a partial abatement of property taxes,
+4 which has the effect of establishing an annual cap on the increase of property taxes
+5 imposed on certain parcels of property. (NRS 361.4722-361.4724)
+6 Under existing law, a local government is authorized to impose a property tax
+7 that is not subject to the limits and caps on property taxes if its governing body
+8 proposes to its registered voters of the jurisdiction an additional property tax, and
+9 the proposal is approved by a majority of the voters voting on the question. (NRS
+10 354.5982, 361.4728) If such a question for the imposition of an additional property
+11 tax by a local government for certain purposes related to fire protection has been
+12 approved by the voters and if the property tax is imposed continuously for the
+13 duration approved by the voters, section 1 of this bill authorizes the governing
+14 body of the local government to take action to continue to impose the property tax
+15 for one additional period that is equal to the period approved by the voters. During
+16 the additional period, section 1 requires the local government to levy the property
+17 tax at the same rate that was approved by the voters and to use the property tax for
+18 the same purposes as were approved by the voters. Finally, section 1 requires the
+19 property tax to be considered as a continuation of the property tax rather than a new
+20 or additional property tax for the purposes of the existing limits and caps on
+21 property taxes. Section 2 of this bill makes conforming changes to continue the
+-
+*SB48*
+
+– 2 –
+22 exemption of a property tax levy that is continued pursuant to section 1 from the
+23 provisions of existing law limiting the amount of property tax revenue that may be
+24 received by certain local governments.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 354 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. If, at any time, the voters within the jurisdiction of a local
+4 government have approved a question submitted by the governing
+5 body of the local government in accordance with NRS 354.5982 to
+6 levy an additional property tax for the purpose of acquiring,
+7 constructing, improving, operating, maintaining and staffing
+8 facilities for fire protection and if that property tax is levied
+9 continuously for the duration approved by the voters, the
+10 governing body of the local government may, by an action of the
+11 governing body taken before the expiration of the period for which
+12 the levy of the property tax was approved, continue the levy of the
+13 property tax in accordance with this section.
+14 2. If, pursuant to subsection 1, the governing body of the
+15 local government continues the levy of a property tax:
+16 (a) The property tax must be levied for the entirety of one
+17 additional period that commences on the first day of the first fiscal
+18 year commencing after the expiration date of the levy and that is
+19 equal to the period for which the levy was approved by the voters;
+20 (b) The property tax must be levied at the same rate that was
+21 approved by the voters; and
+22 (c) The proceeds of the tax must be used for the same purposes
+23 as were approved by the voters.
+24 3. Any tax levied pursuant to this section:
+25 (a) Is not subject to the limitation provided in NRS 354.59811;
+26 and
+27 (b) For the purposes of the partial abatement of property taxes
+28 provided pursuant to NRS 361.4722, 361.4723 or 361.4724, must
+29 be considered a continuation of the property tax approved by the
+30 voters and must not be considered a new or additional property
+31 tax.
+32 Sec. 2. NRS 354.59811 is hereby amended to read as follows:
+33 354.59811 1. Except as otherwise provided in NRS 244.377,
+34 277B.397, 278C.260, 354.59813, 354.59815, 354.59818, 354.5982,
+35 354.5987, 354.705, 354.723, 450.425, 450.760, 540A.265 and
+36 543.600, and section 1 of this act, for each fiscal year beginning on
+37 or after July 1, 1989, the maximum amount of money that a local
+38 government, except a school district, a district to provide a
+-
+*SB48*
+
+– 3 –
+1 telephone number for emergencies or a redevelopment agency, may
+2 receive from taxes ad valorem, other than those attributable to the
+3 net proceeds of minerals or those levied for the payment of bonded
+4 indebtedness and interest thereon incurred as general long-term debt
+5 of the issuer, or for the payment of obligations issued to pay the cost
+6 of a water project pursuant to NRS 349.950, or for the payment of
+7 obligations under a capital lease executed before April 30, 1981,
+8 must be calculated as follows:
+9 (a) The rate must be set so that when applied to the current fiscal
+10 year’s assessed valuation of all property which was on the preceding
+11 fiscal year’s assessment roll, together with the assessed valuation of
+12 property on the central assessment roll which was allocated to the
+13 local government, but excluding any assessed valuation attributable
+14 to the net proceeds of minerals, assessed valuation attributable to a
+15 redevelopment area and assessed valuation of a fire protection
+16 district attributable to real property which is transferred from private
+17 ownership to public ownership for the purpose of conservation, it
+18 will produce 106 percent of the maximum revenue allowable from
+19 taxes ad valorem for the preceding fiscal year, except that the rate so
+20 determined must not be less than the rate allowed for the previous
+21 fiscal year, except for any decrease attributable to the imposition of
+22 a tax pursuant to NRS 354.59813 in the previous year.
+23 (b) This rate must then be applied to the total assessed valuation,
+24 excluding the assessed valuation attributable to the net proceeds of
+25 minerals and the assessed valuation of a fire protection district
+26 attributable to real property which is transferred from private
+27 ownership to public ownership for the purpose of conservation, but
+28 including new real property, possessory interests and mobile homes,
+29 for the current fiscal year to determine the allowed revenue from
+30 taxes ad valorem for the local government.
+31 2. As used in this section, “general long-term debt” does not
+32 include debt created for medium-term obligations pursuant to NRS
+33 350.087 to 350.095, inclusive.
+34 Sec. 3. This act becomes effective on July 1, 2027.
+H
+-
+*SB48*
