@@ -1,0 +1,117 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 101
+ASSEMBLY BILL NO. 101–ASSEMBLYMEMBER D’SILVA
+PREFILED DECEMBER 3, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to veterans.
+(BDR 37-609)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to veterans; prohibiting, with certain exceptions, a
+person from providing certain services related to veterans’
+benefits under certain circumstances; providing a penalty;
+and providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing federal law prohibits a person from acting as an agent or attorney in the
+2 preparation, presentation or prosecution of certain claims relating to benefits provided
+3 to veterans and certain family members of veterans, unless the person has been
+4 recognized or accredited by the United States Department of Veterans Affairs. (38
+5 U.S.C. § 5901; 38 C.F.R. § 14.629(b)) Section 1 of this bill prohibits a person from
+6 preparing, presenting or prosecuting a claim before the United States Department of
+7 Veterans Affairs, the United States Department of Defense or the Nevada Department
+8 of Veterans Services in violation of federal law, unless the person has received such
+9 recognition or accreditation.
+10 Existing federal law prohibits, with certain exceptions, the charging of a fee or
+11 payment for the services of an agent or attorney provided before the date on which a
+12 claimant is provided notice of the initial decision on the claim. (38 U.S.C. § 5904)
+13 Section 1 prohibits a person from directly or indirectly soliciting, contracting for,
+14 charging or receiving any fee or compensation for the preparation, presentation or
+15 prosecution of any claim for benefits before the United States Department of Veterans
+16 Affairs, the United States Department of Defense or the Nevada Department of
+17 Veterans Services.
+18 Additionally, section 1 provides that these prohibitions do not: (1) prohibit a
+19 person from performing such actions, provided that the person does not request or
+20 accept any payment or donation; and (2) apply to the extent preempted by federal law.
+21 Section 2 of this bill makes the civil penalty for a violation of existing law governing
+22 services for veterans’ benefits apply to a person who violates section 1. Sections 2
+-
+*AB101*
+
+– 2 –
+23 and 3 of this bill authorize a person who is aggrieved by a violation of section 1 to
+24 bring an action for consumer fraud.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 417 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Except as otherwise provided by subsection 3, a person
+4 shall not prepare, present or prosecute any claim before the
+5 United States Department of Veterans Affairs, the United States
+6 Department of Defense or the Department of Veterans Services in
+7 violation of 38 U.S.C. § 5901 or 38 C.F.R. § 14.629, unless the
+8 person has been recognized or accredited by the United States
+9 Department of Veterans Affairs to perform such activities.
+10 2. Except as otherwise provided by subsection 3, 38 U.S.C. §
+11 1984 and 38 U.S.C. § 5904, a person shall not directly or indirectly
+12 solicit, contract for, charge or receive, or attempt to solicit,
+13 contract for, charge or receive, any fee or compensation for the
+14 preparation, presentation or prosecution of any claim for benefits
+15 before the United States Department of Veterans Affairs, the
+16 United States Department of Defense or the Department of
+17 Veterans Services.
+18 3. The provisions of this section:
+19 (a) Shall not be construed to prohibit a person from preparing,
+20 presenting or prosecuting a claim, provided that the person does
+21 not request or accept any payment or donation for such services;
+22 and
+23 (b) Do not apply to the extent preempted by federal law.
+24 4. As used in this section, “claim” includes a claim for an
+25 increase of benefits.
+26 Sec. 2. NRS 417.137 is hereby amended to read as follows:
+27 417.137 1. The Attorney General may recover a civil penalty
+28 of not more than $10,000 for each violation of NRS 417.133 or
+29 417.135 [.] or section 1 of this act. The Attorney General shall
+30 deposit any civil penalty recovered pursuant to this section in the
+31 Gift Account for Veterans created by NRS 417.115.
+32 2. A person aggrieved by a violation of NRS 417.133 or
+33 417.135 or section 1 of this act may bring an action for consumer
+34 fraud pursuant to NRS 41.600.
+35 Sec. 3. NRS 41.600 is hereby amended to read as follows:
+36 41.600 1. An action may be brought by any person who is a
+37 victim of consumer fraud.
+38 2. As used in this section, “consumer fraud” means:
+-
+*AB101*
+
+– 3 –
+1 (a) An unlawful act as defined in NRS 119.330;
+2 (b) An unlawful act as defined in NRS 205.2747;
+3 (c) An act prohibited by NRS 482.36655 to 482.36667,
+4 inclusive;
+5 (d) An act prohibited by NRS 482.351;
+6 (e) A deceptive trade practice as defined in NRS 598.0915 to
+7 598.0925, inclusive; or
+8 (f) A violation of NRS 417.133 or 417.135 [.] or section 1 of
+9 this act.
+10 3. If the claimant is the prevailing party, the court shall award
+11 the claimant:
+12 (a) Any damages that the claimant has sustained;
+13 (b) Any equitable relief that the court deems appropriate; and
+14 (c) The claimant’s costs in the action and reasonable attorney’s
+15 fees.
+16 4. Any action brought pursuant to this section is not an action
+17 upon any contract underlying the original transaction.
+H
+-
+*AB101*

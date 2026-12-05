@@ -1,0 +1,615 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 96
+SENATE BILL NO. 96–SENATOR TITUS
+PREFILED DECEMBER 3, 2026
+____________
+Referred to Committee on Legislative Operations and Elections
+SUMMARY—Revises provisions governing the drafting of
+legislative measures that are requested for a regular
+legislative session. (BDR 17-40)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the Legislature; reducing, with certain
+exceptions, the number of legislative measures that are
+authorized to be requested or required to be prefiled for a
+regular legislative session; codifying into statute, with
+certain exceptions, certain provisions of the Joint
+Standing Rules of the Senate and Assembly that authorize
+requests for legislative measures; eliminating the
+authority of a caucus leader to allocate the legislative
+measures requested by a Legislator whose office becomes
+vacant during a certain period; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Under existing law, committees, Legislators and other persons and entities are
+2 authorized to request the drafting of legislative measures for consideration during a
+3 regular legislative session. Existing law also establishes: (1) the maximum number
+4 of measures that those persons and entities are authorized to request; and (2) the
+5 minimum number of legislative measures that Legislators are required to prefile.
+6 (NRS 218D.150-218D.225, 219A.220) Sections 1-8 of this bill reduce the
+7 maximum number of requests for the drafting of legislative measures that are
+8 authorized to be made by requesters, unless the maximum number of requests
+9 authorized in existing law is 2 or less, with certain exceptions. Sections 1 and 2
+10 clarify that the requests are required to be submitted to the Legislative Counsel.
+11 Section 1 also reduces the number of legislative measures that are required to be
+12 prefiled by Legislators, unless the minimum number of requests required to be
+13 prefiled in existing law is 2 or less.
+-
+*SB96*
+
+– 2 –
+14 In addition to the requests currently authorized in the Nevada Revised Statutes,
+15 existing joint standing rules authorize each House, from the first day of a regular
+16 session until 5 p.m. on the 15th calendar day of the regular session, to submit a
+17 maximum of 60 requests for the drafting of a bill or joint resolution. The Majority
+18 Leader of the Senate and the Speaker of the Assembly are required to allocate all,
+19 some or none of these authorized requests and provide the Legislative Counsel with
+20 a written list of the number of requests that are authorized to be submitted by each
+21 member and standing committee of their respective Houses, and by the Majority
+22 Leader and Speaker. (Joint Standing Rule No. 14 of the Joint Standing Rules of the
+23 Senate and Assembly for the 83rd Legislative Session, File No. 7, Statutes of
+24 Nevada 2025, at page 3875) Section 1 codifies these provisions into statute, but
+25 reduces from 60 to 40, for each House, the maximum number of such requests that
+26 are authorized to be submitted.
+27 Existing joint standing rules provide that after a legislative session has
+28 convened, the Majority Leader of the Senate and the Speaker of the Assembly are
+29 authorized to each submit, on his or her own behalf or on the behalf of another
+30 Legislator or standing committee of the Senate or Assembly, respectively, a
+31 maximum of 10 requests for the drafting of a bill or resolution, which are required
+32 to be designated as emergency measures. (Joint Standing Rule No. 14.4 of the Joint
+33 Standing Rules of the Senate and Assembly for the 83rd Legislative Session, File
+34 No. 7, Statutes of Nevada 2025, at page 3877) Section 2 codifies into statute: (1)
+35 this authority to submit requests but reduces the maximum number of such requests
+36 that the Majority Leader and Speaker are each authorized to submit from 10 to 7;
+37 and (2) the requirement that those measures be designated as emergency measures.
+38 Existing joint standing rules provide that after a legislative session has
+39 convened, the Minority Leader of the Senate and the Minority Leader of the
+40 Assembly are authorized to each submit, on his or her own behalf or on the behalf
+41 of another Legislator or standing committee of the Senate or Assembly,
+42 respectively, a maximum of 3 requests for the drafting of a bill or resolution, which
+43 are required to be designated as emergency measures. (Joint Standing Rule No.
+44 14.4 of the Joint Standing Rules of the Senate and Assembly for the 83rd
+45 Legislative Session, File No. 7, Statutes of Nevada 2025, at page 3877) Section 2
+46 codifies into statute: (1) this authority to submit requests, but reduces the maximum
+47 number of such requests that each Minority Leader is authorized to submit from 3
+48 to 2; and (2) the requirement that those measures be designated as emergency
+49 measures.
+50 If a vacancy occurs in the office of a Legislator after the general election and
+51 before the regular session of the Legislature is convened, existing law authorizes
+52 the caucus leader of the house and party of which the Legislator was a member to
+53 allocate all, some or none of the requests for the drafting of legislative measures
+54 requested or available to be requested by the Legislator. (NRS 218D.152) Section 9
+55 of this bill repeals this authority.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 218D.150 is hereby amended to read as
+2 follows:
+3 218D.150 1. Except as otherwise provided in this section,
+4 each:
+5 (a) Incumbent member of the Assembly may request the
+6 drafting of:
+-
+*SB96*
+
+– 3 –
+1 (1) Not more than [4] 3 legislative measures submitted to the
+2 Legislative Counsel on or before August 1 preceding a regular
+3 session;
+4 (2) Not more than [5] 4 legislative measures submitted to the
+5 Legislative Counsel after August 1 but on or before December 10
+6 preceding a regular session; and
+7 (3) Not more than 1 legislative measure submitted to the
+8 Legislative Counsel after a regular session has convened but on or
+9 before the eighth calendar day of the regular session at 5 p.m.
+10 (b) Incumbent member of the Senate may request the drafting
+11 of:
+12 (1) Not more than [8] 6 legislative measures submitted to the
+13 Legislative Counsel on or before August 1 preceding a regular
+14 session;
+15 (2) Not more than [10] 7 legislative measures submitted to
+16 the Legislative Counsel after August 1 but on or before December
+17 10 preceding a regular session; and
+18 (3) Not more than 2 legislative measures submitted to the
+19 Legislative Counsel after a regular session has convened but on or
+20 before the eighth calendar day of the regular session at 5 p.m.
+21 (c) Newly elected member of the Assembly may request the
+22 drafting of:
+23 (1) Not more than [5] 4 legislative measures submitted to the
+24 Legislative Counsel on or before December 10 preceding a regular
+25 session; and
+26 (2) Not more than 1 legislative measure submitted to the
+27 Legislative Counsel after a regular session has convened but on or
+28 before the eighth calendar day of the regular session at 5 p.m.
+29 (d) Newly elected member of the Senate may request the
+30 drafting of:
+31 (1) Not more than [10] 7 legislative measures submitted to
+32 the Legislative Counsel on or before December 10 preceding a
+33 regular session; and
+34 (2) Not more than 2 legislative measures submitted to the
+35 Legislative Counsel after a regular session has convened but on or
+36 before the eighth calendar day of the regular session at 5 p.m.
+37 2. Except as otherwise provided in this subsection, on or before
+38 the first calendar day of a regular session, each:
+39 (a) Incumbent member of the Assembly must:
+40 (1) Prefile at least [4] 3 of the legislative measures that he or
+41 she requested pursuant to subparagraphs (1) and (2) of paragraph (a)
+42 of subsection 1; or
+43 (2) Inform the Legislative Counsel of which [4] 3 legislative
+44 measures that he or she requested pursuant to subparagraphs (1) and
+45 (2) of paragraph (a) of subsection 1 that he or she withdraws.
+-
+*SB96*
+
+– 4 –
+1  If an incumbent member of the Assembly does not request the
+2 maximum number of legislative measures authorized by
+3 subparagraphs (1) and (2) of paragraph (a) of subsection 1, the
+4 number of legislative measures that he or she must prefile or
+5 withdraw pursuant to this paragraph is reduced by that number of
+6 unused requests.
+7 (b) Incumbent member of the Senate must:
+8 (1) Prefile at least [8] 6 of the legislative measures that he or
+9 she requested pursuant to subparagraphs (1) and (2) of paragraph (b)
+10 of subsection 1; or
+11 (2) Inform the Legislative Counsel of which [8] 6 legislative
+12 measures that he or she requested pursuant to subparagraphs (1) and
+13 (2) of paragraph (b) of subsection 1 that he or she withdraws.
+14  If an incumbent member of the Senate does not request the
+15 maximum number of legislative measures authorized by
+16 subparagraphs (1) and (2) of paragraph (b) of subsection 1, the
+17 number of legislative measures that he or she must prefile or
+18 withdraw pursuant to this paragraph is reduced by that number of
+19 unused requests.
+20 (c) Newly elected member of the Assembly must:
+21 (1) Prefile at least 2 of the legislative measures that he or she
+22 requested pursuant to subparagraph (1) of paragraph (c) of
+23 subsection 1; or
+24 (2) Inform the Legislative Counsel of which 2 legislative
+25 measures that he or she requested pursuant to subparagraph (1) of
+26 paragraph (c) of subsection 1 that he or she withdraws.
+27  If a newly elected member of the Assembly does not request the
+28 maximum number of legislative measures authorized by
+29 subparagraph (1) of paragraph (c) of subsection 1, the number of
+30 legislative measures that he or she must prefile or withdraw
+31 pursuant to this paragraph is reduced by that number of unused
+32 requests.
+33 (d) Newly elected member of the Senate must:
+34 (1) Prefile at least [4] 3 of the legislative measures that he or
+35 she requested pursuant to subparagraph (1) of paragraph (d) of
+36 subsection 1; or
+37 (2) Inform the Legislative Counsel of which [4] 3 legislative
+38 measures that he or she requested pursuant to subparagraph (1) of
+39 paragraph (d) of subsection 1 that he or she withdraws.
+40  If a newly elected member of the Senate does not request the
+41 maximum number of legislative measures authorized by
+42 subparagraph (1) of paragraph (d) of subsection 1, the number of
+43 legislative measures that he or she must prefile or withdraw
+44 pursuant to this paragraph is reduced by that number of unused
+45 requests.
+-
+*SB96*
+
+– 5 –
+1 3. A Legislator may not request the drafting of a legislative
+2 measure pursuant to subsection 1 on or after the date on which the
+3 Legislator becomes a nonreturning Legislator. For the purposes of
+4 this subsection, “nonreturning Legislator” means a Legislator who,
+5 in the year that the Legislator’s term of office expires:
+6 (a) Has not filed a declaration of candidacy within the time
+7 allowed for filing for election as a member of the Senate or the
+8 Assembly;
+9 (b) Has failed to win nomination as a candidate for the Senate or
+10 the Assembly at the primary election; or
+11 (c) Has withdrawn as a candidate for the Senate or the
+12 Assembly.
+13 4. A Legislator may not request the drafting of a legislative
+14 measure pursuant to paragraph (a) or (b) of subsection 1 on or after
+15 the date on which the Legislator files a declaration of candidacy for
+16 election to the House in which he or she is not currently a member.
+17 If the Legislator is elected to the other House, any request that he or
+18 she submitted pursuant to paragraph (a) or (b) of subsection 1 before
+19 filing his or her declaration of candidacy for election counts against
+20 the applicable limitation set forth in paragraph (c) or (d) of
+21 subsection 1 for the House in which the Legislator is a newly
+22 elected member.
+23 5. In addition to the number of requests authorized pursuant to
+24 subsection 1:
+25 (a) The chair of each standing committee of the immediately
+26 preceding regular session, or a person designated in the place of the
+27 chair by the Speaker of the Assembly or the Majority Leader of the
+28 Senate, may request , by submission to the Legislative Counsel
+29 before the date of the general election preceding a regular session ,
+30 the drafting of not more than 1 legislative measure for introduction
+31 by the committee in a subject within the jurisdiction of the
+32 committee for every [18] 24 legislative measures that were referred
+33 to the respective standing committee during the immediately
+34 preceding regular session.
+35 (b) A person designated after the general election as a chair of a
+36 standing committee for the next regular session, or a person
+37 designated in the place of a chair by the person designated as the
+38 Speaker of the Assembly or the Majority Leader of the Senate for
+39 the next regular session, may request , by submission to the
+40 Legislative Counsel on or before December 10 preceding that
+41 regular session , the drafting of the remaining number of the
+42 legislative measures allowed for the respective standing committee
+43 that were not requested by the previous chair or designee.
+44 (c) Each House may request the drafting of not more than 40
+45 legislative measures, by submission to the Legislative Counsel
+-
+*SB96*
+
+– 6 –
+1 after a regular session has convened, but not later than 5 p.m. on
+2 the 15th calendar day of the regular session. The Majority Leader
+3 of the Senate and Speaker of the Assembly shall, not later than the
+4 eighth calendar day of each regular session, allocate all, some or
+5 none of the 40 requests and provide the Legislative Counsel with a
+6 written list of the number of requests that may be submitted by
+7 each member and standing committee of their respective Houses,
+8 and as Majority Leader or Speaker, within the limit provided by
+9 this paragraph. The Majority Leader or Speaker may revise the
+10 lists at any time before the 15th calendar day of the regular
+11 session to reallocate any unused requests or requests which were
+12 withdrawn before drafting began on the request.
+13 6. Each request made pursuant to this section must be on a
+14 form prescribed by the Legislative Counsel.
+15 Sec. 2. NRS 218D.155 is hereby amended to read as follows:
+16 218D.155 1. In addition to the number of requests authorized
+17 pursuant to NRS 218D.150:
+18 (a) The Speaker of the Assembly and the Majority Leader of the
+19 Senate may each request , by submission to the Legislative Counsel
+20 before the date of the general election preceding a regular session,
+21 [without limitation,] the drafting of not more than [15] 10 legislative
+22 measures for that regular session.
+23 (b) The Minority Leader of the Assembly and the Minority
+24 Leader of the Senate may each request , by submission to the
+25 Legislative Counsel before the date of the general election
+26 preceding a regular session, [without limitation,] the drafting of not
+27 more than [10] 7 legislative measures for that regular session.
+28 (c) A person designated after the general election as the Speaker
+29 of the Assembly, the Majority Leader of the Senate, the Minority
+30 Leader of the Assembly or the Minority Leader of the Senate for the
+31 next regular session may request , by submission to the Legislative
+32 Counsel before the first calendar day of that regular session , the
+33 drafting of the remaining number of the legislative measures
+34 allowed for the respective officer that were not requested by the
+35 previous officer.
+36 (d) The Speaker of the Assembly and the Majority Leader of
+37 the Senate may each request, on his or her own behalf or on the
+38 behalf of another Legislator or standing committee of the
+39 Assembly or Senate, as applicable, by submission to the Legislative
+40 Counsel after a regular session has convened, the drafting of not
+41 more than 7 legislative measures for that regular session.
+42 (e) The Minority Leader of the Assembly and the Minority
+43 Leader of the Senate may each request, on his or her own behalf
+44 or on the behalf of another Legislator or standing committee of
+45 the Assembly or Senate, as applicable, by submission to the
+-
+*SB96*
+
+– 7 –
+1 Legislative Counsel after a regular session has convened, the
+2 drafting of not more than 2 legislative measures for that regular
+3 session.
+4 2. A request submitted pursuant to paragraph (d) or (e) of
+5 subsection 1:
+6 (a) May be submitted at any time during a regular session and
+7 is not subject to any of the requirements relating to the submission
+8 of details, time for introduction or final dates for action by
+9 committees.
+10 (b) Is in addition to, and not in lieu of, any other requests for
+11 the drafting of a legislative measure that are authorized to be
+12 submitted to the Legislative Counsel by the Majority Leader of the
+13 Senate, Speaker of the Assembly, Minority Leader of the Senate or
+14 Minority Leader of the Assembly.
+15 3. The list of all requests for the drafting of legislative
+16 measures prepared pursuant to NRS 218D.130 must include the
+17 phrase “EMERGENCY REQUEST OF” and state the title of the
+18 person who requested each legislative measure pursuant to
+19 paragraph (d) or (e) of subsection 1. If the request was made on
+20 the behalf of another Legislator or a standing committee, the list
+21 must also include the name of the Legislator or standing
+22 committee on whose behalf the legislative measure was requested.
+23 4. The Legislative Counsel shall cause to be printed on the
+24 face of the introductory copy and all reprints of each legislative
+25 measure requested pursuant to paragraph (d) or (e) of subsection
+26 1, the phrase “EMERGENCY REQUEST OF” and state the title
+27 of the person who requested the legislative measure.
+28 5. The Legislative Counsel, the General Counsel, the Secretary
+29 of the Senate and the Chief Clerk of the Assembly may request
+30 before or during a regular session, without limitation, the drafting of
+31 as many legislative measures as are necessary or convenient for the
+32 proper exercise of their duties.
+33 Sec. 3. NRS 218D.160 is hereby amended to read as follows:
+34 218D.160 1. The Chair of the Legislative Commission may
+35 request the drafting of not more than [10] 7 legislative measures
+36 before the first calendar day of a regular session, with the approval
+37 of the Legislative Commission, which relate to the affairs of the
+38 Legislature or its employees, including legislative measures
+39 requested by the legislative staff.
+40 2. The Chair of the Interim Finance Committee may request
+41 the drafting of not more than [10] 7 legislative measures before
+42 the first calendar day of a regular session, with the approval of the
+43 Committee, which relate to matters within the scope of the
+44 Committee.
+-
+*SB96*
+
+– 8 –
+1 3. Except as otherwise provided by a specific statute, joint rule
+2 or concurrent resolution:
+3 (a) A Joint Interim Standing Committee may request the
+4 drafting of not more than [10] 7 legislative measures which relate to
+5 matters within the scope of the Committee, unless another provision
+6 in this subsection authorizes a different number of requests for a
+7 specific Joint Interim Standing Committee.
+8 (b) In addition to the number of requests authorized pursuant to
+9 paragraph (a), the Joint Interim Standing Committee on Health and
+10 Human Services may request the drafting of not more than [5] 3
+11 legislative measures relating to child welfare.
+12 (c) In addition to the number of requests authorized pursuant to
+13 paragraph (a), the Joint Interim Standing Committee on the
+14 Judiciary may request the drafting of not more than [5] 3 legislative
+15 measures relating to juvenile justice.
+16 (d) Any legislative committee created by a statute, other than the
+17 Legislative Committee on Senior Citizens, Veterans and Adults
+18 With Special Needs created by NRS 218E.750, the Sunset
+19 Committee of the Legislature created by NRS 232B.210, the
+20 Committee on Public Lands created by NRS 218E.510 or an interim
+21 legislative committee, may request the drafting of not more than
+22 [10] 7 legislative measures which relate to matters within the scope
+23 of the committee.
+24 (e) The Legislative Committee on Senior Citizens, Veterans and
+25 Adults With Special Needs created by NRS 218E.750 may request
+26 the drafting of not more than [6] 4 legislative measures which relate
+27 to matters within the scope of the Committee.
+28 (f) The Sunset Committee of the Legislature created by NRS
+29 232B.210 may request the drafting of not more than 5 legislative
+30 measures which relate to matters within the scope of the Committee,
+31 except that the Committee may request the drafting of additional
+32 legislative measures if the Legislative Commission approves each
+33 additional request by a majority vote.
+34 (g) The Committee on Public Lands created by NRS 218E.510
+35 may request the drafting of not more than 4 legislative measures
+36 which relate to matters within the scope of the Committee.
+37 (h) Any committee or subcommittee established by an order of
+38 the Legislative Commission pursuant to NRS 218E.200 may request
+39 the drafting of not more than [5] 4 legislative measures which relate
+40 to matters within the scope of the study or investigation, except that
+41 such a committee or subcommittee may request the drafting of
+42 additional legislative measures if the Legislative Commission
+43 approves each additional request by a majority vote.
+44 (i) Any other committee established by the Legislature which
+45 conducts an interim legislative study or investigation may request
+-
+*SB96*
+
+– 9 –
+1 the drafting of not more than [5] 4 legislative measures which relate
+2 to matters within the scope of the study or investigation.
+3  The requests authorized pursuant to this subsection must be
+4 submitted to the Legislative Counsel on or before September 1
+5 preceding a regular session unless the Legislative Commission
+6 authorizes submitting a request after that date.
+7 4. Each request made pursuant to this section must be on a
+8 form prescribed by the Legislative Counsel.
+9 Sec. 4. NRS 218D.175 is hereby amended to read as follows:
+10 218D.175 1. Except as otherwise provided in subsection 2,
+11 for a regular session, the Governor or the Governor’s designated
+12 representative may request the drafting of not more than [110] 74
+13 legislative measures which have been approved by the Governor or
+14 the Governor’s designated representative on behalf of the officers,
+15 agencies, boards, commissions, departments and other units of the
+16 Executive Department. The requests must be submitted to the
+17 Legislative Counsel on or before August 1 preceding the regular
+18 session.
+19 2. The Governor or the Governor’s designated representative
+20 may request at any time before or during a regular session, without
+21 limitation, the drafting of as many legislative measures as are
+22 necessary to carry out the provisions of NRS 288.400 to 288.630,
+23 inclusive.
+24 3. The Director of the Office of Finance may request on or
+25 before the 19th calendar day of a regular session, without
+26 limitation, the drafting of as many legislative measures as are
+27 necessary to implement the budget proposed by the Governor and to
+28 provide for the fiscal management of the State. In addition to the
+29 requests otherwise authorized pursuant to this section, the Governor
+30 may request the drafting of not more than [5] 4 legislative measures
+31 on or before the 19th calendar day of a regular session to propose
+32 the Governor’s legislative agenda.
+33 4. For a regular session, the following constitutional officers
+34 may request, without the approval of the Governor or the
+35 Governor’s designated representative, the drafting of not more than
+36 the following numbers of legislative measures, which must be
+37 submitted to the Legislative Counsel on or before September 1
+38 preceding the regular session:
+39
+40 Lieutenant Governor .......................................................... [3] 2
+41 Secretary of State ............................................................... [6] 4
+42 State Treasurer ................................................................... [5] 4
+43 State Controller .................................................................. [5] 4
+44 Attorney General ........................................................... [20] 14
+-
+*SB96*
+
+– 10 –
+1 5. In addition to the requests authorized by subsection 4, the
+2 Secretary of State may request, without the approval of the
+3 Governor or the Governor’s designated representative, the drafting
+4 of not more than 2 legislative measures, which must be submitted to
+5 the Legislative Counsel on or before December 31 preceding the
+6 regular session.
+7 6. Each request made pursuant to this section must be on a
+8 form prescribed by the Legislative Counsel. The legislative
+9 measures requested pursuant to subsections 1 and 4 must be prefiled
+10 on or before the third Wednesday in November preceding the
+11 regular session. A legislative measure that is not prefiled on or
+12 before that day shall be deemed withdrawn.
+13 Sec. 5. NRS 218D.190 is hereby amended to read as follows:
+14 218D.190 1. For a regular session, the Supreme Court may
+15 request the drafting of not more than [10] 7 legislative measures
+16 which have been approved by the Supreme Court on behalf of the
+17 Judicial Department. The requests must be submitted to the
+18 Legislative Counsel on or before September 1 preceding the regular
+19 session.
+20 2. Each request made pursuant to this section must be on a
+21 form prescribed by the Legislative Counsel. The legislative
+22 measures requested pursuant to this section must be prefiled on or
+23 before the third Wednesday in November preceding the regular
+24 session. A legislative measure that is not prefiled on or before that
+25 day shall be deemed withdrawn.
+26 Sec. 6. NRS 218D.205 is hereby amended to read as follows:
+27 218D.205 1. For a regular session, each board of county
+28 commissioners, board of trustees of a school district and city council
+29 may request the drafting of not more than the numbers of legislative
+30 measures set forth in this section if the requests are:
+31 (a) Approved by the governing body of the county, school
+32 district or city at a public hearing before their submission to the
+33 Legislative Counsel; and
+34 (b) Submitted to the Legislative Counsel on or before
+35 September 1 preceding the regular session.
+36 2. The Legislative Counsel shall notify the requesting county,
+37 school district or city if its request substantially duplicates a request
+38 previously submitted by another county, school district or city.
+39 3. The board of county commissioners of a county whose
+40 population:
+41 (a) Is 700,000 or more may request the drafting of not more than
+42 [4] 3 legislative measures for a regular session.
+43 (b) Is 100,000 or more but less than 700,000 may request the
+44 drafting of not more than 2 legislative measures for a regular
+45 session.
+-
+*SB96*
+
+– 11 –
+1 (c) Is less than 100,000 may request the drafting of not more
+2 than 1 legislative measure for a regular session.
+3 4. The board of trustees of a school district in a county whose
+4 population:
+5 (a) Is 700,000 or more may request the drafting of not more than
+6 2 legislative measures for a regular session.
+7 (b) Is less than 700,000 may request the drafting of not more
+8 than 1 legislative measure for a regular session.
+9 5. The city council of a city whose population:
+10 (a) Is [500,000] 150,000 or more may request the drafting of not
+11 more than [3] 2 legislative measures for a regular session.
+12 (b) [Is 150,000 or more but less than 500,000 may request the
+13 drafting of not more than 2 legislative measures for a regular
+14 session.
+15 (c)] Is less than 150,000 may request the drafting of not more
+16 than 1 legislative measure for a regular session.
+17 6. Each request made pursuant to this section must be on a
+18 form prescribed by the Legislative Counsel. The legislative
+19 measures requested pursuant to this section must be prefiled on or
+20 before the third Wednesday in November preceding the regular
+21 session. A legislative measure that is not prefiled on or before that
+22 day shall be deemed withdrawn.
+23 7. As used in this section, “population” means the current
+24 population estimate for that city or county as determined and
+25 published by the Department of Taxation and the demographer
+26 employed pursuant to NRS 360.283.
+27 Sec. 7. NRS 218D.210 is hereby amended to read as follows:
+28 218D.210 1. For a regular session, an association of counties
+29 or cities may request the drafting of not more than [5] 4 legislative
+30 measures. The requests must be submitted to the Legislative
+31 Counsel on or before September 1 preceding the regular session.
+32 2. Each request made pursuant to this section must be on a
+33 form prescribed by the Legislative Counsel. The legislative
+34 measures requested pursuant to this section must be prefiled on or
+35 before the third Wednesday in November preceding the regular
+36 session. A legislative measure that is not prefiled on or before that
+37 day shall be deemed withdrawn.
+38 Sec. 8. NRS 218D.213 is hereby amended to read as follows:
+39 218D.213 1. The Patient Protection Commission created by
+40 NRS 439.908 may request the drafting of not more than [3] 2
+41 legislative measures which relate to matters within the scope of the
+42 Commission. Any such request must be submitted to the Legislative
+43 Counsel on or before September 1 preceding a regular session.
+44 2. A request made pursuant to this section must be on a form
+45 prescribed by the Legislative Counsel. A legislative measure
+-
+*SB96*
+
+– 12 –
+1 requested pursuant to this section must be prefiled on or before the
+2 third Wednesday in November preceding a regular session. A
+3 legislative measure that is not prefiled on or before that day shall be
+4 deemed withdrawn.
+5 Sec. 9. NRS 218D.152 is hereby repealed.
+TEXT OF REPEALED SECTION
+218D.152 Requests from certain Legislators whose offices
+become vacant.
+1. Except as otherwise provided in subsection 4, if after the
+general election preceding a regular session and before that regular
+session has convened, a vacancy occurs for any reason in the office
+of a Legislator who is:
+(a) A member of the Senate from the majority party, the
+Majority Leader of the Senate may allocate to a member of the
+Senate from the majority party or a Senate standing committee all,
+some or none of the requests for the drafting of legislative measures
+requested or available to be requested by the Legislator whose office
+became vacant.
+(b) A member of the Assembly from the majority party, the
+Speaker of the Assembly may allocate to a member of the Assembly
+from the majority party or an Assembly standing committee all,
+some or none of the requests for the drafting of legislative measures
+requested or available to be requested by the Legislator whose office
+became vacant.
+(c) A member of the Senate from the minority party, the
+Minority Leader of the Senate may allocate to a member of the
+Senate from the minority party all, some or none of the requests for
+the drafting of legislative measures requested or available to be
+requested by the Legislator whose office became vacant.
+(d) A member of the Assembly from the minority party, the
+Minority Leader of the Assembly may allocate to a member of the
+Assembly from the minority party all, some or none of the requests
+for the drafting of legislative measures requested or available to be
+requested by the Legislator whose office became vacant.
+2. The Majority Leader of the Senate, Speaker of the
+Assembly, Minority Leader of the Assembly and Minority Leader of
+the Senate, respectively, shall, not later than the 8th calendar day of
+a regular session, provide the Legislative Counsel with a written list
+of the number of requests for the drafting of a legislative measure
+that may be submitted by each member and standing committee of
+-
+*SB96*
+
+– 13 –
+the respective houses, within the limit provided by subsection 1. The
+lists may be revised any time before the 15th calendar day of the
+regular session to reallocate any unused requests or requests which
+were withdrawn before drafting began on the request.
+3. If, pursuant to this section, a request for the drafting of a
+legislative measure is submitted to the Legislative Counsel by a
+member of the Senate or Assembly, a standing committee of the
+Senate or Assembly, the Majority Leader or Minority Leader of the
+Senate, or the Speaker or Minority Leader of the Assembly on or
+before the 15th calendar day of the regular session pursuant to this
+section, the member, chair of the standing committee or his or her
+designee, Majority Leader or Minority Leader of the Senate, and the
+Speaker and Minority Leader of the Assembly, as applicable, shall,
+by the 22nd calendar day of the regular session, provide the
+Legislative Counsel with information to draft the request which is
+sufficient in detail to allow for complete drafting of the request.
+4. A request for the drafting of a legislative measure that is
+allocated to:
+(a) A member of the Senate or Assembly pursuant to this section
+is in addition to the number of requests authorized for that member
+by statute, joint rule or rule of either House.
+(b) A standing committee of either House pursuant to this
+section must be approved by a majority of all of the members
+appointed to the committee before the request is submitted to the
+Legislative Counsel.
+H
+-
+*SB96*
