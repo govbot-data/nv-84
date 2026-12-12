@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 9
+ASSEMBLY BILL NO. 9–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE STATE CONTROLLER)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to collective bargaining.
+(BDR 23-395)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to collective bargaining; removing the exemption
+from compliance with any provision of existing law
+requiring a meeting to be open or public for certain
+proceedings concerning collective bargaining between
+public employers and public employees; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law exempts from any provision of existing law which requires a
+2 meeting to be open or public certain proceedings conducted relating to collective
+3 bargaining between public employers and public employees. Proceedings subject to
+4 the exemption include, among others: (1) any negotiation or informal discussion
+5 between a local government employer and an employee organization or employees
+6 as individuals or between the Executive Department of State Government and a
+7 labor organization or employees as individuals; (2) any meeting of a mediator with
+8 either party or both parties to a negotiation; and (3) any meeting or investigation
+9 conducted by a fact finder or an arbitrator. (NRS 288.220, 288.590) Sections 1 and
+10 2 of this bill remove the exemption for those specified proceedings.
+-
+*AB9*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 288.220 is hereby amended to read as follows:
+2 288.220 The following proceedings, required by or pursuant to
+3 this chapter, are not subject to any provision of NRS which requires
+4 a meeting to be open or public:
+5 1. [Any negotiation or informal discussion between a local
+6 government employer and an employee organization or employees
+7 as individuals, whether conducted by the governing body or through
+8 a representative or representatives.
+9 2. Any meeting of a mediator with either party or both parties
+10 to a negotiation.
+11 3. Any meeting or investigation conducted by a fact finder.
+12 4.] Any meeting of the governing body of a local government
+13 employer with its management representative or representatives.
+14 [5.] 2. Deliberations of the Board toward a decision on a
+15 complaint, appeal or petition for declaratory relief.
+16 Sec. 2. NRS 288.590 is hereby amended to read as follows:
+17 288.590 [The following proceedings, required by or conducted
+18 pursuant to this chapter, are not subject to any provision of NRS
+19 which requires a meeting to be open or public:
+20 1. Any negotiation or informal discussion between the
+21 Executive Department and a labor organization or employees as
+22 individuals.
+23 2. Any meeting of a mediator with either party or both parties
+24 to a negotiation.
+25 3. Any meeting or investigation conducted by an arbitrator.
+26 4.] Deliberations of the Board toward a decision on a
+27 complaint, appeal or petition for declaratory relief [.] are not subject
+28 to any provision of NRS which requires a meeting to be open or
+29 public.
+H
+-
+*AB9*

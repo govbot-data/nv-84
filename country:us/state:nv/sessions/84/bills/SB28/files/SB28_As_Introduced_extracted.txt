@@ -1,0 +1,333 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 28
+SENATE BILL NO. 28–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE JOINT INTERIM STANDING COMMITTEE
+ON HEALTH AND HUMAN SERVICES)
+PREFILED NOVEMBER 2, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions governing the records of agencies
+which provide child welfare services. (BDR 38-411)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to child welfare; revising provisions governing the
+disclosure of information maintained by an agency which
+provides child welfare services; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 In general, existing law provides that information maintained by an agency
+2 which provides child welfare services, including reports and investigations
+3 concerning the abuse or neglect of a child, is confidential and must not be released
+4 or disseminated unless an exception applies. One such exception authorizes the
+5 release or dissemination of such information pursuant to a criminal prosecution
+6 relating to the abuse or neglect of a child. (NRS 432B.280) Section 1 of this bill
+7 defines “abuse or neglect” for purposes of this exception to have the meaning
+8 ascribed to it in existing criminal law concerning the abuse, neglect or
+9 endangerment of a child. (NRS 200.508)
+10 Existing law additionally authorizes an agency which provides child welfare
+11 services to disclose information maintained by the agency to certain persons and
+12 entities under certain circumstances. (NRS 432B.290) Section 2 of this bill limits
+13 such disclosure to the information reasonably necessary for the purposes for which
+14 the person or entity is authorized to receive the information. Existing law authorizes
+15 certain information to be disclosed to a parent or legal guardian of a child and to
+16 persons who are the subject of a report. (NRS 432B.290) Section 2 expands the
+17 information that may be disclosed to a parent or legal guardian who is not alleged
+18 to have caused the abuse or neglect to include information concerning the nature of
+19 the reported abuse or neglect and any safety issues concerning the child. Section 2
+-
+*SB28*
+
+– 2 –
+20 also clarifies that persons who are the subject of a report include a person who, as a
+21 child, was the subject of the report and has since reached 18 years of age. Finally,
+22 section 2 makes various nonsubstantive changes to reorganize provisions relating
+23 to the disclosure of information in connection with certain guardianship
+24 proceedings.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 432B.280 is hereby amended to read as
+2 follows:
+3 432B.280 1. Except as otherwise provided in NRS 239.0115,
+4 432B.165, 432B.175 and 439.597 and except as otherwise
+5 authorized or required pursuant to NRS 432B.290, information
+6 maintained by an agency which provides child welfare services,
+7 including, without limitation, reports and investigations made
+8 pursuant to this chapter, is confidential.
+9 2. Any person, law enforcement agency or public agency,
+10 institution or facility who willfully releases or disseminates such
+11 information, except:
+12 (a) Pursuant to a criminal prosecution relating to [the] abuse or
+13 neglect ; [of a child;]
+14 (b) As otherwise authorized pursuant to NRS 432B.165 and
+15 432B.175;
+16 (c) As otherwise authorized or required pursuant to
+17 NRS 432B.290;
+18 (d) As otherwise authorized or required pursuant to NRS
+19 439.597; or
+20 (e) As otherwise required pursuant to NRS 432B.513,
+21  is guilty of a gross misdemeanor.
+22 3. As used in this section, “abuse or neglect” has the
+23 meaning ascribed to it in subsection 5 of NRS 200.508.
+24 Sec. 2. NRS 432B.290 is hereby amended to read as follows:
+25 432B.290 1. Information maintained by an agency which
+26 provides child welfare services must be maintained by the agency
+27 which provides child welfare services as required by federal law as a
+28 condition of the allocation of federal money to this State.
+29 2. Except as otherwise provided in this section and NRS
+30 432B.165, 432B.175 and 432B.513, information maintained by an
+31 agency which provides child welfare services may, at the discretion
+32 of the agency which provides child welfare services, be made
+33 available only to [:] the following persons and entities and only to
+34 the extent reasonably necessary for the purposes for which the
+35 person or entity is authorized to receive the information:
+-
+*SB28*
+
+– 3 –
+1 (a) A physician, if the physician has before him or her a child
+2 who the physician has reasonable cause to believe has been abused
+3 or neglected . [;]
+4 (b) A person authorized to place a child in protective custody, if
+5 the person has before him or her a child who the person has
+6 reasonable cause to believe has been abused or neglected and the
+7 person requires the information to determine whether to place the
+8 child in protective custody . [;]
+9 (c) An agency, including, without limitation, an agency in
+10 another jurisdiction, responsible for or authorized to undertake the
+11 care, treatment or supervision of:
+12 (1) The child; or
+13 (2) The person responsible for the welfare of the child . [;]
+14 (d) A district attorney or other law enforcement officer who
+15 requires the information in connection with an investigation or
+16 prosecution of the abuse or neglect of a child . [;]
+17 (e) Except as otherwise provided in paragraph (f), a court other
+18 than a juvenile court, for in camera inspection only, unless the court
+19 determines that public disclosure of the information is necessary for
+20 the determination of an issue before it . [;]
+21 (f) A court, as defined in NRS 159A.015, to determine whether
+22 a guardian or successor guardian of a child should be appointed
+23 pursuant to chapter 159A of NRS or NRS 432B.466 to 432B.468,
+24 inclusive . [;]
+25 (g) A person engaged in bona fide research or an audit, but
+26 information identifying the subjects of a report must not be made
+27 available to the person . [;]
+28 (h) The attorney and the guardian ad litem of the child, if the
+29 information is reasonably necessary to promote the safety,
+30 permanency and well-being of the child . [;]
+31 (i) [A person who files or intends to file] Any of the following
+32 persons in connection with a [petition] proceeding for the
+33 appointment of a guardian or successor guardian of a child pursuant
+34 to chapter 159A of NRS or NRS 432B.466 to 432B.468, inclusive,
+35 if the identity of the person responsible for reporting the abuse or
+36 neglect of the child to a public agency is kept confidential and the
+37 information is reasonably necessary to promote the safety,
+38 permanency and well-being of the child [;
+39 (j)] :
+40 (1) A person who files or intends to file a petition for the
+41 appointment of the guardian or successor guardian;
+42 (2) The proposed guardian or proposed successor guardian
+43 [of a child over whom a guardianship is sought pursuant to chapter
+44 159A of NRS or NRS 432B.466 to 432B.468, inclusive, if the
+45 identity of the person responsible for reporting the abuse or neglect
+-
+*SB28*
+
+– 4 –
+1 of the child to a public agency is kept confidential and the
+2 information is reasonably necessary to promote the safety,
+3 permanency and well-being of the] ;
+4 (3) The child [;] , if the child is 14 years of age or older;
+5 (4) The attorney for the child; or
+6 (5) A parent or legal guardian of the child.
+7 [(k)] (j) A grand jury upon its determination that access to these
+8 records and the information is necessary in the conduct of its official
+9 business . [;
+10 (l)] (k) A federal, state or local governmental entity, or an
+11 agency of such an entity, or a juvenile court, that needs access to the
+12 information to carry out its legal responsibilities to protect children
+13 from abuse and neglect . [;
+14 (m)] (l) A person or an organization that has entered into a
+15 written agreement with an agency which provides child welfare
+16 services to provide assessments or services and that has been trained
+17 to make such assessments or provide such services . [;
+18 (n)] (m) A team organized pursuant to NRS 432B.350 for the
+19 protection of a child . [;
+20 (o)] (n) A team organized pursuant to NRS 432B.405 to review
+21 the death of a child . [;
+22 (p)] (o) A multidisciplinary team, as defined in NRS 432B.4014
+23 . [;
+24 (q)] (p) A parent or legal guardian of the child and an attorney of
+25 a parent or legal guardian of the child, [including, without
+26 limitation, the parent or guardian of a child over whom a
+27 guardianship is sought pursuant to chapter 159A of NRS or NRS
+28 432B.466 to 432B.468, inclusive,] if the identity of the person
+29 responsible for reporting the abuse or neglect of the child to a public
+30 agency is kept confidential and the information is reasonably
+31 necessary to promote the safety, permanency and well-being of the
+32 child and is limited to information concerning that parent or
+33 guardian . [;
+34 (r) The child over whom a guardianship is sought pursuant to
+35 chapter 159A of NRS or NRS 432B.466 to 432B.468, inclusive, if:
+36 (1) The child is 14 years of age or older; and
+37 (2) The identity of the person responsible for reporting the
+38 abuse or neglect of the child to a public agency is kept confidential
+39 and the information is reasonably necessary to promote the safety,
+40 permanency and well-being of the child;] If the parent or legal
+41 guardian is not a person named in the report as allegedly causing
+42 the abuse or neglect of the child, the information may also include
+43 information concerning the nature of the reported abuse or
+44 neglect and any safety issues concerning the child.
+-
+*SB28*
+
+– 5 –
+1 [(s)] (q) The persons or agent of the persons who are the subject
+2 of a report, including, without limitation, a person who, as a child,
+3 was the subject of the report and has since reached 18 years of
+4 age, if the information is reasonably necessary to promote the
+5 safety, permanency and well-being of the child or the safety and
+6 well-being of such a person, as applicable, and is limited to
+7 information concerning those persons . [;
+8 (t)] (r) An agency that is authorized by law to license foster
+9 homes or facilities for children or to investigate persons applying for
+10 approval to adopt a child, if the agency has before it an application
+11 for that license or is investigating an applicant to adopt a child . [;
+12 (u)] (s) Upon written consent of the parent, any officer of this
+13 State or a city or county thereof or Legislator authorized by the
+14 agency or department having jurisdiction or by the Legislature,
+15 acting within its jurisdiction, to investigate the activities or
+16 programs of an agency which provides child welfare services if:
+17 (1) The identity of the person making the report is kept
+18 confidential; and
+19 (2) The officer, Legislator or a member of the family of the
+20 officer or Legislator is not the person alleged to have committed the
+21 abuse or neglect . [;
+22 (v)] (t) The Division of Parole and Probation of the Department
+23 of Public Safety for use pursuant to NRS 176.135 in making a
+24 presentence investigation and report to the district court or pursuant
+25 to NRS 176.151 in making a general investigation and report . [;
+26 (w)] (u) Any person who is required pursuant to NRS 432B.220
+27 to make a report to an agency which provides child welfare services
+28 or to a law enforcement agency . [;
+29 (x)] (v) A local advisory board to expedite proceedings for the
+30 placement of children created pursuant to NRS 432B.604 . [;
+31 (y)] (w) The panel established pursuant to NRS 432B.396 to
+32 evaluate agencies which provide child welfare services . [;
+33 (z)] (x) An employer in accordance with subsection 3 of
+34 NRS 432.100 . [;
+35 (aa)] (y) A team organized or sponsored pursuant to NRS
+36 217.475 or 228.495 to review the death of the victim of a crime that
+37 constitutes domestic violence . [;
+38 (bb)] (z) The Committee on Domestic Violence and Sexual
+39 Assault appointed pursuant to NRS 228.470 . [; or
+40 (cc)] (aa) The Committee to Review Suicide Fatalities created
+41 by NRS 439.5104.
+42 3. An agency investigating a report of the abuse or neglect of a
+43 child shall, upon request, provide to a person named in the report as
+44 allegedly causing the abuse or neglect of the child:
+45 (a) A copy of:
+-
+*SB28*
+
+– 6 –
+1 (1) Any statement made in writing to an investigator for the
+2 agency by the person named in the report as allegedly causing the
+3 abuse or neglect of the child; or
+4 (2) Any recording made by the agency of any statement
+5 made orally to an investigator for the agency by the person named in
+6 the report as allegedly causing the abuse or neglect of the child; or
+7 (b) A written summary of the allegations made against the
+8 person who is named in the report as allegedly causing the abuse or
+9 neglect of the child. The summary must not identify the person
+10 responsible for reporting the alleged abuse or neglect or any
+11 collateral sources and reporting parties.
+12 4. Except as otherwise provided by subsection 6, before
+13 releasing any information maintained by an agency which provides
+14 child welfare services pursuant to this section, an agency which
+15 provides child welfare services shall take whatever precautions it
+16 determines are reasonably necessary to protect the identity and
+17 safety of any person who reports child abuse or neglect and to
+18 protect any other person if the agency which provides child welfare
+19 services reasonably believes that disclosure of the information
+20 would cause a specific and material harm to an investigation of the
+21 alleged abuse or neglect of a child or the life or safety of any person.
+22 5. The provisions of this section must not be construed to
+23 require an agency which provides child welfare services to disclose
+24 information maintained by the agency which provides child welfare
+25 services if, after consultation with the attorney who represents the
+26 agency, the agency determines that such disclosure would cause a
+27 specific and material harm to a criminal investigation.
+28 6. A person who is the subject of a report of child abuse or
+29 neglect made pursuant to this chapter that is assigned a disposition
+30 other than substantiated pursuant to NRS 432B.305 and who
+31 believes that the report was made in bad faith or with malicious
+32 intent may petition a district court to order the agency which
+33 provides child welfare services to release information maintained by
+34 the agency which provides child welfare services. The petition must
+35 specifically set forth the reasons supporting the belief that the report
+36 was made in bad faith or with malicious intent. The petitioner shall
+37 provide notice to the agency which provides child welfare services
+38 so that the agency may participate in the action through its counsel.
+39 The district court shall review the information which the petitioner
+40 requests to be released and the petitioner shall be allowed to present
+41 evidence in support of the petition. If the court determines that there
+42 is a reasonable question of fact as to whether the report was made in
+43 bad faith or with malicious intent and that the disclosure of the
+44 identity of the person who made the report would not be likely to
+45 endanger the life or safety of the person who made the report, the
+-
+*SB28*
+
+– 7 –
+1 court shall provide a copy of the information to the petitioner and
+2 the original information is subject to discovery in a subsequent civil
+3 action regarding the making of the report.
+4 7. If an agency which provides child welfare services receives
+5 any information that is deemed confidential by law, the agency
+6 which provides child welfare services shall maintain the
+7 confidentiality of the information as prescribed by applicable law.
+8 8. Pursuant to this section, a person may authorize the release
+9 of information maintained by an agency which provides child
+10 welfare services about himself or herself, but may not waive the
+11 confidentiality of such information concerning any other person.
+12 9. An agency which provides child welfare services may
+13 provide a summary of the outcome of an investigation of the alleged
+14 abuse or neglect of a child to the person who reported the suspected
+15 abuse or neglect.
+16 10. Except as otherwise provided in this subsection, any person
+17 who is provided with information maintained by an agency which
+18 provides child welfare services and who further disseminates the
+19 information or makes the information public is guilty of a gross
+20 misdemeanor. This subsection does not apply to:
+21 (a) A district attorney or other law enforcement officer who uses
+22 the information solely for the purpose of initiating legal
+23 proceedings;
+24 (b) An employee of the Division of Parole and Probation of the
+25 Department of Public Safety making a presentence investigation and
+26 report to the district court pursuant to NRS 176.135 or making a
+27 general investigation and report pursuant to NRS 176.151; or
+28 (c) An employee of a juvenile justice agency who provides the
+29 information to the juvenile court.
+30 11. An agency which provides child welfare services may
+31 charge a fee for processing costs reasonably necessary to prepare
+32 information maintained by the agency which provides child welfare
+33 services for release pursuant to this section.
+34 12. An agency which provides child welfare services shall
+35 adopt rules, policies or regulations to carry out the provisions of this
+36 section.
+37 13. As used in this section, “juvenile justice agency” means the
+38 Youth Parole Bureau or a director of juvenile services.
+H
+-
+*SB28*

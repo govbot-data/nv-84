@@ -1,0 +1,66 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 19
+ASSEMBLY BILL NO. 19–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA SUPREME COURT)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to judicial compensation.
+(BDR 1-564)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to courts; revising provisions governing the
+manner in which the annual base salary of the judges of
+the Nevada Court of Appeals is determined; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets the annual base salary for judges of the Nevada Court of
+2 Appeals at $165,000 and provides for increases in the annual base salary every 6
+3 years based upon the cumulative percentage increase in the salaries of the classified
+4 employees of this State. (NRS 2A.080) Beginning on the first Monday in January
+5 2029, section 1 of this bill removes the cumulative percentage increase and instead
+6 sets the annual base salary for judges of the Nevada Court of Appeals every 6 years
+7 based upon a specified calculation.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 2A.080 is hereby amended to read as follows:
+2 2A.080 1. Until the first Monday in January 2029, the annual
+3 base salary of each judge of the Court of Appeals is $165,000. On
+4 the first Monday in January 2029 and on the first Monday of every
+5 sixth year thereafter, the annual base salary of his or her successor in
+6 office must be [increased by] established in an amount equal to the
+7 [cumulative percentage increase in the salaries of the classified
+-
+*AB19*
+
+– 2 –
+1 employees of this State during the immediately preceding 6 years.]
+2 sum of:
+3 (a) The annual base salary of a district judge calculated
+4 pursuant to subsection 2 of NRS 3.030; and
+5 (b) One-half of the difference between the annual base salary
+6 of a justice of the Supreme Court calculated pursuant to
+7 subsection 3 of NRS 2.050 and the annual base salary of a district
+8 judge calculated pursuant to subsection 2 of NRS 3.030.
+9 2. A judge of the Court of Appeals who has served as a justice
+10 of the Supreme Court, judge of the Court of Appeals or judge of a
+11 district court, or any combination thereof, for at least 4 years is
+12 entitled to an additional salary of 2 percent of his or her annual base
+13 salary for each year of service. The additional salary must not
+14 exceed 22 percent of his or her annual base salary.
+15 3. The salary provided for in this section is payable in biweekly
+16 installments as other state officers are paid.
+17 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*AB19*

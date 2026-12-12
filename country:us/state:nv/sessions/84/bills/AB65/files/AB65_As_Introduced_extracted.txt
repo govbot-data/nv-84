@@ -1,0 +1,1100 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 65
+ASSEMBLY BILL NO. 65–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to offenders.
+(BDR 16-519)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to offenders; revising provisions governing the
+calculation of credits to reduce the sentence of an
+offender; revising provisions concerning the forfeiture of
+such credits; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes an offender to earn certain credits to reduce the
+2 sentence of the offender. (NRS 209.433-209.449) However, a revised method of
+3 awarding credits to reduce the sentence of an offender has been established by the
+4 Legislature and will apply to an offender sentenced for a crime committed: (1) on
+5 or after July 1, 2027; or (2) before July 1, 2027, if the offender elected to be subject
+6 to the revised method. (NRS 209.4467, effective July 1, 2027) Section 6 of this bill
+7 provides that an offender who was sentenced for a crime committed before July 1,
+8 2027, and who has been granted parole is not eligible to elect to be subject to the
+9 revised method of awarding credits.
+10 If an offender makes an election to be subject to the revised method of
+11 awarding credits, section 6 requires the sentence of the offender to be calculated
+12 using the revised method and then further reduced by any exceptional meritorious
+13 credit that was previously earned by the offender or increased by any credit that
+14 was previously forfeited by the offender, as applicable. Section 11 of this bill
+15 makes a conforming change relating to the calculation of credits for an offender
+16 who elects to be subject to the revised method of awarding credits.
+17 Existing law also makes the revised method of awarding credits dependent on
+18 the good behavior of the offender. (NRS 209.4467, effective July 1, 2027) Section
+19 6 removes this condition, thereby making the revised method of awarding credits
+20 applicable to the sentence of any qualifying offender.
+-
+*AB65*
+
+– 2 –
+21 Additionally, existing law provides that an offender who commits certain acts
+22 may forfeit all or part of the credits awarded to the offender, as determined by the
+23 Director of the Department of Corrections or the State Board of Parole
+24 Commissioners under certain circumstances. (NRS 209.367, 209.392, 209.3923,
+25 209.3925, 209.429, 209.451, 209.4886, 209.4888, 209.48883, 213.1518,
+26 213.15185, 213.1519) Sections 7 and 12-14 of this bill make various changes to
+27 specify that if the sentence of the offender is not subject to the revised method of
+28 calculating credits, the offender may only forfeit credits for good behavior.
+29 Existing law requires the Director of the Department to administer a risk and
+30 needs assessment to each offender for the purpose of guiding institutional
+31 programming and placement. (NRS 209.341) Section 7 additionally provides that
+32 an offender who violates a term or condition of a program or placement identified
+33 by the risk and needs assessment may forfeit all or part of the credits earned by the
+34 offender.
+35 Existing law authorizes an offender to be assigned to an alternative correctional
+36 program. (NRS 209.48883) Sections 7 and 10 of this bill provide that an offender
+37 who violates a term or condition of an alternative correctional program may forfeit
+38 all or part of the credits earned by the offender.
+39 Finally, sections 1-5 and 7-10 of this bill standardize the procedure used by the
+40 Director of the Department to determine the forfeiture of credits earned by
+41 offenders.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 209.367 is hereby amended to read as follows:
+2 209.367 1. The Director shall establish a program, to be
+3 carried out within each facility and institution, that provides for
+4 periodic testing of offenders for use of alcohol and controlled
+5 substances. The program must provide that the selection of
+6 offenders to be tested for use of alcohol and controlled substances
+7 must be made on a random basis.
+8 2. The Director shall adopt, with the approval of the Board,
+9 regulations governing the operation of the program. The regulations
+10 must set forth the procedure for testing, including, but not limited
+11 to:
+12 (a) The types of tests to be used;
+13 (b) The manner in which a sample for a test is to be obtained;
+14 (c) The persons who are authorized to obtain a sample for a test;
+15 and
+16 (d) The method for preserving the chain of custody of a sample
+17 obtained for a test.
+18 3. The Department shall inform the offenders in each facility
+19 and institution of the requirement to submit to a test and the
+20 sanctions for refusing or failing to submit to a test and for using
+21 alcohol or a controlled substance. The Department may provide this
+22 information through a general notice posted or distributed in each
+23 facility and institution.
+-
+*AB65*
+
+– 3 –
+1 4. The Department may sanction, pursuant to subsection 5, an
+2 offender:
+3 (a) Who refuses or fails to submit to a test;
+4 (b) Whose test detects alcohol or a controlled substance;
+5 (c) Who manufactures, possesses, uses, sells, supplies, provides,
+6 distributes, conceals or stores alcohol or a controlled substance; or
+7 (d) Who attempts to manufacture, possess, use, sell, supply,
+8 provide, distribute, conceal or store alcohol or a controlled
+9 substance.
+10 5. In addition to any other sanction or penalty that may be
+11 imposed pursuant to law or regulation, an offender who violates
+12 subsection 4 may be sanctioned by:
+13 (a) Forfeiture of all [deductions of time] or part of the credit
+14 earned by the offender [before commission of the violation or
+15 forfeiture of such part of those deductions] pursuant to this chapter,
+16 as determined by the Director [considers just, pursuant to] in
+17 accordance with NRS 209.451; and
+18 (b) Denial of the privilege to have visitors for a specified period,
+19 as determined by the Director.
+20 6. If alcohol or a controlled substance is found in a facility or
+21 institution, the Director may order that for a specified period:
+22 (a) The offenders housed in the general area where the alcohol
+23 or controlled substance is found; or
+24 (b) All offenders in the facility or institution,
+25  be confined to their cells or housing units or be denied the
+26 privilege to have visitors, or both.
+27 7. The establishment of the program to test offenders for use of
+28 alcohol and controlled substances pursuant to this section does not
+29 affect:
+30 (a) The authority of the Department to test an offender for use of
+31 alcohol or a controlled substance for any other lawful purpose or
+32 reason; or
+33 (b) The procedures used by the Department to conduct such
+34 tests.
+35 Sec. 2. NRS 209.392 is hereby amended to read as follows:
+36 209.392 1. Except as otherwise provided in NRS 209.3923,
+37 209.3925 and 209.429, the Director may, at the request of an
+38 offender who is eligible for residential confinement pursuant to the
+39 standards adopted by the Director pursuant to subsection 3 and who
+40 has:
+41 (a) Demonstrated a willingness and ability to establish a position
+42 of employment in the community;
+43 (b) Demonstrated a willingness and ability to enroll in a
+44 program for education or rehabilitation; or
+-
+*AB65*
+
+– 4 –
+1 (c) Demonstrated an ability to pay for all or part of the costs of
+2 the [offender’s] confinement of the offender and to meet any
+3 existing obligation for restitution to any victim of his or her crime,
+4  assign the offender to the custody of the Division of Parole and
+5 Probation of the Department of Public Safety to serve a term of
+6 residential confinement, pursuant to NRS 213.380, for not longer
+7 than the remainder of his or her sentence.
+8 2. Upon receiving a request to serve a term of residential
+9 confinement from an eligible offender, the Director shall notify the
+10 Division of Parole and Probation. Except as otherwise provided in
+11 NRS 213.10915, if any victim of a crime committed by the offender
+12 has, pursuant to subsection 4 of NRS 213.131, requested to be
+13 notified of the consideration of a prisoner for parole and has
+14 provided a current address, the Division of Parole and Probation
+15 shall notify the victim of the [offender’s] request of the offender
+16 and advise the victim that the victim may submit documents
+17 regarding the request to the Division of Parole and Probation. If a
+18 current address has not been provided as required by subsection 4 of
+19 NRS 213.131, the Division of Parole and Probation must not be held
+20 responsible if such notification is not received by the victim. All
+21 personal information, including, but not limited to, a current or
+22 former address, which pertains to a victim and which is received by
+23 the Division of Parole and Probation pursuant to this subsection is
+24 confidential.
+25 3. The Director, after consulting with the Division of Parole
+26 and Probation, shall adopt, by regulation, standards providing which
+27 offenders are eligible for residential confinement. The standards
+28 adopted by the Director must provide that an offender who:
+29 (a) Has recently committed a serious infraction of the rules of an
+30 institution or facility of the Department;
+31 (b) Has not performed the duties assigned to the offender in a
+32 faithful and orderly manner;
+33 (c) Has been convicted of:
+34 (1) Any crime that is punishable as a felony involving the use
+35 or threatened use of force or violence against the victim within the
+36 immediately preceding 3 years;
+37 (2) A sexual offense that is punishable as a felony; or
+38 (3) Except as otherwise provided in subsection 4, a category
+39 A or B felony;
+40 (d) Has more than one prior conviction for any felony in this
+41 State or any offense in another state that would be a felony if
+42 committed in this State, not including a violation of NRS 484C.110,
+43 484C.120, 484C.130, 484C.430, 488.420, 488.425 or 488.427; or
+44 (e) Has escaped or attempted to escape from any jail or
+45 correctional institution for adults,
+-
+*AB65*
+
+– 5 –
+1  is not eligible for assignment to the custody of the Division of
+2 Parole and Probation to serve a term of residential confinement
+3 pursuant to this section.
+4 4. The standards adopted by the Director pursuant to
+5 subsection 3 must provide that an offender who has been convicted
+6 of a category B felony is eligible for assignment to the custody of
+7 the Division of Parole and Probation to serve a term of residential
+8 confinement pursuant to this section if:
+9 (a) The offender is not otherwise ineligible pursuant to
+10 subsection 3 for an assignment to serve a term of residential
+11 confinement; and
+12 (b) The Director makes a written finding that such an
+13 assignment of the offender is not likely to pose a threat to the safety
+14 of the public.
+15 5. If an offender assigned to the custody of the Division of
+16 Parole and Probation pursuant to this section escapes or violates any
+17 of the terms or conditions of the [offender’s] residential confinement
+18 [:] of the offender:
+19 (a) The Division of Parole and Probation may, pursuant to the
+20 procedure set forth in NRS 213.410, return the offender to the
+21 custody of the Department.
+22 (b) The offender forfeits all or part of the credits [for good
+23 behavior] earned by the offender [before the escape or violation,]
+24 pursuant to this chapter, as determined by the Director [. The
+25 Director may provide for a forfeiture of credits pursuant to this
+26 paragraph only after proof of the offense and notice to the offender
+27 and may restore credits forfeited for such reasons as the Director
+28 considers proper. The decision of the Director regarding such a
+29 forfeiture is final.] in accordance with NRS 209.451.
+30 6. The assignment of an offender to the custody of the Division
+31 of Parole and Probation pursuant to this section shall be deemed:
+32 (a) A continuation of the [offender’s] imprisonment of the
+33 offender and not a release on parole; and
+34 (b) For the purposes of NRS 209.341, an assignment to a facility
+35 of the Department,
+36  except that the offender is not entitled to obtain any benefits or to
+37 participate in any programs provided to offenders in the custody of
+38 the Department.
+39 7. An offender does not have a right to be assigned to the
+40 custody of the Division of Parole and Probation pursuant to this
+41 section, or to remain in that custody after such an assignment, and it
+42 is not intended that the provisions of this section or of NRS 213.371
+43 to 213.410, inclusive, create any right or interest in liberty or
+44 property or establish a basis for any cause of action against the
+-
+*AB65*
+
+– 6 –
+1 State, its political subdivisions, agencies, boards, commissions,
+2 departments, officers or employees.
+3 8. The Division of Parole and Probation may receive and
+4 distribute restitution paid by an offender assigned to the custody of
+5 the Division of Parole and Probation pursuant to this section.
+6 Sec. 3. NRS 209.3923 is hereby amended to read as follows:
+7 209.3923 1. Except as otherwise provided in subsection 6,
+8 the Director may assign an offender to the custody of the Division
+9 of Parole and Probation of the Department of Public Safety to serve
+10 a term of residential confinement pursuant to NRS 213.380 or other
+11 appropriate supervision as determined by the Division of Parole and
+12 Probation, for not longer than the remainder of his or her sentence,
+13 if the offender:
+14 (a) Is 65 years of age or older;
+15 (b) Has not been convicted of:
+16 (1) A crime of violence;
+17 (2) A crime against a child as defined in NRS 179D.0357;
+18 (3) A sexual offense as defined in NRS 179D.097;
+19 (4) Vehicular homicide pursuant to NRS 484C.130; or
+20 (5) A violation of NRS 484C.430; and
+21 (c) Has served at least a majority of the maximum term or
+22 maximum aggregate term, as applicable, of his or her sentence.
+23 2. If the Director intends to assign an offender to the custody of
+24 the Division of Parole and Probation pursuant to this section, at least
+25 45 days before the date the offender is expected to be released from
+26 the custody of the Department, the Director shall notify:
+27 (a) The board of county commissioners of the county in which
+28 the offender will reside; and
+29 (b) The Division of Parole and Probation.
+30 3. Except as otherwise provided in NRS 213.10915, if any
+31 victim of a crime committed by the offender has, pursuant to
+32 subsection 4 of NRS 213.131, requested to be notified of the
+33 consideration of a prisoner for parole and has provided a current
+34 address, the Division of Parole and Probation shall notify the victim
+35 that:
+36 (a) The Director intends to assign the offender to the custody of
+37 the Division of Parole and Probation pursuant to this section; and
+38 (b) The victim may submit documents to the Division of Parole
+39 and Probation regarding such an assignment.
+40  If a current address has not been provided by a victim as required
+41 by subsection 4 of NRS 213.131, the Division of Parole and
+42 Probation must not be held responsible if notification is not received
+43 by the victim. All personal information, including, without
+44 limitation, a current or former address, which pertains to a victim
+-
+*AB65*
+
+– 7 –
+1 and which is received by the Division of Parole and Probation
+2 pursuant to this subsection is confidential.
+3 4. If an offender assigned to the custody of the Division of
+4 Parole and Probation pursuant to this section escapes or violates any
+5 of the terms or conditions of his or her residential confinement or
+6 other appropriate supervision as determined by the Division of
+7 Parole and Probation:
+8 (a) The Division of Parole and Probation may, pursuant to the
+9 procedure set forth in NRS 213.410, return the offender to the
+10 custody of the Department.
+11 (b) The offender forfeits all or part of the credits [for good
+12 behavior] earned by the offender [before the escape or violation,]
+13 pursuant to this chapter, as determined by the Director [. The
+14 Director may provide for a forfeiture of credits pursuant to this
+15 paragraph only after proof of the offense and notice to the offender
+16 and may restore credits forfeited for such reasons as the Director
+17 considers proper. The decision of the Director regarding such a
+18 forfeiture is final.] in accordance with NRS 209.451.
+19 5. The assignment of an offender to the custody of the Division
+20 of Parole and Probation pursuant to this section shall be deemed:
+21 (a) A continuation of the [offender’s] imprisonment of the
+22 offender and not a release on parole; and
+23 (b) For the purposes of NRS 209.341, an assignment to a facility
+24 of the Department,
+25  except that the offender is not entitled to obtain any benefits or to
+26 participate in any programs provided to offenders in the custody of
+27 the Department.
+28 6. The Director may not assign an offender to the custody of
+29 the Division of Parole and Probation pursuant to this section if the
+30 offender is sentenced to death or imprisonment for life without the
+31 possibility of parole.
+32 7. An offender does not have a right to be assigned to the
+33 custody of the Division of Parole and Probation pursuant to this
+34 section, or to remain in that custody after such an assignment, and it
+35 is not intended that the provisions of this section or of NRS 213.371
+36 to 213.410, inclusive, create any right or interest in liberty or
+37 property or establish a basis for any cause of action against the
+38 State, its political subdivisions, agencies, boards, commissions,
+39 departments, officers or employees.
+40 8. The Division of Parole and Probation may receive and
+41 distribute restitution paid by an offender assigned to the custody of
+42 the Division of Parole and Probation pursuant to this section.
+43 9. As used in this section, “crime of violence” means any
+44 offense involving the use or threatened use of force or violence
+45 against another person.
+-
+*AB65*
+
+– 8 –
+1 Sec. 4. NRS 209.3925 is hereby amended to read as follows:
+2 209.3925 1. Except as otherwise provided in subsection [6,]
+3 7, the Director may approve a medical release and assign an
+4 offender to the custody of the Division of Parole and Probation of
+5 the Department of Public Safety to serve a term of residential
+6 confinement pursuant to NRS 213.380 or other appropriate
+7 supervision as determined by the Division of Parole and Probation,
+8 for not longer than the remainder of his or her sentence, if:
+9 (a) The Director has reason to believe that the offender is:
+10 (1) Physically incapacitated or in ill health to such a degree
+11 that the offender does not presently, and likely will not in the future,
+12 pose a threat to the safety of the public; or
+13 (2) In ill health and expected to die within 18 months, and
+14 does not presently, and likely will not in the future, pose a threat to
+15 the safety of the public; and
+16 (b) At least two physicians or nurses licensed pursuant to
+17 chapter 630, 632 or 633 of NRS, as applicable, one of whom is not
+18 employed by the Department, verify, in writing, that the offender is:
+19 (1) Physically incapacitated or in ill health; or
+20 (2) In ill health and expected to die within 18 months.
+21 2. A request for medical release pursuant to this section:
+22 (a) May be submitted to the Director by:
+23 (1) A prison official or employee;
+24 (2) An offender;
+25 (3) An attorney or representative of an offender;
+26 (4) A family member of an offender; or
+27 (5) A medical or mental health professional.
+28 (b) Must be in writing and articulate the grounds supporting the
+29 appropriateness of the medical release of the offender.
+30 3. If the Director intends to assign an offender to the custody of
+31 the Division of Parole and Probation pursuant to this section, at least
+32 45 days before the date the offender is expected to be released from
+33 the custody of the Department, the Director shall notify:
+34 (a) The board of county commissioners of the county in which
+35 the offender will reside; and
+36 (b) The Division of Parole and Probation.
+37 4. Except as otherwise provided in NRS 213.10915, if any
+38 victim of a crime committed by the offender has, pursuant to
+39 subsection 4 of NRS 213.131, requested to be notified of the
+40 consideration of a prisoner for parole and has provided a current
+41 address, the Division of Parole and Probation shall notify the victim
+42 that:
+43 (a) The Director intends to assign the offender to the custody of
+44 the Division of Parole and Probation pursuant to this section; and
+-
+*AB65*
+
+– 9 –
+1 (b) The victim may submit documents to the Division of Parole
+2 and Probation regarding such an assignment.
+3  If a current address has not been provided by a victim as required
+4 by subsection 4 of NRS 213.131, the Division of Parole and
+5 Probation must not be held responsible if notification is not received
+6 by the victim. All personal information, including, but not limited
+7 to, a current or former address, which pertains to a victim and which
+8 is received by the Division of Parole and Probation pursuant to this
+9 subsection is confidential.
+10 5. If an offender assigned to the custody of the Division of
+11 Parole and Probation pursuant to this section escapes or violates any
+12 of the terms or conditions of his or her residential confinement or
+13 other appropriate supervision as determined by the Division of
+14 Parole and Probation:
+15 (a) The Division of Parole and Probation may, pursuant to the
+16 procedure set forth in NRS 213.410, return the offender to the
+17 custody of the Department.
+18 (b) The offender forfeits all or part of the credits [for good
+19 behavior] earned by the offender [before the escape or violation,]
+20 pursuant to this section, as determined by the Director [. The
+21 Director may provide for a forfeiture of credits pursuant to this
+22 paragraph only after proof of the offense and notice to the offender
+23 and may restore credits forfeited for such reasons as the Director
+24 considers proper. The decision of the Director regarding such a
+25 forfeiture is final.] in accordance with NRS 209.451.
+26 6. The assignment of an offender to the custody of the Division
+27 of Parole and Probation pursuant to this section shall be deemed:
+28 (a) A continuation of the [offender’s] imprisonment of the
+29 offender and not a release on parole; and
+30 (b) For the purposes of NRS 209.341, an assignment to a facility
+31 of the Department,
+32  except that the offender is not entitled to obtain any benefits or to
+33 participate in any programs provided to offenders in the custody of
+34 the Department.
+35 7. The Director may not assign an offender to the custody of
+36 the Division of Parole and Probation pursuant to this section if the
+37 offender is sentenced to death or imprisonment for life without the
+38 possibility of parole.
+39 8. An offender does not have a right to be assigned to the
+40 custody of the Division of Parole and Probation pursuant to this
+41 section, or to remain in that custody after such an assignment, and it
+42 is not intended that the provisions of this section or of NRS 213.371
+43 to 213.410, inclusive, create any right or interest in liberty or
+44 property or establish a basis for any cause of action against the
+-
+*AB65*
+
+– 10 –
+1 State, its political subdivisions, agencies, boards, commissions,
+2 departments, officers or employees.
+3 9. The Division of Parole and Probation may receive and
+4 distribute restitution paid by an offender assigned to the custody of
+5 the Division of Parole and Probation pursuant to this section.
+6 Sec. 5. NRS 209.429 is hereby amended to read as follows:
+7 209.429 1. Except as otherwise provided in subsections 7 and
+8 8, the Director may assign an offender to the custody of the Division
+9 of Parole and Probation of the Department of Public Safety to serve
+10 a term of residential confinement, pursuant to NRS 213.380, for not
+11 longer than the remainder of the maximum term or the maximum
+12 aggregate term, as applicable, of his or her sentence if the offender
+13 has:
+14 (a) Demonstrated a willingness and ability to establish a position
+15 of employment in the community;
+16 (b) Demonstrated a willingness and ability to enroll in a
+17 program for education or rehabilitation; or
+18 (c) Demonstrated an ability to pay for all or part of the costs of
+19 his or her confinement and to meet any existing obligation for
+20 restitution to any victim of his or her crime.
+21 2. Before the Director assigns an offender to serve a term of
+22 residential confinement pursuant to this section, the Director shall
+23 notify the Division of Parole and Probation. Except as otherwise
+24 provided in NRS 213.10915, if any victim of a crime committed by
+25 the offender has, pursuant to:
+26 (a) Subsection 1 of NRS 209.521, requested to be notified by the
+27 Department of Corrections of the [offender’s] release or escape of
+28 the offender and has provided a current address, the Department of
+29 Corrections shall notify the victim that the Director intends to
+30 consider whether to assign the offender to serve a term of residential
+31 confinement pursuant to this section and advise the victim that the
+32 victim may submit documents for the consideration of the Director
+33 regarding such an assignment to the Division of Parole and
+34 Probation. If a current address has not been provided as required by
+35 subsection 1 of NRS 209.521, the Department of Corrections must
+36 not be held responsible if such notification is not received by the
+37 victim.
+38 (b) Subsection 4 of NRS 213.131, requested to be notified of the
+39 consideration of a prisoner for parole and has provided a current
+40 address, the Division of Parole and Probation shall notify the victim
+41 if the Director has approved the application for the offender to serve
+42 a term of residential confinement pursuant to this section and advise
+43 the victim that the victim may submit documents for the
+44 consideration of the Division of Parole and Probation regarding such
+45 an assignment to the Division of Parole and Probation. If a current
+-
+*AB65*
+
+– 11 –
+1 address has not been provided as required by subsection 4 of NRS
+2 213.131, the Division of Parole and Probation must not be held
+3 responsible if such notification is not received by the victim.
+4  All personal information, including, without limitation, a current
+5 or former address, which pertains to a victim and which is received
+6 by the Department of Corrections or the Division of Parole and
+7 Probation pursuant to this subsection is confidential.
+8 3. Before a person may be assigned to serve a term of
+9 residential confinement pursuant to this section, [he or she] the
+10 person must submit to the Division of Parole and Probation a signed
+11 document stating that:
+12 (a) [He or she] The person will comply with the terms or
+13 conditions of the residential confinement; and
+14 (b) If [he or she] the person fails to comply with the terms or
+15 conditions of the residential confinement and is taken into custody
+16 outside of this State, [he or she] the person waives all rights relating
+17 to extradition proceedings.
+18 4. If an offender assigned to the custody of the Division of
+19 Parole and Probation pursuant to this section escapes or violates any
+20 of the terms or conditions of [his or her] residential confinement:
+21 (a) The Division of Parole and Probation may, pursuant to the
+22 procedure set forth in NRS 213.410, return the offender to the
+23 custody of the Department.
+24 (b) The offender forfeits all or part of the credits earned by the
+25 offender [to reduce his or her sentence] pursuant to this chapter ,
+26 [before the escape or violation,] as determined by the Director [. The
+27 Director may provide for a forfeiture of credits pursuant to this
+28 paragraph only after proof of the offense and notice to the offender
+29 and may restore credits forfeited for such reasons as the Director
+30 considers proper. The decision of the Director regarding forfeiture
+31 of credits is final.] in accordance with NRS 209.451.
+32 5. The assignment of an offender to the custody of the Division
+33 of Parole and Probation pursuant to this section shall be deemed:
+34 (a) A continuation of the [offender’s] imprisonment of the
+35 offender and not a release on parole; and
+36 (b) For the purposes of NRS 209.341, an assignment to a facility
+37 of the Department,
+38  except that the offender is not entitled to obtain any benefits or to
+39 participate in any programs provided to offenders in the custody of
+40 the Department.
+41 6. A person does not have a right to be assigned to the custody
+42 of the Division of Parole and Probation pursuant to this section, or
+43 to remain in that custody after such an assignment, and it is not
+44 intended that the provisions of this section or of NRS 213.371 to
+45 213.410, inclusive, create any right or interest in liberty or property
+-
+*AB65*
+
+– 12 –
+1 or establish a basis for any cause of action against the State, its
+2 political subdivisions, agencies, boards, commissions, departments,
+3 officers or employees.
+4 7. The Director shall not assign an offender who is serving a
+5 sentence for committing a battery which constitutes domestic
+6 violence pursuant to NRS 33.018 to the custody of the Division of
+7 Parole and Probation to serve a term of residential confinement
+8 unless the Director makes a finding that the offender is not likely to
+9 pose a threat to the victim of the battery.
+10 8. In determining whether to assign an offender to the custody
+11 of the Division of Parole and Probation to serve a term of residential
+12 confinement, the Director may consider whether the offender has
+13 failed or refused to comply with any term or condition of the entire
+14 program of treatment or any term or condition of any other program
+15 related to the classification of the offender.
+16 9. The Division of Parole and Probation may receive and
+17 distribute restitution paid by an offender assigned to the custody of
+18 the Division of Parole and Probation pursuant to this section.
+19 10. As used in this section, “entire program” has the meaning
+20 ascribed to it in NRS 209.427.
+21 Sec. 6. NRS 209.4467 is hereby amended to read as follows:
+22 209.4467 1. An offender must be allowed credit against the
+23 minimum term or minimum aggregate term, as applicable, of his or
+24 her sentence [for good behavior] in an amount of days that is
+25 equivalent to 35 percent of the minimum term or minimum
+26 aggregate term, as applicable, of the sentence of the offender. In
+27 addition to this credit, the Director may allow not more than 90 days
+28 of credit each year for an offender who engages in exceptional
+29 meritorious service. Credit allowed pursuant to this subsection must
+30 be allowed only for the period the offender is actually incarcerated
+31 pursuant to his or her sentence and applies to eligibility for parole.
+32 Any forfeiture of credit pursuant to a specific statute must be
+33 applied after the credit allowed in this subsection. This subsection
+34 does not apply to an offender who has been convicted of:
+35 (a) Any crime that is punishable as a felony involving the use or
+36 threatened use of force or violence against the victim.
+37 (b) A sexual offense that is punishable as a felony.
+38 (c) A violation of NRS 484C.110, 484C.120, 484C.130 or
+39 484C.430 that is punishable as a felony.
+40 (d) A category A or B felony.
+41 2. An offender must be allowed credit against the maximum
+42 term or maximum aggregate term, as applicable, of his or her
+43 sentence [for good behavior] in an amount of days that is equivalent
+44 to 35 percent of the maximum term or maximum aggregate term, as
+45 applicable, of his or her sentence. In addition to this credit, the
+-
+*AB65*
+
+– 13 –
+1 Director may allow not more than 90 days of credit each year for an
+2 offender who engages in exceptional meritorious service. Any
+3 forfeiture of credit pursuant to a specific statute must be applied
+4 after the credit allowed in this subsection. Credit allowed pursuant
+5 to this subsection:
+6 (a) Must be allowed only for any period the offender is:
+7 (1) Actually incarcerated pursuant to his or her sentence;
+8 (2) In residential confinement; or
+9 (3) In the custody of the Division of Parole and Probation of
+10 the Department of Public Safety pursuant to NRS 209.4886 or
+11 209.4888.
+12 (b) Is in addition to any credit allowed to reduce the sentence of
+13 the offender that is authorized pursuant to a specific statute.
+14 3. [Except as otherwise provided in subsection 4, an] An
+15 offender who is sentenced to prison for a crime committed before
+16 July 1, 2027, and who has not been granted parole may irrevocably
+17 elect to be subject to the provisions of this section.
+18 4. Any [such] election pursuant to subsection 3 must apply to
+19 [both] the calculation of credits allowed [pursuant to subsection 1]
+20 to reduce [the] :
+21 (a) The minimum term or minimum aggregate term, as
+22 applicable, pursuant to subsection 1; and [to the calculation of
+23 credits allowed pursuant to subsection 2 to reduce the]
+24 (b) The maximum term or maximum aggregate term, as
+25 applicable [.] , pursuant to subsection 2.
+26 5. If an offender makes an election pursuant to subsection 3,
+27 the Director shall:
+28 (a) Apply the credits allowed pursuant to subsection 1 to the
+29 minimum term or minimum aggregate term, as applicable, of the
+30 sentence of the offender;
+31 (b) Apply the credits allowed pursuant to subsection 2 to the
+32 maximum term or maximum aggregate term, as applicable, of the
+33 sentence of the offender; and
+34 (c) From the terms calculated under paragraphs (a) and (b),
+35 respectively:
+36 (1) Further reduce the terms by any exceptional
+37 meritorious credit that has previously been awarded to the
+38 offender pursuant to NRS 209.446, 209.4465 or 209.449, as
+39 applicable; and
+40 (2) Increase the terms by applying any credit that has
+41 previously been forfeited pursuant to specific statute, as
+42 applicable.
+43 6. Before an offender makes [any such] an election [,]
+44 pursuant to subsection 3, the Department shall provide the offender
+45 with a written projection that compares:
+-
+*AB65*
+
+– 14 –
+1 (a) The estimated credit the offender may receive to reduce the
+2 term of his or her sentence if the offender elects to be subject to the
+3 provisions of this section; and
+4 (b) The estimated credit the offender may receive to reduce the
+5 term of his or her sentence if the offender does not make such an
+6 election.
+7 [4. An]
+8 7. If an offender who [was sentenced to prison for a crime
+9 committed before July 1, 2027, is within the custody of the
+10 Department and] makes an election pursuant to subsection 3 is
+11 within 2 years of completion of the minimum term or minimum
+12 aggregate term or maximum term or maximum aggregate term, as
+13 applicable, of imprisonment on or after July 1, 2027, [is subject to
+14 the provisions of this section and may irrevocably elect the method
+15 of calculating the reduction of credits as described in subsection 3.
+16 If an offender] and becomes eligible for release on parole before the
+17 eligible date of release calculated pursuant to this section, the
+18 Director may authorize the offender to be considered early for
+19 parole or release the offender consistent with the calculation of
+20 credit under the irrevocable waiver, as applicable.
+21 [5.] 8. Nothing in this section shall be construed to reduce
+22 retroactively the amount of credit allowed to reduce the sentence of
+23 the offender under the laws of this State as those laws existed before
+24 July 1, 2027, if doing so would constitute a violation under the
+25 United States Constitution or the Nevada Constitution.
+26 [6.] 9. The Director shall:
+27 (a) Provide each offender in the custody of the Department with
+28 a list that includes:
+29 (1) The programs identified in the risk and needs assessment
+30 administered to the offender pursuant to NRS 209.341, as
+31 determined by the Director;
+32 (2) The programs available at the institution or facility to
+33 which the offender has been assigned; and
+34 (3) Which of the programs described in subparagraph (1) are
+35 available at the institution or facility to which the offender has been
+36 assigned; and
+37 (b) At the time the Department compiles and provides to the
+38 State Board of Parole Commissioners data that will assist the Board
+39 in determining whether parole should be granted to the offender
+40 pursuant to NRS 213.131, submit a report to the Board that
+41 includes:
+42 (1) The list of programs provided to the offender pursuant to
+43 paragraph (a); and
+44 (2) The programs provided to the offender pursuant to
+45 paragraph (a) that the offender successfully completed.
+-
+*AB65*
+
+– 15 –
+1 [7.] 10. The Board shall adopt regulations [to carry out the
+2 provisions of this section. Such regulations must:
+3 (a) Include, without limitation, provisions] governing the award,
+4 forfeiture and restoration of credits pursuant to this section . [; and
+5 (b) Require the forfeiture of credits awarded pursuant to this
+6 section if the offender does not comply with the programming and
+7 placement identified in the risk and needs assessment administered
+8 pursuant to NRS 209.341, as determined by the Director.]
+9 Sec. 7. NRS 209.451 is hereby amended to read as follows:
+10 209.451 1. [If an] Except as otherwise provided in
+11 subsection 2, an offender forfeits all or part of the credits earned
+12 by the offender pursuant to this chapter before the commission of
+13 any of the following acts, as determined by the Director, if the
+14 offender:
+15 (a) Commits an assault upon his or her keeper or a foreman,
+16 officer, offender or other person, or otherwise endangers life;
+17 (b) Is guilty of a flagrant disregard of the regulations of the
+18 Department ; [or of the terms and conditions of his or her residential
+19 confinement;]
+20 (c) Commits a misdemeanor, gross misdemeanor or felony; [or]
+21 (d) In a civil action, in state or federal court, is found by the
+22 court to have presented a pleading, written motion or other
+23 document in writing to the court which:
+24 (1) Contains a claim or defense that is included for an
+25 improper purpose, including, without limitation, for the purpose of
+26 harassing the [offender’s] opponent [,] of the offender, causing
+27 unnecessary delay in the litigation or increasing the cost of the
+28 litigation;
+29 (2) Contains a claim, defense or other argument which is not
+30 warranted by existing law or by a reasonable argument for a change
+31 in existing law or a change in the interpretation of existing law; or
+32 (3) Contains allegations or information presented as fact for
+33 which evidentiary support is not available or is not likely to be
+34 discovered after further investigation [,
+35  the offender forfeits all deductions of time earned by the offender
+36 before the commission of that offense or act, or forfeits such part of
+37 those deductions as the Director considers just.
+38 2. If an offender commits] ;
+39 (e) Commits a serious violation of the regulations of the
+40 Department [or of the terms and conditions of his or her residential
+41 confinement or if an offender violates] ;
+42 (f) Violates subsection 4 of NRS 209.367 [, the offender may
+43 forfeit all or part of such deductions, in the discretion of the
+44 Director.] ;
+-
+*AB65*
+
+– 16 –
+1 (g) Escapes or otherwise violates a term or condition of
+2 residential confinement pursuant to NRS 209.392, 209.3923,
+3 209.3925 or 209.429; or
+4 (h) Violates a term or condition of:
+5 (1) A judicial program pursuant to NRS 209.4886;
+6 (2) A correctional program pursuant to NRS 209.4888;
+7 (3) An alternative correctional program pursuant to NRS
+8 209.48883; or
+9 (4) Any other program or placement identified by the risk
+10 and needs assessment administered to the offender pursuant to
+11 NRS 209.341.
+12 2. An offender whose sentence is subject to NRS 209.433 to
+13 209.4465, inclusive, may only forfeit credits for good behavior.
+14 3. A forfeiture may be made pursuant to this section only by
+15 the Director after proof of the commission of an act prohibited
+16 pursuant to this section and notice to the offender in the manner
+17 prescribed in the regulations of the Department. The decision of the
+18 Director regarding a forfeiture is final.
+19 4. The Director may restore credits forfeited for such reasons
+20 as the Director considers proper.
+21 5. As used in this section, “civil action” includes a petition for
+22 a writ of habeas corpus filed in state or federal court.
+23 Sec. 8. NRS 209.4886 is hereby amended to read as follows:
+24 209.4886 1. Except as otherwise provided in this section, if a
+25 judicial program has been established in the judicial district in
+26 which an offender was sentenced to imprisonment, the Director
+27 may, after consulting with the Division, refer the offender to the
+28 reentry court if:
+29 (a) The Director believes that the offender would participate
+30 successfully in and benefit from the judicial program;
+31 (b) The offender has demonstrated a willingness to:
+32 (1) Engage in employment or participate in vocational
+33 rehabilitation or job skills training; and
+34 (2) Meet any existing obligation for restitution to any victim
+35 of his or her crime; and
+36 (c) The offender is within 2 years of his or her probable release
+37 from prison, as determined by the Director.
+38 2. Except as otherwise provided in this section, if the Director
+39 is notified by the reentry court pursuant to NRS 209.4883 that an
+40 offender should be assigned to the custody of the Division to
+41 participate in the judicial program, the Director shall assign the
+42 offender to the custody of the Division to participate in the judicial
+43 program for not longer than the remainder of the [offender’s]
+44 sentence [.] of the offender.
+-
+*AB65*
+
+– 17 –
+1 3. The Director shall, by regulation, adopt standards setting
+2 forth which offenders are eligible to be assigned to the custody of
+3 the Division to participate in the judicial program pursuant to this
+4 section. The standards adopted by the Director must be approved by
+5 the Board and must provide that an offender who:
+6 (a) Has recently committed a serious infraction of the rules of an
+7 institution or facility of the Department;
+8 (b) Has not performed the duties assigned to the offender in a
+9 faithful and orderly manner;
+10 (c) Has, within the immediately preceding year, been convicted
+11 of any crime involving the use or threatened use of force or violence
+12 against a victim that is punishable as a felony;
+13 (d) Has ever been convicted of a sexual offense that is
+14 punishable as a felony; or
+15 (e) Has escaped or attempted to escape from any jail or
+16 correctional institution for adults,
+17  is not eligible for assignment to the custody of the Division
+18 pursuant to this section to participate in a judicial program.
+19 4. The Director shall adopt regulations requiring offenders who
+20 are assigned to the custody of the Division pursuant to this section
+21 to reimburse the reentry court, the Division and the Department for
+22 the cost of their participation in a judicial program, to the extent of
+23 their ability to pay.
+24 5. The reentry court may return the offender to the custody of
+25 the Department at any time for any violation of the terms and
+26 conditions imposed by the reentry court.
+27 6. If an offender assigned to the custody of the Division
+28 pursuant to this section violates any of the terms or conditions
+29 imposed by the reentry court and is returned to the custody of the
+30 Department, the offender forfeits all or part of the credits [for good
+31 behavior] earned by the offender [before the offender was returned
+32 to the custody of the Department,] pursuant to this chapter, as
+33 determined by the Director [. The Director may provide for a
+34 forfeiture of credits pursuant to this subsection only after proof of
+35 the violation and notice is given to the offender. The Director may
+36 restore credits so forfeited for such reasons as the Director considers
+37 proper. The decision of the Director regarding such a forfeiture is
+38 final.] in accordance with NRS 209.451.
+39 7. The assignment of an offender to the custody of the Division
+40 pursuant to this section shall be deemed:
+41 (a) A continuation of the [offender’s] imprisonment of the
+42 offender and not a release on parole; and
+43 (b) For the purposes of NRS 209.341, an assignment to a facility
+44 of the Department,
+-
+*AB65*
+
+– 18 –
+1  except that the offender is not entitled to obtain any benefits or to
+2 participate in any programs provided to offenders in the custody of
+3 the Department.
+4 8. An offender does not have a right to be assigned to the
+5 custody of the Division pursuant to this section, or to remain in that
+6 custody after such an assignment. It is not intended that the
+7 establishment or operation of a judicial program creates any right or
+8 interest in liberty or property or establishes a basis for any cause of
+9 action against the State of Nevada, its political subdivisions,
+10 agencies, boards, commissions, departments, officers or employees.
+11 Sec. 9. NRS 209.4888 is hereby amended to read as follows:
+12 209.4888 1. Except as otherwise provided in this section, if a
+13 correctional program has been established by the Director in the
+14 county in which an offender was sentenced to imprisonment, the
+15 Director may, after consulting with the Division, determine that an
+16 offender is suitable to participate in the correctional program if:
+17 (a) The Director believes that the offender would participate
+18 successfully in and benefit from the correctional program;
+19 (b) The offender has demonstrated a willingness to:
+20 (1) Engage in employment or participate in vocational
+21 rehabilitation or job skills training; and
+22 (2) Meet any existing obligation for restitution to any victim
+23 of his or her crime; and
+24 (c) The offender is within 2 years of his or her probable release
+25 from prison, as determined by the Director.
+26 2. Except as otherwise provided in this section, if the Director
+27 determines that an offender is suitable to participate in the
+28 correctional program, the Director shall request that the Chair of the
+29 State Board of Parole Commissioners assign the offender to
+30 the custody of the Division to participate in the correctional
+31 program. The Chair may assign the offender to the custody of the
+32 Division to participate in the correctional program for not longer
+33 than the remainder of the [offender’s] sentence [.] of the offender.
+34 3. The Director shall, by regulation, adopt standards setting
+35 forth which offenders are suitable to participate in the correctional
+36 program pursuant to this section. The standards adopted by the
+37 Director must be approved by the Board and must provide that an
+38 offender who:
+39 (a) Has recently committed a serious infraction of the rules of an
+40 institution or facility of the Department;
+41 (b) Has not performed the duties assigned to the offender in a
+42 faithful and orderly manner;
+43 (c) Has, within the immediately preceding year, been convicted
+44 of any crime involving the use or threatened use of force or violence
+45 against a victim that is punishable as a felony;
+-
+*AB65*
+
+– 19 –
+1 (d) Has ever been convicted of a sexual offense that is
+2 punishable as a felony; or
+3 (e) Has escaped or attempted to escape from any jail or
+4 correctional institution for adults,
+5  is not eligible for assignment to the custody of the Division
+6 pursuant to this section to participate in a correctional program.
+7 4. The Director shall adopt regulations requiring offenders who
+8 are assigned to the custody of the Division pursuant to this section
+9 to reimburse the Division and the Department for the cost of their
+10 participation in a correctional program, to the extent of their ability
+11 to pay.
+12 5. The Director may return the offender to the custody of the
+13 Department at any time for any violation of the terms and conditions
+14 agreed upon by the Director and the Chair.
+15 6. If an offender assigned to the custody of the Division
+16 pursuant to this section violates any of the terms or conditions
+17 agreed upon by the Director and the Chair and is returned to
+18 the custody of the Department, the offender forfeits all or part of the
+19 credits [for good behavior] earned by the offender [before the
+20 offender was returned to the custody of the Department,] pursuant
+21 to this chapter, as determined by the Director [. The Director may
+22 provide for a forfeiture of credits pursuant to this subsection only
+23 after proof of the violation and notice is given to the offender. The
+24 Director may restore credits so forfeited for such reasons as the
+25 Director considers proper. The decision of the Director regarding
+26 such a forfeiture is final.] in accordance with NRS 209.451.
+27 7. The assignment of an offender to the custody of the Division
+28 pursuant to this section shall be deemed:
+29 (a) A continuation of the [offender’s] imprisonment of the
+30 offender and not a release on parole; and
+31 (b) For the purposes of NRS 209.341, an assignment to a facility
+32 of the Department,
+33  except that the offender is not entitled to obtain any benefits or to
+34 participate in any programs provided to offenders in the custody of
+35 the Department.
+36 8. An offender does not have a right to be assigned to the
+37 custody of the Division pursuant to this section, or to remain in that
+38 custody after such an assignment. It is not intended that the
+39 establishment or operation of a correctional program creates any
+40 right or interest in liberty or property or establishes a basis for any
+41 cause of action against the State of Nevada, its political
+42 subdivisions, agencies, boards, commissions, departments, officers
+43 or employees.
+-
+*AB65*
+
+– 20 –
+1 Sec. 10. NRS 209.48883 is hereby amended to read as
+2 follows:
+3 209.48883 1. The Director may establish an alternative
+4 correctional program for the reentry of offenders into the
+5 community pursuant to this section.
+6 2. If the Director establishes an alternative correctional
+7 program pursuant to this section, the Director shall determine
+8 whether offenders in the custody of the Department are suitable to
+9 participate in the alternative correctional program.
+10 3. An offender is suitable to participate in an alternative
+11 correctional program if:
+12 (a) The Director has requested that the Chair of the State Board
+13 of Parole Commissioners assign the offender to the custody of the
+14 Division to participate in a correctional program pursuant to
+15 subsection 2 of NRS 209.4888; and
+16 (b) The Chair does not assign the offender to the custody of the
+17 Division to participate in a correctional program pursuant to
+18 subsection 2 of NRS 209.4888.
+19 4. The Director may assign an offender to an alternative
+20 correctional program if:
+21 (a) The Director determines that an offender is suitable to
+22 participate in an alternative correctional program; and
+23 (b) The offender has requested and agreed to participate in the
+24 alternative correctional program.
+25 5. If an offender assigned to an alternative correctional
+26 program pursuant to this section violates any of the terms or
+27 conditions imposed by the Director and is removed from
+28 placement in the alternative correctional program, the offender
+29 forfeits all or part of the credits earned by the offender pursuant to
+30 this chapter, as determined by the Director in accordance with
+31 NRS 209.451.
+32 Sec. 11. NRS 213.120 is hereby amended to read as follows:
+33 213.120 1. Except as otherwise provided in NRS 209.4467 or
+34 213.1213 and as limited by statute for certain specified offenses, a
+35 prisoner who was sentenced to prison for a crime committed before
+36 July 1, 1995, may be paroled when the prisoner has served one-third
+37 of the definite period of time for which the prisoner has been
+38 sentenced pursuant to NRS 176.033, less any credits earned to
+39 reduce his or her sentence pursuant to chapter 209 of NRS.
+40 2. Except as otherwise provided in NRS 209.4467 or 213.1213
+41 and as limited by statute for certain specified offenses, a prisoner
+42 who was sentenced to prison for a crime committed on or after
+43 July 1, 1995, may be paroled when the prisoner has served the
+44 minimum term or minimum aggregate term of imprisonment
+45 imposed by the court. Except as otherwise provided in
+-
+*AB65*
+
+– 21 –
+1 NRS 209.4465 or 209.4467, any credits earned to reduce his or her
+2 sentence pursuant to chapter 209 of NRS while the prisoner serves
+3 the minimum term or minimum aggregate term of imprisonment
+4 may reduce only the maximum term or the maximum aggregate
+5 term of imprisonment imposed, as applicable, and must not reduce
+6 the minimum term or the minimum aggregate term of imprisonment,
+7 as applicable.
+8 Sec. 12. NRS 213.1518 is hereby amended to read as follows:
+9 213.1518 1. If a parolee violates a condition of his or her
+10 parole, the parolee forfeits , subject to the same restrictions as
+11 prescribed by subsection 2 of NRS 209.451, all or part of the credits
+12 [for good behavior] earned by the parolee pursuant to chapter 209 of
+13 NRS after his or her release on parole, in the discretion of the Board.
+14 2. A forfeiture may be made only by the Board after proof of
+15 the violation and notice to the parolee.
+16 3. The Board may restore credits forfeited for such reasons as it
+17 considers proper.
+18 4. The Chief shall report to the Director of the Department of
+19 Corrections any forfeiture or restoration of credits pursuant to this
+20 section.
+21 Sec. 13. NRS 213.15185 is hereby amended to read as
+22 follows:
+23 213.15185 1. A prisoner who is paroled and leaves the State
+24 without permission from the Board or who does not keep the Board
+25 informed as to his or her location as required by the conditions of
+26 his or her parole shall be deemed an escaped prisoner and arrested
+27 as such.
+28 2. Except as otherwise provided in subsection 2 of NRS
+29 213.1519, if parole is lawfully revoked and the parolee is thereafter
+30 returned to prison, the parolee forfeits , subject to the same
+31 restrictions as prescribed by subsection 2 of NRS 209.451, all
+32 [previously earned] credits [for good behavior] previously earned to
+33 reduce his or her sentence pursuant to chapter 209 of NRS and shall
+34 serve any part of the unexpired maximum term or the maximum
+35 aggregate term, as applicable, of his or her original sentence as may
+36 be determined by the Board.
+37 3. Except as otherwise provided in subsection 2 of NRS
+38 213.1519, the Board may restore any credits forfeited pursuant to
+39 subsection 2.
+40 4. Except as otherwise provided in NRS 213.15187, the time a
+41 person is an escaped prisoner is not time served on his or her term of
+42 imprisonment.
+43 Sec. 14. NRS 213.1519 is hereby amended to read as follows:
+44 213.1519 1. Except as otherwise provided in subsections 2
+45 and 3, a parolee whose parole is revoked by decision of the Board
+-
+*AB65*
+
+– 22 –
+1 for the commission of a violation of a condition of parole that is not
+2 a technical violation:
+3 (a) Forfeits , subject to the same restrictions as prescribed by
+4 subsection 2 of NRS 209.451, all credits [for good behavior]
+5 previously earned to reduce his or her sentence pursuant to chapter
+6 209 of NRS; and
+7 (b) Must serve such part of the unexpired maximum term or the
+8 maximum aggregate term, as applicable, of his or her original
+9 sentence as may be determined by the Board with rehearing dates
+10 scheduled pursuant to NRS 213.142.
+11  The Board may restore any credits forfeited under this
+12 subsection.
+13 2. A parolee released on parole pursuant to subsection 1 of
+14 NRS 213.1215 whose parole is revoked for having been convicted
+15 of a new felony:
+16 (a) Forfeits , subject to the same restrictions as prescribed by
+17 subsection 2 of NRS 209.451, all credits [for good behavior]
+18 previously earned to reduce his or her sentence pursuant to chapter
+19 209 of NRS;
+20 (b) Must serve the entire unexpired maximum term or the
+21 maximum aggregate term, as applicable, of his or her original
+22 sentence; and
+23 (c) May not again be released on parole during his or her term of
+24 imprisonment.
+25 3. A parolee released on parole pursuant to subsection 2 of
+26 NRS 213.1215 whose parole is revoked by decision of the Board for
+27 a violation of any rule or regulation governing his or her conduct:
+28 (a) Forfeits , subject to the same restrictions as prescribed by
+29 subsection 2 of NRS 209.451, all credits [for good behavior]
+30 previously earned to reduce his or her sentence pursuant to chapter
+31 209 of NRS;
+32 (b) Must serve such part of the unexpired maximum term or
+33 maximum aggregate term, as applicable, of his or her original
+34 sentence as may be determined by the Board; and
+35 (c) Must not be considered again for release on parole pursuant
+36 to subsection 2 of NRS 213.1215 but may be considered for release
+37 on parole pursuant to NRS 213.1099, with rehearing dates scheduled
+38 pursuant to NRS 213.142.
+39  The Board may restore any credits forfeited under this
+40 subsection.
+41 4. If the Board finds that the parolee committed one or more
+42 technical violations of the conditions of parole and the Division has
+43 determined that the graduated sanctions adopted pursuant to NRS
+44 213.15101 have been exhausted, the Board may:
+45 (a) Continue parole supervision;
+-
+*AB65*
+
+– 23 –
+1 (b) Temporarily revoke parole supervision and impose a term of
+2 imprisonment of not more than:
+3 (1) Ninety days for the first temporary parole revocation; or
+4 (2) One hundred and eighty days for the second temporary
+5 parole revocation;
+6 (c) Fully revoke parole supervision and impose the remainder of
+7 the sentence for a third or subsequent revocation; or
+8 (d) Revoke parole supervision at the request of the parolee. If
+9 parole supervision is revoked pursuant to this paragraph, the parolee
+10 must serve such part of the unexpired maximum term or the
+11 maximum aggregate term, as applicable, of his or her original
+12 sentence as may be determined by the Board with rehearing dates
+13 scheduled pursuant to NRS 213.142.
+14 5. A parolee whose parole is revoked for committing a
+15 technical violation of the conditions of parole must receive credit for
+16 any time served while the parolee is waiting for a hearing to
+17 determine if a technical violation has occurred. The Board must
+18 apply such credit to any term of imprisonment imposed pursuant to
+19 subsection 4.
+20 6. Any time served by a parolee while waiting for a hearing, as
+21 set forth in subsection 5, and any time served in accordance with
+22 any term of imprisonment imposed pursuant to subsection 4 must be
+23 applied toward the original sentence of the parolee.
+24 7. As used in this section, “technical violation” has the
+25 meaning ascribed to it in NRS 213.15101.
+26 Sec. 15. This act becomes effective on July 1, 2027.
+H
+-
+*AB65*

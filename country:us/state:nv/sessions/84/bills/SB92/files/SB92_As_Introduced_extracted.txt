@@ -1,0 +1,142 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 92
+SENATE BILL NO. 92–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA LEAGUE OF
+CITIES AND MUNICIPALITIES)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Establishes a civil cause of action for the intentional
+damage or destruction of public property.
+(BDR 3-557)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to civil actions; establishing a civil cause of action
+for the intentional damage or destruction of public
+property; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the owner of property that has been damaged by graffiti
+2 or a governmental entity that is otherwise responsible for the property to: (1) bring
+3 a civil action against the person who placed the graffiti or, if that person is less than
+4 18 years of age, the parent or legal guardian of the person; and (2) recover damages
+5 in an amount up to three times the amount of any loss in value to the property and
+6 up to three times the cost of restoring the property plus attorney’s fees and costs.
+7 (NRS 206.345) Section 1 of this bill expands the authority of a governmental entity
+8 to collect civil damages by authorizing the governmental entity to: (1) bring a civil
+9 action against any person who intentionally damages or destroys public property or,
+10 if that person is less than 18 years of age, the parent or legal guardian of the person;
+11 and (2) recover damages in an amount that is equivalent to the actual, reasonable
+12 and documented cost of replacing, repairing or restoring the property, plus
+13 attorney’s fees and costs. Section 1 also requires the court to consider certain
+14 factors when determining the amount of damages. Finally, section 1: (1) requires
+15 the court to reduce the damages that a governmental entity may recover by any
+16 amount of restitution, insurance benefit or other monetary resource that the
+17 governmental entity has received for the replacement, repair or restoration of the
+18 property; and (2) clarifies that a civil action may be brought even if there has been
+19 no criminal conviction for the damage or destruction of the property.
+-
+*SB92*
+
+– 2 –
+20 Sections 2 and 3 of this bill make conforming changes to remove the authority
+21 of a governmental entity to bring a civil cause of action specific to graffiti for the
+22 purpose of having the governmental entity collect such damages pursuant to the
+23 civil action established under section 1.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 40 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. A governmental entity may bring a civil action against a
+4 person who intentionally damages or destroys the property of the
+5 governmental entity or, if the person is less than 18 years of age,
+6 against the parent or legal guardian of the person.
+7 2. Subject to the provisions of subsection 3 and except as
+8 otherwise provided in subsection 4, a court may award to the
+9 governmental entity damages in an amount that is equivalent to
+10 the actual, reasonable and documented cost of replacing,
+11 repairing or restoring the property, plus attorney’s fees and costs.
+12 3. In determining the cost of replacing, repairing or restoring
+13 the property under subsection 2, the court shall consider, as
+14 applicable, the costs associated with:
+15 (a) Materials, parts and supplies;
+16 (b) Labor, including, without limitation, payment for overtime;
+17 (c) Using governmental vehicles and equipment, including,
+18 without limitation, the cost of fuel;
+19 (d) Retaining contractors or other specialized services,
+20 including, without limitation, the costs for:
+21 (1) Specialized testing;
+22 (2) Inspections; and
+23 (3) Engineering services;
+24 (e) Emergency response services;
+25 (f) Removal of debris;
+26 (g) Temporary measures to mitigate the damage, including,
+27 without limitation:
+28 (1) The erection of fencing or barricades; and
+29 (2) The use of a generator, pump or like equipment;
+30 (h) Insurance deductibles; and
+31 (i) Any other cost associated with the replacement, repair or
+32 restoration of the property.
+33 4. A court shall reduce the amount of damages a
+34 governmental entity is entitled to recover under subsection 2 by
+35 any amount of restitution, insurance benefit or other monetary
+36 resource that the governmental entity has received for the
+37 replacement, repair or restoration of the property.
+-
+*SB92*
+
+– 3 –
+1 5. A civil action may be brought pursuant to this section even
+2 if there has been no criminal conviction for the damage or
+3 destruction of the property.
+4 Sec. 2. NRS 206.345 is hereby amended to read as follows:
+5 206.345 1. A court may, in addition to any other fine or
+6 penalty imposed, order a person who places graffiti on or otherwise
+7 defaces public or private property in violation of NRS 206.125 or
+8 206.330 to participate in counseling, and if the person is less than 18
+9 years of age, order the parent or legal guardian of the person to
+10 attend or participate in counseling pursuant to NRS 62E.290.
+11 2. If a court orders a person who violates the provisions of
+12 NRS 206.125 or 206.330 to pay restitution, the person shall pay the
+13 restitution to:
+14 (a) The owner of the property which was affected by the
+15 violation; or
+16 (b) If the violation involved the placing of graffiti on any public
+17 property, the governmental entity that incurred or will incur
+18 expenses for removing, covering or cleaning up the graffiti.
+19 3. The owner of the property that has been damaged by graffiti
+20 [or a governmental entity that is otherwise responsible for the
+21 property] may bring a civil action against the person who placed the
+22 graffiti on such property. The court may award to the [governmental
+23 entity or other] property owner damages in an amount up to three
+24 times the amount of any loss in value to the property and up to three
+25 times the cost of restoring the property plus attorney’s fees and
+26 costs, which may be recovered from the offender or, if the offender
+27 is less than 18 years of age, from the parent or legal guardian of the
+28 offender.
+29 Sec. 3. NRS 268.408 is hereby amended to read as follows:
+30 268.408 [1.] The governing body of a city shall remove or
+31 cover all evidence that graffiti has been placed on any real or
+32 personal property which it owns or otherwise controls within 15
+33 days after it discovers the graffiti or as soon as practicable.
+34 [2. The governing body of a city may bring an action against a
+35 person responsible for placing graffiti on the property of the city to
+36 recover a civil penalty and damages pursuant to the provisions of
+37 NRS 206.345.]
+38 Sec. 4. The amendatory provisions of this act apply to a cause
+39 of action for damage to or destruction of property that accrues on or
+40 after July 1, 2027.
+41 Sec. 5. This act becomes effective on July 1, 2027.
+H
+-
+*SB92*

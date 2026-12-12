@@ -1,0 +1,271 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 66
+SENATE BILL NO. 66–COMMITTEE ON
+LEGISLATIVE OPERATIONS AND ELECTIONS
+(ON BEHALF OF THE DIVISION OF HUMAN
+RESOURCE MANAGEMENT OF THE
+DEPARTMENT OF ADMINISTRATION)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Legislative Operations and Elections
+SUMMARY—Revises provisions relating to state employment.
+(BDR 23-234)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to state employees; revising provisions governing
+the classification of certain positions in the classified
+service of the State; revising provisions relating to
+assigning, changing and deleting classifications within
+bargaining units of certain employees of the Executive
+Department of State Government; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides for requirements and procedures for collective bargaining
+2 between the Executive Department of State Government and certain classified
+3 employees of the Executive Department over certain terms and conditions of
+4 employment. (NRS 288.400-288.630) One type of classified employee who is not
+5 eligible to engage in collective bargaining under existing law is a confidential
+6 employee, which is defined as an employee who provides administrative support to
+7 an employee who assists in the formulation, determination and effectuation of
+8 human resources policies or managerial policies concerning collective bargaining.
+9 (NRS 288.420, 288.425) Existing law requires the Government Employee-
+10 Management Relations Board to: (1) establish bargaining units for prescribed
+11 occupational groups of employees of the Executive Department; and (2) determine
+12 the classifications of employees who are eligible to engage in collective bargaining
+13 within each bargaining unit. (NRS 288.515) Under existing law, the Administrator
+14 of the Division of Human Resource Management of the Department of
+-
+*SB66*
+
+– 2 –
+15 Administration is required to prepare, maintain and revise as necessary a master
+16 classification plan for all positions in the classified service of the State, based on
+17 similarity of duties and responsibilities. (NRS 284.160) Section 1 of this bill makes
+18 an exception to this requirement if positions that have similar duties and
+19 responsibilities include positions for confidential employees. In such a case, section
+20 1 requires the Administrator to create a class in the master classification plan for
+21 the positions for confidential employees that is separate from the class for the other
+22 positions that have similar duties and responsibilities. Section 3 of this bill requires
+23 the Administrator to revise the master classification plan to comply with section 1
+24 not later than December 31, 2027.
+25 In state collective bargaining, existing law: (1) authorizes the parties to a
+26 collective bargaining agreement to agree to assign a new classification to a
+27 bargaining unit based upon the similarity of the new classification to other
+28 classifications within the bargaining unit; and (2) if the parties do not agree to the
+29 assignment, requires the Board to make the assignment. (NRS 288.515) Section 2
+30 of this bill authorizes the parties to a collective bargaining agreement to agree to
+31 change or delete an existing classification within a bargaining unit. If the parties do
+32 not agree to such a change or deletion, section 2 requires the Board to decide
+33 whether to change or delete the existing classification based on certain factors.
+34 Section 2 further provides that the parties are not required to obtain an order of the
+35 Board to assign, change or delete a classification if the parties agree in writing to
+36 the assignment, change or deletion. Section 2 additionally requires: (1) the parties
+37 to submit any agreement to assign, change or delete a classification within a
+38 bargaining unit to the Commissioner of the Board within 10 days after entering into
+39 the agreement; and (2) the Commissioner to post any such agreement on the
+40 Internet website of the Board within 10 days after receipt of the agreement. Finally,
+41 section 2 clarifies that the classifications that are assigned to, changed within or
+42 deleted from a bargaining unit are classifications that are set forth in the master
+43 classification plan.
+44 Section 4 of this bill provides that, to the extent of any conflicts with the
+45 provisions of a collective bargaining agreement entered into before July 1, 2027,
+46 the changes to existing law made by section 2 do not apply during the current term
+47 of the collective bargaining agreement, but apply to any extension or renewal of the
+48 agreement and to any agreement entered into on or after July 1, 2027.
+49 (NRS 288.505)
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 284.160 is hereby amended to read as follows:
+2 284.160 1. [The] Except as otherwise provided in this
+3 subsection, the Administrator shall prepare, maintain and revise as
+4 necessary a master classification plan for all positions in the
+5 classified service, based upon similarity of duties and
+6 responsibilities, so that the same qualifications may reasonably be
+7 required for, and the same schedule of pay may be equitably applied
+8 to, all positions in the same class. If positions that have similar
+9 duties and responsibilities include positions for confidential
+10 employees, the Administrator shall create a class in the master
+11 classification plan for the positions for confidential employees that
+-
+*SB66*
+
+– 3 –
+1 is separate from the class for the other positions that have similar
+2 duties and responsibilities.
+3 2. In determining the qualifications that may be reasonably
+4 required for all positions in the same class pursuant to subsection 1,
+5 the Administrator shall allow a person to substitute equivalent
+6 employment experience obtained in the Federal Government for any
+7 employment experience required to be obtained in the government
+8 of this State.
+9 3. The Administrator shall review annually the classification
+10 plan of each appointing authority using the audit function developed
+11 and implemented pursuant to NRS 284.107.
+12 4. Subject to the provisions of subsection 5, with the approval
+13 of the Administrator, an appointing authority may make changes in
+14 the classification of positions within its agency whenever the
+15 appointing authority deems it necessary for the efficiency of the
+16 public service.
+17 5. The classification plan and changes therein are subject to
+18 approval by the Commission, except that the Administrator, at the
+19 request of an appointing authority, may make a change in the
+20 classification plan without the prior approval of the Commission if:
+21 (a) The Administrator deems it necessary for the efficiency of
+22 the public service;
+23 (b) The change is not proposed in conjunction with an
+24 occupational study; and
+25 (c) The Administrator, at least 20 working days before acting
+26 upon the proposed change:
+27 (1) Provides written notice of the proposal to each member
+28 of the Commission, to all departments and to any head of an
+29 employees’ organization who requests notice of such proposals; and
+30 (2) Posts a written notice of the proposal in each of the
+31 principal offices of the Division.
+32  Any occupational study conducted by the Division in connection
+33 with the preparation, maintenance or revision of the classification
+34 plan must be approved by the Commission.
+35 6. If no written objection to the proposed change to the
+36 classification plan is received by the Administrator before the date it
+37 is scheduled to be acted upon, the Administrator may effect the
+38 change. The Administrator shall report to the Commission any
+39 change in the classification plan made without its approval at the
+40 Commission’s next succeeding regular meeting.
+41 7. If a written objection is received before the date the
+42 proposed change is scheduled to be acted upon, the Administrator
+43 shall place the matter on the agenda of the Commission for
+44 consideration at its next succeeding regular meeting.
+-
+*SB66*
+
+– 4 –
+1 8. As used in this section, “confidential employee” has the
+2 meaning ascribed to it in NRS 288.420.
+3 Sec. 2. NRS 288.515 is hereby amended to read as follows:
+4 288.515 1. Except as otherwise provided in subsection 2, the
+5 Board shall establish one bargaining unit for each of the following
+6 occupational groups of employees of the Executive Department:
+7 (a) Labor, maintenance, custodial and institutional employees,
+8 including, without limitation, employees of penal and correctional
+9 institutions who are not responsible for security at those institutions.
+10 (b) Administrative and clerical employees, including, without
+11 limitation, legal support staff and employees whose work involves
+12 general office work, or keeping or examining records and accounts.
+13 (c) Technical aides to professional employees, including,
+14 without limitation, computer programmers, tax examiners,
+15 conservation employees and regulatory inspectors.
+16 (d) Professional employees who do not provide health care,
+17 including, without limitation, engineers, scientists and accountants.
+18 (e) Professional employees who provide health care, including,
+19 without limitation, physical therapists and other employees in
+20 medical and other professions related to health.
+21 (f) Employees, other than professional employees, who provide
+22 health care and personal care, including, without limitation,
+23 employees who provide care for children.
+24 (g) Category I peace officers.
+25 (h) Category II peace officers.
+26 (i) Category III peace officers.
+27 (j) Supervisory employees from all occupational groups other
+28 than firefighters and category I, category II or category III peace
+29 officers.
+30 (k) Firefighters.
+31 (l) Supervisory employees who are category I peace officers.
+32 (m) Supervisory employees who are category II peace officers.
+33 (n) Supervisory employees who are category III peace officers.
+34 (o) Supervisory employees who are firefighters.
+35 2. Any bargaining unit established for peace officers pursuant
+36 to subsection 1 must be composed exclusively of peace officers.
+37 3. The Board shall determine the initial classifications of
+38 employees within each bargaining unit. [The]
+39 4. After the Board determines the initial classifications of
+40 employees within each bargaining unit pursuant to the subsection
+41 3, the parties to a collective bargaining agreement may [assign] ,
+42 without obtaining an order from the Board, agree in writing to:
+43 (a) Assign a new classification to a bargaining unit based upon
+44 the similarity of the new classification to other classifications within
+45 the bargaining unit. If the parties to a collective bargaining
+-
+*SB66*
+
+– 5 –
+1 agreement do not agree to the assignment of a new classification to
+2 a bargaining unit, the Board [must] shall assign a new classification
+3 to a bargaining unit based upon the similarity of the new
+4 classification to other classifications within the bargaining unit.
+5 [4.] (b) Change or delete an existing classification within a
+6 bargaining unit. If the parties to a collective bargaining agreement
+7 do not agree to the change or deletion of an existing classification
+8 within a bargaining unit, the Board shall decide whether to
+9 change or delete the existing classification within a bargaining
+10 unit based upon the occupational groups of employees of the
+11 Executive Department set forth in subsection 1 and the community
+12 of interest among the employees concerned.
+13 5. The parties shall submit any agreement to assign, change
+14 or delete a classification within a bargaining unit that the parties
+15 entered into pursuant to subsection 4 to the Commissioner within
+16 10 days after entering into the agreement. The Commissioner shall
+17 post any such agreement on the Internet website of the Board
+18 within 10 days after receipt of the agreement.
+19 6. As used in this section:
+20 (a) “Category I peace officer” has the meaning ascribed to it in
+21 NRS 289.460.
+22 (b) “Category II peace officer” has the meaning ascribed to it in
+23 NRS 289.470.
+24 (c) “Category III peace officer” has the meaning ascribed to it in
+25 NRS 289.480.
+26 (d) “Classification” means a classification that is set forth in
+27 the master classification plan maintained pursuant to
+28 NRS 284.160.
+29 (e) “Professional employee” means an employee engaged in
+30 work that:
+31 (1) Is predominately intellectual and varied in character as
+32 opposed to routine mental, manual, mechanical or physical work;
+33 (2) Involves the consistent exercise of discretion and
+34 judgment in its performance;
+35 (3) Is of such a character that the result accomplished or
+36 produced cannot be standardized in relation to a given period; and
+37 (4) Requires advanced knowledge in a field of science or
+38 learning customarily acquired through a prolonged course of
+39 specialized intellectual instruction and study in an institution of
+40 higher learning, as distinguished from general academic education,
+41 an apprenticeship or training in the performance of routine mental or
+42 physical processes.
+43 [(e)] (f) “Supervisory employee” has the meaning ascribed to it
+44 in paragraph (a) of subsection 1 of NRS 288.138.
+-
+*SB66*
+
+– 6 –
+1 Sec. 3. On or before December 31, 2027, the Administrator of
+2 the Division of Human Resource Management of the Department of
+3 Administration shall revise the master classification plan maintained
+4 pursuant to NRS 284.160 to create classes for positions for
+5 confidential employees in the classified service of the State that are
+6 separate from the classes for other positions in the classified service
+7 that have similar duties or responsibilities to carry out the provisions
+8 of subsection 1 of NRS 284.160, as amended by section 1 of this
+9 act.
+10 Sec. 4. Insofar as they conflict with the provisions of such an
+11 agreement, the amendatory provisions of NRS 288.515, as amended
+12 by section 2 of this act, do not apply during the current term of any
+13 collective bargaining agreement entered into before July 1, 2027,
+14 but do apply to any extension or renewal of such an agreement and
+15 to any collective bargaining agreement entered into on or after
+16 July 1, 2027. For purposes of this section, the term of a collective
+17 bargaining agreement ends on the date provided in the agreement,
+18 notwithstanding the provisions of NRS 288.550 or any other
+19 provision of the agreement that it remains in effect, in whole or in
+20 part, after that date until a successor agreement becomes effective.
+21 Sec. 5. This act becomes effective on July 1, 2027.
+H
+-
+*SB66*

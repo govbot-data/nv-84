@@ -1,0 +1,1444 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 69
+ASSEMBLY BILL NO. 69–COMMITTEE ON EDUCATION
+(ON BEHALF OF THE DEPARTMENT OF EDUCATION)
+PREFILED NOVEMBER 17, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Revises provisions relating to educational personnel.
+(BDR 34-232)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to education; exempting certain volunteers
+employed by certain nonprofit entities from the
+requirement to submit fingerprints for the purposes of a
+background check; revising provisions governing the
+issuance of a provisional license by the Superintendent of
+Public Instruction to certain applicants; revising the duties
+of the Commission on Recruitment and Retention within
+the Department of Education; revising the assessments
+that may be used to measure the achievement of goals for
+educational growth; revising provisions relating to the
+Teach Nevada Recruitment, Preparation and Retention
+Program; repealing provisions requiring the Department
+to compile lists of certain public entities; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Superintendent of Public Instruction to grant licenses
+2 for teachers and other educational personnel. Existing law requires each applicant
+3 for a license to include with his or her application certain information necessary to
+4 enable the Superintendent of Public Instruction to conduct an investigation into the
+5 background of the applicant, including information necessary to receive certain
+6 reports on the criminal history of the applicant. (NRS 391.033) Sections 3 and 4 of
+7 this bill eliminate the authority of the Superintendent of Public Instruction to issue a
+8 provisional license to an applicant pending receipt of such reports concerning the
+9 criminal history of the applicant.
+-
+*AB69*
+
+– 2 –
+10 Existing law requires each volunteer at a public school, including, without
+11 limitation, a charter school or university school for profoundly gifted pupils, who is
+12 likely to have unsupervised contact with pupils to, before serving as a volunteer and
+13 at least once every 5 years thereafter, submit to the board of trustees of a school
+14 district or the governing body of a charter school or a university school for
+15 profoundly gifted pupils, as applicable, a complete set of his or her fingerprints and
+16 written permission authorizing the board of trustees or governing body, as
+17 applicable, to forward the fingerprints to the Central Repository for Nevada
+18 Records of Criminal History for its report on the criminal history of the volunteer
+19 and for submission to the Federal Bureau of Investigation for its report on the
+20 criminal history of the volunteer. (NRS 388A.515, 388C.200, 391.104) Existing
+21 law provides various exceptions to this requirement for a volunteer who has
+22 previously submitted his or her fingerprints and undergone a background check
+23 conducted for identical purposes by a public entity in a manner that meets certain
+24 requirements. (NRS 388A.516, 388C.205, 391.105) Sections 1, 2 and 6 of this bill
+25 provide an additional exception to the requirement for a volunteer to submit a set of
+26 his or her fingerprints to the governing body of a charter school, the governing
+27 body of a university school for profoundly gifted pupils or the board of trustees of a
+28 school district, respectively, if the volunteer: (1) is employed by a nonprofit entity
+29 that has determined that the person is eligible to have unrestricted interaction with
+30 pupils as part of his or her duties; and (2) has previously submitted his or her
+31 fingerprints and undergone a background check conducted by that nonprofit entity
+32 in a manner that meets certain requirements.
+33 Existing law requires the Department of Education to compile a list of entities
+34 for which it approves a school to allow a volunteer of the entity to be a volunteer
+35 for the school without submitting fingerprints or an investigation into his or her
+36 criminal background. (NRS 391.106) Section 11 of this bill repeals this
+37 requirement. Sections 1, 2, 5 and 6 of this bill make conforming changes to reflect
+38 the repeal of this requirement.
+39 Existing law creates the Commission on Recruitment and Retention within the
+40 Department and requires the Commission to biennially: (1) conduct a study of
+41 issues concerning the recruitment and retention of educators in this State; and (2)
+42 prepare and submit to Senate and Assembly Standing Committees on Education a
+43 report describing the findings of the study and providing recommendations for
+44 legislation. (NRS 391.390, 391.392) Section 7 of this bill requires the Commission
+45 to, in collaboration with certain entities: (1) compile a list identifying the licensed
+46 educational positions for which there is a workforce shortage in this State; and (2)
+47 study certain additional issues relating to the supply and retention of educators,
+48 including, without limitation, specialized instructional support personnel, in this
+49 State.
+50 Existing law requires the State Board of Education to establish a statewide
+51 performance evaluation system to evaluate the overall performance of teachers and
+52 certain other licensed personnel in this State. (NRS 391.465) Existing law requires
+53 each teacher to develop goals for educational growth for the pupils of the teacher
+54 for certain purposes concerning the evaluation of the teacher. (NRS 391.465,
+55 391.480) Existing law requires that a school or school district use certain
+56 examinations or assessments to measure the achievement of goals for educational
+57 growth for each teacher. (NRS 391.480) Section 8 of this bill requires the
+58 Department to establish a list of assessments that may be used by a school or school
+59 district to measure the achievement of such goals for educational growth. Section 8
+60 requires the Department to include in the list at least one assessment for each
+61 subject area for each grade level and for which standards for academic content and
+62 performance have been established. Section 8 additionally requires that a school or
+63 school district administer to the pupils of a teacher an assessment selected from the
+64 list twice during each school year for the purpose of measuring the achievement of
+-
+*AB69*
+
+– 3 –
+65 goals for educational growth. Finally, section 8 authorizes a school or school
+66 district to use an assessment that meets certain requirements to measure the
+67 achievement of goals for educational growth of a teacher who provides instruction
+68 in a subject area for which standards of academic content and performance have not
+69 been established and for which the Department has not included an applicable
+70 assessment on the list of assessments established by the Department.
+71 Existing law establishes the Teach Nevada Recruitment, Preparation and
+72 Retention Program Account and authorizes a public or private university, college or
+73 other provider of an alternative licensure program in this State to apply to the
+74 Department for a grant to award scholarships to certain students enrolled in certain
+75 programs offered by the university, college or other provider of an alternative
+76 license program. Existing law requires a student who is selected to receive such a
+77 scholarship to apply for and receive a license to teach in this State upon completion
+78 of the program. (NRS 391A.575, 391A.580) Section 9 of this bill expands the
+79 programs for which a student is eligible to receive such a scholarship to
+80 additionally include programs which, upon completion of the program, make a
+81 student eligible to receive a license or endorsement: (1) to teach in programs of
+82 bilingual education and courses and programs of career and technical education; (2)
+83 to serve as a school counselor, school psychologist, school social worker, speech-
+84 language pathologist or other school-based mental health professional; and (3) that
+85 is required for the student to become employed in any other licensed educational
+86 position for which there is a workforce shortage, as identified by the Commission
+87 on Recruitment and Retention. Section 9 also makes conforming changes to reflect
+88 that such a scholarship may be awarded to a student who is enrolled in an eligible
+89 program and who agrees to apply for and receive a license to teach or perform other
+90 educational functions, in addition to meeting other applicable requirements.
+91 Existing law requires the Department to annually prepare and submit to the
+92 Legislature a report that includes certain information relating to the Teach Nevada
+93 Recruitment, Preparation and Retention Program Account. (NRS 391A.595)
+94 Section 10 of this bill requires each such report to additionally include information
+95 concerning: (1) the retention rate for teachers and other licensed educational
+96 personnel who received such a scholarship; and (2) the impact of awarding such
+97 scholarships on certain workforce shortages.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 388A.516 is hereby amended to read as
+2 follows:
+3 388A.516 1. A volunteer who is likely to have unsupervised
+4 contact with pupils is not required to submit fingerprints to the
+5 governing body of a charter school pursuant to NRS 388A.515 if the
+6 volunteer submits to the governing body a completed verification
+7 form prescribed by the Department, a statement from a public entity
+8 described in this subsection that is acceptable to the governing body
+9 or other sufficient evidence, or the governing body otherwise
+10 determines, that:
+11 (a) Not more than 6 months before the date on which the
+12 volunteer is required by NRS 388A.515 to submit his or her
+13 fingerprints, a federal, state or local governmental entity determined
+-
+*AB69*
+
+– 4 –
+1 the volunteer to be eligible to interact with pupils at school as a
+2 volunteer;
+3 (b) It is the policy of the public entity to conduct an
+4 investigation into the criminal background of a volunteer who will
+5 interact with pupils at school and that investigation meets the
+6 requirements of paragraph (c) and any other requirements prescribed
+7 by regulation of the State Board; and
+8 (c) For the purposes of the investigation conducted pursuant to
+9 paragraph (b):
+10 (1) A statute of this State expressly requires a volunteer who
+11 will interact with pupils at school to submit a complete set of his or
+12 her fingerprints to the public entity and written permission
+13 authorizing the public entity to forward those fingerprints to the
+14 Central Repository for Nevada Records of Criminal History for its
+15 report on the criminal history of the volunteer and for submission to
+16 the Federal Bureau of Investigation for its report on the criminal
+17 history of the volunteer;
+18 (2) The statute expressly requiring the volunteer to submit
+19 his or her fingerprints in accordance with subparagraph (1) has been
+20 reviewed and approved by the Federal Bureau of Investigation as
+21 satisfying the requirements of federal law; and
+22 (3) The investigation was conducted pursuant to the statute
+23 described in subparagraphs (1) and (2).
+24 2. In addition to the exception described in subsection 1, a
+25 volunteer who is likely to have unsupervised contact with pupils is
+26 not required to submit fingerprints to the governing body of a
+27 charter school pursuant to NRS 388A.515 if the volunteer submits
+28 to the governing body a completed verification form prescribed by
+29 the Department, a statement from a public entity described in this
+30 subsection that is acceptable to the governing body or other
+31 sufficient evidence, or the governing body otherwise determines
+32 that:
+33 (a) The volunteer is employed by a federal, state or local
+34 governmental entity which has determined that the person is eligible
+35 to have unrestricted interaction with pupils as part of his or her
+36 official duties, which may include an unsupervised meeting with a
+37 pupil at a school;
+38 (b) It is the policy of the public entity to conduct an
+39 investigation into the criminal background of an employee who will
+40 have unrestricted interaction with pupils as part of his or her official
+41 duties and that investigation meets the requirements of paragraph (c)
+42 and any other requirements prescribed by regulation of the State
+43 Board; and
+44 (c) For the purposes of the investigation conducted pursuant to
+45 paragraph (b):
+-
+*AB69*
+
+– 5 –
+1 (1) A statute of this State expressly requires an employee
+2 who will have unrestricted interaction with pupils as part of his or
+3 her official duties to submit a complete set of his or her fingerprints
+4 to the public entity and written permission authorizing the public
+5 entity to forward those fingerprints to the Central Repository for
+6 Nevada Records of Criminal History for its report on the criminal
+7 history of the employee and for submission to the Federal Bureau of
+8 Investigation for its report on the criminal history of the employee;
+9 (2) The statute expressly requiring the employee to submit
+10 his or her fingerprints in accordance with subparagraph (1) has been
+11 reviewed and approved by the Federal Bureau of Investigation as
+12 satisfying the requirements of federal law; and
+13 (3) The investigation was conducted pursuant to the statute
+14 described in subparagraphs (1) and (2).
+15 3. [In addition to the exceptions described in subsections 1 and
+16 2, a volunteer who is likely to have unsupervised contact with pupils
+17 is not required to submit fingerprints to the governing body of a
+18 charter school pursuant to NRS 388A.515 if the volunteer submits
+19 to the governing body a completed form prescribed by the
+20 Department, a statement from a public entity described in this
+21 subsection that is acceptable to the governing body or other
+22 sufficient evidence, or the governing body otherwise determines
+23 that:
+24 (a) Not more than 6 months before the date on which the
+25 volunteer is required by NRS 388A.515 to submit his or her
+26 fingerprints, a public entity included on the list of entities compiled
+27 by the Department pursuant to NRS 391.106 determined the
+28 volunteer to be eligible for employment or licensure or to serve as a
+29 volunteer;
+30 (b) It is the policy of the public entity to conduct an
+31 investigation into the criminal background of an employee, licensee
+32 or volunteer, as applicable, and that investigation meets the
+33 requirements of paragraph (c) and any other requirements prescribed
+34 by regulation of the State Board; and
+35 (c) For the purposes of the investigation conducted pursuant to
+36 paragraph (b):
+37 (1) A statute of this State expressly requires an employee,
+38 licensee or volunteer, as applicable, to submit a complete set of his
+39 or her fingerprints to the public entity and written permission
+40 authorizing the public entity to forward those fingerprints to the
+41 Central Repository for Nevada Records of Criminal History for its
+42 report on the criminal history of the employee, licensee or volunteer,
+43 as applicable, and for submission to the Federal Bureau of
+44 Investigation for its report on the criminal history of the employee,
+45 licensee or volunteer, as applicable;
+-
+*AB69*
+
+– 6 –
+1 (2) The statute expressly requiring the employee, licensee or
+2 volunteer, as applicable, to submit his or her fingerprints in
+3 accordance with subparagraph (1) has been reviewed and approved
+4 by the Federal Bureau of Investigation as satisfying the
+5 requirements of federal law; and
+6 (3) The investigation was conducted pursuant to the statute
+7 described in subparagraphs (1) and (2).
+8 4.] In addition to the exceptions described in subsections 1 [, 2]
+9 and [3,] 2, a volunteer who is likely to have unsupervised contact
+10 with pupils is not required to submit fingerprints to the governing
+11 body of a charter school pursuant to NRS 388A.515 if:
+12 (a) The volunteer submits to the governing body a completed
+13 verification form prescribed by the Department, a statement from a
+14 public entity described in this subsection that is acceptable to the
+15 governing body or other sufficient evidence, or the governing body
+16 otherwise determines, that:
+17 (1) Not more than 6 months before the date on which the
+18 volunteer is required by NRS 388A.515 to submit his or her
+19 fingerprints, a public entity [that is not included on the list of entities
+20 compiled by the Department pursuant to NRS 391.106] determined
+21 the volunteer to be eligible for employment or licensure or to serve
+22 as a volunteer;
+23 (2) It is the policy of the public entity to conduct an
+24 investigation into the criminal background of an employee, licensee
+25 or volunteer, as applicable, and that investigation meets the
+26 requirements of subparagraph (3) and any other requirements
+27 prescribed by regulation of the State Board; and
+28 (3) For the purposes of the investigation conducted pursuant
+29 to subparagraph (2):
+30 (I) A statute of this State expressly requires an employee,
+31 licensee or volunteer, as applicable, to submit a complete set of his
+32 or her fingerprints to the public entity and written permission
+33 authorizing the public entity to forward those fingerprints to the
+34 Central Repository for Nevada Records of Criminal History for its
+35 report on the criminal history of the employee, licensee or volunteer,
+36 as applicable, and for submission to the Federal Bureau of
+37 Investigation for its report on the criminal history of the employee,
+38 licensee or volunteer, as applicable;
+39 (II) The statute expressly requiring the employee, licensee
+40 or volunteer, as applicable, to submit his or her fingerprints in
+41 accordance with sub-subparagraph (I) has been reviewed and
+42 approved by the Federal Bureau of Investigation as satisfying the
+43 requirements of federal law; and
+44 (III) The investigation was conducted pursuant to the
+45 statute described in sub-subparagraphs (I) and (II);
+-
+*AB69*
+
+– 7 –
+1 (b) The governing body determines that the investigation
+2 described in paragraph (a) is at least as stringent as an investigation
+3 into the criminal background of a volunteer conducted pursuant to
+4 NRS 388A.515; and
+5 (c) The governing body accepts the investigation. A governing
+6 body may, in its discretion, accept or reject an investigation
+7 described in this subsection for any reason.
+8 [5.] 4. In addition to the exceptions described in subsections 1
+9 [to 4, inclusive,] , 2 and 3, a volunteer who is likely to have
+10 unsupervised contact with pupils is not required to submit
+11 fingerprints to the governing body of a charter school pursuant to
+12 NRS 388A.515 if:
+13 (a) A statute of this State expressly requires the volunteer to
+14 submit a complete set of his or her fingerprints to another public
+15 entity and written permission authorizing the public entity to
+16 forward the fingerprints to the Central Repository for its report on
+17 the criminal history of the volunteer and for submission to the
+18 Federal Bureau of Investigation for its report on the criminal history
+19 of the volunteer;
+20 (b) The statute expressly requiring the volunteer to submit his or
+21 her fingerprints in accordance with paragraph (a) has been reviewed
+22 and approved by the Federal Bureau of Investigation as satisfying
+23 the requirements of federal law; and
+24 (c) The volunteer submitted his or her fingerprints to the public
+25 entity in accordance with the statute not more than 6 months before
+26 the date on which the volunteer is required by NRS 388A.515 to
+27 submit his or her fingerprints and written permission.
+28 5. In addition to the exceptions described in subsections 1 to
+29 4, inclusive, a volunteer who is likely to have unsupervised contact
+30 with pupils is not required to submit fingerprints to the governing
+31 body of a charter school pursuant to NRS 388A.515 if the
+32 volunteer submits to the governing body a completed verification
+33 form prescribed by the Department, a statement from a nonprofit
+34 entity described in this subsection that is acceptable to the
+35 governing body or other sufficient evidence, or the governing body
+36 otherwise determines, that:
+37 (a) The volunteer is employed by a nonprofit entity which has
+38 determined that the person is eligible to have unrestricted
+39 interaction with pupils as part of his or her official duties, which
+40 may include an unsupervised meeting with a pupil at a school;
+41 (b) It is the policy of the nonprofit entity to conduct an
+42 investigation into the criminal background of an employee who
+43 will have unrestricted interaction with pupils as part of his or her
+44 official duties and such an investigation meets the requirements of
+-
+*AB69*
+
+– 8 –
+1 paragraph (c) and any other requirements prescribed by
+2 regulation of the State Board; and
+3 (c) For the purposes of the investigation conducted pursuant
+4 to paragraph (b):
+5 (1) The nonprofit entity required the volunteer to submit a
+6 complete set of his or her fingerprints to the nonprofit entity and
+7 written permission authorizing the nonprofit entity to forward
+8 those fingerprints to the Central Repository for Nevada Records of
+9 Criminal History for its report on the criminal history of the
+10 volunteer and for submission to the Federal Bureau of
+11 Investigation for the purpose of determining whether the volunteer
+12 has been convicted of, or is pending indictment for, a crime that
+13 bears upon the fitness of the volunteer to have responsibility for
+14 the safety and well-being of children; and
+15 (2) The nonprofit entity conducted the investigation
+16 described in subparagraph (1) pursuant to procedures formally
+17 established by a statute or regulation of this State that conform to
+18 the requirements of 34 U.S.C. § 40102.
+19 Sec. 2. NRS 388C.205 is hereby amended to read as follows:
+20 388C.205 1. A volunteer who is likely to have unsupervised
+21 contact with pupils is not required to submit fingerprints to the
+22 governing body of a university school for profoundly gifted pupils
+23 pursuant to NRS 388C.200 if the volunteer submits to the governing
+24 body a completed verification form prescribed by the Department, a
+25 statement from a public entity described in this subsection that is
+26 acceptable to the governing body or other sufficient evidence, or the
+27 governing body otherwise determines, that:
+28 (a) Not more than 6 months before the date on which the
+29 volunteer is required by NRS 388C.200 to submit his or her
+30 fingerprints, a federal, state or local governmental entity determined
+31 the volunteer to be eligible to interact with pupils at school as a
+32 volunteer;
+33 (b) It is the policy of the public entity to conduct an
+34 investigation into the criminal background of a volunteer who will
+35 interact with pupils at school and that investigation meets the
+36 requirements of paragraph (c) and any other requirements prescribed
+37 by regulation of the State Board; and
+38 (c) For the purposes of the investigation conducted pursuant to
+39 paragraph (b):
+40 (1) A statute of this State expressly requires a volunteer who
+41 will interact with pupils at school to submit a complete set of his or
+42 her fingerprints to the public entity and written permission
+43 authorizing the public entity to forward those fingerprints to the
+44 Central Repository for Nevada Records of Criminal History for its
+45 report on the criminal history of the volunteer and for submission to
+-
+*AB69*
+
+– 9 –
+1 the Federal Bureau of Investigation for its report on the criminal
+2 history of the volunteer;
+3 (2) The statute expressly requiring the volunteer to submit
+4 his or her fingerprints in accordance with subparagraph (1) has been
+5 reviewed and approved by the Federal Bureau of Investigation as
+6 satisfying the requirements of federal law; and
+7 (3) The investigation was conducted pursuant to the statute
+8 described in subparagraphs (1) and (2).
+9 2. In addition to the exception described in subsection 1, a
+10 volunteer who is likely to have unsupervised contact with pupils is
+11 not required to submit fingerprints to the governing body of a
+12 university school for profoundly gifted pupils pursuant to NRS
+13 388C.200 if the volunteer submits to the governing body a
+14 completed verification form prescribed by the Department, a
+15 statement from a public entity described in this subsection that is
+16 acceptable to the governing body or other sufficient evidence, or the
+17 governing body otherwise determines that:
+18 (a) The volunteer is employed by a federal, state or local
+19 governmental entity which has determined that the person is eligible
+20 to have unrestricted interaction with pupils as part of his or her
+21 official duties, which may include an unsupervised meeting with a
+22 pupil at a school;
+23 (b) It is the policy of the public entity to conduct an
+24 investigation into the criminal background of an employee who will
+25 have unrestricted interaction with pupils as part of his or her official
+26 duties and that investigation meets the requirements of paragraph (c)
+27 and any other requirements prescribed by regulation of the State
+28 Board; and
+29 (c) For the purposes of the investigation conducted pursuant to
+30 paragraph (b):
+31 (1) A statute of this State expressly requires an employee
+32 who will have unrestricted interaction with pupils as part of his or
+33 her official duties to submit a complete set of his or her fingerprints
+34 to the public entity and written permission authorizing the public
+35 entity to forward those fingerprints to the Central Repository for
+36 Nevada Records of Criminal History for its report on the criminal
+37 history of the employee and for submission to the Federal Bureau of
+38 Investigation for its report on the criminal history of the employee;
+39 (2) The statute expressly requiring the employee to submit
+40 his or her fingerprints in accordance with subparagraph (1) has been
+41 reviewed and approved by the Federal Bureau of Investigation as
+42 satisfying the requirements of federal law; and
+43 (3) The investigation was conducted pursuant to the statute
+44 described in subparagraphs (1) and (2).
+-
+*AB69*
+
+– 10 –
+1 3. [In addition to the exceptions described in subsections 1 and
+2 2, a volunteer who is likely to have unsupervised contact with pupils
+3 is not required to submit fingerprints to the governing body of a
+4 university school for profoundly gifted pupils pursuant to NRS
+5 388C.200 if the volunteer submits to the governing body a
+6 completed form prescribed by the Department, a statement from a
+7 public entity described in this subsection that is acceptable to the
+8 governing body or other sufficient evidence, or the governing body
+9 otherwise determines that:
+10 (a) Not more than 6 months before the date on which the
+11 volunteer is required by NRS 388C.200 to submit his or her
+12 fingerprints, a public entity included on the list of entities compiled
+13 by the Department pursuant to NRS 391.106 determined the
+14 volunteer to be eligible for employment or licensure or to serve as a
+15 volunteer;
+16 (b) It is the policy of the public entity to conduct an
+17 investigation into the criminal background of an employee, licensee
+18 or volunteer, as applicable, and that investigation meets the
+19 requirements of paragraph (c) and any other requirements prescribed
+20 by regulation of the State Board; and
+21 (c) For the purposes of the investigation conducted pursuant to
+22 paragraph (b):
+23 (1) A statute of this State expressly requires an employee,
+24 licensee or volunteer, as applicable, to submit a complete set of his
+25 or her fingerprints to the public entity and written permission
+26 authorizing the public entity to forward those fingerprints to the
+27 Central Repository for Nevada Records of Criminal History for its
+28 report on the criminal history of the employee, licensee or volunteer,
+29 as applicable, and for submission to the Federal Bureau of
+30 Investigation for its report on the criminal history of the employee,
+31 licensee or volunteer, as applicable;
+32 (2) The statute expressly requiring the employee, licensee or
+33 volunteer, as applicable, to submit his or her fingerprints in
+34 accordance with subparagraph (1) has been reviewed and approved
+35 by the Federal Bureau of Investigation as satisfying the
+36 requirements of federal law; and
+37 (3) The investigation was conducted pursuant to the statute
+38 described in subparagraphs (1) and (2).
+39 4.] In addition to the exceptions described in subsections 1 [, 2]
+40 and [3,] 2, a volunteer who is likely to have unsupervised contact
+41 with pupils is not required to submit fingerprints to the governing
+42 body of a university school for profoundly gifted pupils pursuant to
+43 NRS 388C.200 if:
+44 (a) The volunteer submits to the governing body a completed
+45 verification form prescribed by the Department, a statement from a
+-
+*AB69*
+
+– 11 –
+1 public entity described in this subsection that is acceptable to the
+2 governing body or other sufficient evidence, or the governing body
+3 otherwise determines, that:
+4 (1) Not more than 6 months before the date on which the
+5 volunteer is required by NRS 388C.200 to submit his or her
+6 fingerprints, a public entity [that is not included on the list of entities
+7 compiled by the Department pursuant to NRS 391.106] determined
+8 the volunteer to be eligible for employment or licensure or to serve
+9 as a volunteer;
+10 (2) It is the policy of the public entity to conduct an
+11 investigation into the criminal background of an employee, licensee
+12 or volunteer, as applicable, and that investigation meets the
+13 requirements of subparagraph (3) and any other requirements
+14 prescribed by regulation of the State Board; and
+15 (3) For the purposes of the investigation conducted pursuant
+16 to subparagraph (2):
+17 (I) A statute of this State expressly requires the employee,
+18 licensee or volunteer, as applicable, to submit a complete set of his
+19 or her fingerprints to the public entity and written permission
+20 authorizing the public entity to forward those fingerprints to the
+21 Central Repository for Nevada Records of Criminal History for its
+22 report on the criminal history of the employee, licensee or volunteer,
+23 as applicable, and for submission to the Federal Bureau of
+24 Investigation for its report on the criminal history of the employee,
+25 licensee or volunteer, as applicable;
+26 (II) The statute expressly requiring the employee, licensee
+27 or volunteer, as applicable, to submit his or her fingerprints in
+28 accordance with sub-subparagraph (I) has been reviewed and
+29 approved by the Federal Bureau of Investigation as satisfying the
+30 requirements of federal law; and
+31 (III) The investigation was conducted pursuant to the
+32 statute described in sub-subparagraphs (I) and (II);
+33 (b) The governing body determines that the investigation
+34 described in paragraph (a) is at least as stringent as an investigation
+35 into the criminal background of a volunteer conducted pursuant to
+36 NRS 388C.200; and
+37 (c) The governing body accepts the investigation. A governing
+38 body may, in its discretion, accept or reject an investigation
+39 described in this subsection for any reason.
+40 [5.] 4. In addition to the exceptions described in subsections 1
+41 [to 4, inclusive,] , 2 and 3, a volunteer who is likely to have
+42 unsupervised contact with pupils is not required to submit
+43 fingerprints to the governing body of a university school for
+44 profoundly gifted pupils pursuant to NRS 388C.200 if:
+-
+*AB69*
+
+– 12 –
+1 (a) A statute of this State expressly requires the volunteer to
+2 submit a complete set of his or her fingerprints to another public
+3 entity and written permission authorizing the public entity to
+4 forward the fingerprints to the Central Repository for its report on
+5 the criminal history of the volunteer and for submission to the
+6 Federal Bureau of Investigation for its report on the criminal history
+7 of the volunteer;
+8 (b) The statute expressly requiring the volunteer to submit his or
+9 her fingerprints in accordance with paragraph (a) has been reviewed
+10 and approved by the Federal Bureau of Investigation as satisfying
+11 the requirements of federal law; and
+12 (c) The volunteer submitted his or her fingerprints to the public
+13 entity in accordance with the statute not more than 6 months before
+14 the date on which the volunteer is required by NRS 388C.200 to
+15 submit his or her fingerprints.
+16 5. In addition to the exceptions described in subsections 1 to
+17 4, inclusive, a volunteer who is likely to have unsupervised contact
+18 with pupils is not required to submit fingerprints to the governing
+19 body of a university school for profoundly gifted pupils pursuant
+20 to NRS 388C.200 if the volunteer submits to the governing body a
+21 completed verification form prescribed by the Department, a
+22 statement from a nonprofit entity described in this subsection that
+23 is acceptable to the governing body or other sufficient evidence, or
+24 the governing body otherwise determines, that:
+25 (a) The volunteer is employed by a nonprofit entity which has
+26 determined that the person is eligible to have unrestricted
+27 interaction with pupils as part of his or her official duties, which
+28 may include an unsupervised meeting with a pupil at a school;
+29 (b) It is the policy of the nonprofit entity to conduct an
+30 investigation into the criminal background of an employee who
+31 will have unrestricted interaction with pupils as part of his or her
+32 official duties and such an investigation meets the requirements of
+33 paragraph (c) and any other requirements prescribed by
+34 regulation of the State Board; and
+35 (c) For the purposes of the investigation conducted pursuant
+36 to paragraph (b):
+37 (1) The nonprofit entity required the volunteer to submit a
+38 complete set of his or her fingerprints to the nonprofit entity and
+39 written permission authorizing the nonprofit entity to forward
+40 those fingerprints to the Central Repository for Nevada Records of
+41 Criminal History for its report on the criminal history of the
+42 volunteer and for submission to the Federal Bureau of
+43 Investigation for the purpose of determining whether the volunteer
+44 has been convicted of, or is pending indictment for, a crime that
+-
+*AB69*
+
+– 13 –
+1 bears upon the fitness of the volunteer to have responsibility for
+2 the safety and well-being of children; and
+3 (2) The nonprofit entity conducted the investigation
+4 described in subparagraph (1) pursuant to procedures formally
+5 established by a statute or regulation of this State that conform to
+6 the requirements of 34 U.S.C. § 40102.
+7 Sec. 3. NRS 391.033 is hereby amended to read as follows:
+8 391.033 1. All licenses for teachers and other educational
+9 personnel are granted by the Superintendent of Public Instruction
+10 pursuant to regulations adopted by the Commission and as
+11 otherwise provided by law.
+12 2. An application for the issuance of a license must include the
+13 social security number of the applicant.
+14 3. Every applicant for:
+15 (a) The initial issuance of a license must submit with his or her
+16 application a complete set of his or her fingerprints and written
+17 permission authorizing the Superintendent to forward the
+18 fingerprints to the Central Repository for Nevada Records of
+19 Criminal History for its initial report on the criminal history of the
+20 applicant and for submission to the Federal Bureau of Investigation
+21 for its report on the criminal history of the applicant. Each
+22 application for an initial license must contain a disclosure that the
+23 applicant is subject to the provisions of NRS 179A.0785, which
+24 must be in the form and manner prescribed by the Central
+25 Repository for Nevada Records of Criminal History and include,
+26 without limitation, a statement that the applicant is consenting to be
+27 enrolled in the program established by NRS 179A.0785.
+28 (b) The initial issuance or renewal of a license must submit with
+29 his or her application written authorization for the Superintendent to
+30 obtain any information concerning the applicant that may be
+31 available from the Statewide Central Registry and any equivalent
+32 registry maintained by a governmental entity in a jurisdiction in
+33 which the applicant has resided within the immediately preceding 5
+34 years.
+35 4. In conducting an investigation into the background of an
+36 applicant for the issuance or renewal of a license, the Superintendent
+37 may cooperate with any appropriate law enforcement agency to
+38 obtain information relating to the criminal history of the applicant,
+39 including, without limitation, any record of warrants for the arrest of
+40 or applications for protective orders against the applicant.
+41 5. [The Superintendent may issue a provisional license pending
+42 receipt of the reports of the Federal Bureau of Investigation and the
+43 Central Repository for Nevada Records of Criminal History if the
+44 Superintendent determines that the applicant is otherwise qualified.
+-
+*AB69*
+
+– 14 –
+1 6.] Except as otherwise provided in subsection [8,] 7, a license
+2 must be issued to, or renewed for, as applicable, an applicant if:
+3 (a) The Superintendent determines that the applicant is
+4 qualified;
+5 (b) The information obtained by the Superintendent pursuant to
+6 subsections 3 and 4 or pursuant to NRS 179A.0785:
+7 (1) Does not indicate that the applicant has been convicted of
+8 a felony or any offense involving moral turpitude or indicates that
+9 the applicant has been convicted of a felony or an offense involving
+10 moral turpitude but the Superintendent determines that the
+11 conviction is unrelated to the position within the county school
+12 district or charter school for which the applicant applied or for
+13 which he or she is currently employed, as applicable;
+14 (2) Does not indicate that there has been a substantiated
+15 report of abuse or neglect of a child, as defined in NRS 432B.020,
+16 or a violation of NRS 201.540, 201.553, 201.560, 392.4633 or
+17 394.366 made against the applicant in any state; and
+18 (3) Does not indicate that the applicant has a warrant for his
+19 or her arrest; and
+20 (c) For initial licensure, the applicant submits the statement
+21 required pursuant to NRS 391.034.
+22 [7.] 6. If, pursuant to subparagraph (2) of paragraph (b) of
+23 subsection [6,] 5, the information indicates that a substantiated
+24 report has been made against the applicant in any state, the
+25 Superintendent shall:
+26 (a) Suspend the application process;
+27 (b) Notify the applicant of the substantiated report; and
+28 (c) Provide the applicant an opportunity to rebut the
+29 substantiated report.
+30 [8.] 7. The Superintendent may deny an application for the
+31 issuance or renewal of a license pursuant to this section if:
+32 (a) A report on the criminal history of the applicant from the
+33 Federal Bureau of Investigation or the Central Repository for
+34 Nevada Records of Criminal History, or any notification received
+35 pursuant to NRS 179A.0785, indicates that the applicant has been
+36 arrested for or charged with a sexual offense involving a minor or
+37 pupil, including, without limitation, any attempt, solicitation or
+38 conspiracy to commit such an offense; and
+39 (b) The Superintendent provides to the applicant:
+40 (1) Written notice of his or her intent to deny the application;
+41 and
+42 (2) An opportunity for the applicant to have a hearing.
+43 [9.] 8. To request a hearing pursuant to subsection [8,] 7, an
+44 applicant must submit a written request to the Superintendent within
+45 15 days after receipt of the notice by the applicant. Such a hearing
+-
+*AB69*
+
+– 15 –
+1 must be conducted in accordance with regulations adopted by the
+2 State Board. If no request for a hearing is filed within that time, the
+3 Superintendent may deny issuance or renewal of the license.
+4 [10.] 9. If the Superintendent denies an application for the
+5 issuance or renewal of a license pursuant to this section, the
+6 Superintendent must, within 15 days after the date on which
+7 the application is denied, provide notice of the denial to the school
+8 district or charter school that employs the applicant if the applicant
+9 is employed by a school district or charter school. Such a notice
+10 must not state the reasons for denial.
+11 [11.] 10. The Superintendent may not be held liable for
+12 damages resulting from any action of the Superintendent authorized
+13 by subsection 4.
+14 [12.] 11. The Superintendent may enter into reciprocal
+15 agreements with appropriate officials of other countries concerning
+16 the licensing of teachers.
+17 [13.] 12. As used in this section, “sexual offense” has the
+18 meaning ascribed to it in NRS 179D.097.
+19 Sec. 4. NRS 391.033 is hereby amended to read as follows:
+20 391.033 1. All licenses for teachers and other educational
+21 personnel are granted by the Superintendent of Public Instruction
+22 pursuant to regulations adopted by the Commission and as
+23 otherwise provided by law.
+24 2. Every applicant for:
+25 (a) The initial issuance of a license must submit with his or her
+26 application a complete set of his or her fingerprints and written
+27 permission authorizing the Superintendent to forward the
+28 fingerprints to the Central Repository for Nevada Records of
+29 Criminal History for its initial report on the criminal history of the
+30 applicant and for submission to the Federal Bureau of Investigation
+31 for its report on the criminal history of the applicant. Each
+32 application for an initial license must contain a disclosure that the
+33 applicant is subject to the provisions of NRS 179A.0785, which
+34 must be in the form and manner prescribed by the Central
+35 Repository for Nevada Records of Criminal History and include,
+36 without limitation, a statement that the applicant is consenting to be
+37 enrolled in the program established by NRS 179A.0785.
+38 (b) The initial issuance or renewal of a license must submit with
+39 his or her application written authorization for the Superintendent to
+40 obtain any information concerning the applicant that may be
+41 available from the Statewide Central Registry and any equivalent
+42 registry maintained by a governmental entity in a jurisdiction in
+43 which the applicant has resided within the immediately preceding 5
+44 years.
+-
+*AB69*
+
+– 16 –
+1 3. [The Superintendent may issue a provisional license pending
+2 receipt of the reports if the Superintendent determines that the
+3 applicant is otherwise qualified.
+4 4.] In conducting an investigation into the background of an
+5 applicant for the issuance or renewal of a license, the Superintendent
+6 may cooperate with any appropriate law enforcement agency to
+7 obtain information relating to the criminal history of the applicant,
+8 including, without limitation, any record of warrants for the arrest of
+9 or applications for protective orders against the applicant.
+10 [5.] 4. Except as otherwise provided in subsection [7,] 6, a
+11 license must be issued to, or renewed for, as applicable, an applicant
+12 if the Superintendent determines that the applicant is qualified and
+13 the information obtained by the Superintendent pursuant to
+14 subsections 2 and [4] 3 or pursuant to NRS 179A.0785:
+15 (a) Does not indicate that the applicant has been convicted of a
+16 felony or any offense involving moral turpitude or the
+17 Superintendent determines, in his or her discretion, that any
+18 conviction indicated in the reports on the criminal history of the
+19 applicant is unrelated to the position within the county school
+20 district or charter school for which the applicant applied or for
+21 which he or she is currently employed, as applicable;
+22 (b) Does not indicate that there has been a substantiated report
+23 of abuse or neglect of a child, as defined in NRS 432B.020, or a
+24 violation of NRS 201.540, 201.553, 201.560, 392.4633 or 394.366
+25 made against the applicant in any state; and
+26 (c) Does not indicate that the applicant has a warrant for his or
+27 her arrest.
+28 [6.] 5. If, pursuant to paragraph (b) of subsection [5,] 4, the
+29 information indicates that a substantiated report has been made
+30 against the applicant in any state, the Superintendent shall:
+31 (a) Suspend the application process;
+32 (b) Notify the applicant of the substantiated report; and
+33 (c) Provide the applicant an opportunity to rebut the
+34 substantiated report.
+35 [7.] 6. The Superintendent may deny an application for the
+36 issuance or renewal of a license pursuant to this section if:
+37 (a) A report on the criminal history of the applicant from the
+38 Federal Bureau of Investigation or the Central Repository for
+39 Nevada Records of Criminal History, or any notification received
+40 pursuant to NRS 179A.0785, indicates that the applicant has been
+41 arrested for or charged with a sexual offense involving a minor or
+42 pupil, including, without limitation, any attempt, solicitation or
+43 conspiracy to commit such an offense; and
+44 (b) The Superintendent provides to the applicant:
+-
+*AB69*
+
+– 17 –
+1 (1) Written notice of his or her intent to deny the application;
+2 and
+3 (2) An opportunity for the applicant to have a hearing.
+4 [8.] 7. To request a hearing pursuant to subsection [7,] 6, an
+5 applicant must submit a written request to the Superintendent within
+6 15 days after receipt of the notice by the applicant. Such a hearing
+7 must be conducted in accordance with regulations adopted by the
+8 State Board. If no request for a hearing is filed within that time, the
+9 Superintendent may deny issuance or renewal of the license.
+10 [9.] 8. If the Superintendent denies an application for the
+11 issuance or renewal of a license pursuant to this section, the
+12 Superintendent must, within 15 days after the date on which
+13 the application is denied, provide notice of the denial to the school
+14 district or charter school that employs the applicant if the applicant
+15 is employed by a school district or charter school. Such a notice
+16 must not state the reasons for denial.
+17 [10.] 9. The Superintendent may not be held liable for damages
+18 resulting from any action of the Superintendent authorized by
+19 subsection [4.] 3.
+20 [11.] 10. The Superintendent may enter into reciprocal
+21 agreements with appropriate officials of other countries concerning
+22 the licensing of teachers.
+23 [12.] 11. As used in this section, “sexual offense” has the
+24 meaning ascribed to it in NRS 179D.097.
+25 Sec. 5. NRS 391.1025 is hereby amended to read as follows:
+26 391.1025 As used in NRS 391.1025 to [391.106,] 391.1055,
+27 inclusive, unless the context otherwise requires, the words and terms
+28 defined in NRS 391.103 and 391.1035 have the meanings ascribed
+29 to them in those sections.
+30 Sec. 6. NRS 391.105 is hereby amended to read as follows:
+31 391.105 1. A volunteer who is likely to have unsupervised
+32 contact with pupils is not required to submit fingerprints to the
+33 board of trustees of a school district pursuant to NRS 391.104 if the
+34 volunteer submits to the board of trustees a completed verification
+35 form prescribed by the Department, a statement from a public entity
+36 described in this subsection that is acceptable to the board of
+37 trustees or other sufficient evidence, or the board of trustees
+38 otherwise determines, that:
+39 (a) Not more than 6 months before the date on which the
+40 volunteer is required by NRS 391.104 to submit his or her
+41 fingerprints, a federal, state or local governmental entity determined
+42 the volunteer to be eligible to interact with pupils at school as a
+43 volunteer;
+44 (b) It is the policy of the public entity to conduct an
+45 investigation into the criminal background of a volunteer who will
+-
+*AB69*
+
+– 18 –
+1 interact with pupils at school and that investigation meets the
+2 requirements of paragraph (c) and any other requirements prescribed
+3 by regulation of the State Board; and
+4 (c) For the purposes of the investigation conducted pursuant to
+5 paragraph (b):
+6 (1) A statute of this State expressly requires a volunteer who
+7 will interact with pupils at school to submit a complete set of his or
+8 her fingerprints to the public entity and written permission
+9 authorizing the public entity to forward those fingerprints to the
+10 Central Repository for Nevada Records of Criminal History for its
+11 report on the criminal history of the volunteer and for submission to
+12 the Federal Bureau of Investigation for its report on the criminal
+13 history of the volunteer;
+14 (2) The statute expressly requiring the volunteer to submit
+15 his or her fingerprints in accordance with subparagraph (1) has been
+16 reviewed and approved by the Federal Bureau of Investigation as
+17 satisfying the requirements of federal law; and
+18 (3) The investigation was conducted pursuant to the statute
+19 described in subparagraphs (1) and (2).
+20 2. In addition to the exception described in subsection 1, a
+21 volunteer who is likely to have unsupervised contact with pupils is
+22 not required to submit fingerprints to the board of trustees of a
+23 school district pursuant to NRS 391.104 if the volunteer submits to
+24 the board of trustees a completed verification form prescribed by the
+25 Department, a statement from a public entity described in this
+26 subsection that is acceptable to the board of trustees or other
+27 sufficient evidence, or the board of trustees otherwise determines
+28 that:
+29 (a) The volunteer is employed by a federal, state or local
+30 governmental entity which has determined that the person is eligible
+31 to have unrestricted interaction with pupils as part of his or her
+32 official duties, which may include an unsupervised meeting with a
+33 pupil at a school;
+34 (b) It is the policy of the public entity to conduct an
+35 investigation into the criminal background of an employee who will
+36 have unrestricted interaction with pupils as part of his or her official
+37 duties and that investigation meets the requirements of paragraph (c)
+38 and any other requirements prescribed by regulation of the State
+39 Board; and
+40 (c) For the purposes of the investigation conducted pursuant to
+41 paragraph (b):
+42 (1) A statute of this State expressly requires an employee
+43 who will have unrestricted interaction with pupils as part of his or
+44 her official duties to submit a complete set of his or her fingerprints
+45 to the public entity and written permission authorizing the public
+-
+*AB69*
+
+– 19 –
+1 entity to forward those fingerprints to the Central Repository for
+2 Nevada Records of Criminal History for its report on the criminal
+3 history of the employee and for submission to the Federal Bureau of
+4 Investigation for its report on the criminal history of the employee;
+5 (2) The statute expressly requiring the employee to submit
+6 his or her fingerprints in accordance with subparagraph (1) has been
+7 reviewed and approved by the Federal Bureau of Investigation as
+8 satisfying the requirements of federal law; and
+9 (3) The investigation was conducted pursuant to the statute
+10 described in subparagraphs (1) and (2).
+11 3. [In addition to the exceptions described in subsections 1 and
+12 2, a volunteer who is likely to have unsupervised contact with pupils
+13 is not required to submit fingerprints to the board of trustees of a
+14 school district pursuant to NRS 391.104 if the volunteer submits to
+15 the board of trustees a completed form prescribed by the
+16 Department, a statement from a public entity described in this
+17 subsection that is acceptable to the board of trustees or other
+18 sufficient evidence, or the board of trustees otherwise determines
+19 that:
+20 (a) Not more than 6 months before the date on which the
+21 volunteer is required by NRS 391.104 to submit his or her
+22 fingerprints, a public entity included on the list of entities compiled
+23 by the Department pursuant to NRS 391.106 determined the
+24 volunteer to be eligible for employment or licensure or to serve as a
+25 volunteer;
+26 (b) It is the policy of the public entity to conduct an
+27 investigation into the criminal background of an employee, licensee
+28 or volunteer, as applicable, and that investigation meets the
+29 requirements of paragraph (c) and any other requirements prescribed
+30 by regulation of the State Board; and
+31 (c) For the purposes of the investigation conducted pursuant to
+32 paragraph (b):
+33 (1) A statute of this State expressly requires an employee,
+34 licensee or volunteer, as applicable, to submit a complete set of his
+35 or her fingerprints to the public entity and written permission
+36 authorizing the public entity to forward those fingerprints to the
+37 Central Repository for Nevada Records of Criminal History for its
+38 report on the criminal history of the employee, licensee or volunteer,
+39 as applicable, and for submission to the Federal Bureau of
+40 Investigation for its report on the criminal history of the employee,
+41 licensee or volunteer, as applicable;
+42 (2) The statute expressly requiring the employee, licensee or
+43 volunteer, as applicable, to submit his or her fingerprints in
+44 accordance with subparagraph (1) has been reviewed and approved
+-
+*AB69*
+
+– 20 –
+1 by the Federal Bureau of Investigation as satisfying the
+2 requirements of federal law; and
+3 (3) The investigation was conducted pursuant to the statute
+4 described in subparagraphs (1) and (2).
+5 4.] In addition to the exceptions described in subsections 1 [, 2]
+6 and [3,] 2, a volunteer who is likely to have unsupervised contact
+7 with pupils is not required to submit fingerprints to the board of
+8 trustees of a school district pursuant to NRS 391.104 if:
+9 (a) The volunteer submits to the board of trustees a completed
+10 verification form prescribed by the Department, a statement from a
+11 public entity described in this subsection that is acceptable to the
+12 board of trustees or other sufficient evidence, or the board of
+13 trustees otherwise determines, that:
+14 (1) Not more than 6 months before the date on which the
+15 volunteer is required by NRS 391.104 to submit his or her
+16 fingerprints, a public entity [that is not included on the list of entities
+17 compiled by the Department pursuant to NRS 391.106] determined
+18 the volunteer to be eligible for employment or licensure or to serve
+19 as a volunteer;
+20 (2) It is the policy of the public entity to conduct an
+21 investigation into the criminal background of an employee, licensee
+22 or volunteer, as applicable, and that investigation meets the
+23 requirements of subparagraph (3) and any other requirements
+24 prescribed by regulation of the State Board; and
+25 (3) For the purposes of the investigation conducted pursuant
+26 to subparagraph (2):
+27 (I) A statute of this State expressly requires an employee,
+28 licensee or volunteer, as applicable, to submit a complete set of his
+29 or her fingerprints to the public entity and written permission
+30 authorizing the public entity to forward those fingerprints to the
+31 Central Repository for Nevada Records of Criminal History for its
+32 report on the criminal history of the employee, licensee or volunteer,
+33 as applicable, and for submission to the Federal Bureau of
+34 Investigation for its report on the criminal history of the employee,
+35 licensee or volunteer, as applicable;
+36 (II) The statute expressly requiring the employee, licensee
+37 or volunteer, as applicable, to submit his or her fingerprints in
+38 accordance with sub-subparagraph (I) has been reviewed and
+39 approved by the Federal Bureau of Investigation as satisfying the
+40 requirements of federal law; and
+41 (III) The investigation was conducted pursuant to the
+42 statute described in sub-subparagraphs (I) and (II);
+43 (b) The board of trustees determines that the investigation
+44 described in paragraph (a) is at least as stringent as an investigation
+-
+*AB69*
+
+– 21 –
+1 into the criminal background of a volunteer conducted pursuant to
+2 NRS 391.104; and
+3 (c) The board of trustees accepts the investigation. The board of
+4 trustees of a school district may, in its discretion, accept or reject an
+5 investigation described in this subsection for any reason.
+6 [5.] 4. In addition to the exceptions described in subsections 1
+7 [to 4, inclusive,] , 2 and 3, a volunteer who is likely to have
+8 unsupervised contact with pupils is not required to submit
+9 fingerprints to the board of trustees of a school district pursuant to
+10 NRS 391.104 if:
+11 (a) A statute of this State expressly requires the volunteer to
+12 submit a complete set of his or her fingerprints to another public
+13 entity and written permission authorizing the public entity to
+14 forward the fingerprints to the Central Repository for its report on
+15 the criminal history of the volunteer and for submission to the
+16 Federal Bureau of Investigation for its report on the criminal history
+17 of the volunteer;
+18 (b) The statute expressly requiring the volunteer to submit his or
+19 her fingerprints in accordance with paragraph (a) has been reviewed
+20 and approved by the Federal Bureau of Investigation as satisfying
+21 the requirements of federal law; and
+22 (c) The volunteer submitted his or her fingerprints to the public
+23 entity in accordance with the statute not more than 6 months before
+24 the date on which the volunteer is required by NRS 391.104 to
+25 submit his or her fingerprints.
+26 5. In addition to the exceptions described in subsections 1 to
+27 4, inclusive, a volunteer who is likely to have unsupervised contact
+28 with pupils is not required to submit fingerprints to the board of
+29 trustees of a school district pursuant to NRS 391.104 if the
+30 volunteer submits to the board of trustees a completed verification
+31 form prescribed by the Department, a statement from a nonprofit
+32 entity described in this subsection that is acceptable to the board of
+33 trustees or other sufficient evidence, or the board of trustees
+34 otherwise determines, that:
+35 (a) The volunteer is employed by a nonprofit entity which has
+36 determined that the person is eligible to have unrestricted
+37 interaction with pupils as part of his or her official duties, which
+38 may include an unsupervised meeting with a pupil at a school;
+39 (b) It is the policy of the nonprofit entity to conduct an
+40 investigation into the criminal background of an employee who
+41 will have unrestricted interaction with pupils as part of his or her
+42 official duties and such an investigation meets the requirements of
+43 paragraph (c) and any other requirements prescribed by
+44 regulation of the State Board; and
+-
+*AB69*
+
+– 22 –
+1 (c) For the purposes of the investigation conducted pursuant
+2 to paragraph (b):
+3 (1) The nonprofit entity required the volunteer to submit a
+4 complete set of his or her fingerprints to the nonprofit entity and
+5 written permission authorizing the nonprofit entity to forward
+6 those fingerprints to the Central Repository for Nevada Records of
+7 Criminal History for its report on the criminal history of the
+8 volunteer and for submission to the Federal Bureau of
+9 Investigation for the purpose of determining whether the volunteer
+10 has been convicted of, or is pending indictment for, a crime that
+11 bears upon the fitness of the volunteer to have responsibility for
+12 the safety and well-being of children; and
+13 (2) The nonprofit entity conducted the investigation
+14 described in subparagraph (1) pursuant to procedures formally
+15 established by a statute or regulation of this State that conform to
+16 the requirements of 34 U.S.C. § 40102.
+17 Sec. 7. NRS 391.392 is hereby amended to read as follows:
+18 391.392 The Commission on Recruitment and Retention
+19 created by NRS 391.390 shall:
+20 1. In collaboration with the Commission on School Funding,
+21 the Teachers and Leaders Council of Nevada, the Career
+22 Pathways Oversight Committee and the Commission on
+23 Professional Standards in Education:
+24 (a) Compile a list identifying each licensed educational
+25 position for which there is a workforce shortage in the public
+26 schools of this State, including, without limitation, each subject
+27 area for which there is a shortage of teachers, the necessary
+28 educational and related services for which there is a shortage of
+29 specialized instructional support personnel available to provide
+30 such services and each position requiring a license, endorsement
+31 or other credential for which there is a shortage in the public
+32 schools of this State. The Department shall, upon request of the
+33 Commission on Recruitment and Retention, assist the Commission
+34 on Recruitment and Retention in preparing the list described in
+35 this paragraph. Such assistance may include, without limitation,
+36 providing the Commission on Recruitment and Retention with
+37 information derived from or produced by school districts,
+38 including, without limitation, data pertaining to written requests
+39 made by the boards of trustees of school districts pursuant to
+40 NRS 391.125.
+41 (b) Conduct a study of issues concerning the recruitment and
+42 retention of educators in this State, including, without limitation:
+43 [(a)] (1) The use by school districts of a minimum salary scale
+44 for the compensation of teachers that would reflect the cost of living
+45 and include an annual cost of living increase;
+-
+*AB69*
+
+– 23 –
+1 [(b)] (2) Providing health insurance to educators through the
+2 Public Employees’ Benefits Program;
+3 [(c)] (3) The allocation of funding for mentorship programs for
+4 educators;
+5 [(d)] (4) The allocation of funding for scholarships for students
+6 seeking to become a school counselor, school social worker or
+7 school psychologist;
+8 [(e)] (5) The allocation of funding to school districts to assist a
+9 licensed teacher with obtaining an endorsement in a subject area in
+10 which a shortage of teachers has been identified by the Department
+11 or the school district; [and
+12 (f)] (6) The establishment and funding of a program to provide
+13 forgiveness of student education loans to licensed teachers who have
+14 taught in this State for at least 5 consecutive years and are ineligible
+15 for other forms of loan forgiveness [.] ;
+16 (7) The use of incentives to hire educational personnel for
+17 hard-to-fill positions and retain educational personnel currently
+18 employed in hard-to-fill positions;
+19 (8) The fortification of the pipeline of quality educators,
+20 including, without limitation, specialized instructional support
+21 personnel, serving in the public schools of this State and the
+22 expansion of pathways available for persons to become licensed or
+23 endorsed to serve as a teacher or other licensed educational
+24 personnel in this State, including, without limitation:
+25 (I) The feasibility and potential benefits of the
+26 development of partnerships between the Department, school
+27 districts, the Nevada System of Higher Education and community
+28 organizations designed to recruit and prepare members of the
+29 community to become educators, which may include the
+30 development of grow-your-own-educator programs;
+31 (II) The means which may be used to increase the
+32 number of specialized instructional support personnel who are
+33 appropriately licensed or endorsed and available for hire;
+34 (III) The means by which to expand pathways for
+35 persons to earn industry-recognized credentials, as identified by
+36 the Governor’s Office of Workforce Innovation pursuant to
+37 paragraph (d) of subsection 4 of NRS 232.975; and
+38 (IV) The use of demonstrations of teaching competency
+39 as alternative pathways for assessing the competency of applicants
+40 for a license to teach;
+41 (9) The use of externships for purposes of recruitment,
+42 retention or professional learning, including, without limitation,
+43 making externship opportunities available to persons who are
+44 interested in becoming licensed or endorsed to teach classes or
+45 programs of career and technical education;
+-
+*AB69*
+
+– 24 –
+1 (10) An examination of the rigor and effectiveness of the
+2 introductory-level coursework offered to students in a teacher
+3 preparation program by the institutions within the Nevada System
+4 of Higher Education; and
+5 (11) A forecast of the short-term and long-term outlook for
+6 the educational workforce of this State, which may include,
+7 without limitation, a projection of the licensed educational
+8 positions for which there may be a workforce shortage in the
+9 future, and recommendations to address or prevent such a
+10 potential workforce shortage.
+11 2. On or before November 15 of each odd-numbered year:
+12 (a) Prepare an interim report describing the activities taken by
+13 the Commission during the immediately preceding fiscal year; and
+14 (b) Submit the report to the Director of the Legislative Counsel
+15 Bureau for transmittal to the Joint Interim Standing Committee on
+16 Education.
+17 3. On or before November 15 of each even-numbered year:
+18 (a) Prepare a report describing the findings of the study
+19 conducted pursuant to paragraph (b) of subsection 1 and any
+20 recommendations for legislation; and
+21 (b) Submit the report and the list of licensed educational
+22 positions for which a workforce shortage exists compiled pursuant
+23 to paragraph (a) of subsection 1 to the Director of the Legislative
+24 Counsel Bureau for transmittal to the Senate and Assembly
+25 Standing Committees on Education.
+26 4. As used in this section:
+27 (a) “Grow-your-own educator program” means a program
+28 created by the Department, in consultation with school districts, to
+29 address issues concerning the recruitment and retention of
+30 educators in this State for the purpose of recruiting persons from
+31 communities in this State to serve as educators within those
+32 communities.
+33 (b) “Hard-to-fill position” has the meaning ascribed to it in
+34 NRS 387.900.
+35 (c) “Licensed educational position” includes, without
+36 limitation, teacher positions and each particular position for
+37 which specialized instructional support personnel are employed in
+38 each school.
+39 (d) “Specialized instructional support personnel” includes
+40 persons employed by each school to provide necessary services,
+41 such as assessment, diagnosis, counseling, educational services,
+42 therapeutic services and related services, as defined in 20 U.S.C. §
+43 1401(26), to pupils. Such persons employed by a school include,
+44 without limitation:
+45 (1) A school counselor;
+-
+*AB69*
+
+– 25 –
+1 (2) A school psychologist;
+2 (3) A school social worker;
+3 (4) A school nurse;
+4 (5) A speech-language pathologist;
+5 (6) A school library media specialist; and
+6 (7) Any other qualified professional.
+7 Sec. 8. NRS 391.480 is hereby amended to read as follows:
+8 391.480 1. Each teacher at a school in a school district shall,
+9 in consultation with the principal of the school at which the teacher
+10 is employed or other administrator who is assigned by the principal,
+11 develop goals for educational growth for the pupils of the teacher
+12 for a specified period.
+13 2. Each principal, vice principal and other administrator who
+14 provides direct instructional services to pupils at a school in a school
+15 district shall, in consultation with his or her direct supervisor,
+16 develop goals for educational growth for the pupils at the school
+17 where the principal, vice principal or other administrator, as
+18 applicable, is employed for a specified period.
+19 3. [The examinations administered pursuant to NRS 390.105
+20 must be used by a] The Department shall establish a list of
+21 assessments that may be used by a school or school district to
+22 measure the achievement of goals for educational growth
+23 established pursuant to this section. The list must include, without
+24 limitation, at least one assessment for each subject area taught for
+25 each grade level and for which standards of academic content and
+26 performance have been established. Each assessment included in
+27 the list established pursuant to this subsection for a subject for
+28 which standards of academic content and performance have been
+29 established must align with such standards of academic content
+30 and performance.
+31 4. Except as otherwise provided in subsection 5, a school or
+32 school district shall use an assessment included in the list of
+33 assessments established by the Department pursuant to subsection
+34 3 to measure the achievement of goals for educational growth
+35 established pursuant to this section for each teacher . [who provides
+36 instruction in English language arts, science or mathematics.] The
+37 assessment must:
+38 (a) Correspond with the subject area in and grade level for
+39 which the teacher provides instruction; and
+40 (b) Be completed by the pupils of the teacher, for the purpose
+41 of measuring pupil growth:
+42 (1) Not later than 60 days after the first day of instruction
+43 of each school year; and
+44 (2) Not earlier than 60 days before the last day of
+45 instruction of each school year.
+-
+*AB69*
+
+– 26 –
+1 5. If a teacher [does not provide] provides instruction in [such
+2 subjects,] a subject area for which standards of academic content
+3 and performance have not been established and for which there is
+4 no assessment included in the list established by the Department
+5 pursuant to subsection 3 applicable to that subject area for the
+6 grade level for which the teacher provides instruction, a school or
+7 school district may use [,] an assessment that aligns with the
+8 standards identified as the area of highest pupil need within the
+9 individual classroom of the teacher to measure the achievement of
+10 goals for educational growth established for the teacher pursuant
+11 to this section. Such an assessment may be, without limitation,
+12 [assessments] an assessment that [:] is:
+13 (a) [Are course-embedded;] Course-embedded; or
+14 (b) [Are teacher-developed; or
+15 (c) Align with the standards identified as the area of highest
+16 pupil need within an individual classroom.] Teacher-developed.
+17 [4.] 6. The board of trustees of each school district shall ensure
+18 that the goals for educational growth for pupils established pursuant
+19 to this section measure pupil growth in accordance with the
+20 requirements of subsection 4 and such other criteria as may be
+21 established by regulation of the State Board.
+22 [5.] 7. Each teacher and administrator who establishes goals for
+23 educational growth for pupils pursuant to this section must be
+24 evaluated at the end of the specified period to determine the extent
+25 to which the goals for educational growth of the pupils were
+26 achieved. Such an evaluation must be conducted in accordance with
+27 the criteria established by regulation of the State Board for
+28 determining the level of pupil growth for the purposes of the
+29 statewide performance evaluation system. The State Board may
+30 establish by regulation the manner in which to include certain
+31 categories of pupils in the evaluation conducted pursuant to this
+32 subsection.
+33 Sec. 9. NRS 391A.580 is hereby amended to read as follows:
+34 391A.580 1. A public or private university, college or other
+35 provider of an alternative licensure program in this State is eligible
+36 to apply to the Department for a grant from the Account to award
+37 scholarships to students who attend the university, college or other
+38 provider of an alternative licensure program to complete a
+39 traditional pathway or alternative licensure program offered by the
+40 university, college or other provider of an alternative licensure
+41 program that has been approved by the Commission on Professional
+42 Standards in Education and which:
+43 (a) Upon completion makes a student eligible to obtain a license
+44 [and] or endorsement [to] :
+-
+*AB69*
+
+– 27 –
+1 (1) To teach kindergarten, any grade from grades 1 through
+2 12 or in a subject area for which there is a shortage of teachers,
+3 including, without limitation, science, technology, engineering,
+4 mathematics, special education or English as a second language, in
+5 this State;
+6 (2) To teach pupils enrolled in a program of bilingual
+7 education;
+8 (3) To teach courses or programs of career and technical
+9 education;
+10 (4) To serve as a school counselor, school psychologist,
+11 school social worker, speech-language pathologist or other school-
+12 based mental health professional; or
+13 (5) Required for the student to become employed in a
+14 licensed educational position not otherwise described in this
+15 paragraph and for which there is a workforce shortage in the
+16 public schools of this State, as identified by the Commission on
+17 Recruitment and Retention pursuant to NRS 391.392;
+18 (b) Allows a student to specialize in the subject area of early
+19 childhood education; or
+20 (c) Results in the student obtaining a certificate of advanced
+21 study, master’s degree or other degree which is more advanced than
+22 a bachelor’s degree in education or in a related field.
+23 2. The Department shall:
+24 (a) Establish the number of scholarships that will be available
+25 each year based upon the amount of money available in the
+26 Account.
+27 (b) Review all applications submitted pursuant to subsection 1
+28 and award a grant of money from the Account to an approved
+29 university, college or other provider of an alternative licensure
+30 program to the extent that money is available in an amount
+31 determined by the Department.
+32 3. The Department:
+33 (a) Shall prioritize the award of grants from the Account to a
+34 university, college or other provider of an alternative licensure
+35 program that will provide scholarships to a greater number of
+36 recipients who are veterans or the spouses of veterans.
+37 (b) May prioritize the award of grants from the Account to a
+38 university, college or other provider of an alternative licensure
+39 program that demonstrates the university, college or other provider
+40 of an alternative licensure program will provide scholarships to a
+41 greater number of recipients who:
+42 (1) Agree to complete the requirements to obtain an
+43 endorsement to teach English as a second language or an
+44 endorsement to teach special education;
+-
+*AB69*
+
+– 28 –
+1 (2) Intend to teach or serve in another licensed educational
+2 position in public schools in this State which have the highest
+3 shortage of teachers [;] or other licensed educational personnel;
+4 (3) Have been economically disadvantaged or belong to a
+5 racial or ethnic minority group; [or]
+6 (4) Will be eligible to teach in a subject area for which there
+7 is a shortage of teachers [. Such a subject area may include,] ,
+8 including, without limitation, science, technology, engineering,
+9 mathematics, special education , [or] English as a second language
+10 [.] or career and technical education; or
+11 (5) Will be eligible to provide other necessary educational
+12 or related services for which there is a shortage of licensed
+13 educational personnel, including, without limitation, school
+14 counseling, school psychology, school social work, speech-
+15 language pathology and other school-based mental health
+16 services.
+17 4. A student may apply for a scholarship from a university,
+18 college or other provider of an alternative licensure program that
+19 receives a grant from the Account only if:
+20 (a) The student attends or has been accepted to attend the
+21 university, college or other provider of an alternative licensure
+22 program to complete a program described in subsection 1; and
+23 (b) The student:
+24 (1) Obtained a high school diploma awarded by a public or
+25 private high school located in this State;
+26 (2) Is a resident of this State who obtained a high school
+27 diploma awarded by a public or private high school located in
+28 another state;
+29 (3) Before 20 years of age, successfully completed the high
+30 school equivalency assessment selected by the State Board pursuant
+31 to NRS 390.055, if the assessment was administered in this State; or
+32 (4) Is a resident of this State who, before 20 years of age,
+33 successfully completed the high school equivalency assessment
+34 selected by the State Board pursuant to NRS 390.055 if the
+35 assessment was administered outside of this State.
+36 5. An application submitted by the student must identify the
+37 program to be completed and the date by which the student must
+38 complete the program to finish on schedule.
+39 6. A student selected to receive a scholarship pursuant to this
+40 section must agree to:
+41 (a) Complete the program described in subsection 1 in which he
+42 or she has been accepted; and
+43 (b) Upon completion of the program:
+-
+*AB69*
+
+– 29 –
+1 (1) Apply for and receive a license [to teach in this State]
+2 issued pursuant to chapter 391 of NRS, which may include,
+3 without limitation, a special or provisional license; and
+4 (2) If the student receives a provisional license, complete all
+5 courses of study and other requirements for a license in this State
+6 which is not provisional within 3 years after the date on which the
+7 provisional license was issued.
+8 7. The Department may adopt any regulations necessary to
+9 carry out the provisions of NRS 391A.550 to 391A.595, inclusive.
+10 Sec. 10. NRS 391A.595 is hereby amended to read as follows:
+11 391A.595 On or before November 1 of each year, the
+12 Department shall:
+13 1. Review all scholarships awarded pursuant to NRS 391A.585
+14 for the immediately preceding academic year;
+15 2. Compile a report for the immediately preceding academic
+16 year which must include, without limitation:
+17 (a) The number of students who applied for a scholarship
+18 awarded pursuant to NRS 391A.585;
+19 (b) The number of scholarship recipients;
+20 (c) The total cost of all scholarships awarded pursuant to
+21 NRS 391A.585;
+22 (d) The graduation rate of scholarship recipients;
+23 (e) The percentage of students who:
+24 (1) Were scholarship recipients in the academic year that
+25 immediately precedes the year which is the subject of the report; and
+26 (2) Did not graduate by the end of the academic year that
+27 immediately precedes the year which is the subject of the report;
+28 [and]
+29 (f) The percentage of scholarship recipients who graduated and
+30 became employed as a teacher or other licensed educational
+31 personnel at a public school in this State [.] ;
+32 (g) The retention rate for teachers and other licensed
+33 educational personnel who received a scholarship; and
+34 (h) The impact of awarding scholarships pursuant to NRS
+35 391A.585 on reducing the workforce shortages identified by the
+36 Commission on Recruitment and Retention pursuant to
+37 NRS 391.392.
+38 3. Submit the report compiled pursuant to subsection 2 to the
+39 Governor and the Director of the Legislative Counsel Bureau for
+40 distribution to the next regular session of the Legislature.
+41 Sec. 11. NRS 391.106 is hereby repealed.
+42 Sec. 12. 1. This section becomes effective upon passage and
+43 approval.
+44 2. Sections 1 to 11, inclusive, of this act become effective:
+-
+*AB69*
+
+– 30 –
+1 (a) Upon passage and approval for the purpose of adopting any
+2 regulations and performing any other preparatory administrative
+3 tasks that are necessary to carry out the provisions of this act; and
+4 (b) On July 1, 2027, for all other purposes.
+TEXT OF REPEALED SECTION
+391.106 List of approved entities for which volunteer of
+entity is authorized to be volunteer for school without
+investigation into criminal background. The Department shall
+compile a list of entities for which it approves a school to allow a
+volunteer of the entity to be a volunteer for the school without
+submitting fingerprints or an investigation into his or her criminal
+background. The Department shall:
+1. Include on the list any entity that:
+(a) Requires an investigation into the criminal background of a
+person for the purpose of employment, licensure or volunteering
+that the Department determines to be at least as stringent as an
+investigation into the criminal background of a volunteer conducted
+pursuant to NRS 388A.515, 388C.200 or 391.104; and
+(b) Meets any other requirements prescribed by regulation of the
+Department; and
+2. Remove from the list any entity that the Department
+determines no longer meets the requirements of subsection 1.
+H
+-
+*AB69*

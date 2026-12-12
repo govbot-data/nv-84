@@ -1,0 +1,484 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 3
+SENATE BILL NO. 3–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE OFFICE OF EMERGENCY MANAGEMENT
+IN THE OFFICE OF THE GOVERNOR)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to emergency
+management. (BDR 36-161)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to emergency management; revising the duties of
+the Chief of the Office of Emergency Management in the
+Office of the Governor; revising the duties of the State
+Disaster Identification Coordination Committee within
+the Office of Emergency Management; revising
+provisions governing the appointment of members of the
+Nevada Resilience Advisory Committee; transferring
+certain duties of the Board of Search and Rescue and the
+Intrastate Mutual Aid Committee to the Nevada
+Resilience Advisory Committee; eliminating the Board of
+Search and Rescue and the Intrastate Mutual Aid
+Committee; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law creates the Office of Emergency Management in the Office of the
+2 Governor and requires the Chief of the Office of Emergency Management, in
+3 adopting an integrated process for emergency management, to conduct activities
+4 designed to prepare state and local governmental agencies, private organizations
+5 and other persons to respond appropriately if an emergency or disaster occurs by
+6 taking certain actions. (NRS 414.040) Section 1 of this bill adds conducting
+7 emergency alerts, warnings and communications to such actions.
+8 Existing law establishes the State Disaster Identification Coordination
+9 Committee within the Office of Emergency Management and requires the
+10 Committee to: (1) meet at the call of the Chief as frequently as required to perform
+-
+*SB3*
+
+– 2 –
+11 its duties, but not less than once each calendar year; (2) annually review its plan for
+12 performing certain duties during an activation of the Committee and annually
+13 practice carrying out the plan; and (3) submit an annual report concerning
+14 the activities of the Committee and any policies or procedures adopted by the
+15 Committee. (NRS 414.270, 414.280) Section 3 of this bill eliminates the
+16 requirement that the Committee meet at least once each calendar year. Section 4 of
+17 this bill eliminates the requirements that the Committee annually review and
+18 practice carrying out its plan. Section 4 also requires the Committee to submit a
+19 report only if the Committee met during the immediately preceding calendar year
+20 and to include in such a report the activities of the Committee and any policies or
+21 procedures adopted since the submission of the last report.
+22 Existing law creates the Board of Search and Rescue to: (1) provide direction
+23 and guidance for the Coordinator of Search and Rescue; (2) formulate policy
+24 regarding search and rescue; (3) coordinate training in techniques of search and
+25 rescue; (4) establish recommendations for organizations specializing in search and
+26 rescue and certify organizations which meet those recommendations; (5) maintain a
+27 list of all such certified organizations; and (6) carry out certain other duties
+28 assigned to the Board. (NRS 414.170, 414.180) Existing law also authorizes the
+29 Board to adopt regulations for the administration of laws regarding searches and
+30 rescues. (NRS 414.190) Existing law creates the Intrastate Mutual Aid Committee
+31 and requires the Committee to develop guidelines and procedures regarding
+32 requesting and responding to a request for intrastate mutual aid, recordkeeping
+33 during an emergency or disaster for which intrastate mutual aid has been requested
+34 and reimbursement of costs to assisting participants. (NRS 414A.110) Section 9 of
+35 this bill eliminates the Board of Search and Rescue, the Intrastate Mutual Aid
+36 Committee and a definition made unnecessary by the elimination of the Board.
+37 Existing law requires the Chief, with the advice of the Board, to appoint an
+38 employee of the Office of Emergency Management as Coordinator of Search and
+39 Rescue. (NRS 414.200) Section 2 of this bill eliminates the requirement that the
+40 Chief obtain the advice of the Board in appointing the Coordinator.
+41 Existing law creates the Nevada Resilience Advisory Committee and requires
+42 the Chief, with the approval of the Governor, to appoint to the Committee not more
+43 than 34 voting members who have expertise in certain subjects. (NRS 239C.400)
+44 Section 6 of this bill increases from 34 to 36 the maximum number of voting
+45 members of the Committee and adds search and rescue and forestry to the subjects
+46 in which the members of the Committee must have expertise.
+47 Existing law requires the Nevada Resilience Advisory Committee to perform
+48 certain duties, including, without limitation, formulating advisory recommendations
+49 and policies regarding emergency management, emergency response and homeland
+50 security efforts for the State, as well as statewide mitigation, preparedness,
+51 response and recovery efforts. (NRS 239C.440) Section 7 of this bill transfers
+52 certain duties from the Board of Search and Rescue and the Intrastate Mutual Aid
+53 Committee to the Nevada Resilience Advisory Committee. Section 5 of this bill
+54 makes conforming changes related to the transfer of duties made by section 7.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 414.040 is hereby amended to read as follows:
+2 414.040 1. An Office of Emergency Management is hereby
+3 created within the Office of the Governor. The Chief of the Office
+4 of Emergency Management is appointed by and holds office at the
+-
+*SB3*
+
+– 3 –
+1 pleasure of the Governor. The Office of Emergency Management is
+2 the State Agency for Emergency Management for the purposes of
+3 the Compact ratified by the Legislature pursuant to NRS 415.010.
+4 The Chief is the State’s Director of Emergency Management for the
+5 purposes of that Compact.
+6 2. The Chief may employ technical, clerical, stenographic and
+7 other personnel as may be required, and may make such
+8 expenditures therefor and for other expenses of his or her office
+9 within the appropriation therefor, or from other money made
+10 available to him or her for purposes of emergency management, as
+11 may be necessary to carry out the purposes of this chapter.
+12 3. The Chief, subject to the direction and control of the
+13 Governor, shall carry out the program for emergency management
+14 in this State. The Chief shall coordinate the activities of all
+15 organizations for emergency management within the State, maintain
+16 liaison with and cooperate with agencies and organizations of other
+17 states and of the Federal Government for emergency management
+18 and carry out such additional duties as may be prescribed by the
+19 Governor.
+20 4. The Chief shall assist in the development of comprehensive,
+21 coordinated plans for emergency management by adopting an
+22 integrated process, using the partnership of governmental entities,
+23 business and industry, volunteer organizations and other interested
+24 persons, for the mitigation of, preparation for, response to and
+25 recovery from emergencies or disasters. In adopting this process, the
+26 Chief shall:
+27 (a) Except as otherwise provided in NRS 232.3532, develop
+28 written plans for the mitigation of, preparation for, response to and
+29 recovery from emergencies and disasters. The plans developed by
+30 the Chief pursuant to this paragraph must include the information
+31 prescribed in NRS 414.041 to 414.044, inclusive.
+32 (b) Conduct activities designed to:
+33 (1) Eliminate or reduce the probability that an emergency
+34 will occur or to reduce the effects of unavoidable disasters;
+35 (2) Prepare state and local governmental agencies, private
+36 organizations and other persons to be capable of responding
+37 appropriately if an emergency or disaster occurs by fostering the
+38 adoption of plans for emergency operations, conducting exercises to
+39 test those plans, training necessary personnel , [and] acquiring
+40 necessary resources [;] and conducting emergency alerts, warnings
+41 and communications;
+42 (3) Test periodically plans for emergency operations to
+43 ensure that the activities of state and local governmental agencies,
+44 private organizations and other persons are coordinated;
+-
+*SB3*
+
+– 4 –
+1 (4) Provide assistance to victims, prevent further injury or
+2 damage to persons or property and increase the effectiveness of
+3 recovery operations; and
+4 (5) Restore the operation of vital community life-support
+5 systems and return persons and property affected by an emergency
+6 or disaster to a condition that is comparable to or better than what
+7 existed before the emergency or disaster occurred.
+8 5. In addition to any other requirement concerning the program
+9 of emergency management in this State, the Chief shall:
+10 (a) Maintain an inventory of any state or local services,
+11 equipment, supplies, personnel and other resources related to
+12 participation in the Nevada Intrastate Mutual Aid System
+13 established pursuant to NRS 414A.100;
+14 (b) Coordinate the provision of resources and equipment within
+15 this State in response to requests for mutual aid pursuant to NRS
+16 414.075 or chapter 414A of NRS;
+17 (c) Coordinate with state agencies, local governments, Indian
+18 tribes or nations and special districts to use the personnel and
+19 equipment of those state agencies, local governments, Indian tribes
+20 or nations and special districts as agents of the State during a
+21 response to a request for mutual aid pursuant to NRS 414.075 or
+22 414A.130; and
+23 (d) Provide notice:
+24 (1) On or before February 15 of each year to the governing
+25 body of each political subdivision of whether the political
+26 subdivision has complied with the requirements of NRS 239C.250;
+27 (2) On or before February 15 of each year to the Chair of the
+28 Public Utilities Commission of Nevada of whether each utility that
+29 is not a governmental utility and each provider of new electric
+30 resources has complied with the requirements of NRS 239C.270;
+31 (3) On or before February 15 of each year to the Governor of
+32 whether each governmental utility described in subsection 1 of NRS
+33 239C.050 and each provider of new electric resources has complied
+34 with the requirements of NRS 239C.270;
+35 (4) On or before February 15 of each year to the governing
+36 body of each governmental utility described in subsection 2 of NRS
+37 239C.050 and each provider of new electric resources of whether
+38 each such governmental utility has complied with the requirements
+39 of NRS 239C.270;
+40 (5) On or before November 15 of each year to the
+41 Superintendent of Public Instruction of whether each board of
+42 trustees of a school district, governing body of a charter school or
+43 governing body of a private school has complied with the
+44 requirements of NRS 388.243 or 394.1687, as applicable; and
+-
+*SB3*
+
+– 5 –
+1 (6) On or before November 15 of each year to the Chair of
+2 the Nevada Gaming Control Board of whether each resort hotel has
+3 complied with the requirements of NRS 463.790.
+4 6. The Office shall:
+5 (a) Execute, administer and enforce the provisions of chapters
+6 414 and 414A of NRS and perform such duties and exercise such
+7 powers required pursuant to those chapters;
+8 (b) Perform the duties required pursuant to chapter 415A of
+9 NRS;
+10 (c) Perform the duties required pursuant to NRS 353.2753 at the
+11 request of a state agency or local government;
+12 (d) Adopt regulations setting forth the manner in which federal
+13 funds received by the Office to finance projects related to
+14 emergency management and homeland security are allocated, except
+15 with respect to any funds committed by specific statute to the
+16 regulatory authority of another person or agency, including, without
+17 limitation, funds accepted by the State Emergency Response
+18 Commission pursuant to NRS 459.740; and
+19 (e) Submit a written report to the Nevada Commission on
+20 Homeland Security within 60 days of making a grant of money to a
+21 state agency, political subdivision or tribal government to pay for a
+22 project or program relating to the prevention of, detection of,
+23 mitigation of, preparedness for, response to and recovery from acts
+24 of terrorism that includes, without limitation:
+25 (1) The total amount of money that the state agency, political
+26 subdivision or tribal government has been approved to receive for
+27 the project or program;
+28 (2) A description of the project or program; and
+29 (3) An explanation of how the money may be used by the
+30 state agency, political subdivision or tribal government.
+31 7. The Office shall develop a written guide for the preparation
+32 and maintenance of an emergency response plan to assist a person or
+33 governmental entity that is required to file a plan pursuant to NRS
+34 239C.250, 239C.270, 388.243, 394.1687 or 463.790. The Office
+35 shall review the guide on an annual basis and revise the guide if
+36 necessary. On or before January 15 of each year, the Office shall
+37 post the guide on a publicly accessible Internet website maintained
+38 by the Office.
+39 8. The Office shall provide a copy of the written guide
+40 developed pursuant to subsection 7 to a person or governmental
+41 entity that is required to file a plan pursuant to NRS 239C.250,
+42 239C.270, 388.243, 394.1687 or 463.790 upon the request of such a
+43 person or entity.
+44 9. The Office may disseminate to a local public safety agency,
+45 as the Office determines is reasonably necessary in the event of an
+-
+*SB3*
+
+– 6 –
+1 act of terrorism or related emergency or for emergency
+2 preparedness, coordination and response efforts:
+3 (a) A plan developed pursuant to NRS 388.243 or updated
+4 pursuant to NRS 388.245;
+5 (b) A plan developed pursuant to NRS 394.1687 or updated
+6 pursuant to NRS 394.1688; and
+7 (c) A deviation approved pursuant to NRS 388.251 or 394.1692.
+8 10. As used in this section, “public safety agency” has the
+9 meaning ascribed to it in NRS 388.2345.
+10 Sec. 2. NRS 414.200 is hereby amended to read as follows:
+11 414.200 The Chief [, with the advice of the Board,] shall
+12 appoint an employee of the Office as Coordinator of Search and
+13 Rescue.
+14 Sec. 3. NRS 414.270 is hereby amended to read as follows:
+15 414.270 1. A State Disaster Identification Coordination
+16 Committee is hereby established within the Office. The Chief shall
+17 appoint to the State Disaster Identification Coordination Committee:
+18 (a) One or more representatives of a state or local organization
+19 for emergency management;
+20 (b) One or more representatives of the office of a county
+21 coroner;
+22 (c) One or more representatives of the Office of the Attorney
+23 General;
+24 (d) One or more representatives of the Nevada Hospital
+25 Association or its successor organization;
+26 (e) One or more representatives of a state or local public health
+27 agency whose duties relate to emergency preparedness;
+28 (f) The Chief Medical Officer;
+29 (g) An employee of the Department of Human Services whose
+30 duties relate to ensuring compliance with the Health Insurance
+31 Portability and Accountability Act of 1996, Public Law 104-191, as
+32 amended, and any applicable regulations; and
+33 (h) A consumer of healthcare services.
+34 2. The State Disaster Identification Coordination Committee
+35 shall meet at the call of the Chief as frequently as required to
+36 perform its duties . [, but not less than once each calendar year.]
+37 3. The provisions of chapter 241 of NRS do not apply to any
+38 meeting held by the State Disaster Identification Coordination
+39 Committee or a subcommittee thereof.
+40 Sec. 4. NRS 414.280 is hereby amended to read as follows:
+41 414.280 1. The State Disaster Identification Coordination
+42 Committee shall:
+43 (a) Notify providers of health care, as defined in NRS 629.031,
+44 in writing of the provisions of NRS 629.043.
+-
+*SB3*
+
+– 7 –
+1 (b) Develop a plan for performing its duties pursuant to NRS
+2 414.285 during activation. Such a plan is confidential and must be
+3 securely maintained by each person who has possession, custody or
+4 control of the plan.
+5 (c) [Annually review the plan developed pursuant to paragraph
+6 (b) and annually practice carrying out the plan.
+7 (d) On] If the Committee met during the immediately
+8 preceding calendar year, on or before January 31 of [each] the
+9 following year, submit a report to the Chief, the Governor and the
+10 Director of the Legislative Counsel Bureau for transmittal to the
+11 next session of the Legislature, if the report is submitted in an even-
+12 numbered year, or the Legislative Commission, if the report is
+13 submitted in an odd-numbered year. The report must include,
+14 without limitation:
+15 (1) A description of the activities of the State Disaster
+16 Identification Coordination Committee [for the immediately
+17 preceding calendar year;] since the submission of the last report
+18 required by this paragraph; and
+19 (2) A summary of any policies or procedures adopted by the
+20 State Disaster Identification Coordination Committee [for the
+21 immediately preceding calendar year.
+22 (e)] since the submission of the last report required by this
+23 paragraph.
+24 (d) Upon the request of a political subdivision made for the
+25 purpose of performing reunification or identification services, share
+26 information obtained in a report submitted to the Committee
+27 pursuant to NRS 629.043 with the political subdivision, including,
+28 without limitation, the local health authority, the local law
+29 enforcement, the local emergency manager, the local coroner or
+30 other persons assigned by the political subdivision to perform
+31 reunification and identification services.
+32 2. A member of the State Disaster Identification Coordination
+33 Committee is immune from any civil action for any disclosure made
+34 in good faith in accordance with paragraph [(e)] (d) of subsection 1.
+35 Sec. 5. NRS 414A.100 is hereby amended to read as follows:
+36 414A.100 1. The Nevada Intrastate Mutual Aid System is
+37 hereby established and must, in accordance with the provisions of
+38 this chapter, be administered by:
+39 (a) The Chief of the Office for coordinating mutual aid relating
+40 to all emergencies or disasters other than wildfire suppression; and
+41 (b) The State Forester Firewarden for coordinating mutual aid
+42 relating to wildfire suppression.
+43 2. Except as provided in subsection 3, the Chief of the Office,
+44 subject to the direction and control of the Governor shall:
+-
+*SB3*
+
+– 8 –
+1 (a) Coordinate the provision of mutual aid during the response
+2 to and recovery from an emergency or disaster;
+3 (b) Maintain records of the requests for and provision of mutual
+4 aid throughout this State;
+5 (c) Identify, maintain an inventory of and coordinate participant
+6 personnel and equipment available for intrastate mutual aid
+7 response;
+8 (d) Provide information and assistance, upon request, to
+9 participants concerning reimbursement for services and other
+10 guidelines and procedures developed by the [Intrastate Mutual Aid]
+11 Nevada Resilience Advisory Committee pursuant to subsection 4 of
+12 NRS [414A.110;] 239C.440; and
+13 (e) Adopt regulations relating to the administration of the
+14 System.
+15 3. The State Forester Firewarden, subject to the direction of the
+16 Director of the State Department of Conservation and Natural
+17 Resources, shall:
+18 (a) Coordinate the provision of mutual aid during the response
+19 to and recovery from wildfire suppression;
+20 (b) Maintain records of the requests for and provision of mutual
+21 aid in response to wildfire suppression throughout this State;
+22 (c) Identify, maintain an inventory of and coordinate participant
+23 personnel and equipment available for intrastate mutual aid response
+24 to wildfire suppression;
+25 (d) Upon request, provide information and assistance to
+26 participants concerning reimbursement for services provided in
+27 response to wildfire suppression and any guidelines and procedures
+28 developed by the [Intrastate Mutual Aid] Nevada Resilience
+29 Advisory Committee pursuant to subsection 4 of NRS [414A.110]
+30 239C.440 with regard to wildfire suppression; and
+31 (e) Adopt regulations relating to the administration of the
+32 System with regard to wildfire suppression.
+33 Sec. 6. NRS 239C.400 is hereby amended to read as follows:
+34 239C.400 1. The Nevada Resilience Advisory Committee is
+35 hereby created.
+36 2. With the approval of the Governor, the Chief of the Office
+37 shall appoint to the Committee not more than [34] 36 voting
+38 members that the Chief determines to be appropriate and who have
+39 expertise in:
+40 (a) Emergency management;
+41 (b) Homeland security;
+42 (c) Public safety;
+43 (d) Cybersecurity;
+44 (e) School safety; [or]
+45 (f) Public health [.] ;
+-
+*SB3*
+
+– 9 –
+1 (g) Search and rescue; or
+2 (h) Forestry.
+3 3. With the approval of the Governor, the Chief of the Office
+4 or his or her designee shall:
+5 (a) Serve as the Chair and a voting member of the Committee;
+6 and
+7 (b) Appoint one voting member of the Committee to serve as
+8 Vice Chair.
+9 4. The term of office of each voting member of the Committee
+10 is 2 years. This term limit does not apply to the Chair. A member
+11 may be reappointed.
+12 Sec. 7. NRS 239C.440 is hereby amended to read as follows:
+13 239C.440 The Nevada Resilience Advisory Committee shall,
+14 within the limits of available money:
+15 1. Annually develop state resilience goals and related
+16 objectives for the Committee;
+17 2. Formulate advisory recommendations and policies regarding
+18 the emergency management, emergency response and homeland
+19 security efforts for the State, as well as statewide mitigation,
+20 preparedness, response and recovery efforts;
+21 3. In accordance with the state resilience goals and related
+22 objectives developed pursuant to subsection 1:
+23 (a) Review grants proposed by state agencies, political
+24 subdivisions or tribal governments that are responsible for homeland
+25 security and make recommendations and provide related advice
+26 concerning such grants to the Committee on Finance appointed
+27 pursuant to NRS 239C.170;
+28 (b) Review grants proposed by agencies of this State, political
+29 subdivisions or tribal governments that are responsible for
+30 emergency management or emergency response and make
+31 recommendations and provide related advice concerning such grants
+32 to the Chief of the Office; and
+33 (c) Review statewide mitigation, preparedness, response and
+34 recovery efforts in consultation with political subdivisions and tribal
+35 governments and make recommendations to such political
+36 subdivisions and tribal governments concerning these coordination
+37 efforts; [and]
+38 4. Develop comprehensive guidelines and procedures for the
+39 Nevada Intrastate Mutual Aid System established pursuant to NRS
+40 414A.100 regarding:
+41 (a) Requesting intrastate mutual aid;
+42 (b) Responding to a request for intrastate mutual aid;
+43 (c) Recordkeeping during an emergency or disaster for which
+44 intrastate mutual aid has been requested; and
+45 (d) Reimbursement of costs to assisting participants;
+-
+*SB3*
+
+– 10 –
+1 5. Provide direction and guidance on best practices for search
+2 and rescue operations and coordination for the Coordinator of
+3 Search and Rescue appointed pursuant to NRS 414.200; and
+4 6. Develop the annual report required pursuant to
+5 NRS 239C.480.
+6 Sec. 8. 1. Any administrative regulations adopted by an
+7 officer or an agency whose name has been changed or whose
+8 responsibilities have been transferred pursuant to the provisions of
+9 this act to another officer or agency remain in force until amended
+10 by the officer or agency to which the responsibility for the adoption
+11 of the regulations has been transferred.
+12 2. Any contracts or other agreements entered into by an officer
+13 or agency whose name has been changed or whose responsibilities
+14 have been transferred pursuant to the provisions of this act to
+15 another officer or agency are binding upon the officer or agency to
+16 which the responsibility for the administration of the provisions of
+17 the contract or other agreement has been transferred. Such contracts
+18 and other agreements may be enforced by the officer or agency to
+19 which the responsibility for the enforcement of the provisions of the
+20 contract or other agreement has been transferred.
+21 3. Any action taken by an officer or agency whose name has
+22 been changed or whose responsibilities have been transferred
+23 pursuant to the provisions of this act to another officer or agency
+24 remains in effect as if taken by the officer or agency to which the
+25 responsibility for the enforcement of such actions has been
+26 transferred.
+27 Sec. 9. NRS 414.031, 414.170, 414.180, 414.190 and
+28 414A.110 are hereby repealed.
+29 Sec. 10. This act becomes effective on July 1, 2027.
+LEADLINES OF REPEALED SECTIONS
+414.031 “Board” defined.
+414.170 Board of Search and Rescue: Creation; members;
+terms.
+414.180 Board of Search and Rescue: Duties.
+414.190 Board of Search and Rescue: Regulations.
+414A.110 Intrastate Mutual Aid Committee: Creation;
+membership; terms; Co-Chairs and Vice Chair; duties; annual
+evaluation of System.
+H
+-
+*SB3*

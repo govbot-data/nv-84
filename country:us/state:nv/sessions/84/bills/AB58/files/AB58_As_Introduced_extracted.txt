@@ -1,0 +1,385 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 58
+ASSEMBLY BILL NO. 58–COMMITTEE
+ON COMMERCE AND LABOR
+(ON BEHALF OF THE STATE CONTRACTORS’ BOARD)
+PREFILED NOVEMBER 12, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to residential contractors.
+(BDR 54-298)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to contractors; changing the name of the Recovery
+Fund administered by the State Contractors’ Board to the
+Residential Construction Recovery Fund; revising the
+content of certain written statements that a residential
+contractor is required to provide to certain persons with
+whom he or she contracts; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires: (1) a residential contractor to pay certain biennial
+2 assessments to the State Contractors’ Board; and (2) the Board to account for the
+3 assessments separately in an account referred to as the ‘Recovery Fund.’ (NRS
+4 624.470) Under existing law, subject to certain exceptions, an owner of a single-
+5 family residence who suffers actual damages as a result of the acts or omissions of
+6 a licensed residential contractor may be eligible to recover damages from the Fund.
+7 (NRS 624.400-624.560) Section 1 of this bill changes the name of the Fund to the
+8 Residential Construction Recovery Fund. Sections 3-5 of this bill make conforming
+9 changes to reflect the change of the name of the Fund.
+10 Under existing law, if a residential contractor enters into a contract or
+11 agreement with an owner of a single-family residence for the performance of
+12 certain work on the residence, the contractor is required to provide the owner a
+13 written statement explaining his or her rights concerning recovery from the Fund.
+14 (NRS 624.520) Section 2 of this bill revises the content that is required to be set
+15 forth in the written statement to include a notice that the owner may contact the
+16 Board or visit the internet website of the Board to verify certain information about a
+17 contractor, to view the history of any disciplinary action taken against the
+-
+*AB58*
+
+– 2 –
+18 contractor or to obtain information about and determine his or her eligibility to file
+19 a claim for recovery from the Fund.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 624.470 is hereby amended to read as follows:
+2 624.470 1. Except as otherwise provided in subsection 3, in
+3 addition to the fee for a license required pursuant to NRS 624.280, a
+4 residential contractor shall pay to the Board an assessment not to
+5 exceed the following amount, if the monetary limit on the residential
+6 contractor’s license is:
+7
+8 Not more than $1,000,000 .......................... $200 per biennium
+9 More than $1,000,000 but limited ................ 500 per biennium
+10 Unlimited ................................................... 1,000 per biennium
+11
+12 2. The Board shall administer and account separately for the
+13 money received from the assessments collected pursuant to
+14 subsection 1. The Board may refer to the money in the account as
+15 the [“Recovery] “Residential Construction Recovery Fund.”
+16 3. The Board shall reduce the amount of the assessments
+17 collected pursuant to subsection 1 when the balance in the account
+18 reaches 150 percent of the largest balance in the account during the
+19 previous fiscal year.
+20 4. Except as otherwise provided in NRS 624.540, the money in
+21 the account must be used to pay claims made by injured persons, as
+22 provided in NRS 624.400 to 624.560, inclusive.
+23 Sec. 2. NRS 624.520 is hereby amended to read as follows:
+24 624.520 1. A residential contractor shall notify an owner with
+25 whom he or she contracts of the rights of the owner pursuant to NRS
+26 624.400 to 624.560, inclusive, including, without limitation,
+27 providing a written statement explaining those rights in any
+28 agreement or contract for qualified services. The written statement
+29 must be in substantially the following form:
+30
+31 RESIDENTIAL CONSTRUCTION RECOVERY FUND
+32
+33 Payment may be available from the Residential Construction
+34 Recovery Fund if you are damaged financially by a project
+35 performed on your residence pursuant to a contract, including
+36 construction, remodeling, repair or other improvements, and
+37 the damage resulted from certain specified violations of
+38 Nevada law by a contractor licensed in this State. To verify
+39 whether a contractor has a valid license and the number
+-
+*AB58*
+
+– 3 –
+1 and classification of the license, to view the history of any
+2 disciplinary action taken against the contractor or to obtain
+3 information [relating to the Recovery Fund and filing] about
+4 and determine your eligibility to file a claim for recovery
+5 from the Residential Construction Recovery Fund, you may
+6 contact the State Contractors’ Board [.] or visit the Internet
+7 website of the Board at http://www.nvcontractorsboard.com.
+8
+9 2. The Board may impose upon a contractor an administrative
+10 fine:
+11 (a) Of not more than $250 for the first violation of subsection 1;
+12 and
+13 (b) Of not more than $500 for a second or subsequent violation
+14 of subsection 1.
+15 3. The Board shall deposit any money received pursuant to this
+16 section in the account established pursuant to NRS 624.470.
+17 Sec. 3. NRS 598.9809 is hereby amended to read as follows:
+18 598.9809 An agreement for the lease of a distributed
+19 generation system must include a cover page that:
+20 1. Prominently displays the following information at the top of
+21 the cover page in at least 16-point font:
+22 (a) Notice of the right to rescind or cancel the agreement,
+23 without any penalty or obligation, within 3 or 10 business days, as
+24 applicable, after the execution of the agreement, as provided in
+25 NRS 598.98216.
+26 (b) An electronic mail address to which a notice of rescission or
+27 cancellation may be sent pursuant to NRS 598.98216 and notice that
+28 the lessee may send such a notice to that electronic mail address.
+29 (c) Notice of the requirement to make and maintain a recording
+30 pursuant to NRS 598.982144.
+31 (d) Notice that, before the installation of the distributed
+32 generation system, the lessee will have the opportunity to confirm
+33 that no representations, offers or promises were made at any time
+34 concerning the lease of the distributed generation system other than
+35 what is contained in the agreement.
+36 (e) The length of the term of the lease.
+37 (f) A description of the consequences if the lessee dies during
+38 the term of the lease.
+39 (g) A statement indicating that certain financial covenants and
+40 restrictions for distributed generation systems affixed to a property
+41 may have an impact or effect on the future sale or transferability of
+42 the property and that it is recommended that the lessee seek the
+43 advice of a real estate professional, attorney or financial adviser
+44 before entering into the lease.
+45 2. Provides the following information in at least 10-point font:
+-
+*AB58*
+
+– 4 –
+1 (a) The amounts due at the signing for and at the completion of
+2 the installation or any inspection of the distributed generation
+3 system.
+4 (b) An estimated timeline for the installation of the distributed
+5 generation system.
+6 (c) The estimated amount of the monthly payments due under
+7 the lease in the first year of operation of the distributed generation
+8 system.
+9 (d) A description of any warranties.
+10 (e) The rate of any payment increases.
+11 (f) The identification of any state or federal tax incentives that
+12 are included in calculating the amount of the monthly payments due
+13 under the lease.
+14 (g) The estimated production of the distributed generation
+15 system in the first year of operation.
+16 (h) A description of the terms for renewal or any other options
+17 available at the end of the term of the lease.
+18 (i) A description of any option to purchase the distributed
+19 generation system before the end of the term of the lease.
+20 (j) Notice of the existence of the Residential Construction
+21 Recovery Fund administered by the State Contractors’ Board
+22 pursuant to NRS 624.470.
+23 (k) Notice that a person financially damaged by a licensed
+24 contractor who performs work on a residence may be eligible to
+25 recover certain financial damages from the Residential
+26 Construction Recovery Fund.
+27 (l) Notice that a host customer may file a complaint with the
+28 Public Utilities Commission of Nevada.
+29 (m) Contact information for the State Contractors’ Board and
+30 the Public Utilities Commission of Nevada, including, without
+31 limitation, a telephone number.
+32 (n) Notice that the lessee, before the execution of the agreement,
+33 may request any document used in the solicitation, offer or
+34 transaction for the agreement in any language.
+35 (o) If the solar installation company paid any amount for a lead
+36 or referral that resulted in the lease being provided to the lessee, the
+37 amount paid for the lead or referral.
+38 (p) If the solar installation company included any material term
+39 of a lease in any written or electronic marketing materials provided
+40 to the lessee before or contemporaneously with the lease, notice that
+41 the material term used in the marketing materials is the same as the
+42 corresponding term included in the lease.
+43 (q) The following disclosures:
+44 (1) Whether the solar installation company:
+-
+*AB58*
+
+– 5 –
+1 (I) Maintains a physical office in this State at which
+2 employees, as defined in subsection 6 of NRS 624.020, of the solar
+3 installation company conduct business; and
+4 (II) Has at least one motor vehicle registered in this State;
+5 (2) Whether the solar installation company is in compliance
+6 with all applicable federal, state and local laws and regulations; and
+7 (3) Whether the person who initially presented the lessee
+8 with the lease agreement is an employee, as defined in subsection 6
+9 of NRS 624.020, of the solar installation company.
+10 Sec. 4. NRS 598.9813 is hereby amended to read as follows:
+11 598.9813 An agreement for the purchase of a distributed
+12 generation system must include a cover page that:
+13 1. Prominently displays the following information at the top of
+14 the cover page in at least 16-point font:
+15 (a) Notice of the right to rescind or cancel the agreement,
+16 without any penalty or obligation, within 3 or 10 business days, as
+17 applicable, after the execution of the agreement, as provided in
+18 NRS 598.98216.
+19 (b) An electronic mail address to which a notice of rescission or
+20 cancellation may be sent pursuant to NRS 598.98216 and notice that
+21 the purchaser may send such a notice to that electronic mail address.
+22 (c) Notice of the requirement to make and maintain a recording
+23 pursuant to NRS 598.98213.
+24 (d) Notice that, before the installation of the distributed
+25 generation system, the purchaser will have the opportunity to
+26 confirm that no representations, offers or promises were made at any
+27 time concerning the purchase of the distributed generation system
+28 other than what is contained in the agreement.
+29 (e) A statement indicating that certain financial covenants and
+30 restrictions for a distributed generation system affixed to a property
+31 may have an impact or effect on the future sale or transferability of
+32 the property and that it is recommended that the purchaser seek the
+33 advice of a real estate professional, attorney or financial adviser
+34 before entering into the agreement.
+35 2. Provides the following information in at least 10-point font:
+36 (a) The size of the distributed generation system.
+37 (b) The length of the term of the warranty for the distributed
+38 generation system.
+39 (c) An estimated timeline for the installation of the distributed
+40 generation system.
+41 (d) A description of any warranties.
+42 (e) The total cost of the distributed generation system.
+43 (f) The estimated value of any portfolio energy credits and
+44 rebates of any incentives included in the calculation of the total cost
+45 of the distributed generation system.
+-
+*AB58*
+
+– 6 –
+1 (g) The amounts due at the signing for and at the completion of
+2 the installation of the distributed generation system.
+3 (h) The estimated production of the distributed generation
+4 system in the first year of operation.
+5 (i) Notice of the existence of the Residential Construction
+6 Recovery Fund administered by the State Contractors’ Board
+7 pursuant to NRS 624.470.
+8 (j) Notice that a person financially damaged by a licensed
+9 contractor who performs work on a residence may be eligible to
+10 recover certain financial damages from the Residential
+11 Construction Recovery Fund.
+12 (k) Notice that a host customer may file a complaint with the
+13 Public Utilities Commission of Nevada.
+14 (l) Contact information for the State Contractors’ Board and
+15 Public Utilities Commission of Nevada, including, without
+16 limitation, a telephone number.
+17 (m) Notice that the purchaser, before the execution of the
+18 agreement, may request any document used in the solicitation, offer
+19 or transaction for the agreement in any language.
+20 (n) If the solar installation company paid any amount for a lead
+21 or referral that resulted in the agreement being provided to the
+22 purchaser, the amount paid for the lead or referral.
+23 (o) If the solar installation company included any material term
+24 of an agreement for the purchase of a distributed generation system
+25 in any written or electronic marketing materials provided to the
+26 purchaser before or contemporaneously with the agreement, notice
+27 that the material term used in the marketing materials is the same as
+28 the corresponding term included in the agreement.
+29 (p) The following disclosures:
+30 (1) Whether the solar installation company:
+31 (I) Maintains a physical office in this State at which
+32 employees, as defined in subsection 6 of NRS 624.020, of the solar
+33 installation company conduct business; and
+34 (II) Has at least one motor vehicle registered in this State;
+35 (2) Whether the solar installation company is in compliance
+36 with all applicable federal, state and local laws and regulations; and
+37 (3) Whether the person who initially presented the purchaser
+38 with the purchase agreement is an employee, as defined in
+39 subsection 6 of NRS 624.020, of the solar installation company.
+40 Sec. 5. NRS 598.9816 is hereby amended to read as follows:
+41 598.9816 A power purchase agreement for the sale of the
+42 output of a distributed generation system must include a cover page
+43 that:
+44 1. Prominently displays the following information at the top of
+45 the cover page in at least 16-point font:
+-
+*AB58*
+
+– 7 –
+1 (a) Notice of the right to rescind or cancel the agreement,
+2 without any penalty or obligation, within 3 or 10 business days, as
+3 applicable, after the execution of the agreement, as provided in
+4 NRS 598.98216.
+5 (b) An electronic mail address to which a notice of rescission or
+6 cancellation may be sent pursuant to NRS 598.98216 and notice that
+7 the host customer may send such a notice to that electronic mail
+8 address.
+9 (c) Notice of the requirement to make and maintain a recording
+10 pursuant to NRS 598.98213.
+11 (d) Notice that, before the installation of the distributed
+12 generation system, the host customer will have the opportunity to
+13 confirm that no representations, offers or promises were made at any
+14 time concerning the sale of the output of the distributed generation
+15 system other than what is contained in the agreement.
+16 (e) The length of the term of the agreement.
+17 (f) A description of the consequences if the host customer dies
+18 during the term of the agreement.
+19 (g) A statement indicating that certain financial covenants and
+20 restrictions for a distributed generation system affixed to a property
+21 may have an impact or effect on the future sale or transferability of
+22 the property and that it is recommended that the host customer seek
+23 the advice of a real estate professional, attorney or financial adviser
+24 before entering into the agreement.
+25 2. Provides the following information in at least 10-point font:
+26 (a) The rate of any increase in the payments to be made during
+27 the term of the agreement and, if applicable, the date of the first
+28 such increase.
+29 (b) An estimated timeline for the installation of the distributed
+30 generation system.
+31 (c) The rate of electricity per kilowatt-hour of electricity for the
+32 first year of the agreement.
+33 (d) The amounts due at the signing for and at the completion of
+34 the installation or any inspection of the distributed generation
+35 system.
+36 (e) The estimated production of the distributed generation
+37 system in the first year of operation and an explanation that:
+38 (1) The host customer will always receive a power bill if the
+39 premises of the host customer are connected to the power grid;
+40 (2) The estimated production or offset is based on available
+41 data on prior consumption; and
+42 (3) Any change in consumption by the host customer will
+43 impact the estimated offset, or savings, in relation to the production.
+44 (f) A description of the options available at the end of the term
+45 of the agreement.
+-
+*AB58*
+
+– 8 –
+1 (g) A description of any option to purchase the distributed
+2 generation system before the end of the term of the agreement.
+3 (h) Notice of the existence of the Residential Construction
+4 Recovery Fund administered by the State Contractors’ Board
+5 pursuant to NRS 624.470.
+6 (i) Notice that a person financially damaged by a licensed
+7 contractor who performs work on a residence may be eligible to
+8 recover certain financial damages from the Residential
+9 Construction Recovery Fund.
+10 (j) Notice that a host customer may file a complaint with the
+11 Public Utilities Commission of Nevada.
+12 (k) Contact information for the State Contractors’ Board and the
+13 Public Utilities Commission of Nevada, including, without
+14 limitation, a telephone number.
+15 (l) Notice that the host customer, before execution of the
+16 agreement, may request any document used in the solicitation, offer
+17 or transaction for the power purchase agreement in any language.
+18 (m) If the solar installation company paid any amount for a lead
+19 or referral that resulted in the power purchase agreement being
+20 provided to the host customer, the amount paid for the lead or
+21 referral.
+22 (n) If the solar installation company included any material term
+23 of a power purchase agreement in any written or electronic
+24 marketing materials provided to the host customer before or
+25 contemporaneously with the agreement, notice that the material term
+26 used in the marketing materials is the same as the corresponding
+27 term included in the agreement.
+28 (o) The following disclosures:
+29 (1) Whether the solar installation company:
+30 (I) Maintains a physical office in this State at which
+31 employees, as defined in subsection 6 of NRS 624.020, of the solar
+32 installation company conduct business; and
+33 (II) Has at least one motor vehicle registered in this State;
+34 (2) Whether the solar installation company is in compliance
+35 with all applicable federal, state and local laws and regulations; and
+36 (3) Whether the person who initially presented the host
+37 customer with the power purchase agreement is an employee, as
+38 defined in subsection 6 of NRS 624.020, of the solar installation
+39 company.
+40 Sec. 6. This act becomes effective on July 1, 2027.
+H
+-
+*AB58*

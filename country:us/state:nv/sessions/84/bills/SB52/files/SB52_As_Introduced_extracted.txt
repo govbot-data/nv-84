@@ -1,0 +1,617 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 52
+SENATE BILL NO. 52–COMMITTEE ON NATURAL RESOURCES
+(ON BEHALF OF THE DIVISION OF WATER RESOURCES
+OF THE STATE DEPARTMENT OF
+CONSERVATION AND NATURAL RESOURCES)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Natural Resources
+SUMMARY—Revises provisions relating to water. (BDR 48-174)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to water; authorizing the State Engineer to
+consider certain maximum quantities of water that have
+been applied to beneficial use under certain
+circumstances; revising certain exemptions relating to the
+time for the completion of the work and the application of
+water to beneficial use; revising provisions relating to the
+statement filed as proof of beneficial use; revising
+requirements governing a map accompanying such a
+statement; requiring a holder of a water right to file an
+annual statement of water used with the State Engineer;
+revising the procedures for the State Engineer to declare a
+forfeiture of certain water rights; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Under existing law, the water of all sources of water supply in this State
+2 belongs to the public and, subject to existing rights, may be appropriated for
+3 beneficial use. (NRS 533.025, 533.030) Existing law requires the State Engineer to
+4 approve or reject an application of water to beneficial use, including an application
+5 for a proposed change in the place of diversion, manner of use or place of use,
+6 under certain circumstances. (NRS 533.370) Existing law authorizes the State
+7 Engineer to consider the consumptive use of a water right and the consumptive use
+8 of a proposed beneficial use of water in determining whether the State Engineer
+9 must reject a proposed change in the place of diversion, manner of use or place of
+10 use. (NRS 533.3703) Section 3 of this bill authorizes the State Engineer when
+-
+*SB52*
+
+– 2 –
+11 making such a determination to also consider the maximum quantity of water that
+12 has been applied to beneficial use within the last 10 years under the right of water
+13 already appropriated.
+14 Upon approving an application for a permit to appropriate water, the State
+15 Engineer is required by existing law to set a deadline by which the construction of
+16 the work related to the appropriation of water must be completed and the
+17 application of water to beneficial use must be made. (NRS 533.380) Section 4 of
+18 this bill exempts a permit to appropriate water for a specified period from the
+19 provisions governing the time by which the complete application of water to
+20 beneficial use must be made.
+21 Existing law requires the State Engineer to consider certain factors when
+22 determining whether to grant or deny a request for an extension of time to apply
+23 water to a beneficial use from certain holders of a permit to appropriate water
+24 issued for any municipal or quasi-municipal use of water and exempts from the
+25 requirement to consider such factors environmental permits and certain temporary
+26 permits. (NRS 533.380) Section 4 instead requires the State Engineer to consider
+27 such factors for an environmental permit and certain temporary permits. Section 4
+28 also replaces certain uses of the term “application” with “appropriation” to conform
+29 with language used in other provisions of existing law.
+30 Existing law requires a person who holds a permit to appropriate water or
+31 change the place of diversion or manner of use to file proof of the application of
+32 water to beneficial use, which consists of a statement that includes certain
+33 information relating to the application of water to beneficial use, including the
+34 amount of water beneficially used taken from actual measurements with such other
+35 data as the State Engineer may require and an accompanying map, under certain
+36 circumstances, by the date set for the application of water to beneficial use. (NRS
+37 533.400, 533.405) Existing law requires the State Engineer to hold the permit for
+38 cancellation if the proof of the application of water to beneficial use and
+39 accompanying map, if required, are not filed by this date. (NRS 533.410) Section 5
+40 of this bill revises the contents of this statement. Section 5 provides that the amount
+41 of water beneficially used may also be demonstrated by providing certain
+42 documentation or evidence relating to the beneficial use of the water. Section 5
+43 limits the amount of water beneficially used that may be demonstrated by providing
+44 a recorded parcel map for certain single-family dwellings to 1.12 acre-feet of water
+45 annually and provides that such use may not be changed to any other place of use in
+46 whole or in part. Section 5 further provides that a permit issued to compensate for
+47 water captured by another right is perfected when beneficial use is proven for the
+48 water right under which the water is captured. Finally, section 5 exempts a person
+49 holding a permit to appropriate water for a specified period from submitting such a
+50 statement to the State Engineer.
+51 Section 6 of this bill revises the contents of the map which the State Engineer
+52 may require to accompany the proof of beneficial use.
+53 Existing law provides that, with limited exception, the holder of a water right
+54 forfeits the right if the holder fails for 5 successive years to use beneficially all or
+55 any part of the underground water for the purpose for which the right is acquired or
+56 claimed. Existing law requires, under certain circumstances, the State Engineer to
+57 notify the owner of a water right that has failed for 4 or more consecutive years to
+58 use beneficially all or any part of the underground water for the purpose for which
+59 the right is acquired or claimed that the owner has 1 year after the date of the notice
+60 to either: (1) use the water right beneficially and provide proof of such use to the
+61 State Engineer; or (2) apply to the State Engineer for an extension of time to work a
+62 forfeiture of the water right. If, after 1 year after the date of the notice, the owner of
+63 the water right has not taken either action, the State Engineer is required to: (1)
+64 declare the right forfeited within 30 days; and (2) send a final notice to the owner of
+65 the water right before the 30-day period begins. (NRS 534.090) Section 7 of this
+-
+*SB52*
+
+– 3 –
+66 bill provides that beneficial use of such underground water may be demonstrated in
+67 any manner provided by section 5. Section 7 also requires a holder of certain water
+68 rights to, on or before February 15 of each year, provide a statement of water used
+69 to the State Engineer which must indicate whether the right was used in the manner
+70 for which it was acquired or claimed during the immediately preceding calendar
+71 year, and if so, which must state the quantity of water applied to beneficial use.
+72 Section 7 further provides that if the records of the State Engineer or any other
+73 document obtained by or provided to the State Engineer indicate 4 or more but less
+74 than 10 consecutive years of nonuse of all or any part of a water right, the State
+75 Engineer is required to take the steps set forth in existing law to notify the owner
+76 that the owner has 1 year to take steps to avoid forfeiting the right. If the record or
+77 any other document indicate 10 or more years of consecutive nonuse of all or any
+78 part of a water right, section 7 requires the State Engineer to declare the right or
+79 portion thereof forfeited and send notice of the declaration of forfeiture to the
+80 owner of record.
+81 Sections 1-3 and 8 of this bill replace certain uses of the term “certified” with
+82 “certificated” to conform with language used in other provisions of existing law.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 532.167 is hereby amended to read as follows:
+2 532.167 For each basin located in whole or in part in the State,
+3 the State Engineer shall prepare a water budget and calculate and
+4 maintain an inventory of water which includes, without limitation:
+5 1. The total amount of groundwater appropriated in the basin in
+6 accordance with decreed, [certified] certificated and permitted
+7 rights regardless of whether the water appropriations are temporary
+8 in nature;
+9 2. An estimate of the amount of groundwater used by domestic
+10 wells in the basin; and
+11 3. An estimate of the amount of all groundwater that is
+12 available for appropriation in the basin.
+13 Sec. 2. NRS 533.364 is hereby amended to read as follows:
+14 533.364 1. In addition to the requirements of NRS 533.370,
+15 before approving an application for an interbasin transfer of more
+16 than 250 acre-feet of groundwater from a basin which the State
+17 Engineer has not previously inventoried or for which the State
+18 Engineer has not conducted, or caused to be conducted, a study
+19 pursuant to NRS 532.165 or 533.368, the State Engineer or a person
+20 designated by the State Engineer shall conduct an inventory of the
+21 basin from which the water is to be exported. The inventory must
+22 include:
+23 (a) The total amount of surface water and groundwater
+24 appropriated in accordance with a decreed, [certified] certificated or
+25 permitted right;
+-
+*SB52*
+
+– 4 –
+1 (b) An estimate of the amount and location of all surface water
+2 and groundwater that is available for appropriation in the basin; and
+3 (c) The name of each owner of record set forth in the records of
+4 the Office of the State Engineer for each decreed, [certified]
+5 certificated or permitted right in the basin.
+6 2. The provisions of this section do not:
+7 (a) Require the State Engineer to initiate or complete a
+8 determination of the surface water or groundwater rights pursuant to
+9 NRS 533.087 to 533.320, inclusive, or to otherwise quantify any
+10 vested claims of water rights in the basin before approving an
+11 application for an interbasin transfer of groundwater from the basin;
+12 or
+13 (b) Prohibit the State Engineer from considering information
+14 received from or work completed by another person to include in the
+15 inventory, if the inventory is otherwise conducted in accordance
+16 with the provisions of subsection 1.
+17 3. The State Engineer shall charge the applicant a fee to cover
+18 the cost of the inventory. The amount of the fee must not exceed the
+19 cost to the State Engineer of conducting the inventory.
+20 4. The State Engineer shall complete any inventory conducted
+21 pursuant to subsection 1 within 1 year after commencing the
+22 inventory, unless the time limit is waived by the applicant.
+23 Sec. 3. NRS 533.3703 is hereby amended to read as follows:
+24 533.3703 1. [The State Engineer may consider the
+25 consumptive use of a water right and the consumptive use of a
+26 proposed beneficial use of water in] In determining whether a
+27 proposed change in the place of diversion, manner of use or place of
+28 use complies with the provisions of subsection 2 of NRS 533.370 [.]
+29 , the State Engineer may consider:
+30 (a) The consumptive use of the existing water right and the
+31 consumptive use of the proposed beneficial use of water; and
+32 (b) The maximum quantity of water that has been applied to
+33 beneficial use, as established pursuant to NRS 533.400, within the
+34 last 10 years under the existing water right.
+35 2. The provisions of this section:
+36 (a) Must not be applied by the State Engineer in a manner that is
+37 inconsistent with any applicable federal or state decree concerning
+38 consumptive use.
+39 (b) Do not apply to any decreed, [certified] certificated or
+40 permitted right to appropriate water which originates in the Virgin
+41 River or the Muddy River.
+42 Sec. 4. NRS 533.380 is hereby amended to read as follows:
+43 533.380 1. Except as otherwise provided in subsection 5, in
+44 an endorsement of approval upon any application, the State
+45 Engineer shall:
+-
+*SB52*
+
+– 5 –
+1 (a) Set a time before which the construction of the work must be
+2 completed, which must be within 5 years after the date of approval.
+3 (b) Except as otherwise provided in [this] paragraph [,] (b) of
+4 subsection 5, set a time before which the complete application of
+5 water to a beneficial use must be made, which must not exceed 10
+6 years after the date of the approval. The time set under this
+7 paragraph respecting an application for a permit to apply water to a
+8 municipal or quasi-municipal use on any land:
+9 (1) For which a final subdivision map has been recorded
+10 pursuant to chapter 278 of NRS;
+11 (2) For which a plan for the development of a project has
+12 been approved by the local government pursuant to NRS 278.010 to
+13 278.460, inclusive; or
+14 (3) On any land for which a plan for the development of a
+15 planned unit development has been recorded pursuant to chapter
+16 278A of NRS,
+17  must not be less than 5 years.
+18 2. The State Engineer may limit the applicant to a smaller
+19 quantity of water, to a shorter time for the completion of work, and,
+20 except as otherwise provided in paragraph (b) of subsection 1, to a
+21 shorter time for the perfecting of the [application] appropriation
+22 than named in the application.
+23 3. Except as otherwise provided in subsection 4 and NRS
+24 533.395 and 533.4377, the State Engineer may, for good cause
+25 shown, grant any number of extensions of time within which
+26 construction work must be completed, or water must be applied to a
+27 beneficial use under any permit therefor issued by the State
+28 Engineer, but a single extension of time must not exceed 5 years. An
+29 application for the extension must in all cases be:
+30 (a) Made within 30 days following notice by registered or
+31 certified mail that proof of the work is due as provided for in NRS
+32 533.390 and 533.410; and
+33 (b) Accompanied by proof and evidence of the good faith and
+34 reasonable diligence with which the applicant is pursuing the
+35 perfection of the [application.] appropriation.
+36  The State Engineer shall not grant an extension of time unless the
+37 State Engineer determines from the proof and evidence so submitted
+38 that the applicant is proceeding in good faith and with reasonable
+39 diligence to perfect the [application.] appropriation. The failure to
+40 provide the proof and evidence required pursuant to this subsection
+41 is prima facie evidence that the holder is not proceeding in good
+42 faith and with reasonable diligence to perfect the [application.]
+43 appropriation.
+44 4. Except as otherwise provided in [subsection 5 and] NRS
+45 533.395, whenever the holder of a permit issued for any municipal
+-
+*SB52*
+
+– 6 –
+1 or quasi-municipal use of water on any land referred to in paragraph
+2 (b) of subsection 1, or for any use which may be served by a county,
+3 city, town, public water district or public water company, requests
+4 an extension of time to apply the water to a beneficial use, the State
+5 Engineer shall, in determining whether to grant or deny the
+6 extension, consider, among other factors:
+7 (a) Whether the holder has shown good cause for not having
+8 made a complete application of the water to a beneficial use;
+9 (b) The number of parcels and commercial or residential units
+10 which are contained in or planned for the land being developed or
+11 the area being served by the county, city, town, public water district
+12 or public water company;
+13 (c) Any economic conditions which affect the ability of the
+14 holder to make a complete application of the water to a beneficial
+15 use;
+16 (d) Any delays in the development of the land or the area being
+17 served by the county, city, town, public water district or public
+18 water company which were caused by unanticipated natural
+19 conditions; and
+20 (e) The period contemplated in the:
+21 (1) Plan for the development of a project approved by the
+22 local government pursuant to NRS 278.010 to 278.460, inclusive; or
+23 (2) Plan for the development of a planned unit development
+24 recorded pursuant to chapter 278A of NRS,
+25  if any, for completing the development of the land.
+26 5. The provisions of [subsections] :
+27 (a) Subsection 1 [and 4] do not apply to an environmental
+28 permit or a temporary permit issued pursuant to NRS 533.436 or
+29 533.504.
+30 (b) Paragraph (b) of subsection 1 do not apply to a permit to
+31 appropriate water for a specified period which has been approved
+32 by the State Engineer in accordance with NRS 533.370 and
+33 533.371.
+34 6. For the purposes of this section, the measure of reasonable
+35 diligence is the steady application of effort to perfect the
+36 [application] appropriation in a reasonably expedient and efficient
+37 manner under all the facts and circumstances. When a project or
+38 integrated system is composed of several features, work on one
+39 feature of the project or system may be considered in finding that
+40 reasonable diligence has been shown in the development of water
+41 rights for all features of the entire project or system.
+42 7. The State Engineer shall:
+43 (a) Adopt any regulation necessary to carry out the provisions of
+44 this section; and
+-
+*SB52*
+
+– 7 –
+1 (b) Provide a copy of such regulations to any person upon
+2 request.
+3 Sec. 5. NRS 533.400 is hereby amended to read as follows:
+4 533.400 1. Except as otherwise provided in subsection [2,] 4,
+5 on or before the date set in the endorsement of a permit for the
+6 application of water to beneficial use, or on the date set by the State
+7 Engineer under a proper application for extension therefor, any
+8 person holding a permit from the State Engineer to appropriate the
+9 public waters of the State of Nevada, to change the place of
+10 diversion or the manner or place of use, shall file with the State
+11 Engineer a statement under oath, on a form prescribed by the State
+12 Engineer. The statement must include:
+13 (a) The name and post office address of the person making the
+14 proof.
+15 (b) The number and date of the permit for which proof is made.
+16 (c) The source of the water supply.
+17 (d) The name of the canal or other works by which the water is
+18 conducted to the place of use [.] and any other data the State
+19 Engineer may require to completely describe the system that
+20 conducts the water to the place of use.
+21 (e) The name of the [original person] owner of record to whom
+22 the permit [was] is currently issued.
+23 (f) The purpose for which the water is used.
+24 (g) If for irrigation, the actual number of acres of land upon
+25 which the water granted in the permit has been beneficially used,
+26 giving the same by 40-acre legal subdivisions when possible.
+27 (h) [An actual measurement taken by a licensed state water right
+28 surveyor or an official or employee of the Office of the State
+29 Engineer of the water diverted for beneficial use.] The maximum
+30 rate of instantaneous flow of the water through the works of
+31 diversion, including a description of how the person obtained the
+32 measurement.
+33 (i) The capacity of the works of diversion.
+34 (j) [If for power, the dimensions and capacity of the flume, pipe,
+35 ditch or other conduit.
+36 (k) The average grade and difference in elevation between the
+37 termini of any conduit.
+38 (l)] The [number of] months [, naming them,] per year in which
+39 the water [has been] is beneficially used.
+40 [(m)] (k) The amount of water beneficially used, [taken from] as
+41 demonstrated through actual measurements [,] of the water
+42 diverted under the appropriation or other evidence as described in
+43 this paragraph which is sufficient to establish the amount of water
+44 beneficially used as described in this paragraph, together with
+45 [such other data as] any additional information the State Engineer
+-
+*SB52*
+
+– 8 –
+1 may require to [become acquainted with the amount] determine the
+2 extent of the appropriation for which the proof is filed. Except as
+3 otherwise provided in this paragraph and subsection 2, the amount
+4 of water beneficially used may be demonstrated by providing:
+5 (1) Documentation of a water right dedicated by a water
+6 purveyor, public utility or public body together with a recorded
+7 parcel or subdivision map of the area receiving the dedication;
+8 (2) A recorded parcel map together with evidence of a
+9 completed single-family dwelling not served by a water purveyor,
+10 public utility or public body, which may be provided to
+11 demonstrate not more than 1.12 acre-feet of water used annually
+12 per parcel and the use of which may not be changed to any other
+13 place of use in whole or in part;
+14 (3) If the use is for irrigation, the number of acres
+15 irrigated;
+16 (4) If the use is for watering livestock or wildlife, the
+17 number and kind of animals watered;
+18 (5) A fixture count for a facility which is fully constructed,
+19 together with evidence of not less than 1 year of occupancy of the
+20 facility;
+21 (6) If the use is for a reclamation project where a
+22 performance bond is posted, a plan that describes the quantity of
+23 water necessary to reclaim lands associated with the project which
+24 have been previously disturbed and that has been submitted to and
+25 approved by the State Engineer for the purpose of confirming the
+26 quantity of water being used;
+27 (7) If the use is for the protection of instream flows,
+28 evidence that the water is put to beneficial use for the entire period
+29 of use consistent with the priority of the water or, if the water
+30 system is decreed, the regulation of the system; or
+31 (8) Any combination thereof.
+32 2. Any evidence provided to demonstrate the amount of water
+33 beneficially used pursuant to paragraph (k) of subsection 1 will
+34 only sufficiently demonstrate the amount of water beneficially
+35 used once the works of diversion and distribution are fully
+36 completed and operational.
+37 3. A permit issued to compensate for water captured by
+38 another water right is perfected when beneficial use is proven for
+39 the water right under which the water is captured.
+40 4. The provisions of subsection 1 do not apply to a person
+41 holding an environmental permit , [or] a temporary permit issued
+42 pursuant to NRS 533.436 or 533.504 [.] or a permit to appropriate
+43 water for a specified period which has been approved by the State
+44 Engineer in accordance with NRS 533.370 and 533.371.
+-
+*SB52*
+
+– 9 –
+1 5. As used in this section, “fixture count” means the total
+2 number of plumbing fixtures installed in a building.
+3 Sec. 6. NRS 533.405 is hereby amended to read as follows:
+4 533.405 1. The State Engineer may, in his or her discretion,
+5 request that the statement required by NRS 533.400 be accompanied
+6 by a map on a scale of not less than 1,000 feet to the inch, which
+7 shall show with substantial accuracy the following:
+8 (a) The point of diversion [by legal subdivisions or by metes and
+9 bounds from some corner, when possible,] from the source of
+10 supply.
+11 (b) The traverse of the ditch , pipe or other conduit . [, together
+12 with cross sections of the same.]
+13 (c) The legal subdivisions of the land embraced in the
+14 application for the permit and the outline [by metes and bounds] of
+15 the irrigated area, with the amount thereof.
+16 [(d) The average grade and the difference in elevation of the
+17 termini of the conduit, and the carrying capacity of the same.
+18 (e) The actual quantity of water flowing in the canal or conduit
+19 during the time the survey was being made.]
+20 2. The map must bear the affidavit of the surveyor or engineer
+21 making such survey and map. If the survey and map are made by
+22 different persons the affidavit of each must be on the map, showing
+23 that the map as compiled agrees with the survey.
+24 3. The map shall conform with such rules and regulations as
+25 the State Engineer shall make, which rules shall not be in conflict
+26 herewith.
+27 Sec. 7. NRS 534.090 is hereby amended to read as follows:
+28 534.090 1. Except as otherwise provided in this section,
+29 failure for 5 successive years after April 15, 1967, on the part of the
+30 holder of any right, whether it is an adjudicated right, an
+31 unadjudicated right or a right for which a certificate has been issued
+32 pursuant to NRS 533.425, and further whether the right is initiated
+33 after or before March 25, 1939, to use beneficially all or any part of
+34 the underground water for the purpose for which the right is
+35 acquired or claimed, works a forfeiture of both undetermined rights
+36 and determined rights to the use of that water to the extent of the
+37 nonuse. For the purposes of this section, the beneficial use of all
+38 or any part of the underground water for the purpose for which
+39 the right is acquired or claimed may be demonstrated in any
+40 manner provided by paragraph (k) of subsection 1 of
+41 NRS 533.400.
+42 2. Each holder of any right set forth in subsection 1 shall, on
+43 or before February 15 of each year, provide a statement of water
+44 used to the State Engineer which must indicate whether the right
+45 was used in the manner for which it was acquired or claimed
+-
+*SB52*
+
+– 10 –
+1 during the immediately preceding calendar year, and if so, which
+2 must state the quantity of water applied to beneficial use. If the
+3 records of the State Engineer or any other documents obtained by or
+4 provided to the State Engineer [indicate] , including the statement
+5 submitted annually to the State Engineer pursuant to this
+6 subsection:
+7 (a) Indicate 4 or more but less than 10 consecutive years of
+8 nonuse of all or any part of a water right which is governed by this
+9 chapter:
+10 [(a)] (1) The State Engineer shall notify the owner of the water
+11 right, as determined in the records of the Office of the State
+12 Engineer, by registered or certified mail of the nonuse and that the
+13 owner has 1 year after the date of the notice of nonuse in which to
+14 use the water right beneficially and to provide proof of such use to
+15 the State Engineer or apply for relief pursuant to subsection 3
+16 to avoid forfeiting the water right.
+17 [(b)] (2) If, after 1 year after the date of the notice of nonuse
+18 pursuant to [paragraph (a),] subparagraph (1), proof of resumption
+19 of beneficial use is not filed in the Office of the State Engineer, the
+20 State Engineer shall, unless the State Engineer has granted a request
+21 to extend the time necessary to work a forfeiture of the water right,
+22 send a final notice to the owner of the water right, as determined in
+23 the records of the Office of the State Engineer, by registered or
+24 certified mail, that the water right is held for forfeiture. If the owner
+25 of the water right, within 30 days after the date of such final notice,
+26 fails to file the required proof of resumption of beneficial use or an
+27 application for an extension of time to prevent forfeiture, the State
+28 Engineer shall declare the right, or the portion of the right not
+29 returned to beneficial use, forfeited. The State Engineer shall send
+30 notice of the declaration of forfeiture, by registered or certified mail,
+31 to the owner of record, as determined in the records of the Office of
+32 the State Engineer, of the water right that has been declared
+33 forfeited.
+34 [(c)] (b) Indicate 10 or more consecutive years of nonuse of all
+35 or any part of a water right which is governed by this chapter, the
+36 State Engineer shall declare the right or portion thereof forfeited.
+37 The State Engineer shall send notice of the declaration of
+38 forfeiture, by registered or certified mail, to the owner of record,
+39 as determined in the records of the Office of the State Engineer, of
+40 the water right that has been declared forfeited.
+41 3. If, after receipt of a notice of the declaration of forfeiture
+42 pursuant to paragraph (a) or (b) [,] of subsection 2, the owner of
+43 record of the water right fails to appeal the ruling in the manner
+44 provided for in NRS 533.450, and within the time provided for
+45 therein, the forfeiture becomes final. Upon the forfeiture of the
+-
+*SB52*
+
+– 11 –
+1 water right, the water reverts to the public and is available for
+2 further appropriation, subject to existing rights.
+3 [3.] 4. The State Engineer may, upon the request of the holder
+4 of any right described in subsection 1, extend the time necessary to
+5 work a forfeiture under subsection 2 if the request is made before
+6 the expiration of the time necessary to work a forfeiture. Except as
+7 otherwise provided in subsection [4,] 5, the State Engineer may
+8 grant, upon request and for good cause shown, any number of
+9 extensions, but a single extension must not exceed 1 year. In
+10 determining whether to grant or deny a request, the State Engineer
+11 shall, among other reasons, consider:
+12 (a) Whether the holder has submitted proof and evidence that
+13 the holder is proceeding in good faith and with reasonable diligence
+14 to resume use of the water beneficially for the purpose for which the
+15 holder’s right is acquired or claimed;
+16 (b) The number of years during which the water has not been
+17 put to the beneficial use for which the right is acquired or claimed;
+18 (c) Any economic conditions or natural disasters which made
+19 the holder unable to put the water to that use;
+20 (d) Whether the water right is located in a basin within a county
+21 under a declaration of drought by the Governor, United States
+22 Secretary of Agriculture or the President of the United States;
+23 (e) Whether the holder has demonstrated efforts to conserve
+24 water which have resulted in a reduction in water consumption;
+25 (f) Whether the water right is located in a basin that has been
+26 designated as a critical management area by the State Engineer
+27 pursuant to subsection 7 of NRS 534.110;
+28 (g) The date of priority of the water right as it relates to the
+29 potential curtailment of water use in the basin;
+30 (h) The availability of water in the basin, including, without
+31 limitation, whether withdrawals of water consistently exceed the
+32 perennial yield of the basin; and
+33 (i) Any orders restricting use or appropriation of water in the
+34 basin.
+35  The State Engineer shall notify, by registered or certified mail,
+36 the owner of the water right, as determined in the records of the
+37 Office of the State Engineer, of whether the State Engineer has
+38 granted or denied the holder’s request for an extension pursuant to
+39 this subsection. If the State Engineer grants an extension pursuant to
+40 this subsection and, before the expiration of that extension, proof of
+41 resumption of beneficial use or another request for an extension is
+42 not filed in the Office of the State Engineer, the State Engineer shall
+43 send a final notice to the owner of the water right, by registered or
+44 certified mail, that the water right will be declared forfeited if the
+45 owner of the water right fails to file the required proof of
+-
+*SB52*
+
+– 12 –
+1 resumption of beneficial use or an application for an extension of
+2 time to prevent forfeiture within 30 days after the date of the final
+3 notice. If the owner of the water right fails to file the required proof
+4 of resumption of beneficial use or an application for an extension of
+5 time to prevent forfeiture within 30 days after the date of such final
+6 notice, the State Engineer shall declare the water right, or the
+7 portion of the right not returned to beneficial use, forfeited.
+8 [4.] 5. If the State Engineer grants an extension pursuant to
+9 subsection 1 in a basin:
+10 (a) Where withdrawals of groundwater consistently exceed the
+11 perennial yield of the basin; or
+12 (b) That has been designated as a critical management area by
+13 the State Engineer pursuant to subsection 7 of NRS 534.110,
+14  a single extension must not exceed 3 years, but any number of
+15 extensions may be granted to the holder of such a right.
+16 [5.] 6. The failure to receive a notice pursuant to paragraph (a)
+17 or (b) of subsection 2 [or 3] does not nullify the forfeiture or extend
+18 the time necessary to work the forfeiture of a water right.
+19 [6.] 7. A right to use underground water whether it is vested or
+20 otherwise may be lost by abandonment. If the State Engineer, in
+21 investigating a groundwater source, upon which there has been a
+22 prior right, for the purpose of acting upon an application to
+23 appropriate water from the same source, is of the belief from his or
+24 her examination that an abandonment has taken place, the State
+25 Engineer shall so state in the ruling approving the application. If,
+26 upon notice by registered or certified mail to the owner of record
+27 who had the prior right, the owner of record of the prior right fails to
+28 appeal the ruling in the manner provided for in NRS 533.450, and
+29 within the time provided for therein, the alleged abandonment
+30 declaration as set forth by the State Engineer becomes final.
+31 Sec. 8. NRS 536.040 is hereby amended to read as follows:
+32 536.040 1. In all cases where a ditch is owned by two or
+33 more persons, and one or more of those persons fails or neglects to
+34 do a proportionate share of the work necessary for the maintenance
+35 and operation of the ditch, or to construct suitable headgates or other
+36 devices at the point where water is diverted from the main ditch, the
+37 owner or owners desiring the performance of the work may, after
+38 giving 10 days’ written notice to the other owner or owners who
+39 have failed to perform the proportionate share of the work necessary
+40 for the operation and maintenance of the ditch, perform the share of
+41 the work, and recover therefor from each person in default the
+42 reasonable expense of the work. In all cases where a ditch is owned,
+43 operated or maintained by an entity, the entity may perform any
+44 work necessary for the maintenance and operation of the ditch and
+45 recover from each person who, in accordance with a contract or a
+-
+*SB52*
+
+– 13 –
+1 decreed, [certified] certificated or permitted right to appropriate
+2 water, receives water through the ditch his or her proportionate
+3 share of the reasonable expense of the work. Except during an
+4 emergency, the entity shall notify each of those persons at least 30
+5 days before incurring any expenses to perform a capital
+6 improvement that alters the fundamental character of the ditch. If
+7 the entity is a supplier of water, any expenses incurred by the
+8 supplier of water for any work performed on an irrigation ditch
+9 pursuant to this section must be billed as part of the customer rates
+10 of the supplier of water for the delivery of water service through the
+11 ditch.
+12 2. As used in this section:
+13 (a) “Supplier of water” has the meaning ascribed to it in
+14 NRS 445A.845.
+15 (b) “Work” includes, without limitation, labor and any
+16 accounting, legal or other administrative service performed for the
+17 maintenance and operation of a ditch specified in subsection 1.
+18 Sec. 9. This act becomes effective on July 1, 2027.
+H
+-
+*SB52*

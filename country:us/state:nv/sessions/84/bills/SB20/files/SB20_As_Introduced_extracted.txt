@@ -1,0 +1,177 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 20
+SENATE BILL NO. 20–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE DEPARTMENT OF
+INDIGENT DEFENSE SERVICES)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to indigent defense.
+(BDR 14-143)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to indigent defense; revising provisions relating to
+the private practice of law by a deputy state public
+defender; requiring the Board on Indigent Defense
+Services to adopt regulations under certain circumstances;
+and providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the State Public Defender to employ attorneys who are
+2 licensed to practice law in this State as deputy state public defenders. However,
+3 existing law generally prohibits a deputy state public defender from engaging in the
+4 private practice of law. (NRS 180.030) Section 1 of this bill revises this prohibition
+5 to authorize a deputy state public defender to engage in the private practice of law,
+6 other than criminal law, after obtaining the approval of the Executive Director of
+7 the Department of Indigent Defense Services and subject to regulations adopted by
+8 the Board on Indigent Defense Services. Section 2 of this bill requires the Board to
+9 adopt regulations prescribing the circumstances under which a deputy state public
+10 defender is authorized to engage in the private practice of law.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 180.030 is hereby amended to read as follows:
+2 180.030 1. The State Public Defender may employ:
+-
+*SB20*
+
+– 2 –
+1 (a) Deputy state public defenders in the unclassified service of
+2 the State.
+3 (b) Clerical, investigative and other necessary staff in the
+4 classified service of the State.
+5 2. Each deputy state public defender must be an attorney
+6 licensed to practice law in the State of Nevada . [, and shall not]
+7 3. Subject to the regulations adopted by the Board pursuant
+8 to NRS 180.320 and upon the approval of the Executive Director,
+9 a deputy state public defender may engage in the private practice of
+10 law, except [in performing the duties of office and as otherwise
+11 provided in NRS 7.065.] criminal law.
+12 Sec. 2. NRS 180.320 is hereby amended to read as follows:
+13 180.320 1. The Board on Indigent Defense Services shall:
+14 (a) Receive reports from the Executive Director and provide
+15 direction to the Executive Director concerning measures to be taken
+16 by the Department to ensure that indigent defense services are
+17 provided in an effective manner throughout this State.
+18 (b) Review information from the Department regarding
+19 caseloads of attorneys who provide indigent defense services.
+20 (c) Direct the Executive Director to conduct any additional
+21 audit, investigation or review the Board deems necessary to
+22 determine whether minimum standards in the provision of indigent
+23 defense services are being followed and provided in compliance
+24 with constitutional requirements.
+25 (d) Work with the Executive Director to develop procedures for
+26 the mandatory collection of data concerning the provision of
+27 indigent defense services, including the manner in which such
+28 services are provided.
+29 (e) Provide direction to the Executive Director concerning
+30 annual reports and review drafts of such reports.
+31 (f) Review and approve the budget for the Department.
+32 (g) Review any recommendations of the Executive Director
+33 concerning improvements to the criminal justice system and
+34 legislation to improve the provision of indigent defense services in
+35 this State.
+36 (h) Provide advice and recommendations to the Executive
+37 Director on any other matter.
+38 2. In addition to the duties set forth in subsection 1, the Board
+39 shall:
+40 (a) Establish minimum standards for the delivery of indigent
+41 defense services to ensure that such services meet the constitutional
+42 requirements and do not create any type of economic disincentive or
+43 impair the ability of the defense attorney to provide effective
+44 representation.
+-
+*SB20*
+
+– 3 –
+1 (b) Establish a procedure to receive complaints and
+2 recommendations concerning the provision of indigent defense
+3 services from any interested person including, without limitation,
+4 judges, defendants, attorneys and members of the public.
+5 (c) Work with the Department to develop resolutions to
+6 complaints or to carry out recommendations.
+7 (d) Adopt regulations establishing standards for the provision of
+8 indigent defense services including, without limitation:
+9 (1) Establishing requirements for specific continuing
+10 education and experience for attorneys who provide indigent
+11 defense services.
+12 (2) Requiring attorneys who provide indigent defense
+13 services to track their time and provide reports, and requiring the
+14 State Public Defender and counties that employ attorneys or
+15 otherwise contract for the provision of indigent defense services to
+16 require or include a provision in the employment or other contract
+17 requiring compliance with the regulations.
+18 (3) Establishing standards to ensure that attorneys who
+19 provide indigent defense services track and report information in a
+20 uniform manner.
+21 (4) Establishing guidelines to be used to determine the
+22 maximum caseloads for attorneys who provide indigent defense
+23 services.
+24 (5) Requiring the Department of Indigent Defense Services
+25 and each county that employs or contracts for the provision of
+26 indigent defense services to ensure, to the greatest extent possible,
+27 consistency in the representation of indigent defendants so that the
+28 same attorney represents a defendant through every stage of the case
+29 without delegating the representation to others, except that
+30 administrative and other tasks which do not affect the rights of the
+31 defendant may be delegated. A provision must be included in each
+32 employment or other contract of an attorney providing indigent
+33 defense services to require compliance with the regulations.
+34 (e) Establish recommendations for the manner in which an
+35 attorney who is appointed to provide indigent defense services may
+36 request and receive reimbursement for expenses related to trial,
+37 including, without limitation, expenses for expert witnesses and
+38 investigators.
+39 (f) Work with the Executive Director and the Dean of the
+40 William S. Boyd School of Law of the University of Nevada, Las
+41 Vegas, or [his or her] the designee [,] of the Dean, to determine
+42 incentives to recommend offering to law students and attorneys to
+43 encourage them to provide indigent defense services, especially in
+44 rural areas of the State.
+-
+*SB20*
+
+– 4 –
+1 (g) Review laws and recommend legislation to ensure indigent
+2 defendants are represented in the most effective and constitutional
+3 manner.
+4 3. The Board shall adopt regulations to establish hourly rates of
+5 compensation for court appearances and other time reasonably spent
+6 on indigent defense services or representation for:
+7 (a) In counties whose population is less than 100,000, an
+8 attorney, other than a public defender, who is selected pursuant to
+9 NRS 7.115 to provide indigent defense services; or
+10 (b) In all counties, an attorney who is appointed pursuant to
+11 NRS 34.750 to represent a petitioner who files a postconviction
+12 petition for habeas corpus.
+13  Except for cases in which the most serious crime is a felony
+14 punishable by death or by imprisonment for life with or without
+15 possibility of parole, the establishment by regulation of rates of
+16 compensation pursuant to this subsection does not preclude a
+17 governmental entity from contracting with a private attorney who
+18 agrees to provide such services for a lesser rate of compensation.
+19 4. The Board shall adopt regulations establishing the
+20 circumstances under which the Executive Director may authorize
+21 a deputy state public defender to engage in the private practice of
+22 law pursuant to NRS 180.030.
+23 5. The Board shall adopt any additional regulations it deems
+24 necessary or convenient to carry out the duties of the Board and the
+25 provisions of this chapter.
+26 Sec. 3. 1. This section becomes effective upon passage and
+27 approval.
+28 2. Sections 1 and 2 of this act become effective:
+29 (a) Upon passage and approval for the purpose of adopting any
+30 regulations and performing any other preparatory administrative
+31 tasks that are necessary to carry out the provisions of this act; and
+32 (b) On July 1, 2027, for all other purposes.
+H
+-
+*SB20*

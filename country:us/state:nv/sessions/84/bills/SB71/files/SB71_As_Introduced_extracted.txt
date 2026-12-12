@@ -1,0 +1,705 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 71
+SENATE BILL NO. 71–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE NEVADA COMMISSION
+ON MINORITY AFFAIRS)
+PREFILED NOVEMBER 17, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to emergency medical
+services. (BDR 40-116)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§ 4)
+(NOT REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to emergency medical services; creating an
+endorsement to allow certain emergency medical
+providers to provide alternative emergency response and
+referral services; requiring the preparation of certain
+reports; requiring Medicaid to cover alternative
+emergency response and referral services; providing a
+penalty; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the operator of an ambulance or air ambulance or a fire-
+2 fighting agency that operates vehicles at the scene of an emergency to obtain a
+3 permit from the applicable health authority, which is either the district board of
+4 health or the Division of Public and Behavioral Health of the Department of Human
+5 Services, depending on the county. (NRS 450B.077, 450B.103, 450B.200,
+6 450B.240, 450B.265) Existing law requires the district board of health or the State
+7 Board of Health, depending on the county, to adopt regulations to provide for the
+8 issuance of an endorsement on such a permit which allows an emergency medical
+9 provider who is employed by or serving as a volunteer for the holder of the permit
+10 to provide community paramedicine services. (NRS 450B.060, 450B.1993)
+11 Existing law defines “emergency medical provider” to mean an emergency medical
+-
+*SB71*
+
+– 2 –
+12 technician, advanced emergency medical technician or paramedic. (NRS 450B.199)
+13 Sections 4, 8 and 10 of this bill provide for the issuance of a similar endorsement
+14 which authorizes an emergency medical provider who is employed by or serves as a
+15 volunteer for the holder of a permit to provide alternative emergency response and
+16 referral services. Section 3 of this bill defines “alternative emergency response and
+17 referral services” to mean services provided by an emergency medical provider in
+18 response to a call for 911 emergency service which involve: (1) treating the patient
+19 in place, without providing emergency medical transportation to the patient; (2)
+20 treating the patient and referring the patient to an appropriate non-emergency
+21 setting; or (3) triaging and transporting the patient to an alternative destination.
+22 Section 2 of this bill defines “alternative destination” to refer to certain health care
+23 facilities that provide non-emergency care. Section 6 of this bill indicates the
+24 applicability of the definitions set forth in sections 2 and 3 to the provisions
+25 governing emergency medical services generally.
+26 Section 4 requires the district board of health or State Board of Health, as
+27 applicable, to adopt regulations prescribing the qualifications and requirements for:
+28 (1) the issuance of an endorsement to provide alternative emergency response and
+29 referral services; and (2) the provision of alternative emergency response and
+30 referral services by emergency medical providers. Section 4 requires those
+31 regulations to require the holder of a permit who wishes to obtain such an
+32 endorsement to: (1) appoint a medical director; and (2) enter into certain
+33 agreements with certain providers of health care, or the entities for which such
+34 providers provide services, and alternative destinations involved in the provision of
+35 alternative emergency response and referral services. Section 4 also requires those
+36 regulations to require the medical director of the holder of a permit to establish
+37 certain protocols for the provision of alternative emergency response and referral
+38 services. Section 9 of this bill establishes the types of emergency medical providers
+39 who are authorized to provide alternative emergency response and referral services.
+40 Sections 3 and 7 of this bill clarify that alternative emergency response and referral
+41 services are not community paramedicine services. Section 3 additionally provides
+42 that alternative emergency response and referral services do not include the
+43 provision of routine medical care provided at the scene of an emergency, regardless
+44 of whether the patient to whom such care is provided is transported to a medical
+45 facility. Section 4 requires the district board of health or State Board of Health, as
+46 applicable, to adopt regulations prescribing the activities that constitute the
+47 provision of such routine medical care and for which an endorsement to provide
+48 alternative emergency response and referral services is accordingly not required.
+49 Section 5 of this bill requires: (1) the holder of a permit with an endorsement to
+50 provide alternative emergency response and referral services to submit certain
+51 quarterly reports to the applicable health authority; and (2) each health authority to
+52 prepare and submit to the Legislature an annual report concerning the effect of the
+53 provision of such services, including the effect on certain communities and groups
+54 of patients.
+55 Sections 11 and 12 of this bill prohibit, respectively: (1) a person or
+56 governmental entity from providing alternative emergency response and referral
+57 services without a valid permit with an endorsement issued pursuant to section 4;
+58 and (2) an emergency medical technician, advanced emergency medical technician
+59 or paramedic from providing alternative emergency response and referral services
+60 unless the person is employed by or serves as a volunteer for the holder of a valid
+61 permit with such an endorsement and meets the requirements established by the
+62 district board of health or State Board of Health, as applicable. A violation of
+63 section 11 or 12 would be a misdemeanor. (NRS 450B.900)
+64 Existing law requires the Nevada Health Authority to administer
+65 Medicaid. (NRS 422.270) Existing law requires Medicaid to provide coverage
+66 for certain goods and services provided to recipients of Medicaid.
+-
+*SB71*
+
+– 3 –
+67 (NRS 422.271705-422.27247, 422.27497) Section 14 of this bill requires Medicaid
+68 to provide coverage for alternative emergency response and referral services
+69 provided to a recipient of Medicaid. Section 13 of this bill requires the Authority to
+70 administer section 14 in the same manner as other provisions relating to Medicaid.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 450B of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 5, inclusive, of this
+3 act.
+4 Sec. 2. “Alternative destination” means a facility that
+5 provides medical care and typically provides care that is of a lower
+6 acuity than the care provided by facilities listed in paragraphs (a)
+7 and (b) of subsection 2. The term:
+8 1. Includes, without limitation:
+9 (a) A federally-qualified health center, as defined in 42 U.S.C.
+10 § 1396d(l)(2)(B);
+11 (b) A rural clinic, as defined in NRS 449.0175;
+12 (c) An urgent care facility;
+13 (d) The office of a physician or a medical clinic selected by the
+14 patient;
+15 (e) A facility, other than a facility described in subsection 2,
+16 that provides behavioral health services, including, without
+17 limitation, such a facility that provides crisis stabilization services,
+18 as defined in NRS 449.0915; and
+19 (f) Any facility described in paragraphs (a) to (e), inclusive,
+20 which is owned or operated by the owner or operator of a hospital
+21 or affiliated with a hospital, as defined in NRS 449.012, including,
+22 without limitation, where the facility is operating under the license
+23 of the hospital.
+24 2. Does not include:
+25 (a) Except as otherwise provided in paragraph (f) of
+26 subsection 1, a hospital, as defined in NRS 449.012, and
+27 including, without limitation, a critical access hospital;
+28 (b) An independent center for emergency medical care, as
+29 defined in NRS 449.013;
+30 (c) A facility for the treatment of irreversible renal disease, as
+31 defined in NRS 449.0046;
+32 (d) A facility for skilled nursing, as defined in NRS 449.0039;
+33 or
+34 (e) A private residence.
+35 Sec. 3. “Alternative emergency response and referral
+36 services”:
+37 1. Means services that:
+-
+*SB71*
+
+– 4 –
+1 (a) Are provided in response to a call for 911 emergency
+2 service;
+3 (b) Are provided by an emergency medical technician,
+4 advanced emergency medical technician or paramedic;
+5 (c) Include one or more of the following activities:
+6 (1) Treating the patient in place, without providing
+7 emergency medical transportation services to the patient;
+8 (2) Treating the patient in place and referring the patient to
+9 an appropriate facility or provider of health care as necessary for
+10 the patient to receive proper follow-up treatment in a non-
+11 emergency setting; or
+12 (3) Triaging and transporting the patient to an alternative
+13 destination; and
+14 (d) May include, with respect to the activities described in
+15 paragraph (c), coordinating the care of the patient with a
+16 physician, physician assistant, advanced practice registered nurse
+17 or, where appropriate, a provider of behavioral health care.
+18 2. Does not include:
+19 (a) Community paramedicine services.
+20 (b) The provision of routine medical care at the scene of an
+21 emergency for which an endorsement to provide alternative
+22 emergency response and referral services is not required, as
+23 specified in the regulations adopted pursuant to paragraph (a) of
+24 subsection 2 of section 4 of this act.
+25 Sec. 4. 1. The board shall adopt regulations to provide for
+26 the issuance of an endorsement on a permit which allows an
+27 emergency medical provider who is employed by or serves as a
+28 volunteer for the holder of the permit to provide alternative
+29 emergency response and referral services:
+30 (a) With the affirmative consent of the patient; and
+31 (b) In accordance with appropriate protocols established by the
+32 medical director appointed by the holder of the permit.
+33 2. The regulations adopted pursuant to subsection 1 must:
+34 (a) Prescribe the activities that constitute the provision of:
+35 (1) Routine medical care that an emergency medical
+36 provider who is employed by or serves as a volunteer for the holder
+37 of a permit is authorized to provide to a patient at the scene of an
+38 emergency, regardless of whether the holder of the permit holds
+39 an endorsement to provide alternative emergency response and
+40 referral services.
+41 (2) Alternative emergency response and referral services
+42 that may only be provided by an emergency medical provider who
+43 is employed by or serves as a volunteer for the holder of a permit
+44 that holds an endorsement to provide alternative emergency
+45 response and referral services.
+-
+*SB71*
+
+– 5 –
+1 (b) Prescribe the circumstances where the provision of
+2 alternative emergency response and referral services in lieu of
+3 emergency medical transportation is appropriate, which must
+4 include, without limitation, regulations that prescribe:
+5 (1) The particular conditions for which or patient
+6 populations for whom emergency medical transportation, rather
+7 than alternative emergency response and referral services, must be
+8 provided in response to a call for 911 emergency service;
+9 (2) Criteria that must be utilized by an emergency medical
+10 provider in determining whether the provision of alternative
+11 emergency response and referral services in response to a call for
+12 911 emergency service is appropriate;
+13 (3) Criteria for determining whether a patient has the
+14 capacity to consent to the provision of alternative emergency
+15 response and referral services pursuant to paragraph (a) of
+16 subsection 1; and
+17 (4) The circumstances requiring an emergency medical
+18 provider who is providing alternative emergency response and
+19 referral services to a patient to escalate the level of care of the
+20 patient and instead provide the patient with traditional emergency
+21 medical care, including, without limitation, emergency medical
+22 transportation.
+23 (c) Establish the manner in which a holder of a permit may
+24 apply for the issuance or renewal of an endorsement.
+25 (d) Establish the qualifications of and requirements for a
+26 holder of a permit to obtain an endorsement. Such qualifications
+27 and requirements must include, without limitation, requirements
+28 that:
+29 (1) The holder of the permit appoint a medical director;
+30 and
+31 (2) The medical director appointed pursuant to
+32 subparagraph (1) oversee all alternative emergency response and
+33 referral services provided by the emergency medical providers
+34 employed by or volunteering for the holder of the permit.
+35 (e) Require the medical director appointed pursuant to
+36 subparagraph (1) of paragraph (d) to establish protocols
+37 governing the provision of alternative emergency response and
+38 referral services. Such protocols must include, without limitation,
+39 protocols:
+40 (1) Governing the circumstances where an emergency
+41 medical provider is required to coordinate the care of a patient
+42 with a physician, physician assistant or advanced practice
+43 registered nurse or, if the primary concern with respect to the
+44 patient is the behavioral health of the patient, a provider of
+-
+*SB71*
+
+– 6 –
+1 behavioral health care, when providing alternative emergency
+2 response and referral services to the patient;
+3 (2) Governing the use of telehealth when coordinating the
+4 care of a patient with a physician, physician assistant, advanced
+5 practice registered nurse or provider of behavioral health care
+6 pursuant to subparagraph (1); and
+7 (3) For preparing, maintaining and safeguarding patient
+8 records and other documentation pertaining to the provision of
+9 alternative emergency response and referral services.
+10 (f) Require the holder of the permit to enter into an agreement
+11 with each:
+12 (1) Physician, physician assistant, advanced practice
+13 registered nurse and provider of behavioral health care who may,
+14 in accordance with the protocols established pursuant to
+15 paragraph (e), coordinate the care of patients with an emergency
+16 medical provider employed by or volunteering for the holder of the
+17 permit, except that the holder of a permit may enter into an
+18 agreement with the entity for which such a physician, physician
+19 assistant, advanced practice registered nurse or provider of
+20 behavioral health care serves as an employee or independent
+21 contractor in lieu of the physician, physician assistant, advanced
+22 practice registered nurse or provider of behavioral health care, as
+23 applicable; and
+24 (2) Alternative destination to which patients may be
+25 transported.
+26 (g) Prescribe the required content of the agreement required
+27 by paragraph (f).
+28 (h) Establish requirements concerning the termination of
+29 alternative emergency response and referral services provided to a
+30 patient, including, without limitation, requirements governing:
+31 (1) The transfer of the care of a patient to an alternative
+32 destination, including requirements concerning the acceptance of
+33 patients by an alternative destination; and
+34 (2) Instructions and recommendations for follow-up care.
+35 (i) Establish the required training and qualifications of an
+36 emergency medical provider who will provide alternative
+37 emergency response and referral services and the proof necessary
+38 to demonstrate such training and qualifications.
+39 (j) Establish the continuing education requirements or other
+40 evidence of continued competency for the renewal of the
+41 endorsement.
+42 (k) Include such other requirements as the board deems
+43 necessary to carry out the provisions of this section.
+44 3. The holder of a permit may apply for an endorsement to
+45 provide alternative emergency response and referral services
+-
+*SB71*
+
+– 7 –
+1 pursuant to this section by submitting to the health authority an
+2 application on a form prescribed by the board and in accordance
+3 with procedures established by the board pursuant to subsection 2.
+4 The health authority shall not approve an application for an
+5 endorsement or a renewal of an endorsement unless the applicant
+6 meets the requirements prescribed by the board by regulation
+7 pursuant to subsection 2. No additional fee may be charged for an
+8 endorsement.
+9 4. An endorsement issued pursuant to this section expires on
+10 the same date as the permit and is renewable annually thereafter
+11 at least 30 days before the expiration date.
+12 5. An emergency medical provider may provide alternative
+13 emergency response and referral services only as an employee of
+14 or volunteer for the holder of a permit who has obtained an
+15 endorsement and only if the emergency medical provider possesses
+16 the training and qualifications required by the board. Any services
+17 provided must not exceed the scope of practice of the emergency
+18 medical provider.
+19 6. As used in this section, “telehealth” has the meaning
+20 ascribed to it in NRS 629.515.
+21 Sec. 5. 1. Each holder of a permit who has obtained an
+22 endorsement to provide alternative emergency response and
+23 referral services pursuant to section 4 of this act shall submit a
+24 quarterly report to the health authority that issued the
+25 endorsement. The report must include, without limitation:
+26 (a) Information concerning the alternative emergency
+27 response and referral services provided pursuant to section 4 of
+28 this act, including, without limitation, the types of services
+29 provided and the number of persons to whom such services were
+30 provided;
+31 (b) The impact of providing alternative emergency response
+32 and referral services on:
+33 (1) The overall services provided to patients;
+34 (2) The health and safety outcomes of patients who received
+35 alternative emergency response and referral services; and
+36 (3) The volume of patients transported by the holder of the
+37 permit in the immediately preceding quarter to the emergency
+38 departments of hospitals;
+39 (c) Metrics that indicate, on a cumulative basis, the practical
+40 effectiveness of the provision of alternative emergency response
+41 and referral services by the holder of the permit, including,
+42 without limitation:
+43 (1) The average amount of time that elapsed between
+44 receiving a request for emergency medical services in response to
+-
+*SB71*
+
+– 8 –
+1 a call for 911 emergency service and the arrival of emergency
+2 medical providers at the scene of the emergency;
+3 (2) The average amount of time spent on each call for 911
+4 emergency service resulting in the provision of alternative
+5 emergency response and referral services, including time spent
+6 by emergency medical providers at the scene of an emergency and
+7 transporting a patient to an alternative destination, if applicable;
+8 (3) To the extent measurable by the holder of the permit,
+9 the effect of providing alternative emergency response and referral
+10 services on:
+11 (I) The number of subsequent calls for 911 emergency
+12 service made by or on behalf of particular patients; and
+13 (II) The frequency at which a patient who receives
+14 alternative emergency response and referral services is later
+15 admitted to the emergency department of a hospital for the same
+16 condition for which the patient received those services;
+17 (4) The estimated financial effect of providing alternative
+18 emergency response and referral services; and
+19 (5) Such other metrics relating to the practical effectiveness
+20 of the provision of alternative emergency response and referral
+21 services as may be prescribed by the health authority; and
+22 (d) Such other information as prescribed by the health
+23 authority or requested by the Legislature or the Joint Interim
+24 Standing Committee on Health and Human Services.
+25 2. On or before February 1 of each year, each health
+26 authority shall:
+27 (a) Prepare a report regarding the alternative emergency
+28 response and referral services provided in the jurisdiction of the
+29 health authority during the immediately preceding year. The
+30 report must include, without limitation, a summary of:
+31 (1) The information received pursuant to subsection 1; and
+32 (2) The estimated impact of the provision of alternative
+33 emergency response and referral services on:
+34 (I) The outcomes pertaining to the health and safety of
+35 patients to whom such services were provided;
+36 (II) The overall health and health-related outcomes with
+37 respect to the communities in which such services were provided;
+38 and
+39 (III) The overall services provided to patients, including,
+40 without limitation, services provided to patients who are members
+41 of minority groups, patients in rural areas and patients in
+42 medically underserved areas of the State; and
+43 (b) Submit the report prepared pursuant to paragraph (a) to
+44 the Director of the Legislative Counsel Bureau for transmittal to
+45 the Legislature in odd-numbered years or the Joint Interim
+-
+*SB71*
+
+– 9 –
+1 Standing Committee on Health and Human Services in even-
+2 numbered years.
+3 3. As used in this section, “minority group” has the meaning
+4 ascribed to it in NRS 232.0083.
+5 Sec. 6. NRS 450B.020 is hereby amended to read as follows:
+6 450B.020 As used in this chapter, unless the context otherwise
+7 requires, the words and terms defined in NRS 450B.025 to
+8 450B.110, inclusive, and sections 2 and 3 of this act, have the
+9 meanings ascribed to them in those sections.
+10 Sec. 7. NRS 450B.0615 is hereby amended to read as follows:
+11 450B.0615 “Community paramedicine services” means
+12 services provided by an emergency medical technician, advanced
+13 emergency medical technician or paramedic to patients who do not
+14 require emergency medical transportation and provided in a manner
+15 that is integrated with the health care and social services resources
+16 available in the community. The term does not include alternative
+17 emergency response and referral services.
+18 Sec. 8. NRS 450B.100 is hereby amended to read as follows:
+19 450B.100 “Permit” means the permit issued by the health
+20 authority under the provisions of this chapter to:
+21 1. A person, agency of the State or political subdivision to own
+22 or operate an ambulance or air ambulance in the State of Nevada; or
+23 2. A fire-fighting agency to provide:
+24 (a) Medical care by emergency medical technicians, advanced
+25 emergency medical technicians or paramedics to sick or injured
+26 persons:
+27 (1) At the scene of an emergency; or
+28 (2) At the scene of an emergency and while transporting
+29 those persons to a medical facility; [and]
+30 (b) Community paramedicine services, but only if the fire-
+31 fighting agency has obtained an endorsement on the permit to
+32 provide such services pursuant to NRS 450B.1993 [.] ; and
+33 (c) Alternative emergency response and referral services, but
+34 only if the fire-fighting agency has obtained an endorsement on
+35 the permit to provide such services pursuant to section 4 of this
+36 act.
+37 Sec. 9. NRS 450B.199 is hereby amended to read as follows:
+38 450B.199 As used in this section and NRS 450B.1993 and
+39 450B.1996, and sections 4 and 5 of this act, unless the context
+40 otherwise requires, “emergency medical provider” means an
+41 emergency medical technician, advanced emergency medical
+42 technician or paramedic who is certified pursuant to this chapter.
+43 Sec. 10. NRS 450B.200 is hereby amended to read as follows:
+44 450B.200 1. The health authority may issue a permit for:
+45 (a) The operation of an ambulance or an air ambulance; or
+-
+*SB71*
+
+– 10 –
+1 (b) The operation of a vehicle of a fire-fighting agency:
+2 (1) At the scene of an emergency; [and]
+3 (2) To provide community paramedicine services, but only if
+4 the holder of the permit has obtained an endorsement on the permit
+5 to provide such services pursuant to NRS 450B.1993 [.] ; and
+6 (3) To provide alternative emergency response and referral
+7 services, but only if the holder of the permit has obtained an
+8 endorsement on the permit to provide such services pursuant to
+9 section 4 of this act.
+10 2. Each permit must be evidenced by a card issued to the
+11 holder of the permit.
+12 3. No permit may be issued unless the applicant is qualified
+13 pursuant to the regulations of the board.
+14 4. An application for a permit must be made upon forms
+15 prescribed by the board and in accordance with procedures
+16 established by the board, and must contain the following:
+17 (a) The name and address of the owner of the ambulance or air
+18 ambulance or of the fire-fighting agency;
+19 (b) The name under which the applicant is doing business or
+20 proposes to do business, if applicable;
+21 (c) A description of each ambulance, air ambulance or vehicle of
+22 a fire-fighting agency, including the make, year of manufacture and
+23 chassis number, and the color scheme, insigne, name, monogram or
+24 other distinguishing characteristics to be used to designate the
+25 applicant’s ambulance, air ambulance or vehicle;
+26 (d) The location and description of the places from which the
+27 ambulance, air ambulance or fire-fighting agency intends to operate;
+28 and
+29 (e) Such other information as the board deems reasonable and
+30 necessary to a fair determination of compliance with the provisions
+31 of this chapter.
+32 5. The board shall establish a reasonable fee for annual
+33 permits. Revenue from such fees collected by the Division must be
+34 accounted for separately and does not revert to the State General
+35 Fund at the end of any fiscal year.
+36 6. All permits expire on July 1 following the date of issue, and
+37 are renewable annually thereafter upon payment of the fee required
+38 by subsection 5 at least 30 days before the expiration date.
+39 7. The health authority shall:
+40 (a) Revoke, suspend or refuse to renew any permit issued
+41 pursuant to this section for violation of any provision of this chapter
+42 or of any regulation adopted by the board; or
+43 (b) Bring an action in any court for violation of this chapter or
+44 the regulations adopted pursuant to this chapter,
+-
+*SB71*
+
+– 11 –
+1  only after the holder of a permit is afforded an opportunity for a
+2 public hearing pursuant to regulations adopted by the board.
+3 8. The health authority may suspend a permit if the holder is
+4 using an ambulance, air ambulance or vehicle of a fire-fighting
+5 agency which does not meet the minimum requirements for
+6 equipment as established by the board pursuant to this chapter.
+7 9. In determining whether to issue a permit for the operation of
+8 an air ambulance pursuant to this section, the health authority:
+9 (a) Except as otherwise provided in paragraph (b), may consider
+10 the medical aspects of the operation of an air ambulance, including,
+11 without limitation, aspects related to patient care; and
+12 (b) Shall not consider economic factors, including, without
+13 limitation, factors related to the prices, routes or nonmedical
+14 services of an air ambulance.
+15 10. The issuance of a permit pursuant to this section or NRS
+16 450B.210 does not authorize any person or governmental entity to
+17 provide those services or to operate any ambulance, air ambulance
+18 or vehicle of a fire-fighting agency not in conformity with any
+19 ordinance or regulation enacted by any county, municipality or
+20 special purpose district.
+21 11. A permit issued pursuant to this section is valid throughout
+22 the State, whether issued by the Division or a district board of
+23 health. An ambulance, air ambulance or vehicle of a fire-fighting
+24 agency which has received a permit from the district board of health
+25 in a regulating health district is not required to obtain a permit from
+26 the Division, even if the ambulance, air ambulance or vehicle of a
+27 fire-fighting agency has routine operations outside the county.
+28 12. The Division shall maintain a central registry of all permits
+29 issued pursuant to this section, whether issued by the Division or a
+30 district board of health.
+31 13. The board shall adopt such regulations as are necessary to
+32 carry out the provisions of this section.
+33 Sec. 11. NRS 450B.240 is hereby amended to read as follows:
+34 450B.240 1. A person or governmental entity shall not
+35 engage in the operation of any ambulance or air ambulance service
+36 in this state without a currently valid permit for that service issued
+37 by the health authority.
+38 2. A fire-fighting agency shall not provide the level of medical
+39 care provided by an advanced emergency medical technician or
+40 paramedic to sick or injured persons at the scene of an emergency or
+41 while transporting those persons to a medical facility without a
+42 currently valid permit for that care issued by the health authority.
+43 3. A person or governmental entity shall not provide
+44 [community] :
+-
+*SB71*
+
+– 12 –
+1 (a) Community paramedicine services or represent, advertise or
+2 otherwise imply that it is authorized to provide community
+3 paramedicine services without a currently valid permit with an
+4 endorsement to provide community paramedicine services issued by
+5 the health authority pursuant to NRS 450B.1993.
+6 (b) Alternative emergency response and referral services or
+7 represent, advertise or otherwise imply that it is authorized to
+8 provide alternative emergency response and referral services
+9 without a currently valid permit with an endorsement to provide
+10 alternative emergency response and referral services issued by the
+11 health authority pursuant to section 4 of this act.
+12 4. Nothing in this section precludes the operation of an aircraft
+13 in this state in a manner other than as an air ambulance.
+14 Sec. 12. NRS 450B.250 is hereby amended to read as follows:
+15 450B.250 1. Except as otherwise provided in this chapter, a
+16 person shall not serve as an attendant on any ambulance or air
+17 ambulance and a firefighter shall not provide the level of medical
+18 care provided by an advanced emergency medical technician or
+19 paramedic to sick or injured persons at the scene of an emergency or
+20 while transporting those persons to a medical facility unless the
+21 person holds a currently valid license issued by the health authority
+22 under the provisions of this chapter.
+23 2. A person shall not provide [community] :
+24 (a) Community paramedicine services unless the person:
+25 [(a)] (1) Is certified as an emergency medical technician, an
+26 advanced emergency medical technician or a paramedic;
+27 [(b)] (2) Is employed by or serves as a volunteer for a person or
+28 governmental entity which has a currently valid permit with an
+29 endorsement to provide community paramedicine services issued by
+30 the health authority pursuant to NRS 450B.1993; and
+31 [(c)] (3) Meets the qualifications and has satisfied any training
+32 required by regulations adopted pursuant to NRS 450B.1993.
+33 (b) Alternative emergency response and referral services
+34 unless the person:
+35 (1) Is certified as an emergency medical technician, an
+36 advanced emergency medical technician or a paramedic;
+37 (2) Is employed by or serves as a volunteer for a person or
+38 governmental entity which has a currently valid permit with an
+39 endorsement to provide alternative emergency response and
+40 referral services issued by the health authority pursuant to section
+41 4 of this act; and
+42 (3) Meets the qualifications and has satisfied any training
+43 required by regulations adopted pursuant to section 4 of this act.
+44 Sec. 13. NRS 232.4993 is hereby amended to read as follows:
+45 232.4993 1. The Authority shall administer:
+-
+*SB71*
+
+– 13 –
+1 (a) The provisions of chapters 449, 449A, 634B, 640D, 640E,
+2 652, 695I and 695K of NRS and NRS 232.4996 to 232.49969,
+3 inclusive, 287.0402 to 287.049, inclusive, and 422.001 to 422.410,
+4 inclusive, and section 14 of this act, and 422.580, 439.258, 439.271
+5 to 439.2794, inclusive, 439.581 to 439.597, inclusive, 439.800 to
+6 439.918, inclusive, 439A.200 to 439A.290, inclusive, 439A.350
+7 to 439A.398, inclusive, 439B.600 to 439B.695, inclusive, 439B.800
+8 to 439B.875, inclusive, and 444.003 to 444.430, inclusive, and all
+9 other provisions of law relating to the functions of the divisions of
+10 the Authority; and
+11 (b) Any state program for persons with developmental
+12 disabilities established pursuant to the Developmental Disabilities
+13 Assistance and Bill of Rights Act of 2000, 42 U.S.C. §§ 15001 et
+14 seq.
+15 2. The Governor may delegate functions to the Authority other
+16 than those described in NRS 232.49903 to 232.49945, inclusive.
+17 Sec. 14. Chapter 422 of NRS is hereby amended by adding
+18 thereto a new section to read as follows:
+19 1. To the extent that federal financial participation is
+20 available, the Director shall include under Medicaid coverage for
+21 alternative emergency response and referral services provided to a
+22 recipient of Medicaid in accordance with section 4 of this act and
+23 the regulations adopted pursuant thereto.
+24 2. The Authority shall establish requirements governing the
+25 coverage described in subsection 1, including, without limitation:
+26 (a) Requirements governing the eligibility of providers of
+27 alternative emergency response and referral services for
+28 reimbursement.
+29 (b) A requirement that Medicaid reimburse each provider of
+30 alternative emergency response and referral services for the
+31 particular alternative emergency response and referral services
+32 provided to a recipient of Medicaid regardless of whether:
+33 (1) The recipient of Medicaid is transported to a medical
+34 facility, as defined in NRS 449.0151; or
+35 (2) Multiple providers of alternative emergency response
+36 and referral services respond to the call for 911 emergency service,
+37 if each such provider of alternative emergency response and
+38 referral services provides the recipient of Medicaid to whom the
+39 call pertains with distinctive and non-duplicative alternative
+40 emergency response and referral services.
+41 (c) A requirement that the coverage described in subsection 1
+42 include coverage for and distinctive requirements for
+43 reimbursement of:
+44 (1) The assessment of a recipient of Medicaid at the scene
+45 of an emergency performed by emergency medical providers
+-
+*SB71*
+
+– 14 –
+1 authorized by section 4 of this act to provide alternative emergency
+2 response and referral services;
+3 (2) The alternative emergency response and referral
+4 services provided to a recipient of Medicaid after the assessment
+5 described in subparagraph (1), including, without limitation, the
+6 transportation of the recipient of Medicaid to an alternative
+7 destination; and
+8 (3) The services of a physician, physician assistant,
+9 advanced practice registered nurse or provider of behavioral
+10 health care who coordinates the care of a recipient of Medicaid
+11 with an emergency medical provider in the course of providing
+12 alternative emergency response and referral services to the
+13 recipient of Medicaid, including, without limitation, where such
+14 coordination occurs through telehealth.
+15 (d) Separate requirements concerning the coverage required
+16 by this section:
+17 (1) For recipients of Medicaid whose care is reimbursed on
+18 a fee-for-service basis; and
+19 (2) For recipients of Medicaid who receive coverage
+20 through the Medicaid managed care program established
+21 pursuant to NRS 422.273.
+22 3. The Authority shall:
+23 (a) Apply to the Secretary of Health and Human Services for
+24 any waiver of federal law or apply for any amendment to the State
+25 Plan for Medicaid that is necessary for the Authority to receive
+26 federal funding to provide the coverage described in subsection 1.
+27 (b) Fully cooperate in good faith with the Federal Government
+28 during the application process to satisfy the requirements of the
+29 Federal Government for obtaining a waiver or amendment
+30 pursuant to paragraph (a).
+31 4. As used in this section:
+32 (a) “Alternative destination” has the meaning ascribed to it in
+33 section 2 of this act.
+34 (b) “Alternative emergency response and referral services” has
+35 the meaning ascribed to it in section 3 of this act.
+36 (c) “Emergency medical provider” has the meaning ascribed
+37 to it in NRS 450B.199.
+38 (d) “Provider of alternative emergency response and referral
+39 services” means the holder of an endorsement to provide
+40 alternative emergency response and referral services issued
+41 pursuant to section 4 of this act and the regulations adopted
+42 thereto.
+43 (e) “Telehealth” has the meaning ascribed to it in
+44 NRS 629.515.
+-
+*SB71*
+
+– 15 –
+1 Sec. 15. The provisions of NRS 218D.380 do not apply to any
+2 provision of this act which adds or revises a requirement to submit a
+3 report to the Legislature.
+4 Sec. 16. The provisions of NRS 354.599 do not apply to any
+5 additional expenses of a local government that are related to the
+6 provisions of this act.
+7 Sec. 17. 1. This section becomes effective upon passage and
+8 approval.
+9 2. Sections 1 to 16, inclusive, of this act become effective:
+10 (a) Upon passage and approval for the purpose of adopting any
+11 regulations and performing any other preparatory administrative
+12 tasks that are necessary to carry out the provisions of this act; and
+13 (b) On October 1, 2027, for all other purposes.
+H
+-
+*SB71*

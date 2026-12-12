@@ -1,0 +1,839 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 43
+ASSEMBLY BILL NO. 43–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA GAMING CONTROL BOARD)
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to gaming.
+(BDR 41-115)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to gaming; revising provisions relating to gaming
+employees; revising provisions relating to certain disputes
+involving gaming; revising provisions governing the
+acquisition or disposition of certain interests in certain
+corporations, limited-liability companies and limited
+partnerships; prohibiting a licensee from engaging in
+certain conduct in a foreign gaming operation; revising
+provisions relating to horse racing; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law: (1) prohibits a person from being employed as a gaming
+2 employee unless the person is registered as such with the Nevada Gaming Control
+3 Board; and (2) authorizes the Board to suspend or object to the registration of an
+4 applicant as a gaming employee for any cause deemed reasonable by the Board.
+5 (NRS 463.335) Section 2 of this bill authorizes the Board to suspend or object to
+6 the registration of an applicant if the applicant fails to cooperate with the Board in
+7 the application and investigation process in a truthful, timely or complete manner.
+8 Existing law requires the Board to send certain notices by mail relating to the
+9 registration of a gaming employee. (NRS 463.335) Section 2 additionally
+10 authorizes notice to be sent by electronic mail under certain circumstances.
+11 Existing law defines the term “gaming employee.” (NRS 463.0157) Section 1
+12 of this bill revises the definition of the term to include certain persons whose duties
+13 involve monitoring a licensee for compliance with: (1) the Nevada Gaming Control
+14 Act and the regulations adopted pursuant thereto; and (2) the anti-money laundering
+15 program of the licensee.
+-
+*AB43*
+
+– 2 –
+16 Existing law requires the Board, through an agent, to investigate certain
+17 disputes between a patron and a licensee involving: (1) alleged winnings, losses or
+18 other awards or distributions; or (2) the manner in which the game, tournament,
+19 contest, drawing or other activity or event was conducted. Upon the completion of
+20 the investigation, existing law requires the agent to mail a notice to the Board, the
+21 licensee and the patron of the decision of the agent regarding the dispute. (NRS
+22 463.362) Section 3 of this bill makes various changes to require the Board to
+23 provide notice of the decision of the agent to the patron, thereby removing the
+24 requirement that the agent of the Board provide such notice to the Board. Section 3
+25 also authorizes notice to be sent by electronic mail under certain circumstances.
+26 For a corporation which holds a state gaming license or which is a holding
+27 company or an intermediary company for an entity that holds a state gaming
+28 license, other than a publicly traded corporation, existing law requires prior
+29 approval by: (1) the Chair of the Board before an option to purchase any security
+30 issued by a corporation may be granted or before an existing option to acquire such
+31 a security may be sold, assigned, transferred, pledged or otherwise disposed of; and
+32 (2) the Nevada Gaming Commission before such a security may be sold, assigned,
+33 transferred, pledged or otherwise disposed of, including through the exercise of an
+34 option to purchase. (NRS 463.505, 463.510) Sections 4 and 5 of this bill revise
+35 such provisions relating to options to include a warrant or right to purchase any
+36 security issued by the corporation.
+37 For a limited partnership which holds a state gaming license or which is a
+38 holding company or an intermediary company for an entity that holds a state
+39 gaming license, existing law similarly requires prior approval relating to an option
+40 to purchase any interest in the limited partnership. (NRS 463.5665, 463.567)
+41 Sections 6 and 7 of this bill revise such provisions relating to options to include a
+42 warrant or right to purchase any interest in the limited partnership.
+43 For a limited-liability company which holds a state gaming license or which is
+44 a holding company or an intermediary company for an entity that holds a state
+45 gaming license, existing law similarly requires prior approval relating to an option
+46 to purchase any interest in the limited-liability company. (NRS 463.57325,
+47 463.5733) Sections 8 and 9 of this bill revise such provisions relating to options to
+48 include a warrant or right to purchase any interest in the limited-liability company.
+49 Existing law prohibits a licensee in a foreign gaming operation from
+50 employing, contracting with or associating with a person whom the Commission or
+51 a court in this State has found guilty of cheating or to whom the Commission has
+52 denied a gaming license or finding of suitability. (NRS 463.720) Section 10 of this
+53 bill additionally prohibits a licensee in a foreign gaming operation from employing,
+54 contracting with or associating with a person if the Commission has revoked a
+55 gaming license or finding of suitability of the person on the ground of unsuitability.
+56 Existing law requires that: (1) there must be at least three stewards to supervise
+57 each race or meeting conducted pursuant to existing law relating to horse racing;
+58 and (2) one or more of the stewards must be the official steward of the Board, with
+59 the remaining steward or stewards appointed by the licensee, subject to the
+60 approval of the Board. (NRS 466.070) Section 11 of this bill authorizes the
+61 stewards to hold a closed meeting when considering the conduct of a race meet
+62 pursuant to existing law relating to horse racing or any regulations adopted
+63 pursuant thereto.
+-
+*AB43*
+
+– 3 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 463.0157 is hereby amended to read as
+2 follows:
+3 463.0157 1. “Gaming employee” means any employee,
+4 temporary employee or other representative of an operator of a slot
+5 route, the operator of a pari-mutuel system, the operator of an inter-
+6 casino linked system or a manufacturer, distributor or disseminator,
+7 or a gaming establishment licensed to conduct any game, 16 or more
+8 slot machines, a race book, sports pool or pari-mutuel wagering,
+9 whose job duties pertain to the operation, control or outcome of any
+10 gambling game or the access, transport or review of any gaming
+11 revenue, including, without limitation:
+12 (a) Accounting or internal auditing personnel who are directly
+13 involved in any recordkeeping or the examination of records
+14 associated with revenue from gaming;
+15 (b) Compliance personnel whose duties include monitoring the
+16 activities of a licensee for compliance with:
+17 (1) The provisions of this chapter and any regulations
+18 adopted pursuant thereto; and
+19 (2) The anti-money laundering program of the licensee
+20 prescribed by 31 C.F.R. 1021.210;
+21 (c) Table games personnel;
+22 [(c)] (d) Cage and counting room personnel;
+23 [(d)] (e) Slot personnel;
+24 [(e)] (f) Keno personnel;
+25 [(f)] (g) Race book and sports pool personnel;
+26 [(g)] (h) Employees of a person required by NRS 464.010 to be
+27 registered to operate an off-track pari-mutuel system;
+28 [(h)] (i) Employees whose duties are directly involved with the
+29 manufacture, repair, sale or distribution of gaming devices,
+30 associated equipment when the employer is required by NRS
+31 463.650 to be licensed, cashless wagering systems or interactive
+32 gaming systems;
+33 [(i)] (j) Employees of operators of interactive gaming systems
+34 whose duties include the operational or supervisory control of the
+35 systems or the games that are part of the systems;
+36 [(j)] (k) Employees of operators of call centers who perform, or
+37 who supervise the performance of, the function of receiving and
+38 transmitting wagering instructions;
+39 [(k)] (l) Employees who have access to the Board’s system of
+40 records for the purpose of processing the registrations of gaming
+41 employees that a licensee is required to perform pursuant to the
+-
+*AB43*
+
+– 4 –
+1 provisions of this chapter and any regulations adopted pursuant
+2 thereto;
+3 [(l)] (m) Information technology personnel who have
+4 operational or supervisory control over information technology
+5 systems associated with any of the matters related to gaming
+6 described in this subsection;
+7 [(m)] (n) Hosts or other persons empowered to extend credit or
+8 complimentary services related to gaming;
+9 [(n)] (o) Machine mechanics;
+10 [(o)] (p) Odds makers and line setters;
+11 [(p)] (q) Security personnel;
+12 [(q)] (r) Shift or pit bosses;
+13 [(r)] (s) Shills;
+14 [(s)] (t) Supervisors or managers whose duties include the
+15 supervision of employees described in this subsection;
+16 [(t)] (u) Employees of a person required by NRS 463.160 to be
+17 licensed to operate an information service;
+18 [(u)] (v) Club venue employees; and
+19 [(v)] (w) Other persons whose duties are similar to the
+20 classifications set forth in paragraphs (a) to [(u),] (v), inclusive, as
+21 the Commission may from time to time designate by regulation.
+22 2. “Gaming employee” does not include employees whose
+23 duties do not involve gaming activities, persons engaged exclusively
+24 in preparing or serving food or beverages or persons involved
+25 primarily in the resort or hotel functions of a licensed gaming
+26 establishment.
+27 Sec. 2. NRS 463.335 is hereby amended to read as follows:
+28 463.335 1. The Legislature finds that, to protect and promote
+29 the health, safety, morals, good order and general welfare of the
+30 inhabitants of the State of Nevada and to carry out the policy
+31 declared in NRS 463.0129, it is necessary that the Board:
+32 (a) Ascertain and keep itself informed of the identity, prior
+33 activities and present location of all gaming employees in the State
+34 of Nevada; and
+35 (b) Maintain confidential records of such information.
+36 2. A person may not be employed as a gaming employee unless
+37 the person is temporarily registered or registered as a gaming
+38 employee pursuant to this section. An applicant for registration or
+39 renewal of registration as a gaming employee must file an
+40 application for registration or renewal of registration with the Board.
+41 Whenever a registered gaming employee, whose registration has not
+42 expired, has not been objected to by the Board, or has not been
+43 suspended or revoked:
+44 (a) Becomes employed as a gaming employee at another or
+45 additional gaming establishment; or
+-
+*AB43*
+
+– 5 –
+1 (b) If the registered gaming employee:
+2 (1) Is a security guard and is employed in an unarmed
+3 position, becomes employed in an armed position; or
+4 (2) Is not a security guard and becomes employed as a
+5 security guard in an unarmed or armed position,
+6  the registered gaming employee must file a change of
+7 employment notice within 10 calendar days with the Board. The
+8 application for registration and change of employment notice must
+9 be filed through the licensee for whom the applicant will commence
+10 or continue working as a gaming employee, unless otherwise filed
+11 with the Board as prescribed by regulation of the Commission.
+12 3. The Board shall prescribe the forms for the application for
+13 registration as a gaming employee and the change of employment
+14 notice.
+15 4. A complete application for registration or renewal of
+16 registration as a gaming employee or a change of employment
+17 notice received by a licensee must be submitted to the Board before
+18 the applicant may commence or continue working as a gaming
+19 employee. A licensee is not responsible for the accuracy or
+20 completeness of any application for registration or renewal of
+21 registration as a gaming employee or any change of employment
+22 notice.
+23 5. The Board shall immediately conduct an investigation of
+24 each person who files an application for registration or renewal of
+25 registration as a gaming employee to determine whether the person
+26 is eligible for registration as a gaming employee. In conducting the
+27 investigation, a complete set of the applicant’s fingerprints must be
+28 submitted to the Central Repository for Nevada Records of Criminal
+29 History for:
+30 (a) A report concerning the criminal history of the applicant; and
+31 (b) Submission to the Federal Bureau of Investigation for a
+32 report concerning the criminal history of the applicant.
+33  The investigation need not be limited solely to consideration of
+34 the results of the report concerning the criminal history of the
+35 applicant. The fee for processing an application for registration or
+36 renewal of registration as a gaming employee may be charged only
+37 to cover the actual investigative and administrative costs related to
+38 processing the application that are incurred by the Board. An
+39 applicant shall submit to the Central Repository for Nevada Records
+40 of Criminal History the fees charged by the Central Repository and
+41 the Federal Bureau of Investigation to process the fingerprints of the
+42 applicant pursuant to this subsection.
+43 6. Upon receipt of a change of employment notice, the Board
+44 may conduct any investigations of the gaming employee that the
+45 Board deems appropriate to determine whether the gaming
+-
+*AB43*
+
+– 6 –
+1 employee may remain registered as a gaming employee. The fee
+2 charged by the Board to process a change of employment notice
+3 may cover only the actual investigative and administrative costs
+4 related to processing the change of employment notice. The filing of
+5 a change of employment notice constitutes an application for
+6 registration as a gaming employee, and if the Board, after
+7 conducting its investigation, suspends or objects to the continued
+8 registration of the gaming employee, the provisions of subsections
+9 10 to 16, inclusive, apply to such suspension by or objection of the
+10 Board.
+11 7. Except as otherwise prescribed by regulation of the
+12 Commission, an applicant for registration or renewal of registration
+13 as a gaming employee is deemed temporarily registered as a gaming
+14 employee as of the date a complete application for registration or
+15 renewal of registration is submitted to the licensee for which the
+16 applicant will commence or continue working as a gaming
+17 employee. Unless objected to by the Board or suspended or revoked,
+18 the initial registration of an applicant as a gaming employee expires
+19 5 years after the date employment commences with the applicable
+20 licensee. Any subsequent renewal of registration as a gaming
+21 employee, unless objected to by the Board or suspended or revoked,
+22 expires 5 years after the expiration date of the most recent
+23 registration or renewal of registration of the gaming employee.
+24 8. If, within 120 days after receipt by the Board of a complete
+25 application for registration or renewal of registration as a gaming
+26 employee, including classifiable fingerprints, or a change of
+27 employment notice, the Board has not notified the applicable
+28 licensee of any suspension or objection, the applicant [shall be] is
+29 deemed to be registered as a gaming employee. A complete
+30 application for registration or renewal of registration as a gaming
+31 employee is composed of:
+32 (a) The fully completed form for application for registration as a
+33 gaming employee prescribed in subsection 3;
+34 (b) A complete set of the fingerprints of the applicant, unless
+35 directly forwarded electronically or by another means to the Central
+36 Repository for Nevada Records of Criminal History;
+37 (c) The fee for processing the application for registration or
+38 renewal of registration as a gaming employee prescribed by the
+39 Board pursuant to subsection 5, unless otherwise prescribed by
+40 regulation of the Commission; and
+41 (d) A completed statement as prescribed in subsections 1 and 2
+42 of NRS 463.3351.
+43  If the Board determines after receiving an application for
+44 registration or renewal of registration as a gaming employee that the
+45 application is incomplete, the Board may suspend the temporary
+-
+*AB43*
+
+– 7 –
+1 registration as a gaming employee of the applicant who filed the
+2 incomplete application. An applicant whose temporary registration
+3 is suspended shall not be eligible to work as a gaming employee
+4 until such time as the applicant files a complete application.
+5 9. A person who is temporarily registered or registered as a
+6 gaming employee is eligible for employment in any licensed gaming
+7 establishment in this State until such registration is objected to by
+8 the Board, expires or is suspended or revoked. The Commission
+9 shall adopt regulations to:
+10 (a) Establish uniform procedures for the registration of gaming
+11 employees;
+12 (b) Establish uniform criteria for objection by the Board of an
+13 application for registration; and
+14 (c) Provide for the creation and maintenance of a system of
+15 records that contain information regarding the current place of
+16 employment of each person who is registered as a gaming employee
+17 and each person whose registration as a gaming employee has
+18 expired, was objected to by the Board, or was suspended or revoked.
+19 The system of records must be accessible by:
+20 (1) Licensees for the limited purpose of complying with
+21 subsection 2; and
+22 (2) The Central Repository for Nevada Records of Criminal
+23 History for the limited purpose of complying with NRS 179D.570.
+24 10. If the Board, within the 120-day period prescribed in
+25 subsection 8, notifies:
+26 (a) The applicable licensee; and
+27 (b) The applicant,
+28  that the Board suspends or objects to the temporary registration
+29 of an applicant as a gaming employee, the licensee shall
+30 immediately terminate the applicant from employment or reassign
+31 the applicant to a position that does not require registration as a
+32 gaming employee. The notice of suspension or objection by the
+33 Board which is sent to the applicant must include a statement of the
+34 facts upon which the Board relied in making its suspension or
+35 objection.
+36 11. Any person whose application for registration or renewal of
+37 registration as a gaming employee has been suspended or objected
+38 to by the Board may, not later than 60 days after receiving notice of
+39 the suspension or objection, apply to the Board for a hearing. A
+40 failure of a person whose application has been objected to or
+41 suspended to apply for a hearing within 60 days or his or her failure
+42 to appear at a hearing of the Board conducted pursuant to this
+43 section [shall be] is deemed to be an admission that the suspension
+44 or objection is well-founded, and the failure precludes
+45 administrative or judicial review. At the hearing, the Board shall
+-
+*AB43*
+
+– 8 –
+1 take any testimony deemed necessary. After the hearing, the Board
+2 shall review the testimony taken and any other evidence and shall,
+3 within 45 days after the date of the hearing, [mail to] provide the
+4 applicant with notice of its decision sustaining or reversing the
+5 suspension or the objection to the registration of the applicant as a
+6 gaming employee.
+7 12. The Board may suspend or object to the registration of an
+8 applicant as a gaming employee for any cause deemed reasonable
+9 by the Board [. The Board may object to or suspend the registration]
+10 , including, without limitation, if the applicant has:
+11 (a) Failed to disclose or misstated information or otherwise
+12 attempted to mislead the Board with respect to any material fact
+13 contained in the application for registration as a gaming employee;
+14 (b) Knowingly failed to comply with the provisions of this
+15 chapter or chapter 463B, 464 or 465 of NRS or the regulations of
+16 the Commission at a place of previous employment;
+17 (c) Committed, attempted or conspired to commit any crime of
+18 moral turpitude, embezzlement, larceny or theft or any violation of
+19 any law pertaining to gaming, or any crime which is inimical to the
+20 declared policy of this State concerning gaming;
+21 (d) Committed, attempted or conspired to commit a crime which
+22 is a felony or gross misdemeanor in this State or an offense in
+23 another state or jurisdiction which would be a felony or gross
+24 misdemeanor if committed in this State and which relates to the
+25 applicant’s suitability or qualifications to work as a gaming
+26 employee;
+27 (e) Been identified in the published reports of any federal or
+28 state legislative or executive body as being a member or associate of
+29 organized crime, or as being of notorious and unsavory reputation;
+30 (f) Been placed and remains in the constructive custody of any
+31 federal, state or municipal law enforcement authority; [or]
+32 (g) Had registration as a gaming employee revoked or
+33 committed any act which is a ground for the revocation of
+34 registration as a gaming employee or would have been a ground for
+35 revoking registration as a gaming employee if the applicant had then
+36 been registered as a gaming employee [.] ; or
+37 (h) Failed to cooperate with the Board in the application and
+38 investigation process in a truthful, timely or complete manner,
+39 including, without limitation, a failure to:
+40 (1) Respond to any inquiries made by the Board; or
+41 (2) Provide any additional information or documentation as
+42 requested by the Board.
+43  If the Board registers or does not suspend or object to the
+44 registration of an applicant as a gaming employee, it may specially
+45 limit the period for which the registration is valid, limit the job
+-
+*AB43*
+
+– 9 –
+1 classifications for which the registered gaming employee may be
+2 employed and establish such individual conditions for the renewal
+3 and effectiveness of the registration as the Board deems appropriate,
+4 including required submission to unscheduled tests for the presence
+5 of alcohol or controlled substances. If a gaming employee fails to
+6 comply with any limitation or condition placed on the effectiveness
+7 of the gaming employee’s registration as a gaming employee,
+8 notwithstanding any other provision of this section, the Board may
+9 object to the gaming employee’s registration. If the Board objects to
+10 the gaming employee’s registration, the provisions regarding the
+11 continued effectiveness of the registration and the review of the
+12 objection set forth in subsections 10 to 16, inclusive, apply,
+13 including, without limitation, the requirement to notify the
+14 applicable licensee about the objection.
+15 13. Any applicant aggrieved by the decision of the Board may,
+16 within 15 days after the announcement of the decision, apply in
+17 writing to the Commission for review of the decision. Review is
+18 limited to the record of the proceedings before the Board. The
+19 Commission may sustain, modify or reverse the Board’s decision.
+20 The decision of the Commission is subject to judicial review
+21 pursuant to NRS 463.315 to 463.318, inclusive.
+22 14. The Chair of the Board may designate a member of the
+23 Board or the Board may appoint a hearing examiner and authorize
+24 that person to perform on behalf of the Board any of the following
+25 functions required of the Board by this section concerning the
+26 registration or renewal of registration of gaming employees:
+27 (a) Conducting a hearing and taking testimony;
+28 (b) Reviewing the testimony and evidence presented at the
+29 hearing;
+30 (c) Making a recommendation to the Board based upon the
+31 testimony and evidence or rendering a decision on behalf of the
+32 Board to sustain or reverse the suspension of or the objection to
+33 the registration of an applicant as a gaming employee; and
+34 (d) Notifying the applicant of the decision.
+35 15. Notice by the Board as provided pursuant to subsections 1
+36 to 14, inclusive, is sufficient if it is sent to an electronic mail
+37 address provided by the applicant for such purpose or mailed to
+38 the [applicant’s] last known address of the applicant as indicated on
+39 the application for registration as a gaming employee or the record
+40 of the hearing, as [the case may be. The] applicable. If the notice is
+41 provided by electronic mail, the notice is deemed to have been
+42 received by the applicant on the date the electronic mail was sent
+43 by the Board. If the notice is provided by mail, the date of mailing
+44 may be proven by a certificate signed by an officer or employee of
+45 the Board which specifies the time the notice was mailed [. The] ,
+-
+*AB43*
+
+– 10 –
+1 and the notice [shall be] is deemed to have been received by the
+2 applicant 5 days after it is deposited with the United States Postal
+3 Service with the postage thereon prepaid.
+4 16. Except as otherwise provided in this subsection, all records
+5 acquired or compiled by the Board or Commission relating to any
+6 application made pursuant to this section, all lists of persons
+7 registered as gaming employees, all lists of persons suspended or
+8 objected to by the Board and all records of the names or identity of
+9 persons engaged in the gaming industry in this State are confidential
+10 and must not be disclosed except in the proper administration of this
+11 chapter or to an authorized law enforcement agency. Upon receipt of
+12 a request from the Division of Social Services of the Department of
+13 Human Services pursuant to NRS 425.400 for information relating
+14 to a specific person who has applied for registration as a gaming
+15 employee or is registered as a gaming employee, the Board shall
+16 disclose to the Division the person’s social security number,
+17 residential address and current employer as that information is listed
+18 in the files and records of the Board. Any record of the Board or
+19 Commission which shows that the applicant has been convicted of a
+20 crime in another state must show whether the crime was a
+21 misdemeanor, gross misdemeanor, felony or other class of crime as
+22 classified by the state in which the crime was committed. In a
+23 disclosure of the conviction, reference to the classification of the
+24 crime must be based on the classification in the state where it was
+25 committed.
+26 17. If the Central Repository for Nevada Records of Criminal
+27 History, in accordance with the provisions of NRS 179D.570,
+28 provides the Board with the name and other identifying information
+29 of a registered gaming employee who is not in compliance with the
+30 provisions of chapter 179D of NRS, the Board shall notify the
+31 person that, unless the person provides the Board with verifiable
+32 documentation confirming that the person is currently in compliance
+33 with the provisions of chapter 179D of NRS within 15 days after
+34 receipt of such notice, the Board shall, notwithstanding any other
+35 provisions of this section, conduct a hearing for the purpose of
+36 determining whether the registration of the person as a gaming
+37 employee must be suspended for noncompliance with the provisions
+38 of chapter 179D of NRS.
+39 18. Notwithstanding any other provisions of this section, if a
+40 person notified by the Board pursuant to subsection 17 does not
+41 provide the Board, within the 15 days prescribed therein, with
+42 verifiable documentation establishing that the person is currently in
+43 compliance with the provisions of chapter 179D of NRS, the Chair
+44 of the Board shall, within 10 days thereof, appoint a hearing
+45 examiner to conduct a hearing to determine whether the person is, in
+-
+*AB43*
+
+– 11 –
+1 fact, not in compliance with the provisions of chapter 179D of NRS.
+2 The hearing examiner shall, within 5 days after the date the hearing
+3 examiner is appointed by the Chair, notify the person of the date of
+4 the hearing. The hearing must be held within 20 days after the date
+5 on which the hearing examiner is appointed by the Chair, unless
+6 administratively extended by the Chair for good cause. At the
+7 hearing, the hearing examiner may take any testimony deemed
+8 necessary and shall render a decision sustaining or reversing the
+9 findings of the Central Repository for Nevada Records of Criminal
+10 History. The hearing examiner shall notify the person of the hearing
+11 examiner’s decision within 5 days after the date on which the
+12 decision is rendered. A failure of a person to appear at a hearing
+13 conducted pursuant to this subsection is deemed to be an admission
+14 that the findings of the hearing examiner are well-founded.
+15 19. If, after conducting the hearing prescribed in subsection 18,
+16 the hearing examiner renders a decision that the person who is the
+17 subject of the hearing:
+18 (a) Is not in compliance with the provisions of chapter 179D of
+19 NRS, the Board shall, notwithstanding any other provisions of this
+20 section:
+21 (1) Suspend the registration of the person as a gaming
+22 employee;
+23 (2) Notify the person to contact the Central Repository for
+24 Nevada Records of Criminal History to determine the actions that
+25 the person must take to be in compliance with the provisions of
+26 chapter 179D of NRS; and
+27 (3) Notify the licensee for which the person is employed as a
+28 gaming employee, in the manner prescribed in subsection 20, that
+29 the Board has suspended the registration of the person as a gaming
+30 employee and that the licensee must immediately terminate the
+31 person from employment or reassign the person to a position that
+32 does not require registration as a gaming employee.
+33 (b) Is in compliance with the provisions of chapter 179D of
+34 NRS, the Board shall notify the person and the Central Repository
+35 for Nevada Records of Criminal History, in the manner prescribed
+36 in subsection 20, of the findings of the hearing examiner.
+37 20. Notice as provided pursuant to subsections 17, 18 and 19 is
+38 sufficient if it is sent to an electronic mail address provided by the
+39 person for such purpose or mailed to the [person’s] last known
+40 address of the person as indicated on the most recent application for
+41 registration as a gaming employee or the record of the hearing, or to
+42 the person at [his or her] the place of gaming employment [. The] of
+43 the person. If the notice is provided by electronic mail, the notice
+44 is deemed to have been received by the person on the date the
+45 electronic mail was sent by the Board. If the notice is provided by
+-
+*AB43*
+
+– 12 –
+1 mail, the date of mailing may be proven by a certificate signed by
+2 an officer or employee of the Board which specifies the time the
+3 notice was mailed [. The] , and the notice [shall be] is deemed to
+4 have been received by the [applicant] person 5 days after it is
+5 deposited with the United States Postal Service with the postage
+6 thereon prepaid.
+7 21. The Board shall remove a suspension entered in accordance
+8 with subsection 19 and reinstate the registration of a person as a
+9 gaming employee upon receipt of verifiable documentation
+10 confirming that the person is currently in compliance with the
+11 provisions of chapter 179D of NRS.
+12 Sec. 3. NRS 463.362 is hereby amended to read as follows:
+13 463.362 1. Whenever a patron and a licensee, or any person
+14 acting on behalf of or in conjunction with a licensee, have any
+15 dispute which cannot be resolved to the satisfaction of the patron
+16 and which involves:
+17 (a) Alleged winnings, alleged losses or the award or distribution
+18 of cash, prizes, benefits, tickets or any other item or items in a game,
+19 tournament, contest, drawing, promotion or similar activity or event;
+20 or
+21 (b) The manner in which a game, tournament, contest, drawing,
+22 promotion or similar activity or event is conducted,
+23  the licensee is responsible for notifying the Board or patron in
+24 accordance with the provisions of subsection 2, regardless of
+25 whether the licensee is directly or indirectly involved in the dispute.
+26 2. Whenever a dispute described in subsection 1 involves:
+27 (a) At least $500, the licensee shall immediately notify the
+28 Board; or
+29 (b) Less than $500, the licensee shall notify the patron of the
+30 patron’s right to request that the Board conduct an investigation.
+31 3. Upon being notified of a dispute, the Board, through an
+32 agent, shall conduct whatever investigation it deems necessary and
+33 shall determine whether payment should be made. The [agent of the]
+34 Board shall [mail written] provide notice to [the Board,] the licensee
+35 and the patron of the agent’s decision resolving the dispute within
+36 45 days after the date the Board first receives notification from the
+37 licensee or a request to conduct an investigation from the patron.
+38 The failure of the [agent to mail] Board to provide notice of the
+39 [agent’s] decision of the agent within the time required by this
+40 subsection does not divest the Board of its exclusive jurisdiction
+41 over the dispute.
+42 4. Failure of the licensee to notify the Board or patron as
+43 provided in subsection 2 is grounds for disciplinary action pursuant
+44 to NRS 463.310 to 463.3145, inclusive.
+-
+*AB43*
+
+– 13 –
+1 5. The decision of the agent of the Board is effective on the
+2 date the aggrieved party receives notice of the decision. Notice of
+3 the decision [shall be] is deemed sufficient if it is sent to an
+4 electronic mail address provided for such purpose or mailed to the
+5 last known address of the licensee and patron. [The] If the notice is
+6 provided by electronic mail, the notice is deemed to have been
+7 received by the licensee or patron on the date the electronic mail
+8 was sent by the Board. If the notice is provided by mail, the date of
+9 mailing may be proven by a certificate signed by an officer or
+10 employee of the Board which specifies the time the notice was
+11 mailed [. The] , and the notice [shall be] is deemed to have been
+12 received by the licensee or the patron 5 days after it is deposited
+13 with the United States Postal Service with the postage thereon
+14 prepaid.
+15 Sec. 4. NRS 463.505 is hereby amended to read as follows:
+16 463.505 1. The purported granting of an option , warrant or
+17 right to purchase any security issued by a corporation, other than a
+18 publicly traded corporation, which holds a state gaming license or
+19 which is a holding company or an intermediary company for an
+20 entity that holds a state gaming license or the purported sale,
+21 assignment, transfer, pledge or other disposition of an existing
+22 option , warrant or right to acquire such a security is void unless
+23 administratively approved in advance by the Chair of the Board.
+24 2. A request for administrative approval pursuant to subsection
+25 1 must:
+26 (a) Be made on forms approved by the Chair of the Board; and
+27 (b) To the extent consistent with this section, be considered in
+28 all respects as an application.
+29 3. The Chair of the Board may refer a request for
+30 administrative approval to the Board and Commission for
+31 consideration or deny the request for administrative approval for any
+32 reasonable cause. A denial may be submitted for review by the
+33 Board and Commission in the manner set forth by the regulations of
+34 the Commission pertaining to the review of administrative approval
+35 decisions.
+36 4. The Commission, upon recommendation by the Board, may
+37 require a person to apply for a finding of suitability to hold an
+38 option , warrant or right to purchase such a security.
+39 Sec. 5. NRS 463.510 is hereby amended to read as follows:
+40 463.510 1. The purported sale, assignment, transfer, pledge,
+41 exercise of an option , warrant or right to purchase , or other
+42 disposition of any security issued by a corporation, other than a
+43 publicly traded corporation, which holds a state gaming license or
+44 which is a holding company or an intermediary company for an
+-
+*AB43*
+
+– 14 –
+1 entity that holds a state gaming license is void unless approved in
+2 advance by the Commission.
+3 2. If at any time the Commission finds that an individual owner
+4 of any such security is unsuitable to continue as a gaming licensee
+5 in this State, the owner shall immediately offer the security to the
+6 issuing corporation for purchase. The corporation shall purchase the
+7 security so offered, for cash at fair market value, within 10 days
+8 after the date of the offer.
+9 3. Beginning upon the date when the Commission serves notice
+10 of a determination of unsuitability pursuant to subsection 2 upon the
+11 corporation, it is unlawful for the unsuitable owner:
+12 (a) To receive any dividend or interest upon any such security;
+13 (b) To exercise, directly or through any trustee or nominee, any
+14 voting right conferred by such security; or
+15 (c) To receive any remuneration in any form from the
+16 corporation, for services rendered or otherwise.
+17 4. Every security issued by a corporation, other than a publicly
+18 traded corporation, which holds a state gaming license must bear a
+19 statement, on both sides of the certificate evidencing the security, of
+20 the restrictions imposed by this section.
+21 Sec. 6. NRS 463.5665 is hereby amended to read as follows:
+22 463.5665 1. The purported granting of an option , warrant or
+23 right to purchase any interest in a limited partnership which holds a
+24 state gaming license or which is a holding company or an
+25 intermediary company for an entity that holds a state gaming license
+26 or the purported sale, assignment, transfer, pledge or other
+27 disposition of an existing option , warrant or right to acquire such
+28 an interest is void unless administratively approved in advance by
+29 the Chair of the Board.
+30 2. A request for administrative approval pursuant to subsection
+31 1 must:
+32 (a) Be made on forms approved by the Chair of the Board; and
+33 (b) To the extent consistent with this section, be considered in
+34 all respects as an application.
+35 3. The Chair of the Board may refer a request for
+36 administrative approval to the Board and Commission for
+37 consideration or deny the request for administrative approval for any
+38 reasonable cause. A denial may be submitted for review by the
+39 Board and Commission in the manner set forth by the regulations of
+40 the Commission pertaining to the review of administrative approval
+41 decisions.
+42 4. The Commission, upon recommendation by the Board, may
+43 require a person to apply for a finding of suitability to hold an
+44 option , warrant or right to purchase such an interest.
+-
+*AB43*
+
+– 15 –
+1 Sec. 7. NRS 463.567 is hereby amended to read as follows:
+2 463.567 1. The purported sale, assignment, transfer, pledge,
+3 exercise of an option , warrant or right to purchase, or other
+4 disposition of any interest in a limited partnership which holds a
+5 state gaming license or which is a holding company or an
+6 intermediary company for an entity that holds a state gaming license
+7 is void unless approved in advance by the Commission.
+8 2. If at any time the Commission finds that an individual owner
+9 of any such interest is unsuitable to hold that interest, the
+10 Commission shall immediately notify the limited partnership of that
+11 fact. The limited partnership shall, within 10 days after the date that
+12 it receives the notice from the Commission, return to the unsuitable
+13 owner, in cash, the amount of the unsuitable owner’s capital account
+14 as reflected on the books of the partnership.
+15 3. Beginning on the date when the Commission serves notice
+16 of a determination of unsuitability pursuant to subsection 2 upon the
+17 limited partnership, it is unlawful for the unsuitable owner:
+18 (a) To receive any share of the profits or interest upon any
+19 limited partnership interest;
+20 (b) To exercise, directly or through any trustee or nominee, any
+21 voting right conferred by such interest; or
+22 (c) To receive any remuneration in any form from the limited
+23 partnership, for services rendered or otherwise.
+24 4. The certificate of limited partnership of any limited
+25 partnership holding a state gaming license must contain a statement
+26 of the restrictions imposed by this section.
+27 Sec. 8. NRS 463.57325 is hereby amended to read as follows:
+28 463.57325 1. The purported granting of an option , warrant
+29 or right to purchase any interest in a limited-liability company
+30 which holds a state gaming license or which is a holding company
+31 or an intermediary company for an entity that holds a state gaming
+32 license or the purported sale, assignment, transfer, pledge or other
+33 disposition of an existing option , warrant or right to acquire such
+34 an interest is void unless administratively approved in advance by
+35 the Chair of the Board.
+36 2. A request for administrative approval pursuant to subsection
+37 1 must:
+38 (a) Be made on forms approved by the Chair of the Board; and
+39 (b) To the extent consistent with this section, be considered in
+40 all respects as an application.
+41 3. The Chair of the Board may refer a request for
+42 administrative approval to the Board and Commission for
+43 consideration or deny the request for administrative approval for any
+44 reasonable cause. A denial may be submitted for review by the
+45 Board and Commission in the manner set forth by the regulations of
+-
+*AB43*
+
+– 16 –
+1 the Commission pertaining to the review of administrative approval
+2 decisions.
+3 4. The Commission, upon recommendation by the Board, may
+4 require a person to apply for a finding of suitability to hold an
+5 option , warrant or right to purchase such an interest.
+6 Sec. 9. NRS 463.5733 is hereby amended to read as follows:
+7 463.5733 1. The purported sale, assignment, transfer, pledge,
+8 exercise of an option , warrant or right to purchase, or other
+9 disposition of any interest in a limited-liability company which
+10 holds a state gaming license or which is a holding company or an
+11 intermediary company for an entity that holds a state gaming license
+12 is void unless approved in advance by the Commission.
+13 2. If at any time the Commission finds that a member is
+14 unsuitable to hold an interest in a limited-liability company, the
+15 Commission shall immediately notify the limited-liability company
+16 of that fact. The limited-liability company shall, within 10 days after
+17 it receives the notice from the Commission, return to the member, in
+18 cash, the amount of the member’s capital account as reflected on the
+19 books of the company.
+20 3. Except as otherwise provided in subsection 2, beginning on
+21 the date when the Commission serves notice of a determination of
+22 unsuitability pursuant to subsection 2 upon the limited-liability
+23 company, it is unlawful for the unsuitable member:
+24 (a) To receive any share of the distribution of profits of the
+25 limited-liability company or any payments upon dissolution of the
+26 company;
+27 (b) To exercise any voting right conferred by the member’s
+28 interest in the limited-liability company;
+29 (c) To participate in the management of the limited-liability
+30 company; or
+31 (d) To receive any remuneration in any form from the limited-
+32 liability company, for services rendered or otherwise.
+33 4. The articles of organization of any limited-liability company
+34 holding a state gaming license must contain a statement of the
+35 restrictions imposed by this section.
+36 Sec. 10. NRS 463.720 is hereby amended to read as follows:
+37 463.720 A licensee shall not, in a foreign gaming operation,
+38 knowingly:
+39 1. Violate a foreign, federal, tribal, state, county, city or
+40 township law, regulation, ordinance or rule, or any equivalent
+41 thereof, concerning the conduct of gaming;
+42 2. Fail to conduct the operation in accordance with the
+43 standards of honesty and integrity required for gaming in this State;
+44 3. Engage in an activity or enter into an association that is
+45 unsuitable for a licensee because it:
+-
+*AB43*
+
+– 17 –
+1 (a) Poses an unreasonable threat to the control of gaming in this
+2 State;
+3 (b) Reflects or tends to reflect discredit or disrepute upon this
+4 State or gaming in this State; or
+5 (c) Is contrary to the public policy of this State concerning
+6 gaming;
+7 4. Engage in an activity or enter into an association that
+8 interferes with the ability of this State to collect all license fees
+9 imposed by this chapter; or
+10 5. Employ, contract with or associate with a person [whom the]
+11 if:
+12 (a) The Commission or a court in this State has found the
+13 person guilty of cheating [or to whom the] ;
+14 (b) The Commission has denied a gaming license [,] or finding
+15 of suitability [,] to the person on the ground of unsuitability [.] ; or
+16 (c) The Commission has revoked a gaming license or finding
+17 of suitability of the person on the ground of unsuitability.
+18 Sec. 11. NRS 466.070 is hereby amended to read as follows:
+19 466.070 1. The Board is authorized:
+20 (a) To employ at reasonable compensation a reasonable number
+21 of inspectors, judges, guards, experts, scientists, auditors,
+22 veterinarians and other employees or agents deemed by the Board to
+23 be essential at or in connection with any race meeting to the best
+24 interests of racing.
+25 (b) To maintain a testing laboratory and to purchase supplies
+26 and equipment for and in connection with the laboratory or other
+27 test or testing processes.
+28 (c) To lease suitable premises for photography control.
+29 2. At any race meeting all officials, as this term is customarily
+30 understood in racing, including, without limitation, placing judges,
+31 patrol judges, clerks of the scales, starters and assistants,
+32 handicappers, timers, paddock judges, racing secretaries and clerks
+33 of the course, must be employed and paid by the licensee
+34 conducting the race meeting, but approved by the Board.
+35 3. There must be at least three stewards to supervise each race
+36 or meeting conducted pursuant to the provisions of this chapter. One
+37 or more of the stewards must be the official steward of the Board,
+38 and the remaining steward or stewards must be appointed by the
+39 licensee, subject to the approval of the Board. The stewards shall
+40 exercise such powers and perform such duties at each race meeting
+41 as may be prescribed by the regulations of the Commission. The
+42 stewards may hold a closed meeting when considering the conduct
+43 of a race meet pursuant to this chapter or any regulation adopted
+44 pursuant thereto.
+-
+*AB43*
+
+– 18 –
+1 4. The Board may delegate any of the powers and duties
+2 assigned to it by this section for a particular race meeting to the state
+3 fair association, agricultural society, county fair and recreation
+4 board or other association to which state or county aid is given,
+5 which is conducting the race meeting.
+H
+-
+*AB43*

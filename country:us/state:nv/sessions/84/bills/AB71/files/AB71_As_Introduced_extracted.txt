@@ -1,0 +1,657 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 71
+ASSEMBLY BILL NO. 71–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE OFFICE OF HISTORIC PRESERVATION
+OF THE STATE DEPARTMENT OF
+CONSERVATION AND NATURAL RESOURCES)
+PREFILED NOVEMBER 17, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to Indian affairs.
+(BDR 18-172)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to historic preservation; transferring certain duties,
+responsibilities and authorities concerning the
+preservation of certain prehistoric native Indian human
+remains, funerary objects and Indian burial sites and
+certain remains and artifacts found on such sites to the
+Department of Native American Affairs; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires all departments, commissions, boards and other agencies
+2 of the State and its political subdivisions to cooperate with the Office of Historic
+3 Preservation of the State Department of Conservation and Natural Resources in
+4 order to salvage or preserve historic, prehistoric or paleoenvironmental evidence
+5 located on property owned or controlled by the Federal Government and the
+6 government of this State. Existing law further requires any agency of the State or its
+7 political subdivisions to notify the Office: (1) if, in preparing to excavate or
+8 perform work on such public property, the excavation or work may endanger
+9 historic, prehistoric or paleoenvironmental evidence on the site; or (2) when any
+10 artifact, site or other historic or prehistoric evidence is discovered in the course of
+11 the excavation or work. If the Office receives such a notification that concerns the
+12 potential endangerment of or the discovery of prehistoric native Indian human
+13 remains or a funerary object, existing law: (1) requires the Office to notify and
+14 initiate consultation with any Indian tribe that has certain connections to or
+-
+*AB71*
+
+– 2 –
+15 relationships with the relevant prehistoric native Indian human remains or funerary
+16 object; and (2) prescribes the process for such notification and consultation. (NRS
+17 383.121) Sections 2 and 7 of this bill transfer from the Office to the Department of
+18 Native American Affairs the duties to: (1) preserve prehistoric native Indian human
+19 remains and funerary objects located on public property; and (2) notify and initiate
+20 consultation with Indian tribes upon receiving a notification of the potential
+21 endangerment of or the discovery of prehistoric native Indian remains or a funerary
+22 object. Accordingly, section 2: (1) requires all state entities to cooperate with the
+23 Department to salvage or preserve prehistoric native Indian human remains and
+24 funerary objects located on public property; (2) requires an agency or contractor,
+25 with respect to excavation or work performed on public property, to notify the
+26 Department, rather than the Office, of the potential endangerment of or the
+27 discovery of prehistoric native Indian remains or a funerary object; and (3) transfers
+28 from the Office to the Department the requirement to respond to such a notification,
+29 by notifying and initiating consultation with affected Indian tribes to develop a
+30 resolution for the affected property.
+31 Existing law requires the Office to take certain actions with respect to the
+32 preservation and protection of Indian burial sites and certain artifacts and human
+33 remains associated with such sites. Specifically, existing law requires the Office to:
+34 (1) assist interested landowners in contacting the Indian tribe with the closest
+35 cultural affiliation to any artifacts and human remains associated with an Indian
+36 burial site; (2) mediate disputes arising between a landowner and an Indian tribe
+37 regarding an Indian burial site; (3) upon receiving a report of the discovery of a
+38 previously unreported Indian burial site or an inadvertent disturbance to an Indian
+39 burial site, notify any Indian tribe with certain affiliations or relationships to the site
+40 for the purpose of facilitating consultation with the Indian tribe which has the
+41 closest cultural affiliation with the site, as determined by the Office; and (4) in
+42 performing those duties, generally endeavor to protect Indian burial sites and any
+43 associated artifacts and human remains from excavation, vandalism and
+44 destruction. (NRS 383.150-383.190) Sections 9-13 of this bill transfer these duties,
+45 responsibilities and authorities from the Office to the Department.
+46 Sections 3 and 14 of this bill transfer from the Office to the Department the
+47 duty to adopt regulations necessary to carry out the duties and responsibilities
+48 transferred by this bill to the Department, including regulations that establish a
+49 process for the repatriation of human remains and artifacts found on an Indian
+50 burial site. Section 6 of this bill makes a conforming change to reflect that the duty
+51 to adopt such regulations has been transferred from the Office to the Department.
+52 Section 8 of this bill makes conforming changes to update certain references to
+53 reflect the transfer of the duties set forth in sections 2, 3 and 9-13 from the Office
+54 to the Department.
+55 Sections 15 and 16 of this bill make other conforming changes relating to the
+56 applicability of certain provisions of existing law.
+57 Section 19 of this bill requires the Legislative Counsel, when preparing the
+58 next reprint of the Nevada Revised Statutes, to move the provisions governing the
+59 protection of Indian burial sites, the authorities and duties under which are
+60 transferred by sections 9-13 from the Office to the Department, to an existing
+61 chapter of the Nevada Revised Statutes governing Indian affairs. (Chapter 233A of
+62 NRS) Section 4 of this bill makes a conforming change to apply the definitions
+63 applicable to the chapter of NRS governing Indian affairs to the provisions required
+64 by section 19 to be transferred into that chapter of NRS. Section 5 of this bill
+65 makes a conforming change to eliminate a reference that is no longer necessary
+66 because of the transfer of those provisions. Section 9 makes conforming changes so
+67 that certain definitions remain applicable to the provisions that section 19 requires
+68 to be transferred after the transfer is completed.
+-
+*AB71*
+
+– 3 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 233A of NRS is hereby amended by
+2 adding thereto the provisions set forth as sections 2 and 3 of this act.
+3 Sec. 2. 1. All departments, commissions, boards and other
+4 agencies of the State and its political subdivisions shall cooperate
+5 with the Department in order to salvage or preserve prehistoric
+6 native Indian human remains or funerary objects located on
+7 property owned or controlled by the United States, the State of
+8 Nevada or its political subdivisions. The Department shall consult
+9 with Indian tribes to salvage or preserve prehistoric native Indian
+10 human remains or funerary objects located on such property.
+11 2. Except as otherwise provided in subsection 10, when any
+12 agency of the State or its political subdivisions is preparing or has
+13 contracted to excavate or perform work of any kind on property
+14 owned or controlled by the United States, the State of Nevada or
+15 its political subdivisions which may endanger prehistoric native
+16 Indian remains or a funerary object found on the property, or
+17 when prehistoric native Indian human remains or a funerary
+18 object is discovered in the course of such excavation or work, the
+19 agency or the contractor hired by the agency shall notify the
+20 Department.
+21 3. Upon receiving notice pursuant to subsection 2 of the
+22 potential endangerment of or the discovery of prehistoric native
+23 Indian human remains or a funerary object, the Department shall
+24 immediately notify, in writing, and initiate consultation with any
+25 Indian tribe:
+26 (a) Who is or is likely to be culturally affiliated with the
+27 prehistoric native Indian human remains or funerary object;
+28 (b) On whose aboriginal lands the prehistoric native Indian
+29 human remains or funerary object was discovered; or
+30 (c) Who is reasonably known to have a direct cultural
+31 relationship to the prehistoric native Indian human remains or
+32 funerary object.
+33 4. The written notice given pursuant to subsection 3 must
+34 include a proposed time and place for the consultation with the
+35 Department.
+36 5. Except as otherwise provided in subsection 6, within 10
+37 days after the notice is given by the Department, the Department
+38 shall consult with the Indian tribe which has the closest cultural
+39 affiliation to the prehistoric native Indian human remains or
+40 funerary object, as determined by the Department.
+41 6. Failure of an Indian tribe to respond within 10 days after
+42 notice has been given to the Indian tribe pursuant to subsection 3
+-
+*AB71*
+
+– 4 –
+1 shall be deemed a waiver of the requirement for consultation with
+2 the Indian tribe.
+3 7. After the period for consultation described in subsection 5,
+4 the Department shall, to the fullest extent practicable, within the
+5 appropriations available to the agency of the State or its political
+6 subdivision described in subsection 2, develop a resolution for the
+7 affected property that is consistent with the standard of
+8 preservation described in the Secretary of the Interior’s Standards
+9 and Guidelines for Archeology and Historic Preservation as set
+10 forth in 48 Federal Register 44716 on September 29, 1983, and
+11 any amendments thereto.
+12 8. The provisions of this section must be made known to all
+13 private contractors performing such excavation or work for any
+14 agency of the State or its political subdivisions.
+15 9. The provisions of subsections 3 to 7, inclusive, do not apply
+16 to an agency of the State or its political subdivisions if the
+17 preparation or contract to excavate or perform work described in
+18 subsection 2 is subject to an existing agreement with:
+19 (a) The closest culturally affiliated Indian tribe that relates to
+20 the discovery of prehistoric native Indian human remains or a
+21 funerary object; or
+22 (b) A federal agency that was executed pursuant to federal law
+23 and that relates to the discovery of prehistoric native Indian
+24 human remains or a funerary object.
+25 10. The requirements set forth in NRS 383.160 to 383.180,
+26 inclusive, apply if an Indian burial site is disturbed.
+27 Sec. 3. The Department shall adopt regulations as necessary
+28 to carry out the provisions of NRS 383.123 and 383.150 to
+29 383.190, inclusive, and sections 2 and 3 of this act, including,
+30 without limitation, regulations which set forth the process for
+31 repatriation of native Indian human remains and artifacts. The
+32 regulations must be developed in consultation with Indian tribes
+33 and incorporate the values, beliefs and traditions of the Indian
+34 tribes as determined and conveyed by the members of the Indian
+35 tribes during the consultation with the Department.
+36 Sec. 4. NRS 233A.001 is hereby amended to read as follows:
+37 233A.001 As used in this chapter [:] and NRS 383.123 and
+38 383.150 to 383.190, inclusive, and sections 2 and 3 of this act:
+39 1. “Commission” means the Nevada Indian Commission.
+40 2. “Commissioner” means a commissioner of the Nevada
+41 Indian Commission.
+42 3. “Department” means the Department of Native American
+43 Affairs.
+44 4. “Executive Director” means the Executive Director of the
+45 Department.
+-
+*AB71*
+
+– 5 –
+1 5. “Museum” means the Stewart Indian School Cultural Center
+2 and Museum established pursuant to NRS 233A.1041.
+3 Sec. 5. NRS 233A.1011 is hereby amended to read as follows:
+4 233A.1011 The Department may:
+5 1. Appoint advisory committees whenever necessary or
+6 appropriate to assist and advise the Department in the performance
+7 of its duties and responsibilities under this chapter.
+8 2. Negotiate and contract with such other agencies, public or
+9 private, as it deems necessary or appropriate for such services,
+10 facilities, studies and reports to the Department as will best enable it
+11 to carry out the purposes for which it is created.
+12 3. Cooperate with and secure the cooperation of state, county,
+13 city and other agencies, including Indian tribes, bands, colonies and
+14 groups and intertribal organizations in connection with the study or
+15 investigation of any matter within the scope of this chapter . [or
+16 NRS 383.150 to 383.190, inclusive.]
+17 4. Provide any information or assistance requested by the
+18 Department of Wildlife pursuant to NRS 502.280.
+19 Sec. 6. NRS 383.021 is hereby amended to read as follows:
+20 383.021 1. The Office of Historic Preservation is hereby
+21 created.
+22 2. The Office shall:
+23 (a) Encourage, plan and coordinate historic preservation and
+24 archeological activities within the State, including programs to
+25 survey, record, study and preserve or salvage cultural resources.
+26 (b) [Carry out the provisions of NRS 383.440.
+27 (c)] Compile and maintain an inventory of cultural resources in
+28 Nevada deemed significant by the Administrator.
+29 [(d)] (c) Designate repositories for the materials that comprise
+30 the inventory.
+31 [(e)] (d) Provide staff assistance to the Commission.
+32 [(f)] (e) Assist the State Public Works Division of the
+33 Department of Administration in conducting the evaluation required
+34 by NRS 701B.925 with respect to a building that is at least 50 years
+35 old, including, without limitation, making a recommendation
+36 regarding the use of an alternative to window replacement based
+37 upon whether the use of the alternative is consistent with the goal of
+38 historic preservation.
+39 3. An Indian tribe may be designated as a repository to receive
+40 prehistoric native Indian human remains or funerary objects
+41 pursuant to paragraph [(d)] (c) of subsection 2 if agreed to by the
+42 Indian tribe.
+43 4. The Comstock Historic District Commission is within the
+44 Office.
+-
+*AB71*
+
+– 6 –
+1 Sec. 7. NRS 383.121 is hereby amended to read as follows:
+2 383.121 1. All departments, commissions, boards and other
+3 agencies of the State and its political subdivisions shall cooperate
+4 with the Office in order to salvage or preserve historic, prehistoric
+5 or paleoenvironmental evidence located on property owned or
+6 controlled by the United States, the State of Nevada or its political
+7 subdivisions. [The Office shall consult with Indian tribes in order to
+8 salvage or preserve prehistoric native Indian human remains or
+9 funerary objects located on such property.]
+10 2. Except as otherwise provided in subsection [10,] 4, when
+11 any agency of the State or its political subdivisions is preparing or
+12 has contracted to excavate or perform work of any kind on property
+13 owned or controlled by the United States, the State of Nevada or its
+14 political subdivisions which may endanger historic, prehistoric or
+15 paleoenvironmental evidence found on the property, or when any
+16 artifact, site or other historic or prehistoric evidence is discovered in
+17 the course of such excavation or work, the agency or the contractor
+18 hired by the agency shall notify the Office and cooperate with the
+19 Office to the fullest extent practicable, within the appropriations
+20 available to the agency or political subdivision for that purpose, to
+21 preserve or permit study of such evidence before its destruction,
+22 displacement or removal.
+23 3. [Upon receiving notice pursuant to subsection 2 of the
+24 potential endangerment of or the discovery of prehistoric native
+25 Indian human remains or a funerary object, the Office shall
+26 immediately notify, in writing, and initiate consultation with any
+27 Indian tribe:
+28 (a) Who is or is likely to be culturally affiliated with the
+29 prehistoric native Indian human remains or funerary object;
+30 (b) On whose aboriginal lands the prehistoric native Indian
+31 human remains or funerary object was discovered; or
+32 (c) Who is reasonably known to have a direct cultural
+33 relationship to the prehistoric native Indian human remains or
+34 funerary object.
+35 4. The written notice must include a proposed time and place
+36 for the consultation with the Office.
+37 5. Except as otherwise provided in subsection 6, within 10 days
+38 after the notice is given by the Office, the Office shall consult with
+39 the Indian tribe which has the closest cultural affiliation to the
+40 prehistoric native Indian human remains or funerary object as
+41 determined by the Office.
+42 6. Failure of an Indian tribe to respond within 10 days after
+43 notice has been given to the Indian tribe pursuant to subsection 3
+44 shall be deemed a waiver of the requirement for consultation with
+45 the Indian tribe.
+-
+*AB71*
+
+– 7 –
+1 7. After the period for consultation described in subsection 5,
+2 the Office shall, to the fullest extent practicable, within the
+3 appropriations available to the agency of the State or its political
+4 subdivision described in subsection 2, develop a resolution for the
+5 affected property that is consistent with the standard of preservation
+6 described in the Secretary of the Interior’s Standards and Guidelines
+7 for Archeology and Historic Preservation as set forth in 48 Federal
+8 Register 44716 on September 29, 1983, and any amendments
+9 thereto.
+10 8.] The provisions of this section must be made known to all
+11 private contractors performing such excavation or work for any
+12 agency of the State or its political subdivisions.
+13 [9. The provisions of subsections 3 to 7, inclusive, do not apply
+14 to an agency of the State or its political subdivisions, with respect to
+15 prehistoric native Indian human remains or funerary objects, if the
+16 preparation or contract to excavate or perform work described in
+17 subsection 2 is subject to an existing agreement with:
+18 (a) The closest culturally affiliated Indian tribe that relates to the
+19 discovery of prehistoric native Indian human remains or a funerary
+20 object; or
+21 (b) A federal agency that was executed pursuant to federal law
+22 and that relates to the discovery of prehistoric native Indian human
+23 remains or a funerary object.
+24 10.] 4. The requirements set forth in NRS 383.123 and 383.150
+25 to 383.180, inclusive, and sections 2 and 3 of this act apply with
+26 respect to the potential endangerment of or the discovery of
+27 prehistoric native Indian human remains or a funerary object, as
+28 defined in NRS 381.001, or if an Indian burial site, as defined in
+29 NRS 383.150, is disturbed.
+30 Sec. 8. NRS 383.123 is hereby amended to read as follows:
+31 383.123 Notwithstanding any provision of [this chapter] NRS
+32 383.123 or 383.150 to 383.190, inclusive, or sections 2 and 3 of
+33 this act to the contrary, the [Office] Department is not required to
+34 provide notice to or consult with an Indian tribe as required
+35 [pursuant to this chapter] by NRS 383.123 or 383.150 to 383.190,
+36 inclusive, or sections 2 and 3 of this act if the [Office] Department
+37 provides such notice to or consultation with the Indian tribe
+38 pursuant to federal law.
+39 Sec. 9. NRS 383.150 is hereby amended to read as follows:
+40 383.150 As used in NRS 383.123 and 383.150 to 383.190,
+41 inclusive, and sections 2 and 3 of this act, unless the context
+42 otherwise requires:
+43 1. “Cairn” means stones or other material placed in a pile as a
+44 memorial or monument to the dead.
+-
+*AB71*
+
+– 8 –
+1 2. “Cultural affiliation” has the meaning ascribed to it in
+2 NRS 381.001.
+3 3. “Funerary object” has the meaning ascribed to it in
+4 NRS 381.001.
+5 [3.] 4. “Grave” means an excavation for burial of a human
+6 body.
+7 [4.] 5. “Indian tribe” means any tribe, band, nation or other
+8 organized group or community of Indians which is recognized as
+9 eligible for the special programs and services provided by the
+10 United States to native Indians because of their status as native
+11 Indians.
+12 6. “Indian burial site” means the area including and
+13 immediately surrounding the cairn or grave of a native Indian.
+14 [5.] 7. “Nondestructive analysis” means analysis performed
+15 using scientific or technological techniques to evaluate the
+16 properties of a material, component or system without causing
+17 damage.
+18 [6.] 8. “Prehistoric” has the meaning ascribed to it in
+19 NRS 381.195.
+20 9. “Professional archeologist” means a person who holds a
+21 graduate degree in archeology, anthropology or a closely related
+22 field as determined by the [Administrator.] Executive Director.
+23 Sec. 10. NRS 383.160 is hereby amended to read as follows:
+24 383.160 The [Office] Department shall:
+25 1. Upon application by:
+26 (a) An interested landowner, assist the landowner in contacting
+27 the Indian tribe which has the closest cultural affiliation to an Indian
+28 burial site and any artifacts and human remains associated with the
+29 site so that the landowner may directly consult with the Indian tribe,
+30 if any, concerning the treatment and disposition of the Indian burial
+31 site and any artifacts and human remains associated with the site;
+32 and
+33 (b) Either party, mediate a dispute arising between a landowner
+34 and an Indian tribe relating to the treatment and disposition of an
+35 Indian burial site and any artifacts and human remains associated
+36 with the site.
+37 2. In performing its duties pursuant to NRS [383.150] 383.160
+38 to 383.190, inclusive, endeavor to:
+39 (a) Protect Indian burial sites and any associated artifacts and
+40 human remains from excavation, vandalism and destruction; and
+41 (b) In consultation with the closest culturally affiliated Indian
+42 tribe, provide for the sensitive treatment and disposition of Indian
+43 burial sites and any associated artifacts and human remains
+44 consistent with the planned use of land.
+-
+*AB71*
+
+– 9 –
+1 3. Determine which Indian tribe has the closest cultural
+2 affiliation to the Indian burial site and any artifacts and human
+3 remains associated with the site.
+4 Sec. 11. NRS 383.170 is hereby amended to read as follows:
+5 383.170 1. Except as otherwise provided in subsections 2 and
+6 3:
+7 (a) A person who disturbs the cairn or grave of a native Indian
+8 through inadvertence while engaged in a lawful activity such as
+9 construction, mining, logging or farming or any other person who
+10 discovers the cairn or grave of a native Indian that has not been
+11 previously reported to the [Office] Department shall immediately
+12 report the discovery and the location of the Indian burial site to the
+13 [Office.] Department.
+14 (b) Upon receiving a report pursuant to paragraph (a), the
+15 [Office] Department shall immediately notify, in writing, and
+16 initiate consultation with any Indian tribe:
+17 (1) Who is or is likely to be culturally affiliated with the
+18 Indian burial site;
+19 (2) On whose aboriginal lands the Indian burial site was
+20 discovered; or
+21 (3) Who is reasonably known to have a direct cultural
+22 relationship to the Indian burial site.
+23 (c) The written notice must include a proposed time and place
+24 for the consultation with the [Office.] Department.
+25 (d) Except as otherwise provided in paragraph (e), within 10
+26 days after the notice is given by the [Office,] Department, the
+27 landowner shall consult with the Indian tribe which has the closest
+28 cultural affiliation to the Indian burial site, as determined by the
+29 [Office,] Department, concerning the treatment and disposition of
+30 the site and all artifacts and human remains associated with the site.
+31 The Indian tribe may, with the permission of the landowner, inspect
+32 the site. Within 10 days after the inspection, if any, the Indian tribe
+33 may recommend an appropriate means for the treatment and
+34 disposition of the site and all artifacts and human remains associated
+35 with the site. Those recommendations may include, without
+36 limitation, that any human remains or artifacts associated with the
+37 site are:
+38 (1) Preserved in place;
+39 (2) Reinterred at another location that is determined in
+40 consultation with the Indian tribe which has the closest cultural
+41 affiliation to the human remains or artifacts associated with the site;
+42 or
+43 (3) Returned to the closest culturally affiliated Indian tribe,
+44 in accordance with the repatriation process adopted pursuant to
+-
+*AB71*
+
+– 10 –
+1 [NRS 383.440,] section 3 of this act, if a request for repatriation is
+2 made.
+3  Within 10 days after receiving the recommendations, if any, for
+4 the treatment and disposition of the site and all artifacts and human
+5 remains associated with the site, the landowner may appeal the
+6 recommendations to the [Office.] Department.
+7 (e) Failure of an Indian tribe to respond within 10 days after
+8 notice has been given to the Indian tribe pursuant to paragraph (b)
+9 shall be deemed a waiver of the requirement for consultation with
+10 the Indian tribe.
+11 (f) If the Indian burial site is located on private land and:
+12 (1) The [Office] Department fails to identify the closest
+13 culturally affiliated Indian tribe or consultation with the closest
+14 culturally affiliated Indian tribe is waived pursuant to paragraph (e);
+15 or
+16 (2) The landowner rejects the recommendation made
+17 pursuant to paragraph (d) and mediation conducted pursuant to NRS
+18 383.160 fails to provide measures acceptable to the landowner,
+19  the landowner shall, at his or her own expense, reinter with
+20 appropriate dignity all artifacts and human remains associated with
+21 the site in a location not subject to further disturbance.
+22 (g) If the Indian burial site is located on public land and action is
+23 necessary to protect the burial site from immediate destruction, the
+24 [Office] Department may cause a professional archeologist to
+25 excavate the site and remove all artifacts and human remains
+26 associated with the site for subsequent reinterment, under the
+27 supervision of the closest culturally affiliated Indian tribe, if any.
+28 (h) Any other excavation of an Indian burial site may be
+29 conducted only:
+30 (1) By a professional archeologist;
+31 (2) After written notification to the [Administrator;]
+32 Executive Director; and
+33 (3) With the prior written consent of the closest culturally
+34 affiliated Indian tribe, if any. Failure of an Indian tribe to respond to
+35 a request for permission within 60 days after its mailing by certified
+36 mail, return receipt requested, shall be deemed consent to the
+37 excavation.
+38  All artifacts and human remains removed during such an
+39 excavation must be reinterred under the supervision of the closest
+40 culturally affiliated Indian tribe, if any, except that the Indian tribe
+41 may, by explicit written consent, authorize the public display of a
+42 particular artifact if the public display is respectful, as determined in
+43 consultation with the Indian tribe. The archeologist, closest
+44 culturally affiliated Indian tribe, if any, and landowner shall
+-
+*AB71*
+
+– 11 –
+1 negotiate an agreement to determine who will pay the expenses
+2 related to the interment.
+3 (i) The [Office] Department shall determine which Indian tribe
+4 has the closest cultural affiliation to an Indian burial site and all
+5 artifacts and human remains associated with the site.
+6 (j) Prehistoric native Indian human remains or funerary objects
+7 discovered at an Indian burial site:
+8 (1) Must not be subjected to scientific study unless the
+9 [Office] Department reasonably determines that scientific study is
+10 necessary for the limited purpose of determining which Indian tribe
+11 has the closest cultural affiliation to the prehistoric native Indian
+12 human remains or funerary objects; and
+13 (2) Must not be separated when the prehistoric native Indian
+14 human remains and funerary objects are reinterred.
+15 (k) Nondestructive analysis on any other artifacts removed from
+16 an Indian burial site may be conducted only with the explicit written
+17 consent of the closest culturally affiliated Indian tribe, if any.
+18 2. The provisions of subsection 1 do not apply, with respect to
+19 prehistoric Indian burial sites, to a permit issued pursuant to
+20 NRS 381.196.
+21 3. The provisions of subsection 1 do not apply, with respect to
+22 prehistoric native Indian human remains or funerary objects, if the
+23 person who disturbed the cairn or grave of a native Indian through
+24 inadvertence while engaged in a lawful activity is subject to an
+25 existing agreement with:
+26 (a) The closest culturally affiliated Indian tribe that relates to the
+27 discovery of prehistoric native Indian human remains or a funerary
+28 object; or
+29 (b) A federal agency that was executed pursuant to federal law
+30 and that relates to the discovery of prehistoric native Indian human
+31 remains or a funerary object.
+32 Sec. 12. NRS 383.175 is hereby amended to read as follows:
+33 383.175 1. If a law enforcement agency goes to a location
+34 where human remains are found that are reasonably believed to be
+35 native Indian, the law enforcement agency must, as part of an
+36 investigation:
+37 (a) Consult with a representative of an Indian tribe located
+38 within the county where the remains are found; or
+39 (b) Notify the [Office.] Department.
+40 2. As used in this section, “law enforcement agency” has the
+41 meaning ascribed to it in NRS 289.010.
+42 Sec. 13. NRS 383.180 is hereby amended to read as follows:
+43 383.180 1. Except as otherwise provided in NRS 383.170, a
+44 person who willfully removes without obtaining any required
+-
+*AB71*
+
+– 12 –
+1 permit, mutilates, defaces, injures or destroys the cairn or grave of a
+2 native Indian:
+3 (a) For a first offense, is guilty of a gross misdemeanor.
+4 (b) For a second offense, is guilty of a category E felony and
+5 shall be punished as provided in NRS 193.130.
+6 (c) For a third or subsequent offense, is guilty of a category C
+7 felony and shall be punished as provided in NRS 193.130.
+8 In addition to any other penalty, the court shall order a person
+9 found guilty of any violation of this subsection to pay restitution for
+10 the cost to reinter with appropriate dignity all artifacts and human
+11 remains associated with the cairn or grave.
+12 2. A person who fails to notify the [Office] Department of the
+13 discovery and location of an Indian burial site in violation of NRS
+14 383.170 is guilty of a gross misdemeanor and shall be punished by a
+15 fine of $500 for the first offense, or by a fine of not more than
+16 $1,500 for a second or subsequent offense, and may be further
+17 punished by imprisonment in the county jail for not more than 364
+18 days.
+19 3. A person who:
+20 (a) Possesses any artifact or human remains taken from the cairn
+21 or grave of a native Indian on or after October 1, 1989, in a manner
+22 other than that authorized by NRS 383.170;
+23 (b) Publicly displays or exhibits any of the human remains of a
+24 native Indian, except during a funeral ceremony; or
+25 (c) Sells any artifact or human remains taken from the cairn or
+26 grave of a native Indian,
+27  is guilty of a category D felony and shall be punished as provided
+28 in NRS 193.130.
+29 4. This section does not apply to:
+30 (a) The possession or sale of an artifact:
+31 (1) Discovered in or taken from a location other than the
+32 cairn or grave of a native Indian; or
+33 (2) Removed from the cairn or grave of a native Indian by
+34 other than human action; or
+35 (b) Action taken by a peace officer in the performance of his or
+36 her duties.
+37 Sec. 14. NRS 383.440 is hereby amended to read as follows:
+38 383.440 [1.] The Office may adopt regulations to carry out
+39 the provisions of NRS 383.400 to 383.440, inclusive.
+40 [2. The Office shall adopt regulations as necessary to carry out
+41 the provisions of NRS 383.150 to 383.440, inclusive, including,
+42 without limitation, regulations which set forth the process for
+43 repatriation of prehistoric native Indian human remains and funerary
+44 objects. The regulations must be developed in consultation with
+45 Indian tribes and incorporate the values, beliefs and traditions of the
+-
+*AB71*
+
+– 13 –
+1 Indian tribes as determined and conveyed by the members of the
+2 Indian tribes during the consultation with the Office.]
+3 Sec. 15. NRS 440.085 is hereby amended to read as follows:
+4 440.085 The provisions of this chapter do not apply to the
+5 interment, removal or other disposition of the human remains of a
+6 native Indian pursuant to NRS 383.123 and 383.150 to 383.190,
+7 inclusive [.] , and sections 2 and 3 of this act.
+8 Sec. 16. NRS 642.018 is hereby amended to read as follows:
+9 642.018 This chapter does not apply to:
+10 1. Persons engaged as layers-out or to those who shroud the
+11 dead.
+12 2. Employees of any cemetery whose duty or business extends
+13 no further.
+14 3. Officers or employees of any state or federal institution.
+15 4. A person who inters the human remains of a native Indian
+16 pursuant to NRS 383.123 and 383.150 to 383.190, inclusive [.] ,
+17 and sections 2 and 3 of this act.
+18 5. Commissioned officers serving in the Armed Forces of the
+19 United States.
+20 6. Persons who provide services regarding funerals for or the
+21 burial of pets only.
+22 Sec. 17. The Legislative Counsel shall, in preparing
+23 supplements to the Nevada Administrative Code, appropriately
+24 change any references to an officer, agency or other entity whose
+25 name is changed or whose responsibilities are transferred pursuant
+26 to the provisions of this act to refer to the appropriate officer,
+27 agency or other entity.
+28 Sec. 18. 1. Any administrative regulations adopted by an
+29 officer or an agency whose name has been changed or whose
+30 responsibilities have been transferred pursuant to the provisions of
+31 this act to another officer or agency remain in force until amended
+32 by the officer or agency to which the responsibility for the adoption
+33 of the regulations has been transferred.
+34 2. Any contracts or other agreements entered into by an officer
+35 or agency whose name has been changed or whose responsibilities
+36 have been transferred pursuant to the provisions of this act to
+37 another officer or agency are binding upon the officer or agency to
+38 which the responsibility for the administration of the provisions of
+39 the contract or other agreement has been transferred. Such contracts
+40 and other agreements may be enforced by the officer or agency to
+41 which the responsibility for the enforcement of the provisions of the
+42 contract or other agreement has been transferred.
+43 3. Any action taken by an officer or agency whose name has
+44 been changed or whose responsibilities have been transferred
+45 pursuant to the provisions of this act to another officer or agency
+-
+*AB71*
+
+– 14 –
+1 remains in effect as if taken by the officer or agency to which the
+2 responsibility for the enforcement of such actions has been
+3 transferred.
+4 Sec. 19. When the next reprint of the Nevada Revised Statutes
+5 is prepared by the Legislative Counsel, the Legislative Counsel shall
+6 cause the provisions of NRS 383.123 and 383.150 to 383.190,
+7 inclusive, to be transferred to chapter 233A of NRS.
+8 Sec. 20. 1. This section becomes effective upon passage and
+9 approval.
+10 2. Sections 1 to 19, inclusive, of this act become effective:
+11 (a) Upon passage and approval for the purpose of adopting any
+12 regulations and performing any other preparatory administrative
+13 tasks that are necessary to carry out the provisions of this act; and
+14 (b) On July 1, 2027, for all other purposes.
+H
+-
+*AB71*

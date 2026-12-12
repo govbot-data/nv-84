@@ -1,0 +1,252 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 67
+SENATE BILL NO. 67–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE STATE CONTROLLER)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to the collection of
+public debts. (BDR 31-574)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: May have Fiscal
+Impact.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to state financial administration; authorizing the
+State Controller under certain circumstances to impose a
+penalty against an agency that fails to assign a debt to the
+State Controller for collection within a certain period of
+time; authorizing the State Controller under certain
+circumstances to transfer the amount of a penalty into the
+Debt Recovery Account to be used in support of debt
+collection efforts; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the State Controller to act as the collection agent for each
+2 agency of the Executive Department of the State Government, which includes each
+3 bureau, board, commission, department and division of the Executive Department,
+4 and requires each agency to coordinate all of its debt collection efforts through the
+5 State Controller, with certain exceptions. Existing law requires an agency to assign
+6 a debt owed to the agency to the State Controller for collection not later than 60
+7 days after the debt becomes due, unless the agency and State Controller agree on a
+8 different time. (NRS 353C.195) Section 1 of this bill authorizes the State
+9 Controller to impose a penalty against an agency that assigns a debt more than 30
+10 days after: (1) the expiration of 60 days after the date on which the debt becomes
+11 due; or (2) if the agency and State Controller have agreed on a different time for the
+12 agency to assign the debt to the State Controller for collection, the date agreed upon
+13 by the agency and State Controller. Section 2 of this bill makes a conforming
+14 change to indicate that an agency that fails to assign a debt to the State Controller
+-
+*SB67*
+
+– 2 –
+15 within the time prescribed by section 1 is subject to the penalty authorized by
+16 section 1.
+17 Existing law authorizes the State Controller to take certain actions to collect a
+18 debt owed to an agency. (NRS 353C.140-353C.180, 353C.1965-353C.200)
+19 Existing law requires the State Controller to transfer the net amount of money owed
+20 to an agency in connection with a debt to certain accounts after collecting or
+21 receiving money for a debt owed to an agency. (NRS 353C.224) Existing law also
+22 creates the Debt Recovery Account and requires that certain amounts of money
+23 collected or received by the State Controller in connection with a debt be
+24 transferred to the Debt Recovery Account to be used for certain purposes. (NRS
+25 353C.226) Section 1 requires that the amount of a penalty imposed against an
+26 agency be equal to 10 percent of the recovered principal amount of the debt to
+27 which the penalty pertains. Under section 1, the recovered principal amount of a
+28 debt: (1) is equal to the amount of a debt owed to an agency, minus any applicable
+29 penalties and interest, that is collected or received by the State Controller; and (2)
+30 includes the entirety of a partial payment of a debt that is accepted by the State
+31 Controller to fully satisfy the debt, inclusive of penalties and interest. (NRS
+32 353C.133) Section 1 authorizes the State Controller to subtract and withhold the
+33 amount of a penalty from the net amount of money owed to the agency and instead
+34 transfer that amount into the Debt Recovery Account to support the debt collection
+35 efforts of the State Controller. Section 3 of this bill makes a conforming change to
+36 require the amount of a penalty imposed by the State Controller under section 1 be
+37 deducted from the net amount of money owed to an agency in the same manner as
+38 certain other fees, costs and interest required to be paid or reimbursed to the State
+39 Controller.
+40 Section 1 prohibits the State Controller from imposing a penalty or withholding
+41 and transferring to the Debt Recovery Account the amount of a penalty if the
+42 imposition of the penalty, or the withholding of money in connection with the
+43 penalty, is prohibited by or inconsistent with federal law or the Constitution and
+44 laws of this State.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 353C of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Except as otherwise provided in subsection 4, the State
+4 Controller may impose a penalty pursuant to this section against
+5 an agency that assigns a debt to the State Controller for collection
+6 more than 30 days after the date on which the agency:
+7 (a) Is required to assign the debt pursuant to subsection 3 of
+8 NRS 353C.195; or
+9 (b) Agrees to assign the debt pursuant to an agreement
+10 between the agency and State Controller described in subsection 3
+11 of NRS 353C.195, if applicable.
+12 2. The amount of a penalty imposed pursuant to this section
+13 must be equal to 10 percent of the recovered principal amount of
+14 the debt described in subsection 1 to which the penalty pertains.
+15 3. If the State Controller imposes a penalty against an agency
+16 pursuant to this section, the State Controller shall:
+-
+*SB67*
+
+– 3 –
+1 (a) Subtract and withhold the amount of the penalty from the
+2 net amount of money owed to the agency with respect to the debt
+3 described in subsection 1 to which the penalty pertains.
+4 (b) Transfer the amount of money withheld pursuant to
+5 paragraph (a) into the Debt Recovery Account created by NRS
+6 353C.226. The money must be accounted for separately within the
+7 Debt Recovery Account and used only for the purposes described
+8 in subsection 2 of NRS 353C.226.
+9 4. The State Controller shall not impose a penalty against an
+10 agency pursuant to this section or otherwise withhold and retain
+11 for deposit into the Debt Recovery Account pursuant to subsection
+12 3 any money collected or received by the State Controller in
+13 connection with a debt if the imposition of such a penalty, or the
+14 withholding or retention of any such money, is prohibited by or
+15 inconsistent with federal law or the Constitution and laws of this
+16 State, including, without limitation, any provision of law that:
+17 (a) Declares any money attributable to a debt that is collected
+18 or received by the State Controller to be trust funds for a
+19 particular use or purpose; or
+20 (b) Requires any money attributable to a debt that is collected
+21 or received by the State Controller to be:
+22 (1) Used exclusively for a specified purpose; or
+23 (2) Paid to or held on behalf of or in trust for a particular
+24 person or entity, including, without limitation, a person against
+25 whom a crime has been committed and to whom restitution is
+26 owed.
+27 5. As used in this section:
+28 (a) “Net amount of money owed to the agency” means the
+29 amount of money owed to an agency from a debtor that is
+30 collected or received by the State Controller and is required to be
+31 transferred by the State Controller in the manner prescribed by
+32 subsection 1 of NRS 353C.224.
+33 (b) “Recovered principal amount” means the amount of a debt
+34 owed to an agency by a debtor, minus any applicable penalties and
+35 interest, that the State Controller has collected from a debtor or
+36 received from the employer of a debtor or a private debt collector
+37 or other person to whom the State Controller has assigned the
+38 collection of the debt. The term also includes the entirety of any
+39 payment made by a debtor to fully satisfy a debt that is accepted by
+40 the State Controller pursuant to an agreement described in
+41 NRS 353C.133.
+42 Sec. 2. NRS 353C.195 is hereby amended to read as follows:
+43 353C.195 Except as otherwise provided in this section or by a
+44 specific statute or federal law:
+-
+*SB67*
+
+– 4 –
+1 1. The State Controller shall act as the collection agent for each
+2 agency.
+3 2. An agency shall coordinate all its debt collection efforts
+4 through the State Controller.
+5 3. Unless an agency and the State Controller agree on a
+6 different time, an agency shall assign a debt to the State Controller
+7 for collection not later than 60 days after the debt becomes past due.
+8 An agency is subject to the penalty set forth in section 1 of this act
+9 if the agency assigns a debt to the State Controller for collection
+10 after the expiration of the time prescribed by this section and the
+11 additional time prescribed by subsection 1 of section 1 of this act
+12 for assigning the debt to the State Controller for collection.
+13 4. An agency shall not assign a debt to the State Controller for
+14 collection if the debt is administratively contested by the debtor. For
+15 the purposes of this subsection, a debt is not administratively
+16 contested if:
+17 (a) The debtor and the agency have agreed on the existence and
+18 amount of the debt;
+19 (b) The debtor has failed to contest timely the existence or
+20 amount of the debt in accordance with the administrative procedures
+21 prescribed by the agency; or
+22 (c) The debtor has timely contested the debt in accordance with
+23 the administrative procedures prescribed by the agency and the
+24 agency has issued a final decision concerning the existence and
+25 amount of the debt.
+26 5. Upon the request of an agency, the State Controller shall
+27 waive a requirement of this section:
+28 (a) If the State Controller determines that the agency has the
+29 resources to engage in its own debt collection efforts; or
+30 (b) For good cause shown.
+31 6. If the State Controller waives the requirements of subsection
+32 1 or 2 for an agency, the agency may exercise any right or remedy
+33 conferred on the State Controller pursuant to the provisions of NRS
+34 353C.130 to 353C.180, inclusive, and 353C.200 to 353C.230,
+35 inclusive, to collect a debt.
+36 7. An agency that is authorized by specific statute to collect a
+37 debt on behalf of or in trust for a particular person or entity may
+38 assign the debt to the State Controller for collection pursuant to this
+39 section. If such an agency does not assign a debt to the State
+40 Controller pursuant to this section, the agency may, in addition to
+41 any right or remedy conferred on the agency by specific statute to
+42 collect a debt, exercise any right or remedy conferred on the State
+43 Controller pursuant to the provisions of NRS 353C.130 to
+44 353C.180, inclusive, and 353C.200 to 353C.230, inclusive, to
+45 collect the debt.
+-
+*SB67*
+
+– 5 –
+1 Sec. 3. NRS 353C.224 is hereby amended to read as follows:
+2 353C.224 1. If the State Controller collects any money owed
+3 to an agency from a debtor or receives any money from the
+4 employer of a debtor or a private debt collector or other person to
+5 whom the State Controller has assigned the collection of a
+6 debt owed to an agency, the State Controller shall, unless prohibited
+7 by federal law, transfer the net amount of money owed to the
+8 agency:
+9 (a) Except as otherwise provided in paragraph (c), to the Debt
+10 Recovery Account created by NRS 353C.226 if the debt is owed to
+11 an agency whose budget is supported exclusively or in part from the
+12 State General Fund.
+13 (b) Except as otherwise provided in paragraph (c), to an account
+14 specified by the agency if the debt is owed to an agency whose
+15 budget is supported exclusively from sources other than the State
+16 General Fund.
+17 (c) If a specific statute requires the money to be deposited in a
+18 specific account or used for a specific purpose, to the specific
+19 account required by statute or to the account from which money is
+20 expended for the purpose specified.
+21 2. If the State Controller is unable to determine where to
+22 transfer the net amount of money collected pursuant to subsection 1,
+23 the money must be deposited in the Debt Recovery Account. If an
+24 agency disputes the decision to deposit the money in the Debt
+25 Recovery Account pursuant to this subsection, the agency may, not
+26 later than 60 days after the money is deposited in the Debt Recovery
+27 Account, submit a written request to the Interim Finance Committee
+28 seeking its determination of where the money collected pursuant to
+29 subsection 1 should be deposited. If an agency fails to submit such a
+30 written request timely, the money must remain in the Debt Recovery
+31 Account and be used in accordance with NRS 353C.226.
+32 3. As used in this section, “net amount of money owed to the
+33 agency” means the money owed to an agency by a debtor that is
+34 collected or received by the State Controller minus:
+35 (a) Any fees owed pursuant to a specific statute to the State
+36 Controller for collection of the debt;
+37 (b) Any costs incurred or fees paid by the State Controller to
+38 collect any debt assigned to the State Controller for collection by the
+39 agency; [and]
+40 (c) Any interest on the debt collected by the State Controller
+41 under the terms of an agreement with the debtor, pursuant to NRS
+42 353C.130, for the payment of the debt on an installment basis [.] ;
+43 and
+-
+*SB67*
+
+– 6 –
+1 (d) The amount of any penalty imposed against the agency
+2 pursuant to section 1 of this act for failing to timely assign the
+3 debt to the State Controller for collection.
+H
+-
+*SB67*

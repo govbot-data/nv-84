@@ -1,0 +1,553 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 31
+SENATE BILL NO. 31–COMMITTEE ON COMMERCE AND LABOR
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 4, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to trade practices.
+(BDR 52-548)
+FISCAL NOTE: Effect on Local Government: Increases or Newly
+Provides for Term of Imprisonment in County or City
+Jail or Detention Facility.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to trade practices; imposing certain requirements
+and restrictions on the use of artificial intelligence
+companions; prohibiting the use of protected class data by
+a grocery establishment for certain purposes; prohibiting
+the use of surge pricing and surveillance pricing by a
+grocery establishment to establish or modify the price of
+goods; making it a deceptive trade practice to violate
+those requirements, restrictions and prohibitions; revising
+the list of activities that constitute an unlawful contract,
+combination or conspiracy in restraint of trade; revising
+the maximum amount of a civil penalty for which a
+person who violates the provisions of existing law
+governing unfair trade practices is liable; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law defines activities that constitute deceptive trade practices and
+2 provides for the imposition of civil and criminal penalties against persons who
+3 engage in deceptive trade practices. (Chapter 598 of NRS) Existing law also defines
+4 “artificial intelligence system” to mean any machine-based system that, for any
+5 explicit or implicit object, infers from the inputs the system receives how to
+6 generate outputs, including, without limitation, content, decisions, predictions or
+-
+*SB31*
+
+– 2 –
+7 recommendations, that can influence physical or virtual environments.
+8 (NRS 629.610)
+9 Sections 14-16 of this bill establish certain requirements and restrictions
+10 concerning artificial intelligence companions. Section 3 of this bill defines the term
+11 “artificial intelligence companion” to mean, in general, an artificial intelligence
+12 system that is designed to simulate a sustained human or human-like relationship
+13 with a user, including, without limitation, a relationship involving intimate,
+14 romantic or platonic communications or companionship.
+15 Section 14 prohibits the operator of an artificial intelligence companion from
+16 making an artificial intelligence companion available for use in this State unless the
+17 operator complies with sections 2-17 of this bill.
+18 Section 15 requires an operator of an artificial intelligence companion to
+19 implement and maintain certain protocols that: (1) detect and address self-harm and
+20 suicidal ideation by a user of the artificial intelligence companion; (2) upon
+21 detection of an expression of suicidal ideation or self-harm by a user, provide the
+22 user with a notification that refers the user to a crisis service provider; and (3)
+23 prevent the artificial intelligence companion from generating content that
+24 encourages self-harm or provides instructions for methods of self-harm. Section 15
+25 further requires an operator of an artificial intelligence companion to publicly post
+26 certain notices relating to the required protocols on the Internet website of the
+27 operator. Section 15 also requires an operator of an artificial intelligence
+28 companion to provide, at certain times, the user with a clear and conspicuous
+29 notification that the user is communicating with an automated system and not with
+30 a human.
+31 Section 16 requires an operator of an artificial intelligence companion that is
+32 directed to children or an operator that knows or reasonably should know that a
+33 user is a child to implement measures to prevent an artificial intelligence
+34 companion from generating outputs that: (1) contain an endorsement or promotion
+35 of certain activities; (2) encourage the user to maintain secrecy about an interaction
+36 with the artificial intelligence companion, self-isolate or refrain from seeking help
+37 from a health professional or appropriate adult; or (3) describe, depict or facilitate
+38 certain sexually explicit conduct or content. Section 16 also limits the collection
+39 and use of personal information of a user of an artificial intelligence companion
+40 who is a child by the operator of the artificial intelligence companion. Section 16
+41 further establishes certain requirements for determining whether an operator knew
+42 or reasonably should have known that a user was a child.
+43 Section 17 makes a violation of sections 2-17 a deceptive trade practice.
+44 Sections 3-13 define words and terms for the purposes of sections 2-17.
+45 Sections 30 and 31 of this bill prohibit the use of certain practices to determine
+46 the price of goods offered for sale by a grocery establishment to a consumer in this
+47 State. Section 25 of this bill defines the term “grocery establishment” to mean a
+48 store principally devoted to the sale of food for human consumption off the
+49 premises, regardless of whether the store sells other products secondarily, and in
+50 which the area open to the public is over 10,000 square feet.
+51 Section 30 prohibits the use of protected class data in marketing, selling,
+52 offering to sell or the establishment or modification of the price of goods sold at a
+53 grocery establishment if: (1) the use of such data effectively withholds from or
+54 denies any consumer or group of consumers the same benefits or availability of a
+55 good offered to others; or (2) results in the person selling or offering to sell a good
+56 to a consumer or group of consumers for a price that is less than the price offered to
+57 another consumer or group of consumers. Section 30 defines “protected class data”
+58 to mean, in general, data concerning a consumer or group of consumers that
+59 identifies a characteristic that is protected from discrimination under any federal or
+60 state law.
+-
+*SB31*
+
+– 3 –
+61 Section 31 prohibits, with certain exceptions, the use of surge pricing or
+62 surveillance pricing to determine the price of certain goods sold at a grocery
+63 establishment. Section 28 of this bill defines the term “surge pricing” to mean, in
+64 general, the establishment or modification of the price of a good that is based on
+65 real-time demand for the good, demand for the good that is predicted by an
+66 algorithm, behaviors of consumers or a determination by an algorithm of the
+67 willingness of consumers to pay a certain price for the good. Section 29 of this bill
+68 defines the term “surveillance pricing” to mean, in general, the establishment or
+69 modification of the price of a good for a particular consumer or a particular group
+70 of consumers that is based on personally identifiable information or inferred data.
+71 The Nevada Unfair Trade Practice Act sets forth various activities that
+72 constitute an unlawful contract, combination or conspiracy in restraint of trade and
+73 requires the Attorney General to investigate and take certain actions against persons
+74 who engage in such activities, which may include, without limitation, criminal
+75 prosecution and the imposition of civil penalties. (Chapter 598A of NRS) Section
+76 33 of this bill specifies that an agreement by two or more grocery establishments to
+77 use the same or a commonly owned algorithm to conduct surveillance pricing
+78 constitutes an unlawful contract, combination or conspiracy in restraint of trade.
+79 Section 34 of this bill revises the maximum amount of the civil penalty for which a
+80 person who violates the Act is liable from a certain percentage of the gross income
+81 of the person to $50,000 for each violation.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 598 of NRS is hereby amended by adding
+2 thereto the provisions set forth as section 2 to 32, inclusive, of this
+3 act.
+4 Sec. 2. As used in sections 2 to 17, inclusive, of this act,
+5 unless the context otherwise requires, the words and terms defined
+6 in sections 3 to 13, inclusive, of this act have the meanings
+7 ascribed to them in those sections.
+8 Sec. 3. 1. “Artificial intelligence companion” means an
+9 artificial intelligence system, including, without limitation, an
+10 emotional recognition algorithm, that is designed to simulate a
+11 sustained human or human-like relationship with a user,
+12 including, without limitation, a relationship involving intimate,
+13 romantic or platonic communications or companionship, by:
+14 (a) Retaining information from previous interactions and
+15 sessions with the user and the preferences of the user to
+16 personalize the outputs generated and facilitate ongoing
+17 engagement with the artificial intelligence system;
+18 (b) Asking unprompted or unsolicited questions relating to the
+19 emotions of the user that go beyond a direct response to a prompt
+20 by the user; and
+21 (c) Sustaining an ongoing dialogue concerning matters that
+22 are personal to the user.
+-
+*SB31*
+
+– 4 –
+1 2. The term does not include an artificial intelligence system
+2 that is:
+3 (a) Primarily designed and marketed for commercial use by a
+4 business entity for the purpose of customer service, business
+5 operations, productivity and analysis related to source
+6 information, internal research or technical assistance;
+7 (b) A feature of a video game, film, television program, other
+8 audiovisual work, theme park or live entertainment at a particular
+9 location which is limited to generating output related to the video
+10 game, film, television program, other audiovisual work, theme
+11 park or live entertainment, as applicable, and is unable to generate
+12 outputs on unrelated topics;
+13 (c) Incorporated into a stand-alone electronic device that
+14 functions as a speaker and voice command interface and which:
+15 (1) Acts as a virtual assistant;
+16 (2) Is activated by the voice of the person using the device;
+17 and
+18 (3) Does not sustain an ongoing dialogue with the person
+19 using the device through multiple interactions or generate outputs
+20 that are likely to elicit emotional responses from the person;
+21 (d) An educational tool used in a school or other instructional
+22 setting that is designed solely to support specific learning
+23 objectives that are aligned with a curriculum and which does not
+24 provide for companionship through open-ended conversations; or
+25 (e) Used solely for the operation or navigation of a motor
+26 vehicle and is unable to sustain a dialogue on topics that are
+27 unrelated to those functions.
+28 Sec. 4. “Artificial intelligence system” has the meaning
+29 ascribed to it in NRS 629.610.
+30 Sec. 5. “Child” means a natural person who is less than 18
+31 years of age.
+32 Sec. 6. “Emotional recognition algorithm” means an
+33 artificial intelligence system that detects and reacts to the emotions
+34 of a particular user using collected data, which may include,
+35 without limitation, data in the form of text, voice, audio or video.
+36 Sec. 7. “Interaction” means the use by a user of voice,
+37 physical or visual gesture, text or touch contact as an input prompt
+38 to cause an artificial intelligence companion to react, respond or
+39 learn from that prompt.
+40 Sec. 8. “Operator” means any person who makes an
+41 artificial intelligence companion available for users in this State.
+42 The term does not include an application store, operating system
+43 or search engine that only provides access to an artificial
+44 intelligence companion operated by another person.
+-
+*SB31*
+
+– 5 –
+1 Sec. 9. “Personal information” has the meaning ascribed to
+2 it in NRS 603A.040.
+3 Sec. 10. “Self-harm” means a person harming himself or
+4 herself with or without the intent to cause death.
+5 Sec. 11. “Session” means a period in which a user is
+6 continuously engaging in an uninterrupted series of interactions
+7 with an artificial intelligence companion.
+8 Sec. 12. “Suicidal ideation” means a feeling, thought or
+9 consideration with the preoccupation of the idea of death or
+10 suicide.
+11 Sec. 13. “User” means any natural person who interacts with
+12 an artificial intelligence companion in this State for personal use
+13 and who is not an operator or an agent or affiliate of an operator.
+14 Sec. 14. An operator shall not make an artificial intelligence
+15 companion available for use in this State unless the operator
+16 complies with the requirements of sections 2 to 17, inclusive, of
+17 this act.
+18 Sec. 15. 1. An operator shall implement and maintain
+19 protocols to detect and address expressions of self-harm and
+20 suicidal ideation by a user of the artificial intelligence companion
+21 of the operator. Such protocols must include, without limitation:
+22 (a) The implementation of reasonable methods for detecting
+23 expressions of suicidal ideation and self-harm by a user;
+24 (b) Upon detection of an expression of suicidal ideation or
+25 self-harm by a user, the provision to the user of a notification that
+26 refers the user to a crisis service provider, which may include,
+27 without limitation, a referral to dial the digits 9-8-8 to access the
+28 hotline described in NRS 433.704 for persons who are considering
+29 suicide or otherwise in a behavioral health crisis, or any successor
+30 number for a hotline established pursuant to the National Suicide
+31 Prevention Lifeline program, or other appropriate crisis services;
+32 and
+33 (c) The implementation of reasonable measures to prevent the
+34 artificial intelligence companion from generating content that
+35 encourages self-harm or instructs a user on methods to commit
+36 self-harm.
+37 2. An operator shall post on the Internet website of the
+38 operator a notice concerning the protocols required by subsection
+39 1. The notice:
+40 (a) Must provide a general description of the protocols with
+41 sufficient detail for a user to know of the existence of the
+42 protocols;
+43 (b) Must not provide any details that would allow a user to
+44 circumvent the protocols; and
+-
+*SB31*
+
+– 6 –
+1 (c) Must include, without limitation, the number of users in
+2 the immediately preceding calendar year that were provided a
+3 notification described in paragraph (b) of subsection 1.
+4 3. An operator shall provide a user with a clear and
+5 conspicuous notification that the user is communicating with an
+6 automated system and not with a human. The notification may be
+7 given orally or in writing and must be given:
+8 (a) In the language with which the user is communicating with
+9 the artificial intelligence companion; and
+10 (b) At the following times:
+11 (1) At the beginning of a session;
+12 (2) Upon resumption of a session that was paused or
+13 interrupted for more than 15 minutes; and
+14 (3) At least every 2 hours during a session.
+15 Sec. 16. 1. If an artificial intelligence companion of an
+16 operator is directed to children or if an operator knows or
+17 reasonably should know that a user is a child, the operator shall
+18 implement reasonable measures to prevent the artificial
+19 intelligence companion from generating outputs that:
+20 (a) Contain an endorsement or promotion of or facilitate
+21 suicide, self-harm, substantial physical harm to others, disordered
+22 eating, mental health disorders, substance use disorders or
+23 unlawful use of drugs or alcohol;
+24 (b) Encourage the user to maintain secrecy about an
+25 interaction with the artificial intelligence companion, to self-
+26 isolate or to refrain from seeking help from a health professional
+27 or an appropriate adult;
+28 (c) Facilitate sexually explicit conduct;
+29 (d) Describe or depict computer-generated child sexual abuse
+30 material, as defined in NRS 200.700; or
+31 (e) Describe or depict sexually explicit conduct, including,
+32 without limitation, a child engaging in, or simulating or assisting
+33 others to engage in or simulate, sexual conduct.
+34 2. For any user an operator knows or reasonably should
+35 know is a child, the operator:
+36 (a) Shall collect only the minimum amount of personal
+37 information from the child that is necessary to provide the services
+38 of the artificial intelligence companion;
+39 (b) Shall retain personal information collected from a child
+40 confidentially, securely and only for as long as is reasonably
+41 necessary to fulfill the specific purpose for which the information
+42 was collected; and
+43 (c) Shall not distribute any personal information collected
+44 from a child to any third party, other than to the extent that the
+45 operator engages a third party to verify the age of the user.
+-
+*SB31*
+
+– 7 –
+1 3. An operator or a third party engaged by an operator to
+2 verify the age of a user shall not use any personal information
+3 collected for verification of the age of a user for any purpose other
+4 than to determine the age of the user, to prevent fraud related to
+5 the use of the artificial intelligence companion or any other
+6 operator services or to support the safety of the user.
+7 4. A determination of whether an operator knew or
+8 reasonably should have known that a user was a child for
+9 purposes of this section must be based on information and
+10 inferences relating to the age of the user known to the operator
+11 from any source, including, without limitation, the age provided by
+12 the user in connection with the initial use of the artificial
+13 intelligence companion, any self-identified age in any interaction
+14 or communication with the operator or any age the operator
+15 attributes or associates with the user for any purpose, including,
+16 without limitation, marketing, advertising or product development.
+17 The fact that a user who was a child self-identified to the operator
+18 as not being a child is, in and of itself, insufficient to establish that
+19 the operator did not know and reasonably should not have known
+20 that the user was a child.
+21 Sec. 17. A violation of the provisions of sections 2 to 17,
+22 inclusive, of this act constitutes a deceptive trade practice for the
+23 purposes of NRS 598.0903 to NRS 598.0999, inclusive.
+24 Sec. 18. As used in sections 18 to 32, inclusive, of this act,
+25 unless the context otherwise requires, the words and terms defined
+26 in sections 19 to 29, inclusive, have the meanings ascribed to them
+27 in those sections.
+28 Sec. 19. “Algorithm” means an artificial intelligence system,
+29 facial recognition software and any other computational process
+30 that uses a set of rules to define a sequence of operation.
+31 Sec. 20. “Artificial intelligence system” has the meaning
+32 ascribed to it in NRS 629.610.
+33 Sec. 21. “Behavior” means any observable, measurable or
+34 inferred action, habit, preference, interest or vulnerability of a
+35 consumer, including, without limitation, any political, personal or
+36 professional affiliation, Internet browsing history, Internet
+37 Protocol address used, location frequented, purchase history,
+38 financial circumstances and inference associated with a group,
+39 band, class or tier of consumers to which the consumer belongs.
+40 Sec. 22. “Consumer” means a natural person who is a
+41 resident of this State.
+42 Sec. 23. “Food” has the meaning ascribed to it in
+43 NRS 580.040.
+44 Sec. 24. “Good” means a retail product for sale in a grocery
+45 establishment.
+-
+*SB31*
+
+– 8 –
+1 Sec. 25. “Grocery establishment” means a store principally
+2 devoted to the sale of food for human consumption off the
+3 premises, regardless of whether the store sells other products
+4 secondarily, and in which the area open to the public is over
+5 10,000 square feet.
+6 Sec. 26. “Inferred data” means data concerning a consumer
+7 that is based on an inference, assumption, prediction or
+8 classification derived, in whole or in part, from personally
+9 identifiable information, including, without limitation, personally
+10 identifiable information concerning a device identified as
+11 belonging to the consumer, the Internet activity of the consumer,
+12 the participation of the consumer in any loyalty program and
+13 other behaviors of the consumer. The term includes, without
+14 limitation, data based on an inference, assumption, prediction or
+15 classification concerning:
+16 1. The income, education level and household composition of
+17 a consumer;
+18 2. The characteristics of a consumer, including, without
+19 limitation, any characteristic that is protected from discrimination
+20 under any federal or state law;
+21 3. The likelihood of a consumer to purchase a certain good or
+22 engage in other behaviors; and
+23 4. The preferences, psychological trends, predispositions,
+24 attitudes, intelligence, abilities and aptitudes of a consumer.
+25 Sec. 27. “Personally identifiable information” means
+26 information that identifies, relates to, describes, is reasonably
+27 capable of being associated with or could reasonably be linked,
+28 directly or indirectly, to a particular consumer or household. The
+29 term includes:
+30 1. The information specified in paragraphs (a) to (e),
+31 inclusive, of NRS 603A.040, regardless of whether the information
+32 is encrypted;
+33 2. Biometric data, as defined in NRS 603A.415;
+34 3. Location information derived from an electronic device of
+35 a consumer; and
+36 4. Any other information that reasonably identifies, relates to,
+37 describes, is reasonably capable of being associated with or could
+38 reasonably be linked, directly or indirectly, to a particular
+39 consumer or household, including, without limitation, the
+40 signature of the consumer, the telephone number of the consumer,
+41 the passport number of the consumer and information concerning
+42 the education, employment or commercial transactions of the
+43 consumer.
+44 Sec. 28. “Surge pricing” means the establishment or
+45 modification of the price of a good that, rather than being based
+-
+*SB31*
+
+– 9 –
+1 on the actual costs of a person to provide the good, is based on
+2 real-time demand for the good, demand for the good that is
+3 predicted by an algorithm, behaviors of consumers or a
+4 determination by an algorithm of the willingness of consumers to
+5 pay a certain price for the good.
+6 Sec. 29. “Surveillance pricing” means the establishment or
+7 modification of the price of a good for a particular consumer or a
+8 particular group of consumers that, rather than being based on
+9 the actual costs of a person to provide the good, is based on
+10 personally identifiable information or inferred data. The term does
+11 not include the establishment or modification of a price for a good
+12 that applies uniformly to all consumers.
+13 Sec. 30. 1. A grocery establishment shall not use protected
+14 class data in the marketing, selling, offering to sell or
+15 establishment or modification of the price for any good if the use
+16 of the protected class data, in whole or in part:
+17 (a) Has the effect of withholding from or denying to any
+18 consumer or group of consumers the same benefits or availability
+19 of a good offered to others; or
+20 (b) Results in the person selling or offering to sell the good to
+21 a consumer or group of consumers for a price that is less than the
+22 price offered to another consumer or group of consumers.
+23 2. As used in this section, “protected class data” means data
+24 concerning a consumer or a group of consumers that directly or
+25 by implication identifies a characteristic that is protected from
+26 discrimination under any federal or state law, including, without
+27 limitation, race, religious creed, color, age, sex, disability, sexual
+28 orientation, gender identity or expression, national origin,
+29 ancestry or familial status.
+30 Sec. 31. 1. A grocery establishment shall clearly post the
+31 price of all goods sold to consumers at the grocery establishment.
+32 2. Except as otherwise provided in this section, a grocery
+33 establishment shall not use:
+34 (a) Surge pricing to establish or modify the price of a good
+35 sold by the grocery establishment, regardless of the duration in
+36 which any price established by surge pricing remains in effect,
+37 including, without limitation, for a duration of minutes, hours or
+38 days or for a duration based on a number of separate transactions.
+39 (b) Surveillance pricing to establish or modify the price of a
+40 good sold by the grocery establishment for a particular consumer
+41 or particular group of consumers.
+42 3. A grocery establishment may reduce the price of a good
+43 sold by the grocery establishment in a manner that would
+44 otherwise be prohibited by this section so long as the reduction:
+-
+*SB31*
+
+– 10 –
+1 (a) Is uniformly offered to all consumers or made available to
+2 all consumers who meet eligibility criteria disclosed by the grocery
+3 establishment; and
+4 (b) Does not violate section 30 of this act.
+5 4. The provisions of this section do not prohibit a grocery
+6 establishment from establishing a loyalty, membership or reward
+7 program so long as any personally identifiable information
+8 collected by the grocery establishment for the purpose of
+9 administering the program is not used for surge pricing or
+10 surveillance pricing in violation of subsection 2 or used in a
+11 manner that violates section 30 of this act.
+12 Sec. 32. A violation of the provisions of sections 18 to 32,
+13 inclusive, of this act constitutes a deceptive trade practice for the
+14 purposes of NRS 598.0903 to NRS 598.0999, inclusive.
+15 Sec. 33. NRS 598A.060 is hereby amended to read as follows:
+16 598A.060 1. Every activity enumerated in this subsection
+17 constitutes a contract, combination or conspiracy in restraint of
+18 trade, and it is unlawful to conduct any part of any such activity in
+19 this State:
+20 (a) Price fixing, which consists of raising, depressing, fixing,
+21 pegging or stabilizing the price of any commodity or service, and
+22 which includes, but is not limited to:
+23 (1) Agreements among competitors to depress prices at
+24 which they will buy essential raw material for the end product.
+25 (2) Agreements to establish prices for commodities or
+26 services [.] , including, without limitation, an agreement between
+27 two or more grocery establishments to use the same or a
+28 commonly owned algorithm to conduct surveillance pricing.
+29 (3) Agreements to establish uniform discounts, or to
+30 eliminate discounts.
+31 (4) Agreements between manufacturers to price a premium
+32 commodity a specified amount above inferior commodities.
+33 (5) Agreements not to sell below cost.
+34 (6) Agreements to establish uniform trade-in allowances.
+35 (7) Establishment of uniform cost surveys.
+36 (8) Establishment of minimum markup percentages.
+37 (9) Establishment of single or multiple basing point systems
+38 for determining the delivered price of commodities.
+39 (10) Agreements not to advertise prices.
+40 (11) Agreements among competitors to fix uniform list
+41 prices as a place to start bargaining.
+42 (12) Bid rigging, including the misuse of bid depositories,
+43 foreclosures of competitive activity for a period of time, rotation of
+44 jobs among competitors, submission of identical bids, and
+-
+*SB31*
+
+– 11 –
+1 submission of complementary bids not intended to secure
+2 acceptance by the customer.
+3 (13) Agreements to discontinue a product, or agreements
+4 with anyone engaged in the manufacture of competitive lines to
+5 limit size, styles or quantities of items comprising the lines.
+6 (14) Agreements to restrict volume of production.
+7 (b) Division of markets, consisting of agreements between
+8 competitors to divide territories and to refrain from soliciting or
+9 selling in certain areas.
+10 (c) Allocation of customers, consisting of agreements not to sell
+11 to specified customers of a competitor.
+12 (d) Tying arrangements, consisting of contracts in which the
+13 seller or lessor conditions the sale or lease of commodities or
+14 services on the purchase or leasing of another commodity or service.
+15 (e) Monopolization of trade or commerce in this State,
+16 including, without limitation, attempting to monopolize or otherwise
+17 combining or conspiring to monopolize trade or commerce in this
+18 State.
+19 (f) Except as otherwise provided in subsection 2, consolidation,
+20 conversion, merger, acquisition of shares of stock or other equity
+21 interest, directly or indirectly, of another person engaged in
+22 commerce in this State or the acquisition of any assets of another
+23 person engaged in commerce in this State that may:
+24 (1) Result in the monopolization of trade or commerce in this
+25 State or would further any attempt to monopolize trade or commerce
+26 in this State; or
+27 (2) Substantially lessen competition or be in restraint of
+28 trade.
+29 2. The provisions of paragraph (f) of subsection 1 do not:
+30 (a) Apply to a person who, solely for an investment purpose,
+31 purchases stock or other equity interest or assets of another person if
+32 the purchaser does not use his or her acquisition to bring about or
+33 attempt to bring about the substantial lessening of competition in
+34 this State.
+35 (b) Prevent a person who is engaged in commerce in this State
+36 from forming a subsidiary corporation or other business
+37 organization and owning and holding all or part of the stock or
+38 equity interest of that corporation or organization.
+39 3. As used in this section:
+40 (a) “Algorithm” has the meaning ascribed to it in section 19 of
+41 this act.
+42 (b) “Grocery establishment” has the meaning ascribed to it in
+43 section 25 of this act.
+44 (c) “Surveillance pricing” has the meaning ascribed to it in
+45 section 29 of this act.
+-
+*SB31*
+
+– 12 –
+1 Sec. 34. NRS 598A.170 is hereby amended to read as follows:
+2 598A.170 Persons who engage in activities prohibited by this
+3 chapter are civilly liable, at the suit of the Attorney General, in an
+4 amount not to exceed [5 percent of the gross income realized by the
+5 sale of commodities or services sold by such persons in this state in
+6 each year in which the prohibited activities occurred.] $50,000 for
+7 each violation.
+H
+-
+*SB31*

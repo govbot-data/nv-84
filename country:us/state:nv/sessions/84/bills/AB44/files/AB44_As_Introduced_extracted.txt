@@ -1,0 +1,634 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 44
+ASSEMBLY BILL NO. 44–ASSEMBLYMEMBER GONZÁLEZ
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to health insurance.
+(BDR 57-196)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§ 14)
+(NOT REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to insurance; requiring certain health insurers to
+provide coverage for doula services with certain
+exceptions; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Director of the Nevada Health Authority to include
+2 under Medicaid coverage for doula services provided by a doula enrolled with the
+3 Medicaid Division of the Authority. (NRS 422.27177) Sections 1, 4, 6-11 and 13-
+4 15 of this bill require certain public and private health insurers, including local
+5 governments and the Public Employees’ Benefits Program, that provide coverage
+6 for maternity care to cover doula services and include doulas in their networks of
+7 providers. Sections 2 and 5 of this bill provide that sections 1 and 4 must not be
+8 construed to require a policy of individual or group health insurance that provides
+9 certain limited benefits to provide the coverage required by sections 1 and 4.
+10 Section 3 of this bill authorizes the Commissioner of Insurance to require certain
+11 policies of health insurance issued by a domestic insurer to a person who resides in
+12 another state to include the coverage required by section 1. Section 12 of this bill
+13 authorizes the Commissioner to suspend or revoke the certificate of a health
+14 maintenance organization that fails to provide the coverage required by section 10.
+15 The Commissioner is also authorized to take such action against other health
+16 insurers who fail to provide the coverage required by sections 1, 4, 6-9 and 13.
+17 (NRS 680A.200)
+-
+*AB44*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 689A of NRS is hereby amended by
+2 adding thereto a new section to read as follows:
+3 1. Except as otherwise provided in subsection 4, an insurer
+4 that issues a policy of health insurance that includes coverage for
+5 maternity care shall include in the policy coverage for doula
+6 services.
+7 2. An insurer shall ensure that the benefits required by
+8 subsection 1 are made available to an insured through a doula
+9 who participates in the network plan of the insurer.
+10 3. A policy of health insurance subject to the provisions of
+11 this chapter that is delivered, issued for delivery or renewed on or
+12 after January 1, 2028, has the legal effect of including the
+13 coverage required by subsection 1, and any provision of the policy
+14 that conflicts with the provisions of this section is void.
+15 4. An insurer that is affiliated with a religious organization is
+16 not required to provide coverage for doula services relating to
+17 abortion if the insurer objects on religious grounds. Such an
+18 insurer shall, before the issuance of a policy of health insurance
+19 that is subject to the requirements of subsection 1 and before the
+20 renewal of such a policy, provide to the insured or prospective
+21 insured, as applicable, written notice of the coverage that the
+22 insurer refuses to provide pursuant to this subsection.
+23 5. As used in this section:
+24 (a) “Doula services” means services to provide education and
+25 support relating to:
+26 (1) Childbirth, including, without limitation, emotional and
+27 physical support provided during pregnancy, labor, birth and the
+28 postpartum period;
+29 (2) Abortion; and
+30 (3) Miscarriage.
+31 (b) “Network plan” means a policy of health insurance offered
+32 by an insurer under which the financing and delivery of medical
+33 care, including items and services paid for as medical care, are
+34 provided, in whole or in part, through a defined set of providers
+35 under contract with the insurer. The term does not include an
+36 arrangement for the financing of premiums.
+37 Sec. 2. NRS 689A.04032 is hereby amended to read as
+38 follows:
+39 689A.04032 1. The provisions of NRS 689A.04033 to
+40 689A.0465, inclusive, and section 1 of this act must not be
+41 construed to require a policy that provides coverage only for a
+-
+*AB44*
+
+– 3 –
+1 specified disease or illness or other limited benefit to provide the
+2 coverage set forth in those sections.
+3 2. The Division shall not interpret the term “policy of health
+4 insurance,” for the purposes of NRS 689A.04033 to 689A.0465,
+5 inclusive, in a manner contrary to the provisions of subsection 1.
+6 Sec. 3. NRS 689A.330 is hereby amended to read as follows:
+7 689A.330 If any policy is issued by a domestic insurer for
+8 delivery to a person residing in another state, and if the insurance
+9 commissioner or corresponding public officer of that other state has
+10 informed the Commissioner that the policy is not subject to approval
+11 or disapproval by that officer, the Commissioner may by ruling
+12 require that the policy meet the standards set forth in NRS 689A.030
+13 to 689A.320, inclusive [.] , and section 1 of this act.
+14 Sec. 4. Chapter 689B of NRS is hereby amended by adding
+15 thereto a new section to read as follows:
+16 1. Except as otherwise provided in subsection 4, an insurer
+17 that issues a policy of group health insurance that includes
+18 coverage for maternity care shall include in the policy coverage
+19 for doula services.
+20 2. An insurer shall ensure that the benefits required by
+21 subsection 1 are made available to an insured through a doula
+22 who participates in the network plan of the insurer.
+23 3. A policy of group health insurance subject to the
+24 provisions of this chapter that is delivered, issued for delivery or
+25 renewed on or after January 1, 2028, has the legal effect of
+26 including the coverage required by subsection 1, and any
+27 provision of the policy that conflicts with the provisions of this
+28 section is void.
+29 4. An insurer that is affiliated with a religious organization is
+30 not required to provide coverage for doula services relating to
+31 abortion if the insurer objects on religious grounds. Such an
+32 insurer shall, before the issuance of a policy of group health
+33 insurance that is subject to the requirements of subsection 1 and
+34 before the renewal of such a policy, provide to the insured or
+35 prospective insured, as applicable, written notice of the coverage
+36 that the insurer refuses to provide pursuant to this subsection.
+37 5. As used in this section:
+38 (a) “Doula services” means services to provide education and
+39 support relating to:
+40 (1) Childbirth, including, without limitation, emotional and
+41 physical support provided during pregnancy, labor, birth and the
+42 postpartum period;
+43 (2) Abortion; and
+44 (3) Miscarriage.
+-
+*AB44*
+
+– 4 –
+1 (b) “Network plan” means a policy of group health insurance
+2 offered by an insurer under which the financing and delivery of
+3 medical care, including items and services paid for as medical
+4 care, are provided, in whole or in part, through a defined set of
+5 providers under contract with the insurer. The term does not
+6 include an arrangement for the financing of premiums.
+7 Sec. 5. NRS 689B.0301 is hereby amended to read as follows:
+8 689B.0301 1. The provisions of NRS 689B.0303 to
+9 689B.0379, inclusive, and section 4 of this act must not be
+10 construed to require a policy that provides coverage only for a
+11 specified disease or illness or other limited benefit to provide the
+12 coverage set forth in those sections.
+13 2. The Division shall not interpret the term “policy of group
+14 health insurance,” for the purposes of NRS 689B.0303 to
+15 689B.0379, inclusive, in a manner contrary to the provisions of
+16 subsection 1.
+17 Sec. 6. Chapter 689C of NRS is hereby amended by adding
+18 thereto a new section to read as follows:
+19 1. Except as otherwise provided in subsection 4, a carrier that
+20 issues a health benefit plan that includes coverage for maternity
+21 care shall include in the plan coverage for doula services.
+22 2. A carrier shall ensure that the benefits required by
+23 subsection 1 are made available to an insured through a doula
+24 who participates in the network plan of the carrier.
+25 3. A health benefit plan subject to the provisions of this
+26 chapter that is delivered, issued for delivery or renewed on or after
+27 January 1, 2028, has the legal effect of including the coverage
+28 required by subsection 1, and any provision of the plan that
+29 conflicts with the provisions of this section is void.
+30 4. A carrier that is affiliated with a religious organization is
+31 not required to provide coverage for doula services relating to
+32 abortion if the carrier objects on religious grounds. Such a carrier
+33 shall, before the issuance of a health benefit plan that is subject to
+34 the requirements of subsection 1 and before the renewal of such a
+35 plan, provide to the insured or prospective insured, as applicable,
+36 written notice of the coverage that the carrier refuses to provide
+37 pursuant to this subsection.
+38 5. As used in this section:
+39 (a) “Doula services” means services to provide education and
+40 support relating to:
+41 (1) Childbirth, including, without limitation, emotional and
+42 physical support provided during pregnancy, labor, birth and the
+43 postpartum period;
+44 (2) Abortion; and
+45 (3) Miscarriage.
+-
+*AB44*
+
+– 5 –
+1 (b) “Network plan” means a health benefit plan offered by a
+2 carrier under which the financing and delivery of medical care,
+3 including items and services paid for as medical care, are
+4 provided, in whole or in part, through a defined set of providers
+5 under contract with the carrier. The term does not include an
+6 arrangement for the financing of premiums.
+7 Sec. 7. NRS 689C.425 is hereby amended to read as follows:
+8 689C.425 A voluntary purchasing group and any contract
+9 issued to such a group pursuant to NRS 689C.360 to 689C.600,
+10 inclusive, are subject to the provisions of NRS 689C.015 to
+11 689C.355, inclusive, and section 6 of this act to the extent
+12 applicable and not in conflict with the express provisions of NRS
+13 687B.408 and 689C.360 to 689C.600, inclusive.
+14 Sec. 8. Chapter 695A of NRS is hereby amended by adding
+15 thereto a new section to read as follows:
+16 1. Except as otherwise provided in subsection 4, a society that
+17 issues a benefit contract that includes coverage for maternity care
+18 shall include in the contract coverage for doula services.
+19 2. A society shall ensure that the benefits required by
+20 subsection 1 are made available to an insured through a doula
+21 who participates in the network plan of the society.
+22 3. A benefit contract subject to the provisions of this chapter
+23 that is delivered, issued for delivery or renewed on or after
+24 January 1, 2028, has the legal effect of including the coverage
+25 required by subsection 1, and any provision of the contract that
+26 conflicts with the provisions of this section is void.
+27 4. A society that is affiliated with a religious organization is
+28 not required to provide coverage for doula services relating to
+29 abortion if the society objects on religious grounds. Such a society
+30 shall, before the issuance of a benefit contract that is subject to the
+31 requirements of subsection 1 and before the renewal of such a
+32 contract, provide to the insured or prospective insured, as
+33 applicable, written notice of the coverage that the society refuses
+34 to provide pursuant to this subsection.
+35 5. As used in this section:
+36 (a) “Doula services” means services to provide education and
+37 support relating to:
+38 (1) Childbirth, including, without limitation, emotional and
+39 physical support provided during pregnancy, labor, birth and the
+40 postpartum period;
+41 (2) Abortion; and
+42 (3) Miscarriage.
+43 (b) “Network plan” means a benefit contract offered by a
+44 society under which the financing and delivery of medical care,
+45 including items and services paid for as medical care, are
+-
+*AB44*
+
+– 6 –
+1 provided, in whole or in part, through a defined set of providers
+2 under contract with the society. The term does not include an
+3 arrangement for the financing of premiums.
+4 Sec. 9. Chapter 695B of NRS is hereby amended by adding
+5 thereto a new section to read as follows:
+6 1. Except as otherwise provided in subsection 4, a hospital or
+7 medical services corporation that issues a policy of health
+8 insurance that includes coverage for maternity care shall include
+9 in the policy coverage for doula services.
+10 2. A hospital or medical services corporation shall ensure
+11 that the benefits required by subsection 1 are made available to an
+12 insured through a doula who participates in the network plan of
+13 the hospital or medical services corporation.
+14 3. A policy of health insurance subject to the provisions of
+15 this chapter that is delivered, issued for delivery or renewed on or
+16 after January 1, 2028, has the legal effect of including the
+17 coverage required by subsection 1, and any provision of the policy
+18 that conflicts with the provisions of this section is void.
+19 4. A hospital or medical services corporation that is affiliated
+20 with a religious organization is not required to provide coverage
+21 for doula services relating to abortion if the hospital or medical
+22 services corporation objects on religious grounds. Such a hospital
+23 or medical services corporation shall, before the issuance of a
+24 policy of health insurance that is subject to the requirements of
+25 subsection 1 and before the renewal of such a policy, provide to
+26 the insured or prospective insured, as applicable, written notice of
+27 the coverage that the hospital or medical services corporation
+28 refuses to provide pursuant to this subsection.
+29 5. As used in this section:
+30 (a) “Doula services” means services to provide education and
+31 support relating to:
+32 (1) Childbirth, including, without limitation, emotional and
+33 physical support provided during pregnancy, labor, birth and the
+34 postpartum period;
+35 (2) Abortion; and
+36 (3) Miscarriage.
+37 (b) “Network plan” means a policy of health insurance offered
+38 by a hospital or medical services corporation under which the
+39 financing and delivery of medical care, including items and
+40 services paid for as medical care, are provided, in whole or in part,
+41 through a defined set of providers under contract with the hospital
+42 or medical services corporation. The term does not include an
+43 arrangement for the financing of premiums.
+-
+*AB44*
+
+– 7 –
+1 Sec. 10. Chapter 695C of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Except as otherwise provided in subsection 4, a health
+4 maintenance organization that issues a health care plan that
+5 includes coverage for maternity care shall include in the plan
+6 coverage for doula services.
+7 2. A health maintenance organization shall ensure that the
+8 benefits required by subsection 1 are made available to an enrollee
+9 through a doula who participates in the network plan of the health
+10 maintenance organization.
+11 3. A health care plan subject to the provisions of this chapter
+12 that is delivered, issued for delivery or renewed on or after
+13 January 1, 2028, has the legal effect of including the coverage
+14 required by subsection 1, and any provision of the health care plan
+15 that conflicts with the provisions of this section is void.
+16 4. A health maintenance organization that is affiliated with a
+17 religious organization is not required to provide coverage for
+18 doula services relating to abortion if the health maintenance
+19 organization objects on religious grounds. Such a health
+20 maintenance organization shall, before the issuance of a health
+21 care plan that is subject to the requirements of subsection 1 and
+22 before the renewal of such a plan, provide to the enrollee or
+23 prospective enrollee, as applicable, written notice of the coverage
+24 that the health maintenance organization refuses to provide
+25 pursuant to this subsection.
+26 5. As used in this section:
+27 (a) “Doula services” means services to provide education and
+28 support relating to:
+29 (1) Childbirth, including, without limitation, emotional and
+30 physical support provided during pregnancy, labor, birth and the
+31 postpartum period;
+32 (2) Abortion; and
+33 (3) Miscarriage.
+34 (b) “Network plan” means a health care plan offered by a
+35 health maintenance organization under which the financing and
+36 delivery of medical care, including items and services paid for as
+37 medical care, are provided, in whole or in part, through a defined
+38 set of providers under contract with the health maintenance
+39 organization. The term does not include an arrangement for the
+40 financing of premiums.
+41 Sec. 11. NRS 695C.050 is hereby amended to read as follows:
+42 695C.050 1. Except as otherwise provided in this chapter or
+43 in specific provisions of this title, the provisions of this title are not
+44 applicable to any health maintenance organization granted a
+45 certificate of authority under this chapter. This provision does not
+-
+*AB44*
+
+– 8 –
+1 apply to an insurer licensed and regulated pursuant to this title
+2 except with respect to its activities as a health maintenance
+3 organization authorized and regulated pursuant to this chapter.
+4 2. Solicitation of enrollees by a health maintenance
+5 organization granted a certificate of authority, or its representatives,
+6 must not be construed to violate any provision of law relating to
+7 solicitation or advertising by practitioners of a healing art.
+8 3. Any health maintenance organization authorized under this
+9 chapter shall not be deemed to be practicing medicine and is exempt
+10 from the provisions of chapter 630 of NRS.
+11 4. The provisions of NRS 695C.110, 695C.125, 695C.1691,
+12 695C.1693, 695C.170, 695C.1703, 695C.1705, 695C.1709 to
+13 695C.1712, inclusive, 695C.1717, 695C.172, 695C.1723 to
+14 695C.17305, inclusive, 695C.1733, 695C.17335, 695C.1734,
+15 695C.17343, 695C.1751, 695C.1755, 695C.1759, 695C.176 to
+16 695C.200, inclusive, and 695C.265 do not apply to a health
+17 maintenance organization that provides health care services through
+18 managed care to recipients of Medicaid under the State Plan for
+19 Medicaid or insurance pursuant to the Children’s Health Insurance
+20 Program pursuant to a contract with the Medicaid Division of the
+21 Nevada Health Authority. This subsection does not exempt a health
+22 maintenance organization from any provision of this chapter for
+23 services provided pursuant to any other contract.
+24 5. The provisions of NRS 695C.16932 to 695C.1699,
+25 inclusive, 695C.1701, 695C.1708, 695C.1713, 695C.1715,
+26 695C.1721, 695C.1728, 695C.1731, 695C.17333, 695C.17345,
+27 695C.17347, 695C.1736 to 695C.1745, inclusive, and section 10 of
+28 this act, 695C.1753, 695C.1757 and 695C.204 apply to a health
+29 maintenance organization that provides health care services through
+30 managed care to recipients of Medicaid under the State Plan for
+31 Medicaid.
+32 6. The provisions of NRS 695C.17095, 695C.1715,
+33 695C.17343 and 695C.187 do not apply to a health maintenance
+34 organization that provides health care services to members of the
+35 Public Employees’ Benefits Program. This subsection does not
+36 exempt a health maintenance organization from any provision of
+37 this chapter for services provided pursuant to any other contract.
+38 7. The provisions of NRS 695C.17343 and 695C.1735 do not
+39 apply to a health maintenance organization that provides health care
+40 services to:
+41 (a) The officers and employees, and the dependents of officers
+42 and employees, of the governing body of any county, school district,
+43 municipal corporation, political subdivision, public corporation or
+44 other local governmental agency of this State; or
+45 (b) Members of the Public Employees’ Benefits Program.
+-
+*AB44*
+
+– 9 –
+1  This subsection does not exempt a health maintenance
+2 organization from any provision of this chapter for services
+3 provided pursuant to any other contract.
+4 Sec. 12. NRS 695C.330 is hereby amended to read as follows:
+5 695C.330 1. The Commissioner may suspend or revoke any
+6 certificate of authority issued to a health maintenance organization
+7 pursuant to the provisions of this chapter if the Commissioner finds
+8 that any of the following conditions exist:
+9 (a) The health maintenance organization is operating
+10 significantly in contravention of its basic organizational document,
+11 its health care plan or in a manner contrary to that described in and
+12 reasonably inferred from any other information submitted pursuant
+13 to NRS 695C.060, 695C.070 and 695C.140, unless any amendments
+14 to those submissions have been filed with and approved by the
+15 Commissioner;
+16 (b) The health maintenance organization issues evidence of
+17 coverage or uses a schedule of charges for health care services
+18 which do not comply with the requirements of NRS 695C.1691 to
+19 695C.200, inclusive, and section 10 of this act, 695C.204
+20 or 695C.207;
+21 (c) The health care plan does not furnish comprehensive health
+22 care services as provided for in NRS 695C.060;
+23 (d) The Commissioner certifies that the health maintenance
+24 organization:
+25 (1) Does not meet the requirements of subsection 1 of NRS
+26 695C.080; or
+27 (2) Is unable to fulfill its obligations to furnish health care
+28 services as required under its health care plan;
+29 (e) The health maintenance organization is no longer financially
+30 responsible and may reasonably be expected to be unable to meet its
+31 obligations to enrollees or prospective enrollees;
+32 (f) The health maintenance organization has failed to put into
+33 effect a mechanism affording the enrollees an opportunity to
+34 participate in matters relating to the content of programs pursuant to
+35 NRS 695C.110;
+36 (g) The health maintenance organization has failed to put into
+37 effect the system required by NRS 695C.260 for:
+38 (1) Resolving complaints in a manner reasonably to dispose
+39 of valid complaints; and
+40 (2) Conducting external reviews of adverse determinations
+41 that comply with the provisions of NRS 695G.241 to 695G.310,
+42 inclusive;
+43 (h) The health maintenance organization or any person on its
+44 behalf has advertised or merchandised its services in an untrue,
+45 misrepresentative, misleading, deceptive or unfair manner;
+-
+*AB44*
+
+– 10 –
+1 (i) The continued operation of the health maintenance
+2 organization would be hazardous to its enrollees or creditors or to
+3 the general public;
+4 (j) The health maintenance organization fails to provide the
+5 coverage required by NRS 695C.1691; or
+6 (k) The health maintenance organization has otherwise failed to
+7 comply substantially with the provisions of this chapter.
+8 2. A certificate of authority must be suspended or revoked only
+9 after compliance with the requirements of NRS 695C.340.
+10 3. If the certificate of authority of a health maintenance
+11 organization is suspended, the health maintenance organization shall
+12 not, during the period of that suspension, enroll any additional
+13 groups or new individual contracts, unless those groups or persons
+14 were contracted for before the date of suspension.
+15 4. If the certificate of authority of a health maintenance
+16 organization is revoked, the organization shall proceed, immediately
+17 following the effective date of the order of revocation, to wind up its
+18 affairs and shall conduct no further business except as may be
+19 essential to the orderly conclusion of the affairs of the organization.
+20 It shall engage in no further advertising or solicitation of any kind.
+21 The Commissioner may, by written order, permit such further
+22 operation of the organization as the Commissioner may find to be in
+23 the best interest of enrollees to the end that enrollees are afforded
+24 the greatest practical opportunity to obtain continuing coverage for
+25 health care.
+26 Sec. 13. Chapter 695G of NRS is hereby amended by adding
+27 thereto a new section to read as follows:
+28 1. Except as otherwise provided in subsection 4, a managed
+29 care organization that issues a health care plan that includes
+30 coverage for maternity care shall include in the plan coverage for
+31 doula services.
+32 2. A managed care organization shall ensure that the benefits
+33 required by subsection 1 are made available to an insured through
+34 a doula who participates in the network plan of the managed care
+35 organization.
+36 3. A health care plan subject to the provisions of this chapter
+37 that is delivered, issued for delivery or renewed on or after
+38 January 1, 2028, has the legal effect of including the coverage
+39 required by subsection 1, and any provision of the plan that
+40 conflicts with the provisions of this section is void.
+41 4. A managed care organization that is affiliated with a
+42 religious organization is not required to provide coverage for
+43 doula services relating to abortion if the managed care
+44 organization objects on religious grounds. Such a managed care
+45 organization shall, before the issuance of a health care plan that is
+-
+*AB44*
+
+– 11 –
+1 subject to the requirements of subsection 1 and before the renewal
+2 of such a plan, provide to the insured or prospective insured, as
+3 applicable, written notice of the coverage that the managed care
+4 organization refuses to provide pursuant to this subsection.
+5 5. As used in this section:
+6 (a) “Doula services” means services to provide education and
+7 support relating to:
+8 (1) Childbirth, including, without limitation, emotional and
+9 physical support provided during pregnancy, labor, birth and the
+10 postpartum period;
+11 (2) Abortion; and
+12 (3) Miscarriage.
+13 (b) “Network plan” means a health care plan offered by a
+14 managed care organization under which the financing and
+15 delivery of medical care, including items and services paid for as
+16 medical care, are provided, in whole or in part, through a defined
+17 set of providers under contract with the managed care
+18 organization. The term does not include an arrangement for the
+19 financing of premiums.
+20 Sec. 14. NRS 287.010 is hereby amended to read as follows:
+21 287.010 1. The governing body of any county, school
+22 district, municipal corporation, political subdivision, public
+23 corporation or other local governmental agency of the State of
+24 Nevada may:
+25 (a) Adopt and carry into effect a system of group life, accident
+26 or health insurance, or any combination thereof, for the benefit of its
+27 officers and employees, and the dependents of officers and
+28 employees who elect to accept the insurance and who, where
+29 necessary, have authorized the governing body to make deductions
+30 from their compensation for the payment of premiums on the
+31 insurance.
+32 (b) Purchase group policies of life, accident or health insurance,
+33 or any combination thereof, for the benefit of such officers and
+34 employees, and the dependents of such officers and employees, as
+35 have authorized the purchase, from insurance companies authorized
+36 to transact the business of such insurance in the State of Nevada,
+37 and, where necessary, deduct from the compensation of officers and
+38 employees the premiums upon insurance and pay the deductions
+39 upon the premiums.
+40 (c) Provide group life, accident or health coverage through a
+41 self-insurance reserve fund and, where necessary, deduct
+42 contributions to the maintenance of the fund from the compensation
+43 of officers and employees and pay the deductions into the fund. The
+44 money accumulated for this purpose through deductions from the
+45 compensation of officers and employees and contributions of the
+-
+*AB44*
+
+– 12 –
+1 governing body must be maintained as an internal service fund as
+2 defined by NRS 354.543. The money must be deposited in a state or
+3 national bank or credit union authorized to transact business in the
+4 State of Nevada. Any independent administrator of a fund created
+5 under this section is subject to the licensing requirements of chapter
+6 683A of NRS, and must be a resident of this State. Any contract
+7 with an independent administrator must be approved by the
+8 Commissioner of Insurance as to the reasonableness of
+9 administrative charges in relation to contributions collected and
+10 benefits provided. The provisions of NRS 439.581 to 439.597,
+11 inclusive, 686A.297 to 686A.2983, inclusive, 687B.351, 687B.352,
+12 687B.408, 687B.692, 687B.723, 687B.725, 687B.805, 689B.030 to
+13 689B.031, inclusive, 689B.0313 to 689B.0317, inclusive, and
+14 section 4 of this act, paragraphs (b) and (c) of subsection 1 of NRS
+15 689B.0319, subsections 2, 4, 6 and 7 of NRS 689B.0319, 689B.033
+16 to 689B.0369, inclusive, 689B.0375 to 689B.050, inclusive,
+17 689B.0675, 689B.265, 689B.287 and 689B.500 apply to coverage
+18 provided pursuant to this paragraph, except that the provisions of
+19 NRS 689B.0378, 689B.03785 and 689B.500 only apply to coverage
+20 for active officers and employees of the governing body, or the
+21 dependents of such officers and employees.
+22 (d) Defray part or all of the cost of maintenance of a self-
+23 insurance fund or of the premiums upon insurance. The money for
+24 contributions must be budgeted for in accordance with the laws
+25 governing the county, school district, municipal corporation,
+26 political subdivision, public corporation or other local governmental
+27 agency of the State of Nevada.
+28 2. If a school district offers group insurance to its officers and
+29 employees pursuant to this section, members of the board of trustees
+30 of the school district must not be excluded from participating in the
+31 group insurance. If the amount of the deductions from compensation
+32 required to pay for the group insurance exceeds the compensation to
+33 which a trustee is entitled, the difference must be paid by the trustee.
+34 3. In any county in which a legal services organization exists,
+35 the governing body of the county, or of any school district,
+36 municipal corporation, political subdivision, public corporation or
+37 other local governmental agency of the State of Nevada in the
+38 county, may enter into a contract with the legal services
+39 organization pursuant to which the officers and employees of the
+40 legal services organization, and the dependents of those officers and
+41 employees, are eligible for any life, accident or health insurance
+42 provided pursuant to this section to the officers and employees, and
+43 the dependents of the officers and employees, of the county, school
+44 district, municipal corporation, political subdivision, public
+45 corporation or other local governmental agency.
+-
+*AB44*
+
+– 13 –
+1 4. If a contract is entered into pursuant to subsection 3, the
+2 officers and employees of the legal services organization:
+3 (a) Shall be deemed, solely for the purposes of this section, to be
+4 officers and employees of the county, school district, municipal
+5 corporation, political subdivision, public corporation or other local
+6 governmental agency with which the legal services organization has
+7 contracted; and
+8 (b) Must be required by the contract to pay the premiums or
+9 contributions for all insurance which they elect to accept or of which
+10 they authorize the purchase.
+11 5. A contract that is entered into pursuant to subsection 3:
+12 (a) Must be submitted to the Commissioner of Insurance for
+13 approval not less than 30 days before the date on which the contract
+14 is to become effective.
+15 (b) Does not become effective unless approved by the
+16 Commissioner.
+17 (c) Shall be deemed to be approved if not disapproved by the
+18 Commissioner within 30 days after its submission.
+19 6. As used in this section, “legal services organization” means
+20 an organization that operates a program for legal aid and receives
+21 money pursuant to NRS 19.031.
+22 Sec. 15. NRS 287.04335 is hereby amended to read as
+23 follows:
+24 287.04335 If the Board provides health insurance through a
+25 plan of self-insurance, it shall comply with the provisions of NRS
+26 439.581 to 439.597, inclusive, 686A.297 to 686A.2983, inclusive,
+27 687B.351, 687B.352, 687B.409, 687B.692, 687B.723, 687B.725,
+28 687B.805, 689B.0353, 695C.1723, 695G.150 to 695G.162,
+29 inclusive, 695G.1635, 695G.164, 695G.1645, 695G.1665,
+30 695G.167, 695G.1675, 695G.170 to 695G.1712, inclusive,
+31 695G.1714 to 695G.174, inclusive, and section 13 of this act,
+32 695G.176, 695G.1765, 695G.177, 695G.200, 695G.210, 695G.220,
+33 695G.241 to 695G.310, inclusive, 695G.405 and 695G.415, in the
+34 same manner as an insurer that is licensed pursuant to title 57 of
+35 NRS is required to comply with those provisions.
+36 Sec. 16. The provisions of NRS 354.599 do not apply to any
+37 additional expenses of a local government that are related to the
+38 provisions of this act.
+39 Sec. 17. 1. This section becomes effective upon passage and
+40 approval.
+41 2. Sections 1 to 16, inclusive, of this act become effective:
+42 (a) Upon passage and approval for the purpose of adopting any
+43 regulations and performing any other preparatory administrative
+44 tasks that are necessary to carry out the provisions of this act; and
+-
+*AB44*
+
+– 14 –
+1 (b) On January 1, 2028, for all other purposes.
+H
+-
+*AB44*

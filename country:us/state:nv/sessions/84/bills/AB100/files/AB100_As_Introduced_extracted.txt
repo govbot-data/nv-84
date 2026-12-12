@@ -1,0 +1,459 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 100
+ASSEMBLY BILL NO. 100–ASSEMBLYMEMBER GONZÁLEZ
+PREFILED DECEMBER 3, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to pregnancy and
+reproductive loss. (BDR 53-603)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to parenthood; providing for leave from
+employment following certain reproductive loss events;
+prohibiting certain employment practices relating to such
+leave; revising provisions governing the disposition of
+fetal remains resulting from a pregnancy loss; providing a
+penalty; repealing certain crimes relating to pregnancy
+and childbirth; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Section 1 of this bill provides that an employee who has been employed by an
+2 employer for at least 30 days is entitled to 5 days of leave following a reproductive
+3 loss event, including a failed adoption, failed surrogacy, miscarriage, stillbirth or
+4 unsuccessful assisted reproduction. Section 1 limits the amount of leave to which
+5 an employee is entitled if the employee experiences more than one reproductive
+6 loss event within a 12-month period and establishes requirements governing the use
+7 of such leave, including the period within which the leave must be taken. Section 1
+8 also requires an employer to maintain the confidentiality of certain information
+9 provided by an employee in connection with a request for such leave.
+10 Existing law requires the Labor Commissioner to enforce certain provisions
+11 governing wages and hours and authorizes certain public officials to prosecute
+12 violations of those provisions. (NRS 608.180) Section 2 of this bill makes those
+13 enforcement and prosecution requirements applicable to section 1.
+14 Existing law makes a violation of certain provisions governing wages and hours
+15 a misdemeanor and authorizes the Labor Commissioner to impose an
+16 administrative penalty of not more than $5,000 for each violation. (NRS 608.195)
+17 Section 3 of this bill makes those penalties applicable to a violation of section 1.
+18 Section 4 of this bill makes it an unlawful employment practice for an
+19 employer to refuse to grant leave to which an employee is entitled pursuant to
+-
+*AB100*
+
+– 2 –
+20 section 1 or to engage in certain conduct that interferes with the exercise of rights
+21 provided by section 1.
+22 Existing law requires an employer who provides leave for sickness or disability
+23 because of a medical condition to provide the same benefits to a female employee
+24 for a condition relating to pregnancy, childbirth or a related medical condition.
+25 (NRS 613.4383) Section 5 of this bill clarifies that the leave authorized by existing
+26 law is in addition to the leave authorized by section 1.
+27 Existing law establishes an order of priority for determining who may authorize
+28 the burial or cremation of the human remains of a deceased person. Existing law
+29 also authorizes a living person to order the burial or cremation of human remains
+30 removed from his or her own body. (NRS 451.024) Section 8 of this bill provides
+31 that a person who experiences a pregnancy loss has the sole authority to direct the
+32 burial, cremation or other respectful disposition of the fetal remains, regardless of
+33 the gestational age at which the pregnancy loss occurred. Section 8 also: (1)
+34 authorizes a person who experiences pregnancy loss to transfer that authority to
+35 another person; (2) prohibits the disposition of the remains without the written
+36 consent of the person who has authority to direct the disposition unless an
+37 exception applies; and (3) establishes a civil remedy for intentional interference
+38 with that authority.
+39 Section 7 of this bill authorizes a person who has the authority to direct the
+40 disposition of fetal remains pursuant to section 8 to dispose of those remains
+41 privately and respectfully without: (1) obtaining the services of a funeral director;
+42 (2) obtaining a certificate of death or a burial or removal permit; or (3) establishing
+43 a cemetery.
+44 Existing law requires a coroner to arrange for the burial of a body after an
+45 inquest if the body is not claimed. (NRS 259.180) Section 6 of this bill requires a
+46 coroner who has custody of fetal remains resulting from a pregnancy loss to make
+47 reasonable efforts to notify the person who has authority pursuant to section 8 to
+48 direct the disposition of fetal remains and provide that person an opportunity to
+49 claim the remains. Section 6 also establishes requirements governing the
+50 disposition of unclaimed fetal remains and requires the county to pay the expenses
+51 of such disposition.
+52 Existing law makes it a crime for a woman, under certain circumstances, to
+53 terminate her pregnancy after the 24th week of pregnancy and thereby cause the
+54 death of the child of the pregnancy. (NRS 200.220) Existing law also makes it a
+55 crime for a person to conceal the birth of a child by disposing of the dead body of
+56 the child. (NRS 201.150) Section 9 of this bill repeals these crimes.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 608 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Except as otherwise provided in this subsection, an
+4 employee who has been employed by an employer for at least 30
+5 days and who experiences a reproductive loss event is entitled to 5
+6 days of leave following the reproductive loss event. If an employee
+7 experiences more than one reproductive loss event within a 12-
+8 month period, the employee is entitled to a maximum of 20 days of
+9 leave pursuant to this section during that period.
+10 2. Leave taken pursuant to subsection 1:
+-
+*AB100*
+
+– 3 –
+1 (a) May be taken on consecutive or nonconsecutive days;
+2 (b) Except as otherwise provided in subsection 3, must be
+3 completed not later than 3 months after the reproductive loss
+4 event; and
+5 (c) May be paid or unpaid in accordance with the applicable
+6 leave policy of the employer. If the leave is unpaid, the employee
+7 may elect to use any accrued and available sick leave, vacation
+8 leave, personal leave or compensatory time off to which the
+9 employee is otherwise entitled.
+10 3. If an employee is taking or begins taking leave pursuant to
+11 any other provision of state or federal law immediately before or
+12 after a reproductive loss event, the employee must complete the
+13 leave authorized by subsection 1 not later than 3 months after the
+14 end of the other leave.
+15 4. An employer shall maintain the confidentiality of any
+16 information provided by an employee in connection with a request
+17 for leave pursuant to this section and shall not disclose such
+18 information except:
+19 (a) To the personnel of the employer or legal counsel for the
+20 employer, as necessary; or
+21 (b) As otherwise required by law.
+22 5. The provisions of this section do not limit or otherwise
+23 affect any right of an employee to take leave pursuant to NRS
+24 613.4383 or any other provision of state or federal law.
+25 6. For the purposes of this section, an employee experiences a
+26 reproductive loss event if the employee would have been a parent
+27 of a child but for the reproductive loss event, regardless of whether
+28 the employee was the person who experienced the pregnancy.
+29 7. As used in this section:
+30 (a) “Assisted reproduction” has the meaning ascribed to it in
+31 NRS 126.510.
+32 (b) “Employer” means a person who employs five or more
+33 employees.
+34 (c) “Failed adoption” means the dissolution or breach of an
+35 agreement for adoption with a natural parent or legal guardian of
+36 a child or the failure to finalize an adoption because the adoption
+37 is contested by another person.
+38 (d) “Failed surrogacy” means the dissolution or breach of a
+39 surrogacy agreement or unsuccessful embryo transfer to a
+40 surrogate.
+41 (e) “Miscarriage” means the spontaneous loss of a pregnancy
+42 before the fetus is viable.
+43 (f) “Person” includes the State of Nevada and any of its
+44 political subdivisions.
+-
+*AB100*
+
+– 4 –
+1 (g) “Reproductive loss event” means the day on which, or, if
+2 the event occurs over more than 1 day, the last day on which, a
+3 failed adoption, failed surrogacy, miscarriage, stillbirth or
+4 unsuccessful assisted reproduction occurs.
+5 (h) “Stillbirth” has the meaning ascribed to it in NRS 440.070.
+6 (i) “Unsuccessful assisted reproduction” means an
+7 unsuccessful round of intrauterine insemination or other assisted
+8 reproduction.
+9 Sec. 2. NRS 608.180 is hereby amended to read as follows:
+10 608.180 The Labor Commissioner or the representative of the
+11 Labor Commissioner shall cause the provisions of NRS 608.005 to
+12 608.195, inclusive, and section 1 of this act, and 608.215 to be
+13 enforced, and upon notice from the Labor Commissioner or the
+14 representative:
+15 1. The district attorney of any county in which a violation of
+16 those sections has occurred;
+17 2. The Deputy Labor Commissioner, as provided in
+18 NRS 607.050;
+19 3. The Attorney General, as provided in NRS 607.160 or
+20 607.220; or
+21 4. The special counsel, as provided in NRS 607.065,
+22  shall prosecute the action for enforcement according to law.
+23 Sec. 3. NRS 608.195 is hereby amended to read as follows:
+24 608.195 1. Except as otherwise provided in NRS 608.0165,
+25 any person who violates any provision of NRS 608.005 to 608.195,
+26 inclusive, and section 1 of this act, or 608.215, or any regulation
+27 adopted pursuant thereto, is guilty of a misdemeanor.
+28 2. In addition to any other remedy or penalty, the Labor
+29 Commissioner may impose against the person an administrative
+30 penalty of not more than $5,000 for each such violation.
+31 Sec. 4. Chapter 613 of NRS is hereby amended by adding
+32 thereto a new section to read as follows:
+33 1. It is an unlawful employment practice for an employer to:
+34 (a) Fail or refuse to grant an employee leave to which the
+35 employee is entitled pursuant to section 1 of this act;
+36 (b) Retaliate or discriminate against a person because the
+37 person:
+38 (1) Exercises a right provided by section 1 of this act; or
+39 (2) Provides information or testimony concerning the
+40 exercise of a right provided by section 1 of this act by the person or
+41 another person in any inquiry or proceeding relating to a violation
+42 of that section; or
+43 (c) Interfere with, restrain or deny the exercise or attempted
+44 exercise of any right provided by section 1 of this act.
+-
+*AB100*
+
+– 5 –
+1 2. As used in this section, “employer” has the meaning
+2 ascribed to it in section 1 of this act.
+3 Sec. 5. NRS 613.4383 is hereby amended to read as follows:
+4 613.4383 1. If an employer grants leave with pay, leave
+5 without pay, or leave without loss of seniority to his or her
+6 employees for sickness or disability because of a medical condition,
+7 it is an unlawful employment practice to fail or refuse to extend the
+8 same benefits to any female employee for a condition of the
+9 employee relating to pregnancy, childbirth or a related medical
+10 condition. The female employee who is pregnant must be allowed to
+11 use the leave before and after childbirth, miscarriage or other natural
+12 resolution of her pregnancy, if the leave is granted, accrued or
+13 allowed to accumulate as a part of her employment benefits.
+14 2. The leave authorized by this section is in addition to any
+15 leave to which an employee is entitled pursuant to section 1 of this
+16 act.
+17 Sec. 6. NRS 259.180 is hereby amended to read as follows:
+18 259.180 1. After the inquest, if no one takes charge of the
+19 body, the coroner shall cause it to be decently buried. The expenses
+20 of the burial must be paid from the money deposited with the county
+21 treasurer or the estate of the deceased, as the case may be. If the
+22 deceased has no money or estate, or the money or estate of the
+23 deceased is insufficient to bear the entire cost of burial, the county
+24 in which the deceased is buried shall bear the cost of the burial in
+25 excess of any money or estate available.
+26 2. If a coroner has custody of fetal remains resulting from a
+27 pregnancy loss, before disposing of the remains, the coroner shall:
+28 (a) Make reasonable efforts to notify the person authorized
+29 pursuant to NRS 451.024 to direct the disposition of fetal remains
+30 of his or her right to claim those remains;
+31 (b) Document the efforts made to provide the notice required
+32 by paragraph (a); and
+33 (c) If the person is located, provide the person a reasonable
+34 opportunity to claim the fetal remains.
+35 3. If no person authorized pursuant to NRS 451.024 to direct
+36 the disposition of fetal remains claims the remains after the
+37 coroner has complied with subsection 2 and completed any
+38 investigation required by law, the coroner shall:
+39 (a) If the fetal remains resulted from a stillbirth, provide for
+40 the respectful disposition of the remains; or
+41 (b) If the fetal remains resulted from a pregnancy loss other
+42 than a stillbirth, dispose of the remains in the same manner as
+43 other human tissue.
+44 4. The expenses incurred by the coroner in disposing of fetal
+45 remains pursuant to subsection 3 must be paid by the county.
+-
+*AB100*
+
+– 6 –
+1 5. As used in this section, “stillbirth” has the meaning
+2 ascribed to it in NRS 440.070.
+3 Sec. 7. Chapter 451 of NRS is hereby amended by adding
+4 thereto a new section to read as follows:
+5 1. Notwithstanding any other provision of law, a person who
+6 is authorized pursuant to NRS 451.024 to dispose of fetal remains
+7 resulting from a pregnancy loss may dispose of those remains
+8 privately and respectfully, including, without limitation, by burial
+9 on private property owned by the person or, with the consent of the
+10 property owner, on other private property.
+11 2. A person who disposes of fetal remains pursuant to
+12 subsection 1 is not required to:
+13 (a) Employ or otherwise obtain the services of a funeral
+14 director or funeral establishment;
+15 (b) Obtain a certificate of death or a burial or removal permit;
+16 or
+17 (c) Designate or establish a cemetery, including, without
+18 limitation, a family cemetery pursuant to NRS 451.067.
+19 3. Nothing in this section affects the requirements for the
+20 registration of a stillbirth pursuant to NRS 440.340.
+21 Sec. 8. NRS 451.024 is hereby amended to read as follows:
+22 451.024 1. The following persons, in the following order of
+23 priority, may order the burial or cremation of human remains of a
+24 deceased person:
+25 (a) A person designated as the person with authority to order the
+26 burial or cremation of the human remains of the decedent in a
+27 legally valid document or in an affidavit executed in accordance
+28 with subsection [9;] 13;
+29 (b) If the decedent was, at the time of death, on active duty as a
+30 member of the Armed Forces of the United States, a reserve
+31 component thereof or the National Guard, a person designated by
+32 the decedent in the United States Department of Defense Record of
+33 Emergency Data, DD Form 93, or its successor form, as the person
+34 authorized to direct disposition of the human remains of the
+35 decedent;
+36 (c) The spouse of the decedent;
+37 (d) An adult son or daughter of the decedent;
+38 (e) Either parent of the decedent;
+39 (f) An adult brother or sister of the decedent;
+40 (g) A grandparent of the decedent;
+41 (h) A guardian of the person of the decedent at the time of death;
+42 and
+43 (i) A person who meets the requirements of subsection 2.
+44 2. Any other person may order the burial or cremation of the
+45 human remains of the decedent if the person:
+-
+*AB100*
+
+– 7 –
+1 (a) Is at least 18 years of age; and
+2 (b) Executes an affidavit affirming:
+3 (1) That he or she knew the decedent;
+4 (2) The length of time that he or she knew the decedent;
+5 (3) That he or she does not know the whereabouts of any of
+6 the persons specified in paragraphs (a) to (h), inclusive, of
+7 subsection 1; and
+8 (4) That he or she willingly accepts legal and financial
+9 responsibility for the burial or cremation of the human remains of
+10 the decedent.
+11 3. If a person with authority to order the burial or cremation of
+12 the human remains of a decedent pursuant to paragraphs (c) to (h),
+13 inclusive, of subsection 1 has been arrested for or charged with
+14 murder, as defined in NRS 200.010, or voluntary manslaughter, as
+15 defined in NRS 200.050, in connection with the death of
+16 the decedent, the authority of the person to order the disposition of
+17 the human remains of the decedent is automatically relinquished
+18 and passes to the next person in order of priority pursuant to
+19 subsection 1.
+20 4. If there is more than one person authorized to order the
+21 burial or cremation of the human remains of a decedent within a
+22 particular priority class pursuant to paragraphs (d) to (h), inclusive,
+23 of subsection 1, a funeral establishment or direct cremation facility
+24 may require a majority of the members of the priority class to agree
+25 upon a disposition of the remains of the decedent.
+26 5. A person who accepts legal and financial responsibility for
+27 the burial or cremation of the human remains of a decedent as
+28 described in subparagraph (4) of paragraph (b) of subsection 2 does
+29 not have a claim against the estate of the decedent or against any
+30 other person for the cost of the burial or cremation.
+31 6. If the deceased person was an indigent or other person for
+32 whom the final disposition of the decedent’s remains is a
+33 responsibility of a county or the State, the appropriate public officer
+34 may order the burial or cremation of the remains and provide for the
+35 respectful disposition of the remains.
+36 7. If the deceased person donated his or her body for scientific
+37 research or, before the person’s death, a medical facility was made
+38 responsible for the final disposition of the person, a representative of
+39 the scientific institution or medical facility may order the burial or
+40 cremation of his or her remains.
+41 8. A living person may order the burial or cremation of human
+42 remains removed from his or her body or the burial or cremation of
+43 his or her body after death. In the latter case, any person acting
+44 pursuant to his or her instructions is an authorized agent.
+-
+*AB100*
+
+– 8 –
+1 9. For the purposes of this section, fetal remains resulting
+2 from a pregnancy loss are deemed to be human remains removed
+3 from the body of the person who experienced the pregnancy loss
+4 pursuant to subsection 8 and are not subject to the provisions of
+5 subsection 1. Except as otherwise provided in paragraph (b) of
+6 subsection 10, the person who experienced the pregnancy loss has
+7 the sole authority to order or carry out the burial, cremation or
+8 other respectful disposition of the fetal remains, regardless of the
+9 gestational age at which the pregnancy loss occurred.
+10 10. A person who has authority pursuant to subsection 9 to
+11 direct the disposition of fetal remains:
+12 (a) Must not be deemed unavailable or unable to exercise that
+13 authority solely because the person has been arrested for or
+14 charged with a criminal offense, is incarcerated or is receiving
+15 treatment or care in a medical facility; and
+16 (b) May transfer that authority to another person by executing
+17 before a notary public an affidavit designating the person to whom
+18 the authority is transferred.
+19 11. Except as otherwise provided in NRS 259.180, a person or
+20 governmental entity shall not order, authorize or carry out the
+21 disposition of fetal remains resulting from a pregnancy loss
+22 without the written consent of the person authorized to direct the
+23 disposition of those remains pursuant to subsection 9 or 10.
+24 12. A person whose authority to order or carry out the
+25 disposition of fetal remains pursuant to subsection 9 or 10 is
+26 intentionally interfered with by another person or governmental
+27 entity, including, without limitation, through a false
+28 representation concerning the authority to direct the disposition of
+29 the fetal remains, may bring a civil action against that person or
+30 governmental entity. A person who prevails in a civil action
+31 brought pursuant to this subsection may recover:
+32 (a) The greater of:
+33 (1) Compensatory damages, including, without limitation,
+34 damages for emotional distress; or
+35 (2) Statutory damages of $5,000;
+36 (b) Any punitive damages that the facts may warrant; and
+37 (c) Costs and reasonable attorney’s fees incurred in bringing
+38 the action.
+39 13. A person 18 years of age or older wishing to authorize
+40 another person to order the burial or cremation of his or her human
+41 remains in the event of the person’s death may include such an
+42 authorization in a validly executed will or durable power of attorney
+43 or may execute an affidavit before a notary public in substantially
+44 the following form:
+-
+*AB100*
+
+– 9 –
+1 State of Nevada }
+2 }ss
+3 County of ...................................... }
+4 (Date) .........................
+5 I, .............................., (person authorizing another person
+6 to order the burial or cremation of his or her human remains
+7 in the event of his or her death) do hereby designate
+8 .............................. (person who is being authorized to order
+9 the burial or cremation of the human remains of a person in
+10 the event of his or her death) to order the disposition of my
+11 human remains upon my death.
+12 Subscribed and sworn to before me this ........
+13 day of the month of ......... of the year ........
+14 ...................................................................
+15 (Notary Public)
+16
+17 [10.] 14. If the authorized person is not reasonably available or
+18 is unable to act as the authorized person, the right of the person to be
+19 the authorized person shall pass to the next person or category of
+20 persons in the order of priority pursuant to subsection 1.
+21 [11.] 15. It shall be presumed that an authorized person is not
+22 reasonably available to act as an authorized person in accordance
+23 with subsection [10] 14 if the crematory, cemetery, funeral
+24 establishment or direct cremation facility, after exercising due
+25 diligence, has been unable to contact the person, or if the person has
+26 been unwilling or unable to make final arrangements for the burial
+27 or cremation of the human remains of the decedent, within 30 days
+28 after the initial contact or attempt to contact by the crematory,
+29 cemetery, funeral establishment or direct cremation facility.
+30 [12.] 16. If a person with a lower authorization priority than
+31 another person pursuant to subsection 1 has been authorized to order
+32 the burial or cremation of the human remains of a decedent and,
+33 subsequently, a person with a higher authorization priority makes an
+34 initial contact with the crematory, cemetery, funeral establishment
+35 or direct cremation facility and is available to perform the duties of
+36 an authorized person pursuant to this section before the final
+37 disposition of the decedent, the person with the higher authorization
+38 priority is the authorized person to order the burial or cremation of
+39 the human remains of the decedent.
+40 Sec. 9. NRS 200.220 and 201.150 are hereby repealed.
+41 Sec. 10. This act becomes effective on July 1, 2027.
+-
+*AB100*
+
+– 10 –
+TEXT OF REPEALED SECTIONS
+200.220 Taking drugs to terminate pregnancy; penalty. A
+woman who takes or uses, or submits to the use of, any drug,
+medicine or substance, or any instrument or other means, with the
+intent to terminate her pregnancy after the 24th week of pregnancy,
+unless the same is performed upon herself upon the advice of a
+physician acting pursuant to the provisions of NRS 442.250, and
+thereby causes the death of the child of the pregnancy, commits
+manslaughter and shall be punished for a category B felony by
+imprisonment in the state prison for a minimum term of not less
+than 1 year and a maximum term of not more than 10 years, and
+may be further punished by a fine of not more than $10,000.
+201.150 Definition; penalty. Every person who shall
+endeavor to conceal the birth of a child by any disposition of its
+dead body, whether the child died before or after its birth, shall be
+guilty of a gross misdemeanor.
+H
+-
+*AB100*

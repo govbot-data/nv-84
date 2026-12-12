@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE (§ 1)
+S.B. 4
+SENATE BILL NO. 4–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE STATE CONTROLLER)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to state financial
+administration. (BDR 31-449)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to state financial administration; authorizing
+certain agencies of the Executive Department of State
+Government to charge a late payment fee and interest on
+certain debts; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets forth general provisions governing the collection of debts
+2 owed to an agency of the Executive Department of State Government. (Chapter
+3 353C of NRS) Under existing law, a debt is a tax, fee, fine or other obligation that
+4 is owed to an agency of the Executive Department or the State of Nevada that has
+5 not been remitted and paid to the agency or the State as required by law or pursuant
+6 to an agreement. (NRS 353C.040, 353C.100) With certain exceptions, existing law
+7 requires: (1) the State Controller to act as the collection agent for all agencies of the
+8 Executive Department; and (2) such agencies to assign their debts to the State
+9 Controller for collection not later than 60 days after the debt becomes past due or at
+10 such other time agreed upon by the agency and the State Controller. (NRS
+11 353C.195) Existing law requires that interest accrue at a prescribed rate on debts
+12 assigned to the State Controller for collection if the debt was subject to the payment
+13 of interest pursuant to a specific statute or regulation before assignment. (NRS
+14 353C.1955) Section 1 of this bill authorizes an agency, unless otherwise provided
+15 by a specific statute or regulation, to charge a debtor who owes a debt to the agency
+16 that is more than $50 and more than 10 days past due: (1) a late payment fee of
+17 $10; and (2) interest that accrues on the debt at the rate of 18 percent for each
+18 month, or portion of a month, thereafter until the debt is received by the agency or
+19 assigned to the State Controller for collection.
+20 Existing law creates the Debt Recovery Account in the State General Fund to
+21 be used solely to support the debt collection efforts of the State Controller.
+-
+*SB4*
+
+– 2 –
+22 (NRS 353C.226) Section 1 requires that any late payment fee or interest charged
+23 pursuant to section 1 that is received by the State Controller for a debt assigned to
+24 the State Controller for collection be deposited in the Debt Recovery Account.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 353C of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Except as otherwise provided by specific statute or
+4 regulation, if a debtor owes a debt to an agency that is more than
+5 $50 and more than 10 days past due, the agency may charge the
+6 debtor:
+7 (a) A late payment fee of $10.
+8 (b) Interest that accrues on the debt at the rate of 18 percent
+9 per month, commencing on the 31st day after the debt becomes
+10 past due, for each month, or portion of a month, thereafter until
+11 the debt, plus accrued interest, is received by the agency or the
+12 debt is assigned to the State Controller for collection pursuant to
+13 NRS 353C.195.
+14 2. Any late payment fee or interest charged pursuant to
+15 subsection 1 that is received by the State Controller for a debt
+16 assigned to the State Controller for collection pursuant to NRS
+17 353C.195 must be deposited in the Debt Recovery Account created
+18 by NRS 353C.226.
+19 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*SB4*

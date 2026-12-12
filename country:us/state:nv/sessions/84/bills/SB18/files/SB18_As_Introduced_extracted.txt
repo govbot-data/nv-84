@@ -1,0 +1,372 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 18
+SENATE BILL NO. 18–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA SUPREME COURT)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions governing guardianships.
+(BDR 13-565)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to guardianships; revising provisions regarding
+completion of an assessment of the needs of a proposed
+protected person; increasing the maximum value of the
+estate of a protected person for purposes of a summary
+administration; extending certain periods for filing
+inventories, accounts and winding up the affairs of
+guardianships; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets forth the procedures and requirements relating to the
+2 appointment of a guardian for a proposed protected person who is an adult.
+3 (Chapter 159 of NRS) Existing law requires a petitioner seeking the appointment of
+4 a guardian for a proposed protected person to provide the court with certain
+5 information and an assessment of the needs of the proposed protected person
+6 completed by a licensed physician. The assessment must identify certain limitations
+7 of capacity of the proposed protected person and determine whether less restrictive
+8 alternatives to guardianship are available and sufficient to support the needs of the
+9 proposed protected person. (NRS 159.044) Section 1 of this bill additionally
+10 authorizes completion of the assessment by a physician employed by the
+11 Department of Veterans Affairs or by any other person whom the court finds
+12 qualified to execute a certificate demonstrating the need for a guardian.
+13 Existing law authorizes a court to grant a summary administration of a
+14 guardianship estate if, after payment of all claims and expenses of the guardianship,
+15 the value of the property of the protected person does not exceed $10,000 and
+16 requires a guardian granted a summary administration to take certain actions if the
+-
+*SB18*
+
+– 2 –
+17 net value of the estate later exceeds $10,000. (NRS 159.076) Section 2 of this bill
+18 increases from $10,000 to $25,000 each of these monetary thresholds.
+19 Existing law requires a general or special guardian of the estate to make and
+20 file a verified inventory of all of the property of the protected person not later than
+21 60 days after the date of the appointment of the guardian, unless the court allows
+22 additional time. (NRS 159.085) Section 3 of this bill extends the period for filing
+23 such an inventory from 60 days to 90 days.
+24 Existing law requires a guardian of the estate or special guardian who is
+25 authorized to manage the property of the protected person to make and file a
+26 verified account in certain circumstances, including within 30 days after the date of
+27 removal of the guardian, unless the court authorizes a longer period. (NRS 159.177)
+28 Section 4 of this bill extends from 30 days to 90 days the period within which a
+29 removed guardian is required to file the account if a successor guardian is
+30 appointed, unless the court authorizes a longer period.
+31 Existing law generally authorizes a guardian of the estate to retain possession
+32 of the property of the protected person and perform certain duties to wind up the
+33 affairs of the guardianship for not more than 180 days after the termination of the
+34 guardianship or for a period that the court determines is reasonable and necessary,
+35 subject to certain exceptions. One such exception authorizes the court to allow the
+36 guardian to retain possession of the property for more than 180 days if the guardian
+37 is awaiting certification acknowledging that the guardian has no further liability for
+38 taxes on the estate. (NRS 159.193) Section 5 of this bill increases each of these
+39 180-day periods to 270 days.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 159.044 is hereby amended to read as follows:
+2 159.044 1. A proposed protected person, a governmental
+3 agency, a nonprofit corporation or any interested person may
+4 petition the court for the appointment of a guardian.
+5 2. To the extent the petitioner knows or reasonably may
+6 ascertain or obtain, the petition must include, without limitation:
+7 (a) The name and address of the petitioner.
+8 (b) The name, date of birth and current address of the proposed
+9 protected person.
+10 (c) A copy of one of the following forms of identification of the
+11 proposed protected person which must be placed in the records
+12 relating to the guardianship proceeding and, except as otherwise
+13 provided in NRS 239.0115 or as otherwise required to carry out a
+14 specific statute, maintained in a confidential manner:
+15 (1) A social security number;
+16 (2) A taxpayer identification number;
+17 (3) A valid driver’s license number;
+18 (4) A valid identification card number;
+19 (5) A valid passport number;
+20 (6) A valid permanent resident card number; or
+21 (7) A valid tribal identification card number.
+-
+*SB18*
+
+– 3 –
+1  If the information required pursuant to this paragraph is not
+2 included with the petition, the information must be provided to the
+3 court not later than 120 days after the appointment of a guardian or
+4 as otherwise ordered by the court.
+5 (d) Whether the proposed protected person is a resident or
+6 nonresident of this State.
+7 (e) The names and addresses of the spouse of the proposed
+8 protected person and the relatives of the proposed protected person
+9 who are within the second degree of consanguinity.
+10 (f) The name, date of birth and current address of the proposed
+11 guardian. If the proposed guardian is a private professional
+12 guardian, the petition must include proof that the guardian meets the
+13 requirements of NRS 159.0595 or 159A.0595. If the proposed
+14 guardian is not a private professional guardian, the petition must
+15 include a statement that the guardian currently is not receiving
+16 compensation for services as a guardian to more than one protected
+17 person who is not related to the person by blood or marriage. As
+18 used in this paragraph, “protected person” includes a protected
+19 minor.
+20 (g) A copy of one of the following forms of identification of the
+21 proposed guardian which must be placed in the records relating to
+22 the guardianship proceeding and, except as otherwise provided in
+23 NRS 239.0115 or as otherwise required to carry out a specific
+24 statute, maintained in a confidential manner:
+25 (1) A social security number;
+26 (2) A taxpayer identification number;
+27 (3) A valid driver’s license number;
+28 (4) A valid identification card number;
+29 (5) A valid passport number;
+30 (6) A valid permanent resident card number; or
+31 (7) A valid tribal identification card number.
+32 (h) Whether the proposed guardian has ever been convicted of a
+33 felony and, if so, information concerning the crime for which the
+34 proposed guardian was convicted and whether the proposed
+35 guardian was placed on probation or parole.
+36 (i) A summary of the reasons why a guardian is needed and
+37 recent documentation demonstrating the need for a guardianship.
+38 The documentation must include, without limitation:
+39 (1) A certificate signed by a physician who is licensed to
+40 practice medicine in this State or who is employed by the
+41 Department of Veterans Affairs, a letter signed by any governmental
+42 agency in this State which conducts investigations or a certificate
+43 signed by any other person whom the court finds qualified to
+44 execute a certificate, stating:
+45 (I) The need for a guardian;
+-
+*SB18*
+
+– 4 –
+1 (II) Whether the proposed protected person presents a
+2 danger to himself or herself or others;
+3 (III) Whether the attendance of the proposed protected
+4 person at a hearing would be detrimental to the proposed protected
+5 person;
+6 (IV) Whether the proposed protected person would
+7 comprehend the reason for a hearing or contribute to the proceeding;
+8 and
+9 (V) Whether the proposed protected person is capable of
+10 living independently with or without assistance; and
+11 (2) If the proposed protected person is determined to have
+12 the limited capacity to consent to the appointment of a special
+13 guardian, a written consent to the appointment of a special guardian
+14 from the protected person.
+15 (j) Whether the appointment of a general or a special guardian is
+16 sought.
+17 (k) A general description and the probable value of the property
+18 of the proposed protected person and any income to which the
+19 proposed protected person is or will be entitled, if the petition is for
+20 the appointment of a guardian of the estate or a special guardian. If
+21 any money is paid or is payable to the proposed protected person by
+22 the United States through the Department of Veterans Affairs, the
+23 petition must so state.
+24 (l) The name and address of any person or care provider having
+25 the care, custody or control of the proposed protected person.
+26 (m) If the petitioner is not the spouse or natural child of the
+27 proposed protected person, a declaration explaining the relationship
+28 of the petitioner to the proposed protected person or to the family or
+29 friends of the proposed protected person, if any, and the interest, if
+30 any, of the petitioner in the appointment.
+31 (n) Requests for any of the specific powers set forth in NRS
+32 159.117 to 159.175, inclusive, necessary to enable the guardian to
+33 carry out the duties of the guardianship.
+34 (o) If the guardianship is sought as the result of an investigation
+35 of a report of abuse, neglect, exploitation, isolation or abandonment
+36 of the proposed protected person, whether the referral was from a
+37 law enforcement agency or a state or county agency.
+38 (p) Whether the proposed protected person or the proposed
+39 guardian is a party to any pending criminal or civil litigation.
+40 (q) Whether the guardianship is sought for the purpose of
+41 initiating litigation.
+42 (r) Whether the proposed protected person has executed a
+43 durable power of attorney for health care, a durable power of
+44 attorney for financial matters or a written nomination of guardian
+45 and, if so, who the named agents are for each document.
+-
+*SB18*
+
+– 5 –
+1 (s) Whether the proposed guardian has filed for or received
+2 protection under the federal bankruptcy laws within the immediately
+3 preceding 7 years.
+4 (t) An attestation that information on less restrictive alternatives
+5 to guardianship has been provided to the proposed protected person.
+6 3. Before the court makes a finding pursuant to NRS 159.054,
+7 a petitioner seeking a guardian for a proposed protected person must
+8 provide the court with an assessment of the needs of the proposed
+9 protected person completed by a [licensed] physician [which
+10 identifies] who is licensed to practice medicine in this State or who
+11 is employed by the Department of Veterans Affairs or completed
+12 by any other person whom the court finds qualified to execute a
+13 certificate pursuant to subparagraph (1) of paragraph (i) of
+14 subsection 2. The assessment must identify the limitations of
+15 capacity of the proposed protected person and how such limitations
+16 affect the ability of the proposed protected person to maintain his or
+17 her safety and basic needs and [which includes] must include a
+18 determination of whether less restrictive alternatives to guardianship
+19 are available and sufficient to support the needs of the proposed
+20 protected person. The court may prescribe the form in which the
+21 assessment of the needs of the proposed protected person must be
+22 filed.
+23 Sec. 2. NRS 159.076 is hereby amended to read as follows:
+24 159.076 1. The court may grant a summary administration if,
+25 at any time, it appears to the court that after payment of all claims
+26 and expenses of the guardianship the value of the property of the
+27 protected person does not exceed [$10,000.] $25,000.
+28 2. If the court grants a summary administration, the court may
+29 authorize the guardian of the estate or special guardian who is
+30 authorized to manage the property of the protected person to convert
+31 the property to cash and sell any of the property, with or without
+32 notice, as the court may direct. After the payment of all claims and
+33 the expenses of the guardianship, the guardian shall deposit the
+34 money in savings accounts or invest the money as provided in NRS
+35 159.117, and hold the investment and all interest, issues, dividends
+36 and profits for the benefit of the protected person. The court may
+37 dispense with annual accountings and all other proceedings required
+38 by this chapter.
+39 3. Whether the court grants a summary administration at the
+40 time the guardianship is established or at any other time, the
+41 guardian shall file an inventory and record of value with the court.
+42 4. If, at any time, the net value of the estate of the protected
+43 person exceeds [$10,000:] $25,000:
+44 (a) The guardian shall file an amended inventory and accounting
+45 with the court;
+-
+*SB18*
+
+– 6 –
+1 (b) The guardian shall file annual accountings; and
+2 (c) The court may require the guardian to post a bond.
+3 Sec. 3. NRS 159.085 is hereby amended to read as follows:
+4 159.085 1. Not later than [60] 90 days after the date of the
+5 appointment of a general or special guardian of the estate or, if
+6 necessary, such further time as the court may allow, the guardian
+7 shall make and file in the guardianship proceeding a verified
+8 inventory of all of the property of the protected person which comes
+9 to the possession or knowledge of the guardian, including, without
+10 limitation, the existence of any trust of which the protected person is
+11 currently a beneficiary who is receiving or is entitled to receive
+12 distributions.
+13 2. A temporary guardian of the estate who is not appointed as
+14 the general or special guardian shall file an inventory with the court
+15 by not later than the date on which the temporary guardian files a
+16 final accounting as required pursuant to NRS 159.177.
+17 3. The guardian shall take and subscribe an oath, which must
+18 be endorsed or attached to the inventory, before any person
+19 authorized to administer oaths, that the inventory contains a true
+20 statement of:
+21 (a) All of the estate of the protected person which has come into
+22 the possession of the guardian;
+23 (b) All of the money that belongs to the protected person; and
+24 (c) All of the just claims of the protected person against the
+25 guardian.
+26 4. A copy of the inventory filed with the court and a notice of
+27 the filing must be served on the protected person, his or her attorney
+28 and any guardian ad litem representing the protected person.
+29 5. Whenever any property of the protected person not
+30 mentioned in the inventory comes to the possession or knowledge of
+31 a guardian of the estate, the guardian shall:
+32 (a) Make and file in the proceeding a verified supplemental
+33 inventory not later than 30 days after the date the property comes to
+34 the possession or knowledge of the guardian; or
+35 (b) Include the property in the next accounting.
+36 6. The court may order which of the two methods described in
+37 subsection 5 the guardian shall follow.
+38 7. The court may order all or any part of the property of the
+39 protected person appraised as provided in NRS 159.0865 and
+40 159.305.
+41 8. If the guardian neglects or refuses to file the inventory
+42 within the time required pursuant to subsection 1, the court may, for
+43 good cause shown and upon such notice as the court deems
+44 appropriate:
+-
+*SB18*
+
+– 7 –
+1 (a) Revoke the letters of guardianship and the guardian shall be
+2 liable on the bond for any loss or injury to the estate caused by the
+3 neglect of the guardian; or
+4 (b) Enter a judgment for any loss or injury to the estate caused
+5 by the neglect of the guardian.
+6 Sec. 4. NRS 159.177 is hereby amended to read as follows:
+7 159.177 1. A guardian of the estate or special guardian who
+8 is authorized to manage the property of the protected person shall
+9 make and file a verified account in the guardianship proceeding:
+10 (a) Annually, not later than 60 days after the anniversary date of
+11 the appointment of the guardian, unless the court orders such an
+12 account to be made and filed at a different interval upon a showing
+13 of good cause and with the appropriate protection of the interests of
+14 the protected person.
+15 (b) Upon filing a petition to resign and before the resignation is
+16 accepted by the court.
+17 (c) [Within 30] After the removal of the guardian, within:
+18 (1) Thirty days after the date of [his or her] removal, if a
+19 successor guardian is not appointed; or
+20 (2) Ninety days after the date of removal, if a successor
+21 guardian is appointed,
+22  unless the court authorizes a longer period.
+23 (d) Within 90 days after the date of termination of the
+24 guardianship or the death of the protected person, unless the court
+25 authorizes a longer period.
+26 (e) At any other time as required by law or as the court may
+27 order.
+28 2. An account filed pursuant to this section must be served on
+29 the attorney of the protected person and, if the protected person is
+30 living, on the protected person.
+31 Sec. 5. NRS 159.193 is hereby amended to read as follows:
+32 159.193 1. The guardian of the estate is entitled to retain
+33 possession of the property of the protected person already in the
+34 control of the guardian and is authorized to perform the duties of the
+35 guardian to wind up the affairs of the guardianship:
+36 (a) Except as otherwise provided in paragraph (b), (c) or (d), for
+37 not more than [180] 270 days or a period that is reasonable and
+38 necessary as determined by the court after the termination of the
+39 guardianship;
+40 (b) Except as otherwise provided in paragraph (d), for not more
+41 than 90 days after the date of the appointment of a personal
+42 representative of the estate of a deceased protected person;
+43 (c) Except as otherwise provided in paragraph (d), for not more
+44 than 90 days after the date of the appointment of a successor trustee
+-
+*SB18*
+
+– 8 –
+1 of a trust of the deceased protected person and upon request by the
+2 trustee; or
+3 (d) Upon approval of the court, for more than [180] 270 days or
+4 90 days, as applicable, if the guardian is awaiting certification from
+5 the appropriate authority acknowledging that the guardian has no
+6 further liability for taxes on the estate.
+7 2. To wind up the affairs of the guardianship, the guardian
+8 shall:
+9 (a) Pay all expenses of administration of the guardianship estate,
+10 including those incurred in winding up the affairs of the
+11 guardianship.
+12 (b) Complete the performance of any contractual obligations
+13 incurred by the guardianship estate.
+14 (c) With prior approval of the court, continue any activity that:
+15 (1) The guardian believes is appropriate and necessary; or
+16 (2) Was commenced before the termination of the
+17 guardianship.
+18 (d) If the guardianship is terminated for a reason other than the
+19 death of the protected person, examine and allow and pay, or reject,
+20 all claims presented to the guardian prior to the termination of the
+21 guardianship for obligations incurred prior to the termination.
+22 3. If the assets are transferred to a personal representative or a
+23 successor trustee as provided for in paragraphs (b) and (c) of
+24 subsection 1, the court may authorize the guardian to retain
+25 sufficient assets to pay any anticipated expenses and taxes of the
+26 guardianship estate.
+H
+-
+*SB18*

@@ -1,0 +1,818 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 54
+SENATE BILL NO. 54–SENATOR BUCK
+PREFILED NOVEMBER 12, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Provides for the availability of epinephrine nasal
+spray in certain locations. (BDR 34-24)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public health; authorizing public and private
+schools to obtain epinephrine nasal spray; authorizing
+certain school personnel to administer epinephrine nasal
+spray on the premises of public and private schools under
+certain circumstances; authorizing the submission of a
+request for the authorization of a pupil to self-administer
+epinephrine nasal spray in various school settings;
+requiring training on the storage and administration of
+epinephrine nasal spray for certain school personnel;
+revising requirements relating to the development of a
+comprehensive action plan concerning anaphylaxis;
+authorizing certain health care professionals to issue an
+order authorizing a public or private school to obtain and
+maintain epinephrine nasal spray; providing immunity
+from liability for certain persons for acts or omissions
+relating to the acquisition, provision or administration of
+epinephrine nasal spray; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires each public school, including each charter school, and
+2 authorizes each private school, to acquire at least two doses of auto-injectable
+3 epinephrine to be maintained at the school. (NRS 386.870, 394.1995) To obtain
+4 such doses of auto-injectable epinephrine, existing law: (1) requires a public school,
+5 and authorizes a private school, to obtain an order from a physician, osteopathic
+6 physician, physician assistant or advanced practice registered nurse for auto-
+7 injectable epinephrine; and (2) authorizes a physician, osteopathic physician,
+-
+*SB54*
+
+– 2 –
+8 physician assistant or advanced practice registered nurse to issue an order to the
+9 public or private school to allow the school to obtain and maintain the auto-
+10 injectable epinephrine, regardless of whether any person at the school has been
+11 diagnosed with a condition which may cause the person to need such medication
+12 for treatment of anaphylaxis. (NRS 386.870, 394.1995, 630.374, 632.239, 633.707)
+13 Under existing law, a school nurse or a designated employee of the school who has
+14 received certain training is authorized to possess and administer auto-injectable
+15 epinephrine only to a pupil on the premises of the school during regular school
+16 hours when the school nurse or designated employee has a reasonable belief that
+17 the pupil is experiencing anaphylaxis. (NRS 386.870, 388A.547, 391.291,
+18 394.1995, 454.303). Finally, existing law: (1) establishes requirements for the
+19 storage of auto-injectable epinephrine at a public or private school; (2) requires the
+20 establishment of policies regarding the proper handling and transportation of auto-
+21 injectable epinephrine; (3) requires the development of action plans concerning
+22 persons experiencing anaphylaxis at a school; (4) requires a public or private school
+23 to report certain information relating to the use of auto-injectable epinephrine at the
+24 school to the Division of Public and Behavioral Health of the Department of Health
+25 and Human Services; (5) authorizes public schools to accept a gift or donation of
+26 auto-injectable epinephrine from a manufacturer or wholesaler of auto-injectable
+27 epinephrine; and (6) limits the civil liability of school districts, schools, trustees of
+28 a school district, members of the governing body of a school, school personnel,
+29 physicians, osteopathic physicians, physician assistants, advanced practice
+30 registered nurses and pharmacists, in connection with the acquisition, possession,
+31 provision or administration of auto-injectable epinephrine at schools. (NRS
+32 386.865, 386.870, 386.875, 394.1995, 394.1997, 630.374, 632.239, 632.347,
+33 633.707 and 639.2357)
+34 This bill authorizes the acquisition, possession, provision and administration of
+35 epinephrine nasal spray at public and private school in the same manner as auto-
+36 injectable epinephrine. Section 2 of this bill authorizes, but does not require, a
+37 public school, including a charter school, to obtain an order from a physician,
+38 osteopathic physician, physician assistant, or advanced practice registered nurse for
+39 epinephrine nasal spray, and section 6 of this bill applies that authorization to
+40 private schools. Sections 10-13 of this bill authorize a physician, osteopathic
+41 physician, physician assistant or advanced practice registered nurse to issue such an
+42 order, subject to the same conditions concerning the order and the same limitations
+43 against civil liability or disciplinary action that apply to the issuance of an order to
+44 a public or private school for auto-injectable epinephrine. Section 14 of this bill
+45 limits the civil liability of a pharmacist who dispenses epinephrine nasal spray to a
+46 public or private school pursuant to such an order in the same manner as the
+47 dispensing of auto-injectable epinephrine to a public or private school. Sections 2,
+48 4, 5, 7 and 9 of this bill: (1) authorize a school nurse or a designated employee who
+49 has received certain training to administer epinephrine nasal spray to a pupil under
+50 the same conditions that apply to the administration of auto-injectable epinephrine
+51 to a pupil; and (2) limit the liability of school districts, schools, trustees of a school
+52 district, members of the governing body of a school, school personnel in connection
+53 with the acquisition, possession, provision or administration of auto-injectable
+54 epinephrine at schools. Sections 1 and 8 of this bill: (1) establish requirements for
+55 the storage of epinephrine nasal spray; (2) require the establishment of policies for
+56 the proper handling and transportation of epinephrine nasal spray; (3) require action
+57 plans for the treatment of anaphylaxis to include epinephrine nasal spray; and (4)
+58 apply to epinephrine nasal spray the same reporting requirements that apply to
+59 auto-injectable epinephrine. Finally, section 6 of this bill authorizes a pupil to self-
+60 administer epinephrine nasal spray under the same circumstances as a pupil would
+61 be authorized to self-administer auto-injectable epinephrine. (NRS 392.425)
+-
+*SB54*
+
+– 3 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 386.865 is hereby amended to read as follows:
+2 386.865 1. Each public school shall ensure that auto-
+3 injectable epinephrine , epinephrine nasal spray and any opioid
+4 antagonist maintained at the school is stored in a designated, secure
+5 location that is unlocked and easily accessible.
+6 2. Each school district shall establish a policy for the schools
+7 within the district, other than charter schools, regarding the proper
+8 handling and transportation of auto-injectable epinephrine ,
+9 epinephrine nasal spray and opioid antagonists.
+10 3. Not later than 30 days after the last day of each school year,
+11 each school district and charter school shall submit a report to the
+12 Division of Public and Behavioral Health of the Department of
+13 Human Services identifying the number of doses of auto-injectable
+14 epinephrine , epinephrine nasal spray and opioid antagonists that
+15 were administered at each public school within the school district or
+16 charter school, as applicable, during the school year.
+17 Sec. 2. NRS 386.870 is hereby amended to read as follows:
+18 386.870 1. Each public school, including, without limitation,
+19 each charter school, shall obtain an order from a physician,
+20 osteopathic physician, physician assistant or advanced practice
+21 registered nurse, for auto-injectable epinephrine pursuant to NRS
+22 630.374, 632.239 or 633.707 and acquire at least two doses of the
+23 medication to be maintained at the school. If a dose of auto-
+24 injectable epinephrine maintained by the public school is used or
+25 expires, the public school shall ensure that at least two doses of the
+26 medication are available at the school and obtain additional doses to
+27 replace the used or expired doses if necessary.
+28 2. A public school, including, without limitation, a charter
+29 school, may obtain an order from a [health] :
+30 (a) Health care professional , for an opioid antagonist pursuant
+31 to NRS 453C.105 to be maintained at the school.
+32 (b) Physician, osteopathic physician, physician assistant or
+33 advanced practice registered nurse, for epinephrine nasal spray
+34 pursuant to NRS 630.374, 632.239 or 633.707 to be maintained at
+35 the school.
+36 3. If a dose of epinephrine nasal spray or an opioid antagonist
+37 maintained by the public school pursuant to subsection 2 is used or
+38 expires, the public school may obtain an additional dose of the
+39 epinephrine nasal spray or opioid antagonist to replace the used or
+40 expired epinephrine nasal spray or opioid antagonist.
+-
+*SB54*
+
+– 4 –
+1 [3.] 4. Auto-injectable epinephrine , epinephrine nasal spray
+2 or an opioid antagonist maintained by a public school pursuant to
+3 this section may be administered:
+4 (a) At a public school other than a charter school, by a school
+5 nurse or any other employee of the public school who has been
+6 designated by the school nurse and has received training in the
+7 proper storage and administration of auto-injectable epinephrine ,
+8 epinephrine nasal spray or the opioid antagonist, as applicable; or
+9 (b) At a charter school, by an employee designated by the
+10 charter school to be authorized to administer auto-injectable
+11 epinephrine , epinephrine nasal spray or the opioid antagonist, as
+12 applicable, pursuant to NRS 388A.547 if the person has received the
+13 training in the proper storage and administration of auto-injectable
+14 epinephrine , epinephrine nasal spray or the opioid antagonist, as
+15 applicable.
+16 [4.] 5. A school nurse or other designated employee of a
+17 public school may administer:
+18 (a) Auto-injectable epinephrine or epinephrine nasal spray
+19 maintained at the school to any pupil on the premises of the public
+20 school during regular school hours whom the school nurse or other
+21 designated employee reasonably believes is experiencing
+22 anaphylaxis.
+23 (b) An opioid antagonist maintained at the school to any person
+24 on the premises of the public school whom the school nurse or other
+25 designated employee reasonably believes is experiencing an opioid-
+26 related drug overdose.
+27 [5.] 6. The governing body of each charter school and the
+28 board of trustees of each school district that obtains an order for an
+29 opioid antagonist pursuant to subsection 2 shall adopt a policy to
+30 ensure that:
+31 (a) Emergency assistance is sought each time a person
+32 experiences an opioid-related drug overdose on the premises of the
+33 school; and
+34 (b) The parent or guardian of each pupil to whom an opioid
+35 antagonist is administered is notified as soon as practicable.
+36 [6.] 7. A public school may accept gifts, grants and donations
+37 from any source for the support of the public school in carrying out
+38 the provisions of this section, including, without limitation, the
+39 acceptance of auto-injectable epinephrine , epinephrine nasal spray
+40 or opioid antagonists from a manufacturer or wholesaler of auto-
+41 injectable epinephrine , epinephrine nasal spray or opioid
+42 antagonists.
+43 [7.] 8. A public school, school district, member of the board of
+44 trustees of a school district or governing body of a charter school or
+45 employee of a school district or charter school is not liable for any
+-
+*SB54*
+
+– 5 –
+1 error or omission concerning the acquisition, possession, provision
+2 or administration of auto-injectable epinephrine , epinephrine nasal
+3 spray or an opioid antagonist maintained at a public school pursuant
+4 to this section not resulting from gross negligence or reckless,
+5 willful or wanton conduct of the school, school district, member or
+6 employee, as applicable, if the auto-injectable epinephrine ,
+7 epinephrine nasal spray or opioid antagonist is provided or
+8 administered during the rendering of emergency care or assistance
+9 during an emergency.
+10 [8.] 9. As used in this section:
+11 (a) “Health care professional” has the meaning ascribed to it in
+12 NRS 453C.030.
+13 (b) “Opioid-related drug overdose” has the meaning ascribed to
+14 it in NRS 453C.050.
+15 Sec. 3. NRS 386.875 is hereby amended to read as follows:
+16 386.875 Each public school, including, without limitation, each
+17 charter school, shall, to the extent feasible:
+18 1. Provide training concerning food allergies to each employee
+19 who works with food at the school and to such other employees as
+20 deemed appropriate by the school nurse in collaboration with the
+21 principal or other person in charge of the school; and
+22 2. Develop a comprehensive action plan concerning
+23 anaphylaxis, which includes, without limitation, information relating
+24 to:
+25 (a) The risks that may cause anaphylaxis;
+26 (b) Ways to avoid risks that may cause anaphylaxis;
+27 (c) The signs and symptoms of a person experiencing
+28 anaphylaxis;
+29 (d) How to access auto-injectable epinephrine and epinephrine
+30 nasal spray when necessary; and
+31 (e) Medical care that should be received after the administration
+32 of epinephrine nasal spray or auto-injectable epinephrine.
+33 Sec. 4. NRS 388A.547 is hereby amended to read as follows:
+34 388A.547 1. Each charter school shall designate one or more
+35 employees of the school who is authorized to administer auto-
+36 injectable epinephrine [.] and epinephrine nasal spray.
+37 2. Each charter school that obtains an order from a health care
+38 professional for an opioid antagonist pursuant to NRS 453C.105
+39 shall designate at least two employees of the school who are
+40 authorized to administer the opioid antagonist.
+41 3. Each charter school shall ensure that each person so
+42 designated to administer medication pursuant to subsection 1 or 2
+43 receives training in the proper storage and administration of auto-
+44 injectable epinephrine , epinephrine nasal spray or opioid
+45 antagonists, as applicable.
+-
+*SB54*
+
+– 6 –
+1 4. As used in this section, “opioid antagonist” has the meaning
+2 ascribed to it in NRS 453C.040.
+3 Sec. 5. NRS 391.291 is hereby amended to read as follows:
+4 391.291 1. The provision of nursing services in a school
+5 district by school nurses and other qualified personnel must be
+6 under the direction and supervision of a chief nurse who is a
+7 registered nurse as provided in NRS 632.240 and who:
+8 (a) Holds an endorsement to serve as a school nurse issued
+9 pursuant to regulations adopted by the Commission; or
+10 (b) Is employed by a state, county, city or district health
+11 department and provides nursing services to the school district in the
+12 course of that employment.
+13 2. Except as otherwise provided in regulations adopted by the
+14 Commission pursuant to NRS 391.019, a school district shall not
+15 employ a person to serve as a school nurse unless the person holds
+16 an endorsement to serve as a school nurse issued pursuant to
+17 regulations adopted by the Commission.
+18 3. The chief nurse shall ensure that each school nurse:
+19 (a) Coordinates with the principal of each school to designate:
+20 (1) Employees of the school who are authorized to
+21 administer auto-injectable epinephrine [;] and epinephrine nasal
+22 spray; and
+23 (2) If the school has obtained an order for an opioid
+24 antagonist pursuant to subsection 2 of NRS 386.870, at least two
+25 employees of the school who are authorized to administer the opioid
+26 antagonist.
+27 (b) Provides the employees so designated with training
+28 concerning the proper storage and administration of auto-injectable
+29 epinephrine , epinephrine nasal spray or opioid antagonists, as
+30 applicable.
+31 4. As used in this section, “opioid antagonist” has the meaning
+32 ascribed to it in NRS 453C.040.
+33 Sec. 6. NRS 392.425 is hereby amended to read as follows:
+34 392.425 1. The parent or legal guardian of a pupil who has
+35 asthma, anaphylaxis or diabetes may submit a written request to the
+36 principal or, if applicable, the school nurse of the public school in
+37 which the pupil is enrolled to allow the pupil to self-administer
+38 medication for the treatment of the pupil’s asthma, anaphylaxis or
+39 diabetes while the pupil is on the grounds of a public school,
+40 participating in an activity sponsored by a public school or on a
+41 school bus.
+42 2. A public school shall establish protocols for containing
+43 blood-borne pathogens and the handling and disposal of needles,
+44 medical devices and other medical waste and provide a copy of
+45 these protocols and procedures to the parent or guardian of a pupil
+-
+*SB54*
+
+– 7 –
+1 who requests permission for the pupil to self-administer medication
+2 pursuant to subsection 1.
+3 3. A written request made pursuant to subsection 1 must
+4 include:
+5 (a) A signed statement of a physician, physician assistant or
+6 advanced practice registered nurse indicating that the pupil has
+7 asthma, anaphylaxis or diabetes and is capable of self-administration
+8 of the medication while the pupil is on the grounds of a public
+9 school, participating in an activity sponsored by a public school or
+10 on a school bus;
+11 (b) A written treatment plan prepared by the physician,
+12 physician assistant or advanced practice registered nurse pursuant to
+13 which the pupil will manage his or her asthma, anaphylaxis or
+14 diabetes if the pupil experiences an asthmatic attack, anaphylactic
+15 shock or diabetic episode while on the grounds of a public school,
+16 participating in an activity sponsored by a public school or on a
+17 school bus; and
+18 (c) A signed statement of the parent or legal guardian:
+19 (1) Indicating that the parent or legal guardian grants
+20 permission for the pupil to self-administer the medication while the
+21 pupil is on the grounds of a public school, participating in an
+22 activity sponsored by a public school or on a school bus;
+23 (2) Acknowledging that the parent or legal guardian is aware
+24 of and understands the provisions of subsections 4 and 5;
+25 (3) Acknowledging the receipt of the protocols provided
+26 pursuant to subsection 2;
+27 (4) Acknowledging that the protocols established pursuant to
+28 subsection 2 have been explained to the pupil who will self-
+29 administer the medication and that he or she has agreed to comply
+30 with the protocols; and
+31 (5) Acknowledging that authorization to self-administer
+32 medication pursuant to this section may be revoked if the pupil fails
+33 to comply with the protocols established pursuant to subsection 2.
+34 4. The provisions of this section do not create a duty for the
+35 board of trustees of the school district, the school district, the public
+36 school in which the pupil is enrolled, or an employee or agent
+37 thereof, that is in addition to those duties otherwise required in the
+38 course of service or employment.
+39 5. If a pupil is granted authorization pursuant to this section to
+40 self-administer medication, the board of trustees of the school
+41 district, the school district and the public school in which the pupil
+42 is enrolled, and any employee or agent thereof, are immune from
+43 liability for the injury to or death of:
+-
+*SB54*
+
+– 8 –
+1 (a) The pupil as a result of self-administration of a medication
+2 pursuant to this section or the failure of the pupil to self-administer
+3 such a medication; and
+4 (b) Any other person as a result of exposure to or injury caused
+5 by needles, medical devices or other medical waste from the self-
+6 administration of medication by a pupil pursuant to this section.
+7 6. Upon receipt of a request that complies with subsection 3,
+8 the principal or, if applicable, the school nurse of the public school
+9 in which a pupil is enrolled shall provide written authorization for
+10 the pupil to carry and self-administer medication to treat his or her
+11 asthma, anaphylaxis or diabetes while the pupil is on the grounds of
+12 a public school, participating in an activity sponsored by a public
+13 school or on a school bus. The written authorization must be filed
+14 with the principal or, if applicable, the school nurse of the public
+15 school in which the pupil is enrolled and must include:
+16 (a) The name and purpose of the medication which the pupil is
+17 authorized to self-administer;
+18 (b) The prescribed dosage and the duration of the prescription;
+19 (c) The times or circumstances, or both, during which the
+20 medication is required or recommended for self-administration;
+21 (d) The side effects that may occur from an administration of the
+22 medication;
+23 (e) The name and telephone number of the pupil’s physician,
+24 physician assistant or advanced practice registered nurse and the
+25 name and telephone number of the person to contact in the case of a
+26 medical emergency concerning the pupil; and
+27 (f) The procedures for the handling and disposal of needles,
+28 medical devices and other medical waste.
+29 7. The written authorization provided pursuant to subsection 6
+30 is valid for 1 school year. If a parent or legal guardian submits a
+31 written request that complies with subsection 3, the principal or, if
+32 applicable, the school nurse of the public school in which the pupil
+33 is enrolled shall renew and, if necessary, revise the written
+34 authorization.
+35 8. If a parent or legal guardian of a pupil who is authorized
+36 pursuant to this section to carry medication on his or her person
+37 provides to the principal or, if applicable, the school nurse of the
+38 public school in which the pupil is enrolled doses of the medication
+39 in addition to the dosage that the pupil carries on his or her person,
+40 the principal or, if applicable, the school nurse shall ensure that the
+41 additional medication is:
+42 (a) Stored on the premises of the public school in a location that
+43 is secure; and
+44 (b) Readily available if the pupil experiences an asthmatic
+45 attack, anaphylactic shock or diabetic episode during school hours.
+-
+*SB54*
+
+– 9 –
+1 9. As used in this section:
+2 (a) “Advanced practice registered nurse” means a registered
+3 nurse who holds a valid license as an advanced practice registered
+4 nurse issued by the State Board of Nursing pursuant to
+5 NRS 632.237.
+6 (b) “Medication” means any medicine prescribed by a physician,
+7 physician assistant or advanced practice registered nurse for the
+8 treatment of anaphylaxis, asthma or diabetes, including, without
+9 limitation, asthma inhalers, auto-injectable epinephrine ,
+10 epinephrine nasal spray and insulin.
+11 (c) “Physician” means a person who is licensed to practice
+12 medicine pursuant to chapter 630 of NRS or osteopathic medicine
+13 pursuant to chapter 633 of NRS.
+14 (d) “Physician assistant” means a person who is licensed as a
+15 physician assistant pursuant to chapter 630 or 633 or NRS.
+16 (e) “Self-administer” means the auto-administration of a
+17 medication pursuant to the prescription for the medication or written
+18 directions for such a medication.
+19 Sec. 7. NRS 394.1995 is hereby amended to read as follows:
+20 394.1995 1. A private school may obtain an order from a
+21 physician, osteopathic physician, physician assistant or advanced
+22 practice registered nurse for auto-injectable epinephrine or
+23 epinephrine nasal spray, or both, pursuant to NRS 630.374,
+24 632.239 or 633.707 to be maintained at the school. If a dose of auto-
+25 injectable epinephrine or epinephrine nasal spray maintained by
+26 the private school is used or expires, the private school may obtain
+27 additional doses of auto-injectable epinephrine or epinephrine
+28 nasal spray to replace the used or expired epinephrine nasal spray
+29 or auto-injectable epinephrine.
+30 2. A private school may obtain an order from a health care
+31 professional for an opioid antagonist pursuant to NRS 453C.105 to
+32 be maintained at the school. If a dose of an opioid antagonist
+33 maintained by the private school is used or expires, the private
+34 school may obtain an additional dose of the opioid antagonist to
+35 replace the used or expired opioid antagonist.
+36 3. Auto-injectable epinephrine , epinephrine nasal spray or an
+37 opioid antagonist maintained by a private school pursuant to this
+38 section may be administered by a school nurse or any other
+39 employee of the private school who has received training in the
+40 proper storage and administration of auto-injectable epinephrine ,
+41 epinephrine nasal spray or an opioid antagonist, as applicable.
+42 4. A school nurse or other trained employee may administer:
+43 (a) Auto-injectable epinephrine or epinephrine nasal spray
+44 maintained at the school to any pupil on the premises of the private
+-
+*SB54*
+
+– 10 –
+1 school during regular school hours whom the school nurse or other
+2 trained employee reasonably believes is experiencing anaphylaxis.
+3 (b) An opioid antagonist maintained at the school to any person
+4 on the premises of the school whom the school nurse or other
+5 designated employee reasonably believes is experiencing an opioid-
+6 related drug overdose.
+7 5. A private school shall ensure that auto-injectable
+8 epinephrine , epinephrine nasal spray or any opioid antagonist
+9 maintained at the school is stored in a designated, secure location
+10 that is unlocked and easily accessible.
+11 6. The governing body of each private school that obtains an
+12 order for an opioid antagonist pursuant to subsection 2 shall adopt a
+13 policy to ensure that:
+14 (a) Emergency assistance is sought each time a person
+15 experiences an opioid-related drug overdose on the premises of the
+16 school; and
+17 (b) The parent or guardian of each pupil to whom an opioid
+18 antagonist is administered is notified as soon as practicable.
+19 7. A private school or member of the governing body or
+20 employee thereof is not liable for any error or omission concerning
+21 the acquisition, possession, provision or administration of auto-
+22 injectable epinephrine , epinephrine nasal spray or an opioid
+23 antagonist maintained at the private school pursuant to this section
+24 not resulting from gross negligence or reckless, willful or wanton
+25 conduct of the school, member or employee, as applicable, if the
+26 auto-injectable epinephrine , epinephrine nasal spray or opioid
+27 antagonist is provided or administered during the rendering of
+28 emergency care or assistance during an emergency.
+29 8. As used in this section:
+30 (a) “Health care professional” has the meaning ascribed to it in
+31 NRS 453C.030.
+32 (b) “Opioid antagonist” has the meaning ascribed to it in
+33 NRS 453C.040.
+34 (c) “Opioid-related drug overdose” has the meaning ascribed to
+35 it in NRS 453C.050.
+36 Sec. 8. NRS 394.1997 is hereby amended to read as follows:
+37 394.1997 The governing body of each private school shall, to
+38 the extent feasible:
+39 1. Provide training concerning food allergies to each employee
+40 who works with food at the school and to such other employees as
+41 deemed appropriate by the principal or other person in charge of the
+42 school; and
+43 2. Develop a comprehensive action plan concerning
+44 anaphylaxis, which includes, without limitation, information relating
+45 to:
+-
+*SB54*
+
+– 11 –
+1 (a) The risks that may cause anaphylaxis;
+2 (b) Ways to avoid risks that may cause anaphylaxis;
+3 (c) The signs and symptoms of a person experiencing
+4 anaphylaxis;
+5 (d) How to access auto-injectable epinephrine and epinephrine
+6 nasal spray when necessary; and
+7 (e) Medical care that should be received after the administration
+8 of epinephrine nasal spray or auto-injectable epinephrine.
+9 Sec. 9. NRS 454.303 is hereby amended to read as follows:
+10 454.303 1. A school nurse or other employee of a public or
+11 private school who is authorized pursuant to NRS 386.870 or
+12 394.1995 to administer auto-injectable epinephrine , epinephrine
+13 nasal spray or an opioid antagonist may possess and administer
+14 auto-injectable epinephrine , epinephrine nasal spray or an opioid
+15 antagonist, as applicable, maintained by the school if the school
+16 nurse or other employee has received training in the proper storage
+17 and administration of auto-injectable epinephrine , epinephrine
+18 nasal spray or the opioid antagonist, as applicable, as required by
+19 NRS 386.870 or 394.1995.
+20 2. As used in this section, “opioid antagonist” has the meaning
+21 ascribed to it in NRS 453C.040.
+22 Sec. 10. NRS 630.374 is hereby amended to read as follows:
+23 630.374 1. A physician or physician assistant may issue to a
+24 public or private school an order to allow the school to obtain and
+25 maintain auto-injectable epinephrine or epinephrine nasal spray, or
+26 both, at the school, regardless of whether any person at the school
+27 has been diagnosed with a condition which may cause the person to
+28 require such medication for the treatment of anaphylaxis.
+29 2. A physician or physician assistant may issue to an
+30 authorized entity an order to allow the authorized entity to obtain
+31 and maintain auto-injectable epinephrine at any location under the
+32 control of the authorized entity where allergens capable of causing
+33 anaphylaxis may be present, regardless of whether any person
+34 employed by, affiliated with or served by the authorized entity has
+35 been diagnosed with a condition which may cause the person to
+36 require such medication for the treatment of anaphylaxis.
+37 3. An order issued pursuant to subsection 1 or 2 must contain:
+38 (a) The name and signature of the physician or physician
+39 assistant and the address of the physician or physician assistant if
+40 not immediately available to the pharmacist;
+41 (b) The classification of his or her license;
+42 (c) The name of the public or private school or authorized entity
+43 to which the order is issued;
+44 (d) The name, strength and quantity of the drug authorized to be
+45 obtained and maintained by the order; and
+-
+*SB54*
+
+– 12 –
+1 (e) The date of issue.
+2 4. A physician or physician assistant is not subject to
+3 disciplinary action solely for issuing a valid order pursuant to
+4 subsection 1 or 2 to an entity other than a natural person and without
+5 knowledge of a specific natural person who requires the medication.
+6 5. A physician or physician assistant is not liable for any error
+7 or omission concerning the acquisition, possession, provision or
+8 administration of auto-injectable epinephrine or epinephrine nasal
+9 spray maintained by a public or private school , or auto-injectable
+10 epinephrine maintained by an authorized entity , pursuant to an
+11 order issued by the physician or physician assistant pursuant to
+12 subsection 1 or 2 not resulting from gross negligence or reckless,
+13 willful or wanton conduct of the physician or physician assistant.
+14 6. As used in this section:
+15 (a) “Authorized entity” has the meaning ascribed to it in
+16 NRS 450B.710.
+17 (b) “Private school” has the meaning ascribed to it in
+18 NRS 394.103.
+19 (c) “Public school” has the meaning ascribed to it in
+20 NRS 385.007.
+21 Sec. 11. NRS 632.239 is hereby amended to read as follows:
+22 632.239 1. An advanced practice registered nurse may issue
+23 to a public or private school an order to allow the school to obtain
+24 and maintain auto-injectable epinephrine or epinephrine nasal
+25 spray, or both, at the school, regardless of whether any person at the
+26 school has been diagnosed with a condition which may cause the
+27 person to require such medication for the treatment of anaphylaxis.
+28 2. An advanced practice registered nurse may issue to an
+29 authorized entity an order to allow the authorized entity to obtain
+30 and maintain auto-injectable epinephrine at any location under the
+31 control of the authorized entity where allergens capable of causing
+32 anaphylaxis may be present, regardless of whether any person
+33 employed by, affiliated with or served by the authorized entity has
+34 been diagnosed with a condition which may cause the person to
+35 require such medication for the treatment of anaphylaxis.
+36 3. An order issued pursuant to subsection 1 or 2 must contain:
+37 (a) The name and signature of the advanced practice registered
+38 nurse and the address of the advanced practice registered nurse if
+39 not immediately available to the pharmacist;
+40 (b) The classification of his or her license;
+41 (c) The name of the public or private school or authorized entity
+42 to which the order is issued;
+43 (d) The name, strength and quantity of the drug authorized to be
+44 obtained and maintained by the order; and
+45 (e) The date of issue.
+-
+*SB54*
+
+– 13 –
+1 4. An advanced practice registered nurse is not subject to
+2 disciplinary action solely for issuing a valid order pursuant to
+3 subsection 1 or 2 to an entity other than a natural person and without
+4 knowledge of a specific natural person who requires the medication.
+5 5. An advanced practice registered nurse is not liable for any
+6 error or omission concerning the acquisition, possession, provision
+7 or administration of auto-injectable epinephrine or epinephrine
+8 nasal spray maintained by a public or private school , or auto-
+9 injectable epinephrine, maintained by an authorized entity
+10 pursuant to an order issued by the advanced practice registered
+11 nurse pursuant to subsection 1 or 2 not resulting from gross
+12 negligence or reckless, willful or wanton conduct of the advanced
+13 practice registered nurse.
+14 6. As used in this section:
+15 (a) “Authorized entity” has the meaning ascribed to it in
+16 NRS 450B.710.
+17 (b) “Private school” has the meaning ascribed to it in
+18 NRS 394.103.
+19 (c) “Public school” has the meaning ascribed to it in
+20 NRS 385.007.
+21 Sec. 12. NRS 632.347 is hereby amended to read as follows:
+22 632.347 1. The Board may deny, revoke or suspend any
+23 license or certificate applied for or issued pursuant to this chapter, or
+24 take other disciplinary action against a licensee or holder of a
+25 certificate, upon determining that the licensee or certificate holder:
+26 (a) Is guilty of fraud or deceit in procuring or attempting to
+27 procure a license or certificate pursuant to this chapter.
+28 (b) Is guilty of any offense:
+29 (1) Involving moral turpitude; or
+30 (2) Related to the qualifications, functions or duties of a
+31 licensee or holder of a certificate,
+32  in which case the record of conviction is conclusive evidence
+33 thereof.
+34 (c) Has been convicted of violating any of the provisions of
+35 NRS 616D.200, 616D.220, 616D.240 or 616D.300 to 616D.440,
+36 inclusive.
+37 (d) Is unfit or incompetent by reason of gross negligence or
+38 recklessness in carrying out usual nursing functions.
+39 (e) Uses any controlled substance, dangerous drug as defined in
+40 chapter 454 of NRS, or intoxicating liquor to an extent or in a
+41 manner which is dangerous or injurious to any other person or
+42 which impairs his or her ability to conduct the practice authorized
+43 by the license or certificate.
+44 (f) Is a person with mental incompetence.
+-
+*SB54*
+
+– 14 –
+1 (g) Is guilty of unprofessional conduct, which includes, but is
+2 not limited to, the following:
+3 (1) Conviction of practicing medicine without a license in
+4 violation of chapter 630 of NRS, in which case the record of
+5 conviction is conclusive evidence thereof.
+6 (2) Impersonating any applicant or acting as proxy for an
+7 applicant in any examination required pursuant to this chapter for
+8 the issuance of a license or certificate.
+9 (3) Impersonating another licensed practitioner or holder of a
+10 certificate.
+11 (4) Permitting or allowing another person to use his or her
+12 license or certificate to practice as a licensed practical nurse,
+13 registered nurse, nursing assistant or medication aide - certified.
+14 (5) Repeated malpractice, which may be evidenced by claims
+15 of malpractice settled against the licensee or certificate holder.
+16 (6) Physical, verbal or psychological abuse of a patient.
+17 (7) Conviction for the use or unlawful possession of a
+18 controlled substance or dangerous drug as defined in chapter 454 of
+19 NRS.
+20 (h) Has willfully or repeatedly violated the provisions of this
+21 chapter. The voluntary surrender of a license or certificate issued
+22 pursuant to this chapter is prima facie evidence that the licensee or
+23 certificate holder has committed or expects to commit a violation of
+24 this chapter.
+25 (i) Is guilty of aiding or abetting any person in a violation of this
+26 chapter.
+27 (j) Has falsified an entry on a patient’s medical chart concerning
+28 a controlled substance.
+29 (k) Has falsified information which was given to a physician,
+30 pharmacist, podiatric physician or dentist to obtain a controlled
+31 substance.
+32 (l) Has knowingly procured or administered a controlled
+33 substance or a dangerous drug as defined in chapter 454 of NRS that
+34 is not approved by the United States Food and Drug Administration,
+35 unless the unapproved controlled substance or dangerous drug:
+36 (1) Was procured through a retail pharmacy licensed
+37 pursuant to chapter 639 of NRS;
+38 (2) Was procured through a Canadian pharmacy which is
+39 licensed pursuant to chapter 639 of NRS and which has been
+40 recommended by the State Board of Pharmacy pursuant to
+41 subsection 4 of NRS 639.2328;
+42 (3) Is cannabis being used for medical purposes in
+43 accordance with chapter 678C of NRS; or
+44 (4) Is an investigational drug or biological product prescribed
+45 to a patient pursuant to NRS 630.3735 or 633.6945.
+-
+*SB54*
+
+– 15 –
+1 (m) Has been disciplined in another state in connection with a
+2 license to practice nursing or a certificate to practice as a nursing
+3 assistant or medication aide - certified, or has committed an act in
+4 another state which would constitute a violation of this chapter.
+5 (n) Has engaged in conduct likely to deceive, defraud or
+6 endanger a patient or the general public.
+7 (o) Has willfully failed to comply with a regulation, subpoena or
+8 order of the Board.
+9 (p) Has operated a medical facility at any time during which:
+10 (1) The license of the facility was suspended or revoked; or
+11 (2) An act or omission occurred which resulted in the
+12 suspension or revocation of the license pursuant to NRS 449.160.
+13  This paragraph applies to an owner or other principal responsible
+14 for the operation of the facility.
+15 (q) Is an advanced practice registered nurse who has failed to
+16 obtain any training required by the Board pursuant to
+17 NRS 632.2375.
+18 (r) Is an advanced practice registered nurse who has failed to
+19 comply with the provisions of NRS 453.163, 453.164, 453.226,
+20 639.23507, 639.23535 and 639.2391 to 639.23916, inclusive, and
+21 any regulations adopted by the State Board of Pharmacy pursuant
+22 thereto.
+23 (s) Has engaged in the fraudulent, illegal, unauthorized or
+24 otherwise inappropriate prescribing, administering or dispensing of
+25 a controlled substance listed in schedule II, III or IV.
+26 (t) Has violated the provisions of NRS 454.217 or 629.086.
+27 (u) Has performed or supervised the performance of a pelvic
+28 examination in violation of NRS 629.085.
+29 (v) Has failed to comply with the provisions of NRS 441A.315
+30 or any regulations adopted pursuant thereto.
+31 (w) Has failed to supervise adequately a medical assistant
+32 pursuant to the regulations of the Board.
+33 2. For the purposes of this section, a plea or verdict of guilty or
+34 guilty but mentally ill or a plea of nolo contendere constitutes a
+35 conviction of an offense. The Board may take disciplinary action
+36 pending the appeal of a conviction.
+37 3. A licensee or certificate holder is not subject to disciplinary
+38 action solely for administering auto-injectable epinephrine or
+39 epinephrine nasal spray pursuant to a valid order issued pursuant to
+40 NRS 630.374 or 633.707.
+41 4. As used in this section, “investigational drug or biological
+42 product” has the meaning ascribed to it in NRS 454.351.
+43 Sec. 13. NRS 633.707 is hereby amended to read as follows:
+44 633.707 1. An osteopathic physician or physician assistant
+45 may issue to a public or private school an order to allow the school
+-
+*SB54*
+
+– 16 –
+1 to obtain and maintain auto-injectable epinephrine or epinephrine
+2 nasal spray, or both, at the school, regardless of whether any person
+3 at the school has been diagnosed with a condition which may cause
+4 the person to require such medication for the treatment of
+5 anaphylaxis.
+6 2. An osteopathic physician or physician assistant may issue to
+7 an authorized entity an order to allow the authorized entity to obtain
+8 and maintain auto-injectable epinephrine at any location under the
+9 control of the authorized entity where allergens capable of causing
+10 anaphylaxis may be present, regardless of whether any person
+11 employed by, affiliated with or served by the authorized entity has
+12 been diagnosed with a condition which may cause the person to
+13 require such medication for the treatment of anaphylaxis.
+14 3. An order issued pursuant to subsection 1 or 2 must contain:
+15 (a) The name and signature of the osteopathic physician or
+16 physician assistant and the address of the osteopathic physician or
+17 physician assistant if not immediately available to the pharmacist;
+18 (b) The classification of his or her license;
+19 (c) The name of the public or private school or authorized entity
+20 to which the order is issued;
+21 (d) The name, strength and quantity of the drug authorized to be
+22 obtained and maintained by the order; and
+23 (e) The date of issue.
+24 4. An osteopathic physician or physician assistant is not subject
+25 to disciplinary action solely for issuing a valid order pursuant to
+26 subsection 1 or 2 to an entity other than a natural person and without
+27 knowledge of a specific natural person who requires the medication.
+28 5. An osteopathic physician or physician assistant is not liable
+29 for any error or omission concerning the acquisition, possession,
+30 provision or administration of auto-injectable epinephrine or
+31 epinephrine nasal spray maintained by a public or private school ,
+32 or auto-injectable epinephrine maintained by an authorized entity ,
+33 pursuant to an order issued by the osteopathic physician or
+34 physician assistant not resulting from gross negligence or reckless,
+35 willful or wanton conduct of the osteopathic physician or physician
+36 assistant.
+37 6. As used in this section:
+38 (a) “Authorized entity” has the meaning ascribed to it in
+39 NRS 450B.710.
+40 (b) “Private school” has the meaning ascribed to it in
+41 NRS 394.103.
+42 (c) “Public school” has the meaning ascribed to it in
+43 NRS 385.007.
+-
+*SB54*
+
+– 17 –
+1 Sec. 14. NRS 639.2357 is hereby amended to read as follows:
+2 639.2357 1. Upon the request of a patient, or a public or
+3 private school or an authorized entity for which an order was issued
+4 pursuant to NRS 453C.105, 630.374, 632.239 or 633.707, a
+5 registered pharmacist shall transfer a prescription or order to another
+6 registered pharmacist.
+7 2. A registered pharmacist who transfers a prescription or order
+8 pursuant to subsection 1 shall comply with any applicable
+9 regulations adopted by the Board relating to the transfer.
+10 3. The provisions of this section do not authorize or require a
+11 pharmacist to transfer a prescription or order in violation of:
+12 (a) Any law or regulation of this State;
+13 (b) Federal law or regulation; or
+14 (c) A contract for payment by a third party if the patient is a
+15 party to that contract.
+16 4. A pharmacist is not liable for any error or omission
+17 concerning the acquisition, possession, provision or administration
+18 of auto-injectable epinephrine , epinephrine nasal spray or an
+19 opioid antagonist that the pharmacist has dispensed to a public or
+20 private school , or auto-injectable epinephrine dispensed to an
+21 authorized entity , pursuant to an order issued pursuant to NRS
+22 453C.105, 630.374, 632.239 or 633.707 , as applicable, not
+23 resulting from gross negligence or reckless, willful or wanton
+24 conduct of the pharmacist.
+25 5. As used in this section:
+26 (a) “Authorized entity” has the meaning ascribed to it in
+27 NRS 450B.710.
+28 (b) “Opioid antagonist” has the meaning ascribed to it in
+29 NRS 453C.040.
+30 Sec. 15. This act becomes effective on July 1, 2027.
+H
+-
+*SB54*

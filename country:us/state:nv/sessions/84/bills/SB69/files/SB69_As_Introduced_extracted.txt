@@ -1,0 +1,115 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 69
+SENATE BILL NO. 69–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE SECRETARY OF STATE)
+PREFILED NOVEMBER 17, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Authorizes the Secretary of State to engage in certain
+activities relating to transactions involving the
+payment of money to the Secretary of State by
+means of a payment card. (BDR 18-590)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the Secretary of State; authorizing the Secretary
+of State to engage in certain activities relating to
+transactions involving the payment of money to the
+Secretary of State by means of a payment card;
+authorizing the Secretary of State to adopt any regulations
+that are necessary to carry out such activities; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets forth various powers and duties of the Secretary of State.
+2 (Chapter 225 of NRS) This bill authorizes the Secretary of State to engage in
+3 certain activities relating to transactions involving the payment of money to the
+4 Secretary of State by means of a payment card. Under this bill, the Secretary of
+5 State is authorized to engage in certain merchant acquiring activities which are
+6 associated with effecting such transactions. This bill also authorizes the Secretary
+7 of State to engage in “settlement activities,” which this bill defines to mean, in
+8 general, the processing of such transactions to send to a payment card network for
+9 processing, to retain payments for the Secretary of State and for the billing of the
+10 holder of the payment card. Additionally, this bill authorizes the Secretary of State
+11 to: (1) engage in other activities necessary to carry out the merchant acquiring
+12 activities and settlement activities authorized by this bill; and (2) adopt any
+13 regulations necessary to carry out the provisions of this bill.
+14 This bill specifies that the provisions of this bill do not authorize the Secretary
+15 of State to engage in the business of banking or to engage in merchant acquiring
+-
+*SB69*
+
+– 2 –
+16 activities or settlement activities for any transaction that does not involve a
+17 payment of money to the Secretary of State by means of a payment card.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 225 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. The Secretary of State may engage in:
+4 (a) The following merchant acquiring activities associated
+5 with effecting transactions within a payment card network that
+6 involve a payment of money to the Secretary of State by means of
+7 a payment card:
+8 (1) Obtaining and maintaining membership in one or more
+9 payment card networks;
+10 (2) Providing the means to authorize valid payment card
+11 transactions at locations at which the Secretary of State accepts
+12 payments of money;
+13 (3) Facilitating the clearing and settlement of the
+14 transactions through a payment card network;
+15 (4) The authorization and capture of the transactions; and
+16 (5) The processing of disputes;
+17 (b) Settlement activities; and
+18 (c) Such other activities as may be necessary, convenient or
+19 incidental to carry out the merchant acquiring activities and
+20 settlement activities authorized by this section, including, without
+21 limitation, the acquisition of any equipment or technology to allow
+22 the Secretary of State to engage in such activities.
+23 2. The provisions of this section do not authorize the
+24 Secretary of State to engage in:
+25 (a) The business of banking, including, without limitation, by
+26 accepting deposits or making loans; or
+27 (b) Any merchant acquiring activities or settlement activities
+28 for any transaction that does not involve a payment of money to
+29 the Secretary of State by means of a payment card.
+30 3. The Secretary of State may adopt any regulations
+31 necessary to carry out the provisions of this section.
+32 4. As used in this section:
+33 (a) “Merchant acquiring activities” means the activities in
+34 which the Secretary of State is authorized to engage pursuant to
+35 paragraph (a) of subsection 1.
+36 (b) “Payment card” means a credit card, debit card, prepaid
+37 card or any other payment device issued to a person that enables
+38 access to a funding source of the person and is used by the person
+39 to make a payment of money to the Secretary of State.
+-
+*SB69*
+
+– 3 –
+1 (c) “Payment card network” means any organization, group,
+2 system or other collection of persons that is organized to allow
+3 participants to accept or make payments.
+4 (d) “Settlement activities” means the processing of payment
+5 card transactions involving a payment of money to the Secretary
+6 of State by means of a payment card to send to a payment card
+7 network for processing, to retain such payments for the Secretary
+8 of State and for the billing of the holder of the payment card.
+9 Sec. 2. 1. This section becomes effective upon passage and
+10 approval.
+11 2. Section 1 of this act becomes effective:
+12 (a) Upon passage and approval for the purpose of adopting any
+13 regulations and performing any other preparatory administrative
+14 tasks that are necessary to carry out the provisions of this act; and
+15 (b) On October 1, 2027, for all other purposes.
+H
+-
+*SB69*

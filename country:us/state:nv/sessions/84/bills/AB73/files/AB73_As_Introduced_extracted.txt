@@ -1,0 +1,159 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE (§ 1)
+A.B. 73
+ASSEMBLY BILL NO. 73–COMMITTEE
+ON COMMERCE AND LABOR
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to insurance.
+(BDR 57-520)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to insurance; revising the manner in which an
+annual assessment imposed on certain insurers in this
+State is calculated; requiring the Commissioner of
+Insurance to adopt regulations relating to the annual
+assessment; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires each insurer authorized to transact insurance in this State,
+2 other than certain insurers that provide only workers’ compensation insurance, to
+3 pay an annual assessment used to pay certain expenses associated with the
+4 investigation and prosecution of insurance fraud. Existing law establishes certain
+5 fixed amounts for the annual assessment based upon the total amount of premiums
+6 charged by an insurer to insureds in this State. (NRS 679B.700)
+7 Section 1 of this bill eliminates those fixed amounts and instead requires the
+8 Commissioner of Insurance to adopt regulations establishing a formula for
+9 calculating the annual assessment. Section 1 requires the formula to be based upon
+10 the amount of money necessary to pay certain expenses associated with the
+11 investigation, prosecution and prevention of insurance fraud, including expenses
+12 relating to the coordination of activities and public education, and to provide for an
+13 equitable allocation of those expenses among insurers. Section 1 also requires the
+14 regulations to provide for the administration of the payment and collection of the
+15 annual assessment and to establish any necessary penalties.
+-
+*AB73*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 679B.700 is hereby amended to read as
+2 follows:
+3 679B.700 1. The Special Investigative Account is hereby
+4 established in the Fund for Insurance Administration and
+5 Enforcement created by NRS 680C.100 for use by the
+6 Commissioner. The Commissioner shall deposit all money received
+7 pursuant to this section with the State Treasurer for credit to the
+8 Account. Money remaining in the Account at the end of a fiscal year
+9 does not lapse to the State General Fund and may be used by the
+10 Commissioner in any subsequent fiscal year for the purposes of this
+11 section.
+12 2. The Commissioner shall:
+13 (a) In cooperation with the Attorney General, biennially prepare
+14 and submit to the Governor, for inclusion in the executive budget, a
+15 proposed budget for the program established pursuant to NRS
+16 679B.630; and
+17 (b) Authorize expenditures from the Special Investigative
+18 Account to pay the expenses of the program established pursuant to
+19 NRS 679B.630 and of [any unit established in the Office of the
+20 Attorney General that investigates and prosecutes insurance fraud.]
+21 the Fraud Control Unit.
+22 3. The money authorized for expenditure pursuant to paragraph
+23 (b) of subsection 2 must be distributed in the following manner:
+24 (a) Fifteen percent of the money authorized for expenditure must
+25 be paid to the Commissioner to oversee and enforce the program
+26 established pursuant to NRS 679B.630; and
+27 (b) Eighty-five percent of the money authorized for expenditure
+28 must be paid to the Attorney General to pay the expenses of the
+29 [unit established in the Office of the Attorney General that
+30 investigates and prosecutes insurance fraud.] Fraud Control Unit.
+31 4. Except as otherwise provided in subsection [5,] 6, costs of
+32 the program established pursuant to NRS 679B.630 and the Fraud
+33 Control Unit must be paid by the insurers authorized to transact
+34 insurance in this State. The Commissioner shall collect an annual
+35 assessment from each insurer authorized to transact insurance in this
+36 State. The [annual amount so assessed to each insurer:
+37 (a) Is $1,000, if the total amount of the premiums charged to
+38 insureds in this State by the insurer is less than $100,000 or if the
+39 insurer is a reinsurer that has the authority to assume only
+40 reinsurance;
+-
+*AB73*
+
+– 3 –
+1 (b) Is $1,500, if the total amount of the premiums charged to
+2 insureds in this State by the insurer is $100,000 or more, but less
+3 than $1,000,000;
+4 (c) Is $2,000, if the total amount of the premiums charged to
+5 insureds in this State by the insurer is $1,000,000 or more, but less
+6 than $10,000,000;
+7 (d) Is $3,000, if the total amount of the premiums charged to
+8 insureds in this State by the insurer is $10,000,000 or more, but less
+9 than $50,000,000; and
+10 (e) Is $4,000, if the total amount of the premiums charged to
+11 insureds in this State by the insurer is $50,000,000 or more.]
+12 Commissioner shall adopt regulations that:
+13 (a) Establish the formula for calculating the annual
+14 assessment on each insurer;
+15 (b) Provide for the administration of the payment and
+16 collection of the annual assessment; and
+17 (c) Establish any penalties that the Commissioner determines
+18 are necessary to carry out the provisions of this subsection.
+19 5. In establishing the formula for calculating the annual
+20 assessment pursuant to subsection 4, the Commissioner shall:
+21 (a) Determine the amount of money necessary to pay:
+22 (1) All salaries and other expenses of the program
+23 established pursuant to NRS 679B.630, including, without
+24 limitation, the costs of the office and staff of the Commissioner
+25 attributable to the program;
+26 (2) All salaries and other expenses of the Fraud Control
+27 Unit;
+28 (3) Any necessary expenses incurred in the investigation or
+29 prosecution of insurance fraud;
+30 (4) Any reasonable expenses incurred to coordinate the
+31 operations of the program established pursuant to NRS 679B.630
+32 and the Fraud Control Unit; and
+33 (5) Any reasonable expenses incurred by the program
+34 established pursuant to NRS 679B.630 or the Fraud Control Unit
+35 to educate the public concerning insurance fraud and to prevent
+36 or deter insurance fraud;
+37 (b) Allocate the amount determined pursuant to paragraph (a)
+38 among the insurers required to pay the annual assessment in a
+39 manner that results in an equitable distribution of the costs among
+40 those insurers; and
+41 (c) Provide for an equitable assessment of a reinsurer that has
+42 the authority to assume only reinsurance.
+43 6. The provisions of this section do not apply to an insurer who
+44 provides only workers’ compensation insurance and pays the
+45 assessment provided in NRS 232.680.
+-
+*AB73*
+
+– 4 –
+1 [6. The Commissioner shall adopt regulations to carry out the
+2 provisions of this section, including, without limitation, the
+3 collection of the assessment.]
+4 7. As used in this section, “reinsurer” has the meaning ascribed
+5 to it in NRS 681A.370.
+6 Sec. 2. 1. This section becomes effective upon passage and
+7 approval.
+8 2. Section 1 of this act becomes effective:
+9 (a) Upon passage and approval for the purpose of adopting any
+10 regulations and performing any other preparatory administrative
+11 tasks that are necessary to carry out the provisions of this act; and
+12 (b) On July 1, 2027, for all other purposes.
+H
+-
+*AB73*

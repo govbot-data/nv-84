@@ -1,0 +1,443 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 99
+ASSEMBLY BILL NO. 99–ASSEMBLYMEMBER GOULDING
+PREFILED DECEMBER 3, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to housing.
+(BDR 10-265)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to housing; prohibiting, with certain exceptions,
+discrimination in the rental of a dwelling on the basis of
+possession of a voucher issued pursuant to, or
+participation in, certain rental assistance programs;
+imposing certain duties on a person under certain
+circumstances; authorizing certain fair housing
+organizations and the Attorney General to investigate
+certain discrimination in the rental of a dwelling and
+commence an action to enforce certain provisions of law;
+subjecting a real estate broker or salesperson, property
+manager or owner-developer to disciplinary action for
+certain discriminatory acts; providing civil penalties; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law, commonly referred to as the Nevada Fair Housing Law, prohibits
+2 discrimination in housing, including selling or renting a dwelling, on the basis of
+3 race, religious creed, color, national origin, disability, sexual orientation, gender
+4 identity or expression, ancestry, familial status or sex. The Nevada Fair Housing
+5 Law also authorizes remedies to enforce the law if a person engages in such
+6 discrimination, which includes the authority to file a complaint with the Nevada
+7 Equal Rights Commission and to file an action in a district court to obtain an
+8 injunction and civil damages. (NRS 118.010-118.120, chapter 233 of NRS)
+9 Section 8 of this bill declares that the public policy of the State of Nevada is
+10 that all people in the State have equal opportunity to rent or lease a dwelling
+11 without discrimination, distinction or restriction because of possession of a voucher
+12 issued pursuant to, or participation in, the Housing Choice Voucher Program.
+-
+*AB99*
+
+– 2 –
+13 Section 2 of this bill defines “Housing Choice Voucher Program” to mean the
+14 program established pursuant to section 8 of the United States Housing Act of 1937
+15 and any regulations adopted pursuant thereto or any successor program.
+16 Section 3 of this bill provides that, with certain exceptions, certain
+17 discriminatory practices relating to the rental or lease of a dwelling because of
+18 possession of a voucher issued pursuant to, or participation in, the Program
+19 constitute unlawful discriminatory practices in housing. Section 3 also prohibits
+20 interference with the exercise of certain rights, including interference because a
+21 person assisted another person in exercising those rights.
+22 Section 4 of this bill requires, with certain exceptions, a person who imposes a
+23 minimum income requirement for the rental or lease of a dwelling to base that
+24 requirement only on the portion of monthly rent remaining after subtracting
+25 assistance under the Program that would be applied to that rent. Section 4 also
+26 requires the subtraction to occur before applying any ratio or other calculation used
+27 to determine whether an applicant or tenant satisfies the requirement. Section 4
+28 makes a violation of these requirements an unlawful discriminatory practice in
+29 housing.
+30 Section 5 of this bill authorizes a qualified fair housing organization to conduct
+31 testing, including paired testing, to determine whether a person has violated any
+32 provision of section 3 or 4. Section 5 also authorizes the organization to
+33 commence an action in its own name without establishing that the organization or a
+34 person conducting testing on behalf of the organization intended to rent or lease a
+35 dwelling or actually held a voucher or participated in the Program. Section 11 of
+36 this bill authorizes an aggrieved person or a qualified fair housing organization to
+37 commence a civil action to enforce the provisions of section 3 or 4 without first
+38 filing an administrative complaint or exhausting administrative remedies. Section
+39 11 authorizes the court to grant injunctive relief or other equitable relief and award
+40 actual damages and punitive damages and requires the court to award court costs
+41 and a reasonable attorney’s fee to a prevailing plaintiff.
+42 Section 6 of this bill authorizes the Attorney General to investigate any
+43 violation of the provisions of section 3 or 4. Section 6 also authorizes the Attorney
+44 General to commence an action in any district court in this State if the Attorney
+45 General has reasonable cause to believe that a person has engaged in a pattern or
+46 practice of conduct that constitutes a violation of section 3 or 4. Section 6
+47 authorizes injunctive or other equitable relief and requires the imposition of
+48 graduated civil penalties and the award of reasonable attorney’s fees and costs to
+49 the Attorney General. Section 6 requires civil penalties collected to be deposited
+50 into the Account for Affordable Housing in the State General Fund. Section 6 also
+51 authorizes the Attorney General to commence an action without a referral and
+52 regardless of whether another person has filed an administrative complaint or
+53 commenced a civil action.
+54 Existing law provides a tenant with a defense in a proceeding for possession of
+55 a dwelling if the landlord’s attempt to terminate the tenancy or regain possession
+56 violates certain fair housing laws. (NRS 118.115) Section 10 of this bill extends
+57 this defense to violations of sections 2-6.
+58 Existing law prohibits certain retaliatory conduct by a landlord against a tenant
+59 who has complained in good faith of a violation of, or otherwise exercised rights
+60 under, certain fair housing laws. (NRS 118A.510) Section 12 of this bill extends
+61 these protections to the provisions of sections 2-6.
+62 Existing law subjects real estate brokers and salespersons, property managers
+63 and owner-developers to disciplinary action and criminal penalties for certain acts,
+64 including certain discriminatory practices. (NRS 645.630, 645.635, 645.990)
+65 Section 13 of this bill makes a violation of any provision of section 3 or 4 an
+66 additional ground for disciplinary action and excludes such a violation from the
+67 criminal penalties otherwise applicable to those disciplinary grounds.
+-
+*AB99*
+
+– 3 –
+68 Section 7 of this bill includes the provisions of sections 2-6 in the Nevada Fair
+69 Housing Law. Section 9 of this bill applies the definitions in existing law and
+70 section 2 relating to discrimination in housing to the provisions of sections 3-6.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 118 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 6, inclusive, of this
+3 act.
+4 Sec. 2. “Housing Choice Voucher Program” means the
+5 program established pursuant to section 8 of the United States
+6 Housing Act of 1937, 42 U.S.C. § 1437f, and any regulations
+7 adopted pursuant thereto or any successor program.
+8 Sec. 3. 1. Except as otherwise provided in subsection 3, it is
+9 an unlawful discriminatory practice in housing for a person,
+10 because of possession of a voucher issued pursuant to, or
+11 participation in, the Housing Choice Voucher Program, to:
+12 (a) Refuse to rent or negotiate for the rental or lease of, or
+13 otherwise make unavailable or deny, a dwelling to a person;
+14 (b) Discriminate against a person in the terms, conditions or
+15 privileges of the rental or lease of a dwelling, including the
+16 amount of breakage or brokerage fees, deposits or other undue
+17 penalties, or in the provision of services or facilities in connection
+18 therewith;
+19 (c) Make, print or publish, or cause to be made, printed or
+20 published, any notice, statement or advertisement with respect to
+21 the rental or lease of a dwelling that indicates any preference,
+22 limitation or discrimination against a person who holds a housing
+23 choice voucher or participates in the federal Housing Choice
+24 Voucher Program, or an intention to make any such preference,
+25 limitation or discrimination; or
+26 (d) Represent to a person that a dwelling is not available for
+27 inspection, rental or lease when the dwelling is in fact so
+28 available.
+29 2. It is unlawful discriminatory practice in housing for a
+30 person to coerce, intimidate, threaten or interfere with any person
+31 in the exercise or enjoyment of, or on account of that person
+32 having aided or encouraged any other person of, any right granted
+33 or protected by this section or sections 4 and 5 of this act.
+34 3. The provisions of this section and section 4 of this act do
+35 not apply to a person who owns and makes available for rent or
+36 lease:
+37 (a) Not more than one house, room or unit; or
+-
+*AB99*
+
+– 4 –
+1 (b) Living quarters in not more than one dwelling containing
+2 living quarters occupied or intended to be occupied by not more
+3 than two families living independently of each other if the person
+4 actually maintains and occupies one of the living quarters as his
+5 or her residence.
+6 4. As used in this section, “dwelling” means a building,
+7 structure or portion thereof, including, without limitation, a
+8 house, room or unit, which is occupied as, or designed or intended
+9 for occupancy as, a residence by one or more families and which
+10 is rented or leased or offered for rent or lease.
+11 Sec. 4. 1. Except as otherwise provided in subsection 3 of
+12 section 3 of this act, if a person requires an applicant for the
+13 rental or lease of a dwelling or a tenant to have a minimum
+14 income as a condition of the rental or lease of the dwelling, the
+15 person shall base the minimum income requirement only on the
+16 portion of the total monthly rent that remains after subtracting
+17 the amount of assistance under the Housing Choice Voucher
+18 Program that would be applied to the monthly rent on behalf of
+19 the applicant or tenant. The person shall make the subtraction
+20 before applying any ratio or other calculation used to determine
+21 whether the applicant or tenant satisfies the income requirement.
+22 A violation of this section constitutes an unlawful discriminatory
+23 practice in housing.
+24 2. As used in this section, “dwelling” has the meaning
+25 ascribed to it in section 3 of this act.
+26 Sec. 5. 1. A qualified fair housing organization may
+27 conduct testing to determine whether a person has violated any
+28 provision of section 3 or 4 of this act. Such testing may include
+29 paired testing in which persons make substantially similar
+30 inquiries or applications that differ with respect to whether the
+31 persons represent that they hold a voucher issued pursuant to, or
+32 participate in, the Housing Choice Voucher Program.
+33 2. A qualified fair housing organization may commence an
+34 action in its own name pursuant to NRS 118.120. The
+35 organization is not required to establish that it or a person
+36 conducting testing on its behalf intended to rent or lease a
+37 dwelling or actually held a voucher issued pursuant to, or
+38 participated in, the Housing Choice Voucher Program.
+39 3. As used in this section:
+40 (a) “Dwelling” has the meaning ascribed to it in section 3 of
+41 this act.
+42 (b) “Qualified fair housing organization” means a nonprofit
+43 organization that:
+44 (1) Qualifies as a tax-exempt organization pursuant to 26
+45 U.S.C. § 501(c)(3); and
+-
+*AB99*
+
+– 5 –
+1 (2) Advocates for all people in this State to have equal
+2 opportunity in housing in accordance with the public policy set
+3 forth in subsection 1 of NRS 118.020.
+4 Sec. 6. 1. The Attorney General may investigate any
+5 alleged violation of section 3 or 4 of this act.
+6 2. If the Attorney General has reasonable cause to believe
+7 that a person has engaged in a pattern or practice of conduct that
+8 constitutes a violation of section 3 or 4 of this act, the Attorney
+9 General may commence an action in any district court in this
+10 State.
+11 3. In an action commenced pursuant to this section, if the
+12 court determines that the defendant has violated any provision of
+13 section 3 or 4 of this act, the court:
+14 (a) May grant injunctive or other equitable relief.
+15 (b) Shall impose against the defendant a civil penalty of:
+16 (1) For the first violation, $1,000.
+17 (2) For the second violation, $2,500.
+18 (3) For the third and each subsequent violation, $5,000.
+19 (c) Shall award to the Attorney General reasonable attorney’s
+20 fees and costs.
+21 4. For the purposes of paragraph (b) of subsection 3, each
+22 separate violation established against the defendant must be
+23 counted separately, including separate violations established in the
+24 same action. A prior finding of a violation in a separate action is
+25 not required for the imposition of a civil penalty for a second or
+26 subsequent violation.
+27 5. Any civil penalty collected pursuant to subsection 3 must
+28 be deposited in the State Treasury for credit to the Account for
+29 Affordable Housing created by NRS 319.500.
+30 6. The Attorney General may commence an action pursuant
+31 to this section without a referral from the Commission or any
+32 other officer or agency and regardless of whether any person has
+33 filed a complaint with the Commission or any other officer or
+34 agency or commenced an action pursuant to NRS 118.120.
+35 Sec. 7. NRS 118.010 is hereby amended to read as follows:
+36 118.010 The provisions of NRS 118.010 to 118.120, inclusive,
+37 and sections 2 to 6, inclusive, of this act may be cited as the
+38 Nevada Fair Housing Law.
+39 Sec. 8. NRS 118.020 is hereby amended to read as follows:
+40 118.020 1. It is hereby declared to be the public policy of the
+41 State of Nevada that all people in the State have equal opportunity
+42 to [inherit,] :
+43 (a) Inherit, purchase, lease, rent, sell, hold and convey real
+44 property without discrimination, distinction or restriction because of
+45 race, religious creed, color, national origin, disability, sexual
+-
+*AB99*
+
+– 6 –
+1 orientation, gender identity or expression, ancestry, familial status or
+2 sex [.] ; and
+3 (b) Rent or lease a dwelling without discrimination, distinction
+4 or restriction because of possession of a housing choice voucher
+5 issued pursuant to, or participation in, the Housing Choice
+6 Voucher Program.
+7 2. Nothing in this chapter shall be deemed to render
+8 enforceable a conveyance or other contract made by a person who
+9 lacks the capacity to contract.
+10 3. As used in this section, “dwelling” has the meaning
+11 ascribed to it in section 3 of this act.
+12 Sec. 9. NRS 118.030 is hereby amended to read as follows:
+13 118.030 As used in NRS 118.010 to 118.120, inclusive, and
+14 sections 2 to 6, inclusive, of this act, unless the context otherwise
+15 requires, the words and terms defined in NRS 118.040 to 118.090,
+16 inclusive, and section 2 of this act have the meanings ascribed to
+17 them in those sections.
+18 Sec. 10. NRS 118.115 is hereby amended to read as follows:
+19 118.115 A tenant has a defense in a summary proceeding or
+20 other action for possession of a dwelling if the landlord’s attempt to
+21 terminate the tenancy or regain possession violates any provision of
+22 NRS 118.010 to 118.120, inclusive, and sections 2 to 6, inclusive,
+23 of this act or the Fair Housing Act of 1968, 42 U.S.C. §§ 3601 et
+24 seq.
+25 Sec. 11. NRS 118.120 is hereby amended to read as follows:
+26 118.120 1. Any person may commence an action in any
+27 district court in this state to enforce the provisions of NRS 118.100,
+28 207.300, 207.310, 645.321 or 645C.480 not less than 1 year after
+29 the date of the occurrence or termination of an alleged violation of
+30 any of those provisions. If the court determines that the provisions
+31 of any of those sections have been violated by the defendant, and
+32 that the plaintiff has been injured thereby, it may enjoin the
+33 defendant from continued violation or may take such other
+34 affirmative action as may be appropriate, and, in the case of a
+35 prevailing plaintiff, may award to the plaintiff actual damages,
+36 punitive damages, court costs and a reasonable attorney’s fee.
+37 2. A person who is aggrieved by a violation of any provision
+38 of section 3 or 4 of this act or a qualified fair housing
+39 organization, as defined in section 5 of this act, may commence an
+40 action in any district court in this State to enforce the provisions of
+41 section 3 or 4 of this act.
+42 3. In an action commenced pursuant to subsection 2, if the
+43 court determines that the defendant has violated any provision of
+44 section 3 or 4 of this act, the court:
+-
+*AB99*
+
+– 7 –
+1 (a) May enjoin the defendant from continuing the violation,
+2 order such other equitable relief as may be appropriate and award
+3 actual damages and punitive damages; and
+4 (b) Shall award to a prevailing plaintiff court costs and a
+5 reasonable attorney’s fee.
+6 4. An action may be commenced pursuant to subsection 2
+7 without first filing a complaint with the Commission or any other
+8 officer or agency or exhausting any administrative remedies.
+9 Sec. 12. NRS 118A.510 is hereby amended to read as follows:
+10 118A.510 1. Except as otherwise provided in subsection 3,
+11 the landlord may not, in retaliation, terminate a tenancy, refuse to
+12 renew a tenancy, increase rent or decrease essential items or services
+13 required by the rental agreement or this chapter, or bring or threaten
+14 to bring an action for possession if:
+15 (a) The tenant has complained in good faith of a violation of a
+16 building, housing or health code applicable to the premises and
+17 affecting health or safety to a governmental agency charged with the
+18 responsibility for the enforcement of that code;
+19 (b) The tenant has complained in good faith to the landlord or a
+20 law enforcement agency of a violation of this chapter or of a
+21 specific statute that imposes a criminal penalty;
+22 (c) The tenant has organized or become a member of a tenant’s
+23 union or similar organization;
+24 (d) A citation has been issued resulting from a complaint
+25 described in paragraph (a);
+26 (e) The tenant has instituted or defended against a judicial or
+27 administrative proceeding or arbitration in which the tenant raised
+28 an issue of compliance with the requirements of this chapter
+29 respecting the habitability of dwelling units;
+30 (f) The tenant has failed or refused to give written consent to a
+31 regulation adopted by the landlord, after the tenant enters into the
+32 rental agreement, which requires the landlord to wait until the
+33 appropriate time has elapsed before it is enforceable against
+34 the tenant;
+35 (g) The tenant has complained in good faith to the landlord, a
+36 government agency, an attorney, a fair housing agency or any other
+37 appropriate body of a violation of NRS 118.010 to 118.120,
+38 inclusive, and sections 2 to 6, inclusive, of this act or the Fair
+39 Housing Act of 1968, 42 U.S.C. §§ 3601 et seq., or has otherwise
+40 exercised rights which are guaranteed or protected under those laws;
+41 (h) The tenant or, if applicable, a cotenant or household
+42 member, is a victim of domestic violence, harassment, sexual
+43 assault or stalking or terminates a rental agreement pursuant to NRS
+44 118A.345; or
+-
+*AB99*
+
+– 8 –
+1 (i) Except as otherwise provided in NRS 118A.315, the tenant is
+2 a federal worker, tribal worker, state worker or household member
+3 of such a worker and the tenant pays rent during the time specified
+4 in subsection 2 of NRS 118A.310. As used in this paragraph,
+5 “household member” has the meaning ascribed to it in
+6 NRS 40.0025.
+7 2. If the landlord violates any provision of subsection 1, the
+8 tenant is entitled to the remedies provided in NRS 118A.390 and has
+9 a defense in any retaliatory action by the landlord for possession.
+10 3. A landlord who acts under the circumstances described in
+11 subsection 1 does not violate that subsection if:
+12 (a) The violation of the applicable building, housing or health
+13 code of which the tenant complained was caused primarily by the
+14 lack of reasonable care by the tenant, a member of his or her
+15 household or other person on the premises with his or her consent;
+16 (b) The tenancy is terminated with cause;
+17 (c) A citation has been issued and compliance with the
+18 applicable building, housing or health code requires alteration,
+19 remodeling or demolition and cannot be accomplished unless the
+20 tenant’s dwelling unit is vacant; or
+21 (d) The increase in rent applies in a uniform manner to all
+22 tenants.
+23  The maintenance of an action under this subsection does not
+24 prevent the tenant from seeking damages or injunctive relief for the
+25 landlord’s failure to comply with the rental agreement or maintain
+26 the dwelling unit in a habitable condition as required by this chapter.
+27 4. As used in this section:
+28 (a) “Cotenant” has the meaning ascribed to it in NRS 118A.345.
+29 (b) “Domestic violence” has the meaning ascribed to it in
+30 NRS 118A.345.
+31 (c) “Harassment” means a violation of NRS 200.571.
+32 (d) “Household member” has the meaning ascribed to it in
+33 NRS 118A.345.
+34 (e) “Sexual assault” means a violation of NRS 200.366.
+35 (f) “Stalking” means a violation of NRS 200.575.
+36 Sec. 13. NRS 645.635 is hereby amended to read as follows:
+37 645.635 The Commission may take action pursuant to NRS
+38 645.630 against any person subject to that section who is guilty of:
+39 1. Offering real estate for sale or lease without the knowledge
+40 and consent of the owner or the owner’s authorized agent or on
+41 terms other than those authorized by the owner or the owner’s
+42 authorized agent.
+43 2. Negotiating a sale, exchange or lease of real estate, or
+44 communicating after such negotiations but before closing, directly
+45 with a client if the person knows that the client has a brokerage
+-
+*AB99*
+
+– 9 –
+1 agreement in force in connection with the property granting an
+2 exclusive agency, including, without limitation, an exclusive right to
+3 sell to another broker, unless permission in writing has been
+4 obtained from the other broker.
+5 3. Failure to deliver within a reasonable time a completed copy
+6 of any purchase agreement or offer to buy or sell real estate to the
+7 purchaser or to the seller, except as otherwise provided in subsection
+8 4 of NRS 645.254.
+9 4. Failure to deliver to the seller in each real estate transaction,
+10 within 10 business days after the transaction is closed, a complete,
+11 detailed closing statement showing all of the receipts and
+12 disbursements handled by him or her for the seller, failure to deliver
+13 to the buyer a complete statement showing all money received in the
+14 transaction from the buyer and how and for what it was disbursed,
+15 or failure to retain true copies of those statements in his or her files.
+16 The furnishing of those statements by an escrow holder relieves the
+17 broker’s, broker-salesperson’s or salesperson’s responsibility and
+18 must be deemed to be in compliance with this provision.
+19 5. Representing to any lender, guaranteeing agency or any
+20 other interested party, verbally or through the preparation of false
+21 documents, an amount in excess of the actual sale price of the real
+22 estate or terms differing from those actually agreed upon.
+23 6. Failure to produce any document, book or record in his or
+24 her possession or under his or her control, concerning any real estate
+25 transaction under investigation by the Division.
+26 7. Failure to reduce a bona fide offer to writing where a
+27 proposed purchaser requests that it be submitted in writing, except
+28 as otherwise provided in subsection 4 of NRS 645.254.
+29 8. Failure to submit all written bona fide offers to a seller when
+30 the offers are received before the seller accepts an offer in writing
+31 and until the broker has knowledge of that acceptance, except as
+32 otherwise provided in subsection 4 of NRS 645.254.
+33 9. Refusing because of race, color, national origin, sex, sexual
+34 orientation, gender identity or expression, or ethnic group to show,
+35 sell or rent any real estate for sale or rent to qualified purchasers or
+36 renters.
+37 10. Violating any provision of section 3 or 4 of this act. A
+38 person is not subject to the criminal penalties set forth in NRS
+39 645.990 solely for violation of this subsection.
+40 11. Knowingly submitting any false or fraudulent appraisal to
+41 any financial institution or other interested person.
+42 [11.] 12. Any violation of NRS 645C.557.
+H
+-
+*AB99*

@@ -1,0 +1,664 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 80
+ASSEMBLY BILL NO. 80–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE ADVISORY COMMITTEE ON HOUSING)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to housing.
+(BDR 25-553)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to housing; creating the position of Housing
+Preservation Coordinator within the Housing Division of
+the Department of Business and Industry; revising
+provisions related to certain affordability restrictions on
+low-income residential housing; revising provisions
+governing eligibility for certain housing assistance;
+revising provisions related to the statewide low-income
+housing database maintained by the Division; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law creates the Housing Division in the Department of Business and
+2 Industry and charges the Division, among other duties, with the responsibility for
+3 increasing the availability of decent, safe and sanitary housing for persons of low or
+4 moderate income in this State. (NRS 232.510; chapter 319 of NRS) Existing law
+5 creates the position of Housing Liaison within the Division in the unclassified
+6 service of the State to provide information and assistance to residents of certain
+7 housing. (NRS 319.141) Section 2 of this bill creates the position of Housing
+8 Preservation Coordinator within the Division in the unclassified service of the State
+9 to: (1) provide assistance to housing agencies and owners of certain housing
+10 regarding the preservation of the affordability and availability of that housing; and
+11 (2) perform other related tasks.
+12 Existing law defines “eligible family” for purposes of determining eligibility
+13 for assistance with low-income housing. (NRS 319.060) Section 5 of this bill
+-
+*AB80*
+
+– 2 –
+14 removes certain limitations on eligibility for persons with service in the Armed
+15 Forces of the United States.
+16 Existing law requires the Division to create and maintain a statewide low-
+17 income housing database. The database is required to include certain information
+18 relating to low-income housing, including compilations and analysis of
+19 demographic, economic and housing data from a variety of sources. (NRS 319.143)
+20 Section 6 of this bill requires the inclusion in the database of a list of low-income
+21 housing projects that are financed in whole or in part by the Division.
+22 Existing federal law and regulations provide a federal income tax credit in an
+23 amount equal to a certain percentage of the costs of constructing a low-income
+24 housing project. Under existing federal law and regulations, an owner who wishes
+25 to receive the federal low-income housing credit for a project is required to enter
+26 into an agreement with the state housing credit agency in which the owner commits
+27 to limit the rent charged for occupancy in a dwelling unit in the project or limit the
+28 income level for persons seeking to qualify as tenants in a project, which is known
+29 as an affordability restriction, for a certain percentage of the residential units in the
+30 project. The affordability restriction is for an initial period of 15 years after
+31 completion of the project, during which the project is monitored by the state
+32 housing credit agency for compliance with federal regulations, and an additional
+33 minimum 15 years following the compliance period. However, existing federal law
+34 and regulations authorize an owner to request, after the 14th year of the compliance
+35 period, that the state housing credit agency find a buyer to purchase the property
+36 within 1 year. If the state housing credit agency does not present the owner with a
+37 qualified contract for acquisition of the property within the 1-year period, the
+38 affordability restriction on the property terminates, subject to a 3-year period in
+39 which the owner is generally prohibited from raising certain rents and evicting
+40 existing tenants. (26 U.S.C. § 42; 26 C.F.R. § 1.42-18) Existing state law designates
+41 the Division as the housing credit agency for this State for the purpose of allocating
+42 and distributing the federal low-income tax credit. (NRS 319.145) Section 3 of this
+43 bill deems an owner who has been awarded the federal low-income tax credit for a
+44 low-income residential housing project by the Division to have waived his or her
+45 right to request a qualified contract for the project. Section 13 of this bill provides,
+46 with certain exceptions, that section 3 does not apply to projects for which the
+47 federal low-income tax credit was awarded by the Division before July 1, 2027.
+48 Existing law requires the Division to prepare certain annual reports and plans
+49 related to housing. (NRS 278.235, 278.237, 319.143, 319.600, 319.745, 319.755)
+50 Existing law creates the Advisory Committee on Housing and the Nevada
+51 Attainable Housing Council and charges the Committee and Council, among other
+52 duties, with reviewing and commenting on certain annual reports and plans
+53 prepared by the Division. (NRS 319.174, 319.765) Section 4 of this bill requires
+54 the Division to: (1) prepare an annual housing preservation report relating to
+55 projects that have been financed in whole or part by tax credits relating to low-
+56 income housing and are subject to affordability restrictions; and (2) submit the
+57 report to the Committee and Council. Sections 7 and 12 of this bill require the
+58 Committee and Council to review and comment on the annual housing preservation
+59 report prepared by the Division pursuant to section 4.
+60 Existing law requires the owner of any residential housing project that has been
+61 financed by tax credits relating to low-income housing or any other money
+62 provided by a governmental agency, for which compliance is administered by the
+63 Division, and is subject to an affordability restriction to provide written notice, as
+64 applicable, before terminating the affordability restriction or before the expiration
+65 of the affordability restriction. Existing law requires the notice to be provided to
+66 each tenant, the Division and certain other entities not less than: (1) 12 months
+67 before the owner submits the request to the Division for a qualified contract; or (2)
+68 if such a request is not applicable, 12 months before the expiration of the
+-
+*AB80*
+
+– 3 –
+69 affordability restriction. Existing law further authorizes the Division to impose a
+70 maximum administrative fine of $10,000 upon an owner who fails to provide the
+71 required notice. (NRS 319.410, 319.420, 319.430) Section 8 of this bill removes
+72 the administration of compliance by the Division for financing as a condition for
+73 the applicability of the notice requirements, thereby making the owner of any
+74 residential housing project that is financed with low-income housing tax credits or
+75 money provided by a governmental agency subject to the notice requirements.
+76 Sections 9 and 10 of this bill: (1) change the deadline by which an owner is
+77 required to provide notice to not less than 3 years before the owner submits the
+78 request to the Division for a qualified contract or, if such a request is not applicable,
+79 3 years before the date upon which the affordability restriction will expire; and (2)
+80 change the maximum administrative fine for failure to provide the required notice
+81 from a one-time penalty to a daily penalty. Existing law also requires an owner that
+82 will voluntarily maintain an affordability restriction on housing after the expiration
+83 of the affordability restriction to provide written notice to: (1) the Division not less
+84 than 12 months before the expiration of the affordability restriction; and (2) the
+85 Division, each tenant and certain entities at least 12 months before ending the
+86 voluntary affordability restriction. (NRS 319.440) Section 11 of this bill similarly
+87 changes those deadlines to 3 years before the applicable event. Section 14 of this
+88 bill provides that the changes to existing law made by sections 9-11 apply to: (1)
+89 every owner of housing that is subject to an affordability restriction on or after
+90 July 1, 2027; and (2) every owner of housing that on July 1, 2027, has voluntarily
+91 maintained an affordability restriction after the expiration of the affordability
+92 restriction.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 319 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2, 3 and 4 of this act.
+3 Sec. 2. 1. The Housing Preservation Coordinator is hereby
+4 created within the Division.
+5 2. The Administrator shall appoint a person to serve in the
+6 position of Housing Preservation Coordinator. The Housing
+7 Preservation Coordinator is in the unclassified service of the State
+8 and serves at the pleasure of the Administrator.
+9 3. The person so appointed pursuant to subsection 2 must be
+10 knowledgeable about attainable housing, low-income housing,
+11 manufactured housing and preservation of the affordability and
+12 availability of such housing.
+13 4. The Housing Preservation Coordinator shall:
+14 (a) Provide assistance to housing agencies and owners of
+15 attainable housing, low-income housing and manufactured
+16 housing regarding the preservation of the affordability and
+17 availability of such housing;
+18 (b) Assist with the preparation of the housing preservation
+19 report required by section 4 of this act; and
+20 (c) Perform any other duties as specified by the Administrator.
+-
+*AB80*
+
+– 4 –
+1 5. The Administrator may remove the Housing Preservation
+2 Coordinator from the office for any reason not prohibited by law.
+3 Sec. 3. An owner who is awarded the federal low-income
+4 housing credit for a project by the Division shall be deemed to
+5 have knowingly and affirmatively waived his or her right to
+6 request a qualified contract for the project.
+7 Sec. 4. 1. The Division shall prepare an annual housing
+8 preservation report. The report must include, without limitation,
+9 for the immediately preceding year:
+10 (a) The number of low-income housing dwelling units in all
+11 projects for which the affordability restriction:
+12 (1) Is maintained at the end of the year; and
+13 (2) Expired or terminated during the year;
+14 (b) The number of projects for which an owner has provided
+15 notice to the Division pursuant to NRS 319.420, 319.430 or
+16 319.440;
+17 (c) The number of projects for which the affordability
+18 restriction will expire in 1 year, 3 years and 5 years;
+19 (d) Geographic trends and emerging risks relating to the
+20 projects; and
+21 (e) Any other information regarding the projects as the
+22 Division determines appropriate.
+23 2. The Division shall:
+24 (a) Submit the report prepared pursuant to subsection 1 to the
+25 Advisory Committee on Housing and the Nevada Attainable
+26 Housing Council; and
+27 (b) Post the report on the Internet website of the Division.
+28 Sec. 5. NRS 319.060 is hereby amended to read as follows:
+29 319.060 “Eligible family” means a person or family, selected
+30 without regard to race, creed, national origin, sex, sexual
+31 orientation, or gender identity or expression, determined by the
+32 Division to require such assistance as is made available by this
+33 chapter on account of insufficient personal or family income after
+34 taking into consideration, without limitation, such factors as:
+35 1. The amount of the total income of that person or family
+36 available for housing needs;
+37 2. The size of the family;
+38 3. The cost and condition of housing facilities available;
+39 4. The ability of the person or family to compete successfully
+40 in the normal private housing market and to pay the amounts at
+41 which private enterprise is providing decent, safe and sanitary
+42 housing;
+43 5. If appropriate, standards established for various federal
+44 programs determining eligibility based on income of those persons
+45 and families; and
+-
+*AB80*
+
+– 5 –
+1 6. Service in the Armed Forces of the United States with a
+2 minimum of 90 days on active duty . [ at some time between:
+3 (a) April 21, 1898, and June 15, 1903;
+4 (b) April 6, 1917, and November 11, 1918;
+5 (c) December 7, 1941, and December 31, 1946;
+6 (d) June 25, 1950, and January 31, 1955; or
+7 (e) January 1, 1961, and May 7, 1975,
+8  and at least 2 years’ continuous residence in Nevada immediately
+9 preceding any application for assistance under this chapter.]
+10 Sec. 6. NRS 319.143 is hereby amended to read as follows:
+11 319.143 1. The Division shall create and maintain a statewide
+12 low-income housing database.
+13 2. The database must include, without limitation [, the] :
+14 (a) A list of each low-income housing project financed in
+15 whole or in part by the Division and the number of units within
+16 each such project;
+17 (b) The compilation of demographic, economic and housing
+18 data from a variety of sources, including, without limitation, reports
+19 submitted pursuant to NRS 278.235 ; and [any]
+20 (c) Any survey conducted by the Division [,] relating to the
+21 information that must be included in the report required by
+22 subsection 3.
+23 3. On or before December 31 of each year, the Division shall:
+24 (a) Analyze the data in the database and prepare a report which
+25 must:
+26 (1) Assess the attainable housing market at the city and
+27 county level, including data relating to housing units, age of
+28 housing, rental rates and rental vacancy rates, new home sales and
+29 resale of homes, new construction permits, mobile homes, lots
+30 available for mobile homes and conversions of multifamily
+31 condominiums;
+32 (2) Address the housing needs of various population groups
+33 in Nevada, such as households that rent, homeowners, elderly
+34 households, veterans, persons with disabilities or special needs,
+35 homeless persons, recovering persons with a substance use disorder,
+36 persons suffering from mental health ailments and victims of
+37 domestic violence, with each group distinguished to show the
+38 percentage of the population group at different income levels, and a
+39 determination of the number of households within each special-
+40 needs group experiencing housing costs greater than 30 percent of
+41 their income, overcrowding or substandard housing;
+42 (3) Contain an estimate of the number and condition of
+43 subsidized and other low-income housing units at the county level
+44 and the identification of any subsidized units that are forecast to
+45 convert to market-rate units within a 3-year planning period;
+-
+*AB80*
+
+– 6 –
+1 (4) Provide a demographic and economic overview by local
+2 and county jurisdiction, if feasible, for the population of Nevada,
+3 including age, race and ethnicity, household size, migration, current
+4 and forecast employment, household income and a summary
+5 relating to the effects of demographics and economic factors on
+6 housing demand;
+7 (5) Provide the number of housing units available to a victim
+8 of domestic violence from any housing authority, as defined in NRS
+9 315.021, and from participation in the program of housing
+10 assistance pursuant to section 8 of the United States Housing Act of
+11 1937, 42 U.S.C. § 1437f; and
+12 (6) Provide the number of terminations of victims of
+13 domestic violence in this State from the program of housing
+14 assistance pursuant to section 8 of the United States Housing Act of
+15 1937, 42 U.S.C. § 1437f.
+16 (b) Post the report on the Internet website of the Division.
+17 4. If an owner of multifamily residential housing that is offered
+18 for rent or lease in this State and is:
+19 (a) Accessible to persons with disabilities; and
+20 (b) Attainable housing, as defined in NRS 278.0105,
+21  has received any loan, grant or contribution for the multifamily
+22 residential housing from the Federal Government or the State, the
+23 owner shall, not less than quarterly, report to the Division for
+24 inclusion in the database information concerning each unit of the
+25 multifamily residential housing that is available and suitable for use
+26 by a person with a disability.
+27 5. The Division shall adopt regulations to carry out the
+28 provisions of subsection 4.
+29 Sec. 7. NRS 319.174 is hereby amended to read as follows:
+30 319.174 1. There is hereby created the Advisory Committee
+31 on Housing, consisting of nine members as set forth in subsection 2.
+32 2. The Advisory Committee consists of:
+33 (a) One member who is a Legislator appointed by the
+34 Legislative Commission;
+35 (b) One member appointed by the Nevada Rural Housing
+36 Authority;
+37 (c) One member appointed by the Southern Nevada Regional
+38 Housing Authority;
+39 (d) One member appointed by the Reno Housing Authority; and
+40 (e) Five members appointed by the Director as follows:
+41 (1) One member who is knowledgeable and has experience
+42 in supportive housing programs and projects;
+43 (2) One member who is representative of builders and
+44 developers of multifamily housing projects;
+-
+*AB80*
+
+– 7 –
+1 (3) One member who is knowledgeable in banking and the
+2 financing of housing projects;
+3 (4) One member who represents a local community
+4 development agency or regional planning agency in southern
+5 Nevada; and
+6 (5) One member who represents a local community
+7 development agency or regional planning agency in northern
+8 Nevada.
+9  The members of the Advisory Committee are not entitled to any
+10 additional compensation for their service in that capacity.
+11 3. A member of the Advisory Committee serves a term of 2
+12 years and until his or her successor is appointed. A member may be
+13 reappointed for additional terms of 2 years in the same manner as
+14 the original appointment.
+15 4. A vacancy in the membership of the Committee must be
+16 filled in the same manner as the original appointment for the
+17 remainder of the unexpired term.
+18 5. The members of the Advisory Committee shall select a
+19 Chair from among their membership. The term of office of the Chair
+20 is 2 years. The Advisory Committee shall meet at least once each
+21 calendar quarter, and at the call of the Chair or upon the written
+22 request of the Administrator or a majority of the members of the
+23 Advisory Committee.
+24 6. The Division shall provide administrative support to the
+25 Advisory Committee.
+26 7. The Advisory Committee shall:
+27 (a) Review and comment on:
+28 (1) The annual housing progress report compiled by the
+29 Division pursuant to NRS 278.235;
+30 (2) The annual housing preservation report prepared by the
+31 Division pursuant to section 4 of this act;
+32 (3) The annual plan established by the Division for allocating
+33 tax credits for low-income housing pursuant to 26 U.S.C. § 42; and
+34 [(3)] (4) Any other matter or information submitted to it by
+35 the Division.
+36 (b) Annually prepare and submit to the Private Activity Bond
+37 Council created by NRS 348A.050 [,] and the Nevada Attainable
+38 Housing Council created by NRS 319.735 a report concerning
+39 housing that addresses, without limitation:
+40 (1) Community needs for housing in this State;
+41 (2) Housing trends; and
+42 (3) Housing goals for this State.
+43 8. As used in this section:
+44 (a) “Director” means the Director of the Department of Business
+45 and Industry.
+-
+*AB80*
+
+– 8 –
+1 (b) “Private activity bond” has the meaning ascribed to it in
+2 NRS 348A.010.
+3 Sec. 8. NRS 319.410 is hereby amended to read as follows:
+4 319.410 As used in NRS 319.410 to 319.440, inclusive, and
+5 sections 3 and 4 of this act, unless the context otherwise requires:
+6 1. “Affordability restriction” means a limit on rent that an
+7 owner may charge for occupancy of a dwelling unit in a project or a
+8 limit on the income of tenants for persons or families seeking to
+9 qualify as tenants in a project.
+10 2. “Federal low-income housing tax credit” has the meaning
+11 ascribed to it in NRS 360.863.
+12 3. “Owner” means a person who has an ownership interest in a
+13 project.
+14 4. “Project” means a residential housing development
+15 consisting of one or more dwelling units that:
+16 (a) Has been financed in whole or in part by tax credits relating
+17 to low-income housing, including, without limitation, the federal
+18 low-income housing tax credit, or any other money provided by a
+19 governmental agency ; [, for which compliance is administered by
+20 the Division;] and
+21 (b) Is subject to an affordability restriction.
+22 5. “Qualified contract” has the meaning ascribed to it in 26
+23 U.S.C. § 42.
+24 6. “Qualified low-income housing project” has the meaning
+25 ascribed to it in 26 U.S.C. § 42.
+26 7. “Tenant” has the meaning ascribed to it in NRS 118A.170.
+27 Sec. 9. NRS 319.420 is hereby amended to read as follows:
+28 319.420 1. An owner who intends to terminate an
+29 affordability restriction and submit a request to the Division to
+30 obtain a qualified contract for the acquisition of a project shall
+31 provide written notice to:
+32 (a) The governing body of each county and, if applicable, city
+33 within which some or all of the project is located.
+34 (b) The Division. Upon receipt of such notice, the Division shall
+35 provide written notice to each owner who has an ownership interest
+36 in a qualified low-income housing project in this State.
+37 (c) Each tenant of the affected project.
+38 2. The written notice required pursuant to subsection 1 must be
+39 provided by the owner not less than [12 months] 3 years before the
+40 owner submits the request to the Division to obtain a qualified
+41 contract for the acquisition of the project.
+42 3. The written notice required to be provided to a tenant of the
+43 affected project pursuant to subsection 1 must include, without
+44 limitation:
+-
+*AB80*
+
+– 9 –
+1 (a) The program pursuant to which the owner is terminating the
+2 affordability restriction;
+3 (b) The number of dwelling units affected by the termination;
+4 (c) The anticipated date of the termination;
+5 (d) A statement that the written notice is not a notice to vacate
+6 the dwelling unit and that the tenant is not required to vacate the
+7 dwelling unit;
+8 (e) A description of the effects of the termination on the lease
+9 and future rent of the tenant;
+10 (f) A description of the protections for tenants and resources for
+11 relocation set forth in the program pursuant to which the
+12 affordability restriction is being terminated;
+13 (g) A description of the protections for tenants and the resources
+14 for relocation set forth in chapters 118, 118A and 118B of NRS;
+15 (h) A description of the resources for housing assistance in the
+16 local community; and
+17 (i) The contact information of the owner of the project.
+18 4. The written notice required to be provided to the governing
+19 body of each applicable county and city, the Division and each
+20 owner who has an ownership interest in a qualified low-income
+21 housing project pursuant to subsection 1 must include, without
+22 limitation:
+23 (a) The program pursuant to which the owner is terminating the
+24 affordability restriction;
+25 (b) The number of dwelling units that will be affected by the
+26 termination;
+27 (c) The anticipated date of the termination;
+28 (d) Information regarding the disposition of the project after the
+29 termination of the affordability restriction, including, without
+30 limitation:
+31 (1) That the project is required to be made available for
+32 purchase; and
+33 (2) The time frame for the submission of offers to purchase
+34 the project;
+35 (e) An identification of whether the owner receives a property
+36 tax exemption for the project pursuant to NRS 361.082 and whether
+37 the owner intends to maintain the exemption after the termination of
+38 the affordability restriction; and
+39 (f) The contact information of the owner of the project.
+40 5. After providing the written notice required pursuant to
+41 subsection 1, the owner who intends to terminate the affordability
+42 restriction shall hold at least one meeting for tenants of the affected
+43 project to discuss the information contained in the written notice and
+44 answer any questions regarding the written notice. Notice of such
+-
+*AB80*
+
+– 10 –
+1 meeting must be provided to each tenant of the affected project not
+2 less than 5 business days before the meeting.
+3 6. The Division may:
+4 (a) Prohibit an owner who has terminated an affordability
+5 restriction from applying to the Division to obtain an allocation of
+6 federal low-income housing tax credits for a period not to exceed 5
+7 years.
+8 (b) Impose an administrative fine of not more than $10,000 per
+9 day upon an owner who fails to provide the written notice required
+10 pursuant to subsection 1. The Division may use not more than $500
+11 of the money collected from the imposition of the fine to cover the
+12 costs of collecting the fine.
+13 7. The Division may adopt regulations to carry out the
+14 provisions of this section.
+15 Sec. 10. NRS 319.430 is hereby amended to read as follows:
+16 319.430 1. An owner who intends to end the affordability
+17 restriction on a project upon the expiration of the affordability
+18 restriction shall provide written notice to:
+19 (a) The governing body of each county and, if applicable, city
+20 within which some or all of the project is located.
+21 (b) The Division. Upon receipt of such notice, the Division shall
+22 provide written notice to each owner who has an ownership interest
+23 in a qualified low-income housing project in this State.
+24 (c) Each tenant of the affected project.
+25 2. The written notice required pursuant to subsection 1 must be
+26 provided by the owner not less than [12 months] 3 years before the
+27 expiration of the affordability restriction. If the project is subject to
+28 affordability restrictions with different expiration dates, the written
+29 notice required pursuant to subsection 1 must be provided not less
+30 than [12 months] 3 years before the expiration date of the
+31 affordability restriction that applies to the largest percentage of
+32 dwelling units in the project that are subject to affordability
+33 restrictions.
+34 3. The written notice required to be provided to a tenant of the
+35 affected project pursuant to subsection 1 must include, without
+36 limitation:
+37 (a) The program pursuant to which the affordability restriction is
+38 expiring;
+39 (b) The number of dwelling units affected by the expiration;
+40 (c) The anticipated date of the expiration;
+41 (d) A statement that the written notice is not a notice to vacate
+42 the dwelling unit and that the tenant is not required to vacate the
+43 dwelling unit;
+44 (e) A description of the effects of the expiration on the lease and
+45 future rent of the tenant;
+-
+*AB80*
+
+– 11 –
+1 (f) A description of the protections for tenants and resources for
+2 relocation set forth in the program pursuant to which the
+3 affordability restriction is expiring;
+4 (g) A description of the protections for tenants and the resources
+5 for relocation set forth in chapters 118, 118A and 118B of NRS;
+6 (h) A description of the resources for housing assistance in the
+7 local community; and
+8 (i) The contact information of the owner of the project.
+9 4. The written notice required to be provided to the governing
+10 body of each applicable county and city, the Division and each
+11 owner who has an ownership interest in a qualified low-income
+12 housing project pursuant to subsection 1 must include, without
+13 limitation:
+14 (a) The program pursuant to which the affordability restriction is
+15 expiring;
+16 (b) The number of dwelling units that will be affected by the
+17 expiration;
+18 (c) The anticipated date of the expiration of the affordability
+19 restriction;
+20 (d) Information regarding the disposition of the project after the
+21 expiration of the affordability restriction, including, without
+22 limitation:
+23 (1) Whether the owner intends to make the project available
+24 for purchase; and
+25 (2) If applicable, the time frame for the submission of offers
+26 to purchase the project;
+27 (e) An identification of whether the owner receives a property
+28 tax exemption for the project pursuant to NRS 361.082 and whether
+29 the owner intends to maintain the exemption after the expiration of
+30 the affordability restriction; and
+31 (f) The contact information of the owner of the project.
+32 5. After providing the written notice required pursuant to
+33 subsection 1, an owner shall hold at least one meeting for tenants of
+34 the affected project to discuss the information contained in the
+35 written notice and answer any questions regarding the written
+36 notice. Notice of such meeting must be provided to each tenant of
+37 the affected project not less than 5 business days before the meeting.
+38 6. The Division may impose an administrative fine of not more
+39 than $10,000 per day upon an owner who fails to provide the written
+40 notice required pursuant to subsection 1. The Division may use not
+41 more than $500 of the money collected from the imposition of the
+42 fine to cover the costs of collecting the fine.
+43 7. The Division may adopt regulations to carry out the
+44 provisions of this section.
+-
+*AB80*
+
+– 12 –
+1 Sec. 11. NRS 319.440 is hereby amended to read as follows:
+2 319.440 1. If an owner of a project intends to maintain an
+3 affordability restriction on a project after the expiration of the
+4 affordability restriction, the owner must:
+5 (a) Provide written notice to the Division not less than [12
+6 months] 3 years before the expiration of the affordability restriction
+7 that the owner will voluntarily maintain the affordability restriction
+8 after the date of expiration; and
+9 (b) Submit an annual report to the Division for as long as
+10 the owner voluntarily maintains the affordability restriction on the
+11 project. The annual report must include, without limitation, the
+12 number of dwelling units in the project on which the owner has
+13 voluntarily maintained the affordability restriction.
+14 2. The owner of a project that has voluntarily maintained an
+15 affordability restriction on a project must provide written notice at
+16 least [12 months] 3 years before ending the affordability restriction
+17 to:
+18 (a) The governing body of each county and, if applicable, city
+19 within which some or all of the project is located.
+20 (b) The Division. Upon receipt of such notice, the Division shall
+21 provide written notice to each owner who has an ownership interest
+22 in a qualified low-income housing project in this State.
+23 (c) Each tenant of the affected project.
+24 3. The written notice required to be provided to a tenant of the
+25 project pursuant to subsection 2 must include, without limitation:
+26 (a) The number of dwelling units affected by the owner ending
+27 the affordability restriction;
+28 (b) The anticipated date that the affordability restriction will
+29 end;
+30 (c) A statement that the written notice is not a notice to vacate
+31 the dwelling unit and that the tenant is not required to vacate the
+32 dwelling unit;
+33 (d) A description of the effects of ending the affordability
+34 restriction on the lease and future rent of the tenant;
+35 (e) A description of the protections for tenants and resources for
+36 relocation set forth in the program pursuant to which the
+37 affordability restriction is expiring;
+38 (f) A description of the protections for tenants and the resources
+39 for relocation set forth in chapters 118, 118A and 118B of NRS;
+40 (g) A description of the resources for housing assistance in the
+41 local community; and
+42 (h) The contact information of the owner of the project.
+43 4. The written notice required to be provided to the governing
+44 body of each applicable county and city, the Division and each
+45 owner who has an ownership interest in a qualified low-income
+-
+*AB80*
+
+– 13 –
+1 housing project pursuant to subsection 2 must include, without
+2 limitation:
+3 (a) The number of dwelling units that will be affected by the
+4 expiration;
+5 (b) The anticipated date that the affordability restriction will
+6 end;
+7 (c) Information regarding the disposition of the project after the
+8 ending of the affordability restriction, including, without limitation:
+9 (1) Whether the owner intends to make the project available
+10 for purchase; and
+11 (2) If applicable, the time frame for the submission of offers
+12 to purchase the project;
+13 (d) An identification of whether the owner receives a property
+14 tax exemption for the project pursuant to NRS 361.082 and whether
+15 the owner intends to maintain the exemption ending the affordability
+16 restriction; and
+17 (e) The contact information of the owner of the project.
+18 5. The Division may adopt regulations to carry out the
+19 provisions of this section.
+20 Sec. 12. NRS 319.765 is hereby amended to read as follows:
+21 319.765 The Nevada Attainable Housing Council shall:
+22 1. Review and comment on:
+23 (a) The annual housing progress report compiled by the Division
+24 pursuant to NRS 278.235;
+25 (b) The annual reports compiled by the Division pursuant to
+26 NRS 278.237; [and]
+27 (c) The annual housing preservation report prepared by the
+28 Division pursuant to section 4 of this act; and
+29 (d) The annual report concerning housing prepared by the
+30 Advisory Committee on Housing pursuant to NRS 319.174; and
+31 2. Provide recommendations to the Division regarding the
+32 allocation and use of money from the Nevada Attainable Housing
+33 Account pursuant to the allocation plan adopted pursuant to
+34 NRS 319.745.
+35 Sec. 13. 1. The provisions of section 3 of this act do not
+36 apply to any project for which:
+37 (a) The Housing Division of the Department of Business and
+38 Industry awarded the federal low-income housing tax credit before
+39 July 1, 2027; and
+40 (b) The owner did not waive his or her right to request a
+41 qualified contract for the project.
+42 2. As used in this section:
+43 (a) “Federal low-income housing tax credit” has the meaning
+44 ascribed to it in NRS 319.410.
+45 (b) “Owner” has the meaning ascribed to it in NRS 319.410.
+-
+*AB80*
+
+– 14 –
+1 (c) “Project” has the meaning ascribed to it in NRS 319.410.
+2 (d) “Qualified contract” has the meaning ascribed to it in
+3 NRS 319.410.
+4 Sec. 14. 1. The provisions of NRS 319.420, 319.430 and
+5 319.440, as amended by sections 9, 10 and 11 of this act,
+6 respectively, apply to:
+7 (a) Every owner of a project that is subject to an affordability
+8 restriction on or after July 1, 2027; and
+9 (b) Every owner of a project that on July 1, 2027, has
+10 voluntarily maintained an affordability restriction after the
+11 expiration of the affordability restriction.
+12 2. As used in this section:
+13 (a) “Affordability restriction” has the meaning ascribed to it in
+14 NRS 319.410.
+15 (b) “Owner” has the meaning ascribed to it in NRS 319.410.
+16 (c) “Project” has the meaning ascribed to it in NRS 319.410.
+17 Sec. 15. This act becomes effective on July 1, 2027.
+H
+-
+*AB80*

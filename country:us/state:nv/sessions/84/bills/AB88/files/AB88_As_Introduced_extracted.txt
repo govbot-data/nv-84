@@ -1,0 +1,128 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 88
+ASSEMBLY BILL NO. 88–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE PATIENT PROTECTION COMMISSION)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to perinatal care.
+(BDR 38-528)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to Medicaid; authorizing coverage for additional
+perinatal care and alternative methods of reimbursement
+for perinatal care; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Nevada Health Authority to administer Medicaid,
+2 which includes coverage for various perinatal services. (NRS 422.270, 422.27177-
+3 422.27179, 422.272423) Section 1 of this bill authorizes the Director of the
+4 Authority to include additional coverage and models of reimbursement for perinatal
+5 services under Medicaid, with the goal of improving perinatal health outcomes and
+6 expanding access to perinatal care. Section 2 of this bill makes a conforming
+7 change to indicate that the provisions of section 1 will be administered in the same
+8 manner as the provisions of existing law governing Medicaid.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 422 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. To the extent that money and federal financial
+4 participation are available, the Director may, in order to improve
+5 perinatal health outcomes and access to perinatal care for
+6 recipients of Medicaid, include under Medicaid:
+-
+*AB88*
+
+– 2 –
+1 (a) Coverage for perinatal care in addition to the coverage
+2 required by this chapter; and
+3 (b) Alternative methods of reimbursement for specific models
+4 of delivering perinatal care.
+5 2. Additional coverage and alternative methods of
+6 reimbursement that may be included under Medicaid pursuant to
+7 subsection 1 may include, without limitation:
+8 (a) Reimbursement for group prenatal care delivered in
+9 accordance with an evidence-based model for group prenatal care
+10 at a rate that is greater than the rate of reimbursement for an
+11 individual prenatal visit. The Director may condition the enhanced
+12 rate on the provider being accredited in a recognized model for
+13 group prenatal care or having such accreditation pending.
+14 (b) Reimbursement for dyadic intervention services that deliver
+15 integrated physical and behavioral health screening and services
+16 to an infant and the infant’s parent or caregiver together. Such
+17 screening and services may include, without limitation:
+18 (1) Screening for behavioral health needs, maternal mental
+19 health conditions, interpersonal safety and health-related social
+20 needs; and
+21 (2) Referrals to appropriate follow-up care.
+22 (c) Reimbursement for clinical lactation consultation as a
+23 distinct, separately billable service rather than bundling such
+24 reimbursement into a global payment for maternity services or a
+25 visit to the office of a provider for perinatal care.
+26 (d) Reimbursement for prenatal and parenting education
+27 services as a distinct, separately billable service rather than
+28 bundling such reimbursement into a global payment for maternity
+29 services or a visit to the office of a provider for perinatal care.
+30 (e) Coverage for remote patient monitoring services for
+31 pregnant and postpartum recipients of Medicaid who are at high
+32 risk of complications.
+33 (f) An increased rate of reimbursement for perinatal and
+34 maternity care provided in rural areas to:
+35 (1) Incentivize participation by providers:
+36 (2) Support the sustainability of rural providers and
+37 services; and
+38 (3) Improve access to perinatal and maternity care and
+39 outcomes for pregnant and postpartum recipients of Medicaid in
+40 rural areas.
+41 (g) Incentives to increase the use of:
+42 (1) Prenatal and postpartum care;
+43 (2) Screenings and brief interventions for maternal and
+44 postpartum behavioral health needs; and
+45 (3) Screenings for social determinants of health.
+-
+*AB88*
+
+– 3 –
+1 3. The Authority may apply to the Secretary of Health and
+2 Human Services for any waiver of federal law, any amendment of
+3 the State Plan for Medicaid or any other federal approval that is
+4 necessary for the Authority to receive federal funding to provide
+5 the coverage and alternative methods of reimbursement described
+6 in subsection 1.
+7 4. If the Authority applies for a waiver, amendment or other
+8 federal approval pursuant to subsection 3, the Authority shall fully
+9 cooperate with the Federal Government in obtaining the waiver,
+10 amendment or other federal approval, as applicable.
+11 Sec. 2. NRS 232.4993 is hereby amended to read as follows:
+12 232.4993 1. The Authority shall administer:
+13 (a) The provisions of chapters 449, 449A, 634B, 640D, 640E,
+14 652, 695I and 695K of NRS and NRS 232.4996 to 232.49969,
+15 inclusive, 287.0402 to 287.049, inclusive, and 422.001 to 422.410,
+16 inclusive, and section 1 of this act, and 422.580, 439.258, 439.271
+17 to 439.2794, inclusive, 439.581 to 439.597, inclusive, 439.800 to
+18 439.918, inclusive, 439A.200 to 439A.290, inclusive, 439A.350 to
+19 439A.398, inclusive, 439B.600 to 439B.695, inclusive, 439B.800
+20 to 439B.875, inclusive, and 444.003 to 444.430, inclusive, and all
+21 other provisions of law relating to the functions of the divisions of
+22 the Authority; and
+23 (b) Any state program for persons with developmental
+24 disabilities established pursuant to the Developmental Disabilities
+25 Assistance and Bill of Rights Act of 2000, 42 U.S.C. §§ 15001 et
+26 seq.
+27 2. The Governor may delegate functions to the Authority other
+28 than those described in NRS 232.49903 to 232.49945, inclusive.
+29 Sec. 3. This act becomes effective on July 1, 2027.
+H
+-
+*AB88*

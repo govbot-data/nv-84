@@ -1,0 +1,107 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 53
+SENATE BILL NO. 53–COMMITTEE ON
+REVENUE AND ECONOMIC DEVELOPMENT
+(ON BEHALF OF THE LIEUTENANT GOVERNOR)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Revenue and
+Economic Development
+SUMMARY—Revises provisions relating to the modified business
+tax. (BDR 32-517)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to taxation; increasing the amount of wages
+excluded from the modified business tax for certain
+businesses; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law imposes a tax based on the amount of wages paid by certain
+2 businesses to employees in this State, which is known as the modified business tax.
+3 (NRS 363A.130, 363B.110) Under existing law, the tax is imposed on financial
+4 institutions and on certain mining businesses based on the entire amount of the
+5 wages paid to employees in this State during a calendar quarter, as reported by the
+6 business for the purposes of contributions for unemployment compensation
+7 insurance. (NRS 363A.130) All other businesses exclude from the tax the first
+8 $50,000 of such wages paid to employees of the business in this State during a
+9 calendar quarter. (NRS 363B.110) This bill increases this exclusion from $50,000
+10 to $100,000 for businesses that employed 50 employees or less during the calendar
+11 quarter for which the tax is computed.
+-
+*SB53*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 363B.110 is hereby amended to read as
+2 follows:
+3 363B.110 1. Except as otherwise provided in NRS 360.203,
+4 there is hereby imposed an excise tax on each employer at the rate
+5 of 1.475 percent of the amount by which the sum of all the wages,
+6 as defined in NRS 612.190, paid by the employer during a calendar
+7 quarter with respect to employment in connection with the business
+8 activities of the employer [exceeds] :
+9 (a) Exceeds $50,000 [.] , if the number of employees in the
+10 employment of the employer, in this or any other state, during the
+11 calendar quarter is more than 50.
+12 (b) Exceeds $100,000, if the number of employees in the
+13 employment of the employer, in this or any other state, during the
+14 calendar quarter is 50 or less.
+15 2. The tax imposed by this section:
+16 (a) Does not apply to any person or other entity or any wages
+17 this State is prohibited from taxing under the Constitution, laws or
+18 treaties of the United States or the Nevada Constitution.
+19 (b) Must not be deducted, in whole or in part, from any wages of
+20 persons in the employment of the employer.
+21 3. Each employer shall, on or before the last day of the month
+22 immediately following each calendar quarter for which the
+23 employer is required to pay a contribution pursuant to
+24 NRS 612.535:
+25 (a) File with the Department a return on a form prescribed by
+26 the Department; and
+27 (b) Remit to the Department any tax due pursuant to this chapter
+28 for that calendar quarter.
+29 4. In determining the amount of the tax due pursuant to this
+30 section, an employer is entitled to subtract from the amount
+31 calculated pursuant to subsection 1 a credit in an amount equal to 50
+32 percent of the amount of the commerce tax paid by the employer
+33 pursuant to chapter 363C of NRS for the preceding taxable year.
+34 The credit may only be used for any of the 4 calendar quarters
+35 immediately following the end of the taxable year for which the
+36 commerce tax was paid. The amount of credit used for a calendar
+37 quarter may not exceed the amount calculated pursuant to
+38 subsection 1 for that calendar quarter. Any unused credit may not be
+39 carried forward beyond the fourth calendar quarter immediately
+40 following the end of the taxable year for which the commerce tax
+41 was paid, and a taxpayer is not entitled to a refund of any unused
+42 credit.
+-
+*SB53*
+
+– 3 –
+1 5. An employer who makes a donation of money to a
+2 scholarship organization during the calendar quarter for which a
+3 return is filed pursuant to this section is entitled, in accordance with
+4 NRS 363B.119, to a credit equal to the amount authorized pursuant
+5 to NRS 363B.119 against any tax otherwise due pursuant to this
+6 section. As used in this subsection, “scholarship organization” has
+7 the meaning ascribed to it in NRS 388D.260.
+8 Sec. 2. The amendatory provisions of section 1 of this act:
+9 1. Do not apply to any taxes due for any period ending on or
+10 before June 30, 2027; and
+11 2. Apply only to taxes due pursuant to NRS 363B.110 for each
+12 calendar quarter ending on or after July 1, 2027.
+13 Sec. 3. This act becomes effective on July 1, 2027.
+H
+-
+*SB53*

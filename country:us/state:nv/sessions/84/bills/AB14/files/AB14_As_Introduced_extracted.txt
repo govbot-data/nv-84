@@ -1,0 +1,414 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 14
+ASSEMBLY BILL NO. 14–COMMITTEE ON REVENUE
+(ON BEHALF OF THE OFFICE OF ECONOMIC DEVELOPMENT
+IN THE OFFICE OF THE GOVERNOR)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Revenue
+SUMMARY—Revises provisions relating to certain partial
+abatements of taxes for economic development.
+(BDR 32-140)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to economic development; revising criteria
+governing the approval of an application for certain
+partial abatements of taxes for an expanding business; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes a person who intends to locate or expand a business in
+2 this State to apply to the Office of Economic Development for a partial abatement
+3 of certain taxes. Under existing law, if the applicant is locating a new business in
+4 this State and satisfies certain criteria, the Office is authorized to approve a partial
+5 abatement of certain property taxes, the modified business tax and all sales and use
+6 taxes except for the taxes imposed by the Sales and Use Tax Act of 1955. However,
+7 if the applicant is expanding a business in this State and satisfies certain criteria, the
+8 Office is authorized to approve a partial abatement of the same types of taxes
+9 except that the Office is additionally prohibited from approving a partial abatement
+10 of the Local School Support Tax. In addition, existing law prohibits the Office from
+11 approving an application for such a partial abatement if the applicant intends to
+12 expand a business in a county and has already received a partial abatement for
+13 expanding that business in that county. (NRS 360.750) This bill removes this
+14 prohibition, thereby authorizing a business to obtain a partial abatement for
+15 multiple expansions of a business in a county while maintaining the existing
+16 prohibition against the approval of a partial abatement of the Local School Support
+17 Tax for an expanding business.
+-
+*AB14*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 360.750 is hereby amended to read as follows:
+2 360.750 1. A person who intends to locate or expand a
+3 business in this State may apply to the Office of Economic
+4 Development pursuant to this section for a partial abatement of one
+5 or more of the taxes imposed on the:
+6 (a) New business pursuant to chapter 361, 363B or 374 of NRS.
+7 (b) Expanded business pursuant to chapter 361 or 363B of NRS
+8 or a partial abatement of the local sales and use taxes imposed on
+9 the expanded business. As used in this paragraph, “local sales and
+10 use taxes” means the taxes imposed on the gross receipts of any
+11 retailer from the sale of tangible personal property sold at retail, or
+12 stored, used or otherwise consumed, in the political subdivision in
+13 which the business is to be located or expanded, except the taxes
+14 imposed by the Sales and Use Tax Act and the Local School
+15 Support Tax Law.
+16 2. The Office of Economic Development shall approve an
+17 application for a partial abatement pursuant to this section if the
+18 Office makes the following determinations:
+19 (a) The business offers primary jobs and is consistent with:
+20 (1) The State Plan for Economic Development developed by
+21 the Executive Director of the Office of Economic Development
+22 pursuant to subsection 2 of NRS 231.053; and
+23 (2) Any guidelines adopted by the Executive Director of the
+24 Office to implement the State Plan for Economic Development.
+25 (b) Not later than 1 year after the date on which the application
+26 was received by the Office, the applicant has executed an agreement
+27 with the Office which must:
+28 (1) Comply with the requirements of NRS 360.755;
+29 (2) State the date on which the abatement becomes effective,
+30 as agreed to by the applicant and the Office, which must not be
+31 earlier than the date on which the Office received the application
+32 and not later than 1 year after the date on which the Office approves
+33 the application;
+34 (3) State that the business will, after the date on which the
+35 abatement becomes effective, continue in operation in this State for
+36 a period specified by the Office, which must be at least 5 years, and
+37 will continue to meet the eligibility requirements set forth in this
+38 subsection;
+39 (4) State that the business will offer primary jobs; and
+40 (5) Bind the successors in interest of the business for the
+41 specified period.
+-
+*AB14*
+
+– 3 –
+1 (c) The business is registered pursuant to the laws of this State
+2 or the applicant commits to obtain a valid business license and all
+3 other permits required by the county, city or town in which the
+4 business operates.
+5 (d) Except as otherwise provided in subsection 4, 5 or 6, the
+6 average hourly wage that will be paid by the business to its new
+7 employees in this State is at least 100 percent of the average
+8 statewide hourly wage as established by the Employment Security
+9 Division of the Department of Employment, Training and
+10 Rehabilitation on July 1 of each fiscal year.
+11 (e) The business will, by the eighth calendar quarter following
+12 the calendar quarter in which the abatement becomes effective, offer
+13 a health insurance plan for all employees that includes an option for
+14 health insurance coverage for dependents of the employees, and the
+15 health care benefits the business offers to its employees in this State
+16 will meet the minimum requirements for health care benefits
+17 established by the Office.
+18 (f) Except as otherwise provided in this subsection and NRS
+19 361.0687, if the business is a new business in a county whose
+20 population is 100,000 or more or a city whose population is 60,000
+21 or more, the business meets at least one of the following
+22 requirements:
+23 (1) The business will have 50 or more full-time employees
+24 on the payroll of the business by the eighth calendar quarter
+25 following the calendar quarter in which the abatement becomes
+26 effective who will be employed at the location of the business in
+27 that county or city until at least the date which is 5 years after the
+28 date on which the abatement becomes effective.
+29 (2) Establishing the business will require the business to
+30 make, not later than the date which is 2 years after the date on which
+31 the abatement becomes effective, a capital investment of at least
+32 $1,000,000 in this State in capital assets that will be retained at the
+33 location of the business in that county or city until at least the date
+34 which is 5 years after the date on which the abatement becomes
+35 effective.
+36 (g) Except as otherwise provided in NRS 361.0687, if the
+37 business is a new business in a county whose population is less than
+38 100,000, in an area of a county whose population is 100,000 or more
+39 that is located within the geographic boundaries of an area that is
+40 designated as rural by the United States Department of Agriculture
+41 and at least 20 miles outside of the geographic boundaries of an area
+42 designated as urban by the United States Department of Agriculture,
+43 or in a city whose population is less than 60,000, the business meets
+44 at least one of the following requirements:
+-
+*AB14*
+
+– 4 –
+1 (1) The business will have 10 or more full-time employees
+2 on the payroll of the business by the eighth calendar quarter
+3 following the calendar quarter in which the abatement becomes
+4 effective who will be employed at the location of the business in
+5 that county or city until at least the date which is 5 years after the
+6 date on which the abatement becomes effective.
+7 (2) Establishing the business will require the business to
+8 make, not later than the date which is 2 years after the date on which
+9 the abatement becomes effective, a capital investment of at least
+10 $250,000 in this State in capital assets that will be retained at the
+11 location of the business in that county or city until at least the date
+12 which is 5 years after the date on which the abatement becomes
+13 effective.
+14 (h) If the business is an existing business, the business meets at
+15 least one of the following requirements:
+16 (1) For a business in:
+17 (I) Except as otherwise provided in sub-subparagraph (II),
+18 a county whose population is 100,000 or more or a city whose
+19 population is 60,000 or more, the business will, by the eighth
+20 calendar quarter following the calendar quarter in which the
+21 abatement becomes effective, increase the number of employees on
+22 its payroll in that county or city by 10 percent more than it
+23 employed in the fiscal year immediately preceding the fiscal year in
+24 which the abatement becomes effective or by twenty-five
+25 employees, whichever is greater, who will be employed at the
+26 location of the business in that county or city until at least the date
+27 which is 5 years after the date on which the abatement becomes
+28 effective; or
+29 (II) A county whose population is less than 100,000, an
+30 area of a county whose population is 100,000 or more that is located
+31 within the geographic boundaries of an area that is designated as
+32 rural by the United States Department of Agriculture and at least 20
+33 miles outside of the geographic boundaries of an area designated as
+34 urban by the United States Department of Agriculture, or a city
+35 whose population is less than 60,000, the business will, by the
+36 eighth calendar quarter following the calendar quarter in which the
+37 abatement becomes effective, increase the number of employees on
+38 its payroll in that county or city by 10 percent more than it
+39 employed in the fiscal year immediately preceding the fiscal year in
+40 which the abatement becomes effective or by six employees,
+41 whichever is greater, who will be employed at the location of the
+42 business in that county or city until at least the date which is 5 years
+43 after the date on which the abatement becomes effective.
+44 (2) The business will expand by making a capital investment
+45 in this State, not later than the date which is 2 years after the date on
+-
+*AB14*
+
+– 5 –
+1 which the abatement becomes effective, in an amount equal to at
+2 least 20 percent of the value of the tangible property possessed by
+3 the business in the fiscal year immediately preceding the fiscal year
+4 in which the abatement becomes effective, and the capital
+5 investment will be in capital assets that will be retained at the
+6 location of the business in that county or city until at least the date
+7 which is 5 years after the date on which the abatement becomes
+8 effective. The determination of the value of the tangible property
+9 possessed by the business in the immediately preceding fiscal year
+10 must be made by the:
+11 (I) County assessor of the county in which the business
+12 will expand, if the business is locally assessed; or
+13 (II) Department, if the business is centrally assessed.
+14 (i) The applicant has provided in the application an estimate of
+15 the total number of new employees which the business anticipates
+16 hiring in this State by the eighth calendar quarter following the
+17 calendar quarter in which the abatement becomes effective if the
+18 Office approves the application.
+19 (j) Except as otherwise provided in subsection 3, if the business
+20 will have at least 50 full-time employees on the payroll of the
+21 business by the eighth calendar quarter following the calendar
+22 quarter in which the abatement becomes effective, the business, by
+23 the earlier of the eighth calendar quarter following the calendar
+24 quarter in which the abatement becomes effective or the date on
+25 which the business has at least 50 full-time employees on the payroll
+26 of the business, has a policy for paid family and medical leave and
+27 agrees that all employees who have been employed by the business
+28 for at least 1 year will be eligible for at least 12 weeks of paid
+29 family and medical leave at a rate of at least 55 percent of the
+30 regular wage of the employee. The business will agree in writing
+31 that if the Office approves the application, the business will not:
+32 (1) Prohibit, interfere with or otherwise discourage an
+33 employee from taking paid family and medical leave:
+34 (I) For any reason authorized pursuant to the Family and
+35 Medical Leave Act of 1993, 29 U.S.C. §§ 2601 et seq.
+36 (II) To care for any adult child, sibling or domestic
+37 partner of the employee.
+38 (2) Discriminate, discipline or discharge an employee for
+39 taking paid family and medical leave:
+40 (I) For any reason authorized pursuant to the Family and
+41 Medical Leave Act of 1993, 29 U.S.C. §§ 2601 et seq.
+42 (II) To care for any adult child, sibling or domestic
+43 partner of the employee.
+44 (3) Prohibit, interfere with or otherwise discourage an
+45 employee or other person from bringing a proceeding or testifying
+-
+*AB14*
+
+– 6 –
+1 in a proceeding against the business for a violation of the policy for
+2 paid family and medical leave that is required pursuant to this
+3 paragraph.
+4 3. For purposes of paragraph (j) of subsection 2, the Office of
+5 Economic Development shall determine that a business meets the
+6 requirements of that paragraph if the business has a policy for paid
+7 family and medical leave for employees on the payroll of the
+8 business outside of this State that meets or exceeds the requirements
+9 for a policy for paid family and medical leave pursuant to that
+10 paragraph and the business agrees in writing that its employees on
+11 the payroll in this State are eligible for paid family and medical
+12 leave under such policy.
+13 4. Notwithstanding the provisions of subsection 2, the Office
+14 of Economic Development:
+15 (a) Shall not consider an application for a partial abatement
+16 pursuant to this section unless the Office has requested a letter of
+17 acknowledgment of the request for the abatement from any affected
+18 county, school district, city or town.
+19 (b) Shall consider the level of health care benefits provided by
+20 the business to its employees, the policy of paid family and medical
+21 leave provided by the business to its employees, the projected
+22 economic impact of the business and the projected tax revenue of
+23 the business after deducting projected revenue from the abated
+24 taxes.
+25 (c) May, if the Office determines that such action is necessary:
+26 (1) Approve an application for a partial abatement pursuant
+27 to this section by a business that does not meet the requirements set
+28 forth in paragraph (f), (g) or (h) of subsection 2;
+29 (2) Make any of the requirements set forth in paragraphs (d)
+30 to (h), inclusive, of subsection 2 more stringent; or
+31 (3) Add additional requirements that a business must meet to
+32 qualify for a partial abatement pursuant to this section.
+33 5. Notwithstanding any other provision of law, the Office of
+34 Economic Development shall not approve an application for a
+35 partial abatement pursuant to this section if:
+36 (a) The applicant intends to locate or expand in a county in
+37 which the rate of unemployment is 7 percent or more and the
+38 average hourly wage that will be paid by the applicant to its new
+39 employees in this State is less than 70 percent of the average
+40 statewide hourly wage, as established by the Employment Security
+41 Division of the Department of Employment, Training and
+42 Rehabilitation on July 1 of each fiscal year.
+43 (b) The applicant intends to locate or expand in a county in
+44 which the rate of unemployment is less than 7 percent and the
+45 average hourly wage that will be paid by the applicant to its new
+-
+*AB14*
+
+– 7 –
+1 employees in this State is less than 85 percent of the average
+2 statewide hourly wage, as established by the Employment Security
+3 Division of the Department of Employment, Training and
+4 Rehabilitation on July 1 of each fiscal year.
+5 [(c) The applicant intends to locate in a county but has already
+6 received a partial abatement pursuant to this section for locating that
+7 business in that county.
+8 (d) The applicant intends to expand in a county but has already
+9 received a partial abatement pursuant to this section for expanding
+10 that business in that county.
+11 (e) The applicant has changed the name or identity of the
+12 business to evade the provisions of paragraph (c). or (d).]
+13 6. Notwithstanding any other provision of law, if the Office of
+14 Economic Development approves an application for a partial
+15 abatement pursuant to this section, in determining the types of taxes
+16 imposed on a new or expanded business for which the partial
+17 abatement will be approved and the amount of the partial abatement:
+18 (a) If the new or expanded business is located in a county in
+19 which the rate of unemployment is 7 percent or more and the
+20 average hourly wage that will be paid by the business to its new
+21 employees in this State is less than 85 percent of the average
+22 statewide hourly wage, as established by the Employment Security
+23 Division of the Department of Employment, Training and
+24 Rehabilitation on July 1 of each fiscal year, the Office shall not:
+25 (1) Approve an abatement of the taxes imposed pursuant to
+26 chapter 361 of NRS which exceeds 25 percent of the taxes on
+27 personal property payable by the business each year.
+28 (2) Approve an abatement of the taxes imposed pursuant to
+29 chapter 363B of NRS which exceeds 25 percent of the amount of
+30 tax otherwise due pursuant to NRS 363B.110.
+31 (b) If the new or expanded business is located in a county in
+32 which the rate of unemployment is less than 7 percent and the
+33 average hourly wage that will be paid by the business to its new
+34 employees in this State is less than 100 percent of the average
+35 statewide hourly wage, as established by the Employment Security
+36 Division of the Department of Employment, Training and
+37 Rehabilitation on July 1 of each fiscal year, the Office shall not:
+38 (1) Approve an abatement of the taxes imposed pursuant to
+39 chapter 361 of NRS which exceeds 25 percent of the taxes on
+40 personal property payable by the business each year.
+41 (2) Approve an abatement of the taxes imposed pursuant to
+42 chapter 363B of NRS which exceeds 25 percent of the amount of
+43 tax otherwise due pursuant to NRS 363B.110.
+44 7. If the Office of Economic Development approves an
+45 application for a partial abatement pursuant to this section, the
+-
+*AB14*
+
+– 8 –
+1 Office shall immediately forward a certificate of eligibility for the
+2 abatement to:
+3 (a) The Department;
+4 (b) The Nevada Tax Commission; and
+5 (c) If the partial abatement is from the property tax imposed
+6 pursuant to chapter 361 of NRS, the county treasurer.
+7 8. An applicant for a partial abatement pursuant to this section
+8 or an existing business whose partial abatement is in effect shall,
+9 upon the request of the Executive Director of the Office of
+10 Economic Development, furnish the Executive Director with copies
+11 of all records necessary to verify that the applicant meets the
+12 requirements of subsection 2.
+13 9. If an applicant for a partial abatement pursuant to this
+14 section fails to execute the agreement described in paragraph (b) of
+15 subsection 2 within 1 year after the date on which the application
+16 was received by the Office, the applicant shall not be approved for a
+17 partial abatement pursuant to this section unless the applicant
+18 submits a new application.
+19 10. If a business whose partial abatement has been approved
+20 pursuant to this section and is in effect ceases:
+21 (a) To meet the requirements set forth in subsection 2; or
+22 (b) Operation before the time specified in the agreement
+23 described in paragraph (b) of subsection 2,
+24  the business shall repay to the Department or, if the partial
+25 abatement was from the property tax imposed pursuant to chapter
+26 361 of NRS, to the county treasurer, the amount of the partial
+27 abatement that was allowed pursuant to this section before the
+28 failure of the business to comply unless the Nevada Tax
+29 Commission determines that the business has substantially complied
+30 with the requirements of this section. Except as otherwise provided
+31 in NRS 360.232 and 360.320, the business shall, in addition to the
+32 amount of the partial abatement required to be paid pursuant to this
+33 subsection, pay interest on the amount due at the rate most recently
+34 established pursuant to NRS 99.040 for each month, or portion
+35 thereof, from the last day of the month following the period for
+36 which the payment would have been made had the partial abatement
+37 not been approved until the date of payment of the tax.
+38 11. A county treasurer:
+39 (a) Shall deposit any money that he or she receives pursuant to
+40 subsection 10 in one or more of the funds established by a local
+41 government of the county pursuant to NRS 354.6113 or 354.6115;
+42 and
+43 (b) May use the money deposited pursuant to paragraph (a) only
+44 for the purposes authorized by NRS 354.6113 and 354.6115.
+-
+*AB14*
+
+– 9 –
+1 12. The Office of Economic Development may adopt such
+2 regulations as the Office of Economic Development determines to
+3 be necessary to carry out the provisions of this section and
+4 NRS 360.755.
+5 13. The Nevada Tax Commission:
+6 (a) Shall adopt regulations regarding:
+7 (1) The capital investment that a new business must make to
+8 meet the requirement set forth in paragraph (f) or (g) of subsection
+9 2; and
+10 (2) Any security that a business is required to post to qualify
+11 for a partial abatement pursuant to this section.
+12 (b) May adopt such other regulations as the Nevada Tax
+13 Commission determines to be necessary to carry out the provisions
+14 of this section and NRS 360.755.
+15 14. An applicant for a partial abatement pursuant to this section
+16 who is aggrieved by a final decision of the Office of Economic
+17 Development may petition for judicial review in the manner
+18 provided in chapter 233B of NRS.
+19 15. For the purposes of this section, an employee is a “full-time
+20 employee” if he or she is in a permanent position of employment
+21 and works an average of 30 hours per week during the applicable
+22 period set forth in subsection 2.
+23 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*AB14*

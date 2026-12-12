@@ -1,0 +1,1580 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 35
+ASSEMBLY BILL NO. 35–COMMITTEE
+ON COMMERCE AND LABOR
+(ON BEHALF OF THE JOINT INTERIM STANDING
+COMMITTEE ON COMMERCE AND LABOR)
+PREFILED NOVEMBER 4, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions governing pharmacists.
+(BDR 54-463)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to pharmacy; authorizing a registered pharmacist
+to prescribe and dispense drugs and devices to treat
+certain health conditions and dispense a refill without the
+authorization of a practitioner, other than a pharmacist,
+under certain circumstances; authorizing a registered
+pharmacist to administer drugs; authorizing a registered
+pharmacist to engage in certain activity relating to
+laboratories and laboratory testing; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes, under certain conditions, a pharmacist to dispense a
+2 self-administered hormonal contraceptive without a prescription and prescribe and
+3 dispense a drug for the medication-assisted treatment of opioid use disorder. (NRS
+4 639.28078, 639.28079) Section 1 of this bill authorizes a registered pharmacist to
+5 prescribe and dispense drugs and devices for the treatment of health conditions that:
+6 (1) have been previously diagnosed; (2) are self-limiting; or (3) are acute conditions
+7 diagnosed after the performance of certain tests. Section 1 additionally authorizes a
+8 registered pharmacist to dispense a one-time refill of a prescription without the
+9 authorization of a practitioner, other than a pharmacist, if the drug was previously
+10 prescribed to the patient and losing access to the drug would threaten the health of
+11 the patient. Section 1 additionally prohibits a registered pharmacist from taking
+12 such action with regard to: (1) drugs or devices that are not approved by the United
+13 States Food and Drug Administration; (2) controlled substances that are not
+-
+*AB35*
+
+– 2 –
+14 opioids, except in certain clinical settings; and (3) controlled substances that are
+15 opioids except in accordance with the protocols for prescribing and dispensing a
+16 drug for medication-assisted treatment. (NRS 639.28079) Section 1 also authorizes
+17 the State Board of Pharmacy to adopt regulations establishing: (1) the scope of the
+18 ability for a registered pharmacist to prescribe and dispense drugs and devices and
+19 dispense refills without the authorization of another type of practitioner; (2) the
+20 standard of care required of a registered pharmacist who engages in such activities;
+21 and (3) the requirements for adequate liability insurance for registered pharmacists
+22 who engage in such activities.
+23 Section 2 of this bill provides that prescribing and dispensing drugs and
+24 devices and dispensing refills pursuant to section 1 constitutes the practice of
+25 pharmacy. Sections 3, 10-13 and 15 of this bill make additional changes necessary
+26 to authorize a registered pharmacist to prescribe and dispense drugs and devices
+27 and dispense refills without the authorization of another type of practitioner
+28 pursuant to section 1. The Board would be authorized to suspend or revoke the
+29 registration of a pharmacist who prescribes or dispenses a drug or device or
+30 dispenses a refill without the authorization of another type of practitioner and fails
+31 to comply with the provisions of section 1 or the regulations adopted pursuant
+32 thereto. (NRS 639.210)
+33 Existing law includes within the practice of pharmacy the performance or
+34 supervision of activities associated with manufacturing, compounding, labeling,
+35 dispensing and distributing of a drug. (NRS 639.0124) Section 2 additionally
+36 includes the performance or supervision of activities associated with administering
+37 a drug, thereby authorizing a registered pharmacist to perform or supervise such
+38 activities. Sections 14, 16 and 17 of this bill accordingly provide general
+39 authorization for a registered pharmacist to possess and administer controlled
+40 substances and dangerous drugs.
+41 Existing law requires the Board to adopt regulations governing the
+42 manipulation of a person for the collection of specimens by a registered pharmacist
+43 that: (1) require the pharmacist to use only a fingerstick or oral or nasal swab to
+44 collect the specimens; and (2) set forth the procedures and requirements the
+45 pharmacist is required to follow when manipulating a person for the collection of a
+46 specimen. (NRS 639.0747) Section 4 of this bill removes the requirement that a
+47 pharmacist use only a fingerstick or oral or nasal swab to collect a specimen,
+48 thereby authorizing a pharmacist to collect a specimen using any method available
+49 for the collection of the specimen.
+50 Existing law authorizes a registered pharmacist or a registered intern
+51 pharmacist to: (1) perform a home blood glucose test; and (2) order and perform
+52 laboratory tests that are necessary for therapy that uses a drug approved by the
+53 United States Food and Drug Administration for preventing the acquisition of
+54 human immunodeficiency virus. (NRS 639.2808, 639.28085) Section 5 of this bill
+55 additionally authorizes a registered pharmacist to: (1) order laboratory tests that are
+56 necessary for any drug therapy or that otherwise facilitate the care of a patient
+57 within the authorized scope of practice of the pharmacist; and (2) perform certain
+58 other laboratory tests determined by the Federal Government to be simple
+59 laboratory examinations and procedures that have an insignificant risk of an
+60 erroneous result. (42 U.S.C. § 263a(d)(3); 42 C.F.R. Part 493, Subpart A) Section 5
+61 also authorizes the State Board of Pharmacy to adopt regulations to authorize
+62 registered intern pharmacists to order and perform such laboratory tests. Section 2
+63 provides that ordering and performing such laboratory tests constitutes the practice
+64 of pharmacy. Sections 2 and 6 of this bill remove duplicative provisions from
+65 existing law. Sections 8, 9 and 18-24 of this bill make conforming changes so that
+66 requirements for insurance coverage of certain services performed by registered
+67 pharmacists are not changed by this bill.
+-
+*AB35*
+
+– 3 –
+68 Existing law requires the State Board of Health to adopt regulations for the
+69 certification and licensure of laboratory directors. (NRS 652.125) Existing
+70 regulations define the term “exempt laboratory” to be a laboratory that: (1)
+71 conducts only certain microscopy tests and tests determined by the Federal
+72 Government to be simple laboratory examinations and procedures that have an
+73 insignificant risk of an erroneous result; and (2) does not perform only tests for
+74 human immunodeficiency virus. (42 C.F.R. § 493.19, 42 C.F.R. Part 493, Subpart
+75 A; NAC 652.072) Section 7 of this bill requires regulations of the Board to
+76 authorize a registered pharmacist to serve as the laboratory director of an exempt
+77 laboratory.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 639 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Subject to the limitations set forth in subsection 2, a
+4 registered pharmacist may, in accordance with any requirements
+5 prescribed pursuant to subsection 3:
+6 (a) Prescribe and dispense drugs or devices that are used for
+7 the treatment of health conditions, other than opioid use disorder,
+8 that:
+9 (1) Have been previously diagnosed;
+10 (2) Are self-limiting; or
+11 (3) Are acute conditions diagnosed after performing a test
+12 that is classified as a waived test pursuant to 42 C.F.R. Part 493,
+13 Subpart A; and
+14 (b) Dispense a one-time refill of an existing prescription
+15 without authorization from a practitioner, other than a
+16 pharmacist, if, in the professional judgment of the pharmacist, the
+17 health of the patient will be harmed without the patient continuing
+18 to have access to the prescribed drug.
+19 2. A registered pharmacist shall not take any action described
+20 in subsection 1 with regard to a:
+21 (a) Drug or device that is not approved by the United States
+22 Food and Drug Administration.
+23 (b) Controlled substance that is not an opioid, except if the
+24 registered pharmacist is prescribing such a controlled substance
+25 in:
+26 (1) An inpatient medical facility in accordance with the
+27 policies of the facility;
+28 (2) An outpatient medical facility or clinic, only if the
+29 registered pharmacist is acting within a multidisciplinary team;
+30 (3) A program of hospice care or palliative care; or
+31 (4) A program of treatment for an alcohol or other
+32 substance use disorder.
+-
+*AB35*
+
+– 4 –
+1 (c) Controlled substance that is an opioid.
+2 3. The Board may adopt regulations:
+3 (a) Requiring a registered pharmacist who takes the actions
+4 authorized by this section to be covered by adequate liability
+5 insurance, as determined by the Board;
+6 (b) Establishing the scope of the ability for a registered
+7 pharmacist to prescribe drugs and devices and dispense refills as
+8 authorized by subsection 1; and
+9 (c) Establishing the standard of care required of a registered
+10 pharmacist who prescribes drugs and devices and dispenses refills
+11 as authorized by subsection 1.
+12 4. As used in this section:
+13 (a) “Medical facility” has the meaning ascribed to it in
+14 NRS 449.0151.
+15 (b) “Program of hospice care” means a program of hospice
+16 care described in NRS 449.196.
+17 (c) “Self-limiting” means that a health condition generally
+18 persists for a limited period of time.
+19 Sec. 2. NRS 639.0124 is hereby amended to read as follows:
+20 639.0124 1. “Practice of pharmacy” includes, but is not
+21 limited to, the:
+22 (a) Performance or supervision of activities associated with
+23 manufacturing, compounding, labeling, dispensing , [and]
+24 distributing [of] and administering a drug, including the receipt,
+25 handling and storage of prescriptions and other confidential
+26 information relating to patients.
+27 (b) Interpretation and evaluation of prescriptions or orders for
+28 medicine.
+29 (c) Participation in drug evaluation and drug research.
+30 (d) Advising of the therapeutic value, reaction, drug interaction,
+31 hazard and use of a drug.
+32 (e) Selection of the source, storage and distribution of a drug.
+33 (f) Maintenance of proper documentation of the source, storage
+34 and distribution of a drug.
+35 (g) Interpretation of clinical data contained in a person’s record
+36 of medication.
+37 (h) Development of written guidelines and protocols in
+38 collaboration with a practitioner which authorize collaborative drug
+39 therapy management. The written guidelines and protocols must
+40 comply with NRS 639.2629.
+41 (i) Implementation and modification of drug therapy,
+42 administering drugs and ordering and performing tests in
+43 accordance with a collaborative practice agreement.
+44 (j) Prescribing, dispensing and administering of drugs for
+45 preventing the acquisition of human immunodeficiency virus and
+-
+*AB35*
+
+– 5 –
+1 [ordering and] conducting laboratory tests necessary for therapy that
+2 uses such drugs pursuant to the protocol prescribed pursuant to
+3 NRS 639.28085.
+4 (k) Dispensing a self-administered hormonal contraceptive
+5 pursuant to NRS 639.28078.
+6 (l) Assessing a patient and prescribing and dispensing a drug for
+7 medication-assisted treatment in accordance with NRS 639.28079.
+8 (m) Ordering and performing laboratory tests in accordance
+9 with NRS 639.2808.
+10 (n) Prescribing and dispensing drugs and devices and
+11 dispensing refills without the authorization of a practitioner, other
+12 than a pharmacist, in accordance with section 1 of this act.
+13 2. The term does not include the changing of a prescription by
+14 a pharmacist or practitioner without the consent of the prescribing
+15 practitioner, except as otherwise provided in NRS 639.2583,
+16 639.28078 and 639.28085.
+17 Sec. 3. NRS 639.0125 is hereby amended to read as follows:
+18 639.0125 “Practitioner” means:
+19 1. A physician, dentist, veterinarian or podiatric physician who
+20 holds a license to practice his or her profession in this State;
+21 2. A hospital, pharmacy or other institution licensed, registered
+22 or otherwise permitted to distribute, dispense, conduct research with
+23 respect to or administer drugs in the course of professional practice
+24 or research in this State;
+25 3. An advanced practice registered nurse who has been
+26 authorized to prescribe controlled substances, poisons, dangerous
+27 drugs and devices;
+28 4. A physician assistant who:
+29 (a) Holds a license issued by the Board of Medical Examiners;
+30 and
+31 (b) Is authorized by the Board to possess, administer, prescribe
+32 or dispense controlled substances, poisons, dangerous drugs or
+33 devices under the supervision of a physician as required by chapter
+34 630 of NRS;
+35 5. A physician assistant who:
+36 (a) Holds a license issued by the State Board of Osteopathic
+37 Medicine; and
+38 (b) Is authorized by the Board to possess, administer, prescribe
+39 or dispense controlled substances, poisons, dangerous drugs or
+40 devices under the supervision of an osteopathic physician as
+41 required by chapter 633 of NRS;
+42 6. An optometrist who is certified by the Nevada State Board
+43 of Optometry to prescribe and administer pharmaceutical agents
+44 pursuant to NRS 636.288, when the optometrist prescribes or
+-
+*AB35*
+
+– 6 –
+1 administers pharmaceutical agents within the scope of his or her
+2 certification;
+3 7. A dental hygienist who:
+4 (a) Holds a valid license to practice dental hygiene in this State;
+5 (b) Is authorized to prescribe and dispense the dangerous drugs
+6 and devices listed in NRS 631.3105 in accordance with the
+7 provisions of that section and the regulations adopted pursuant
+8 thereto; and
+9 (c) Holds a certificate issued pursuant to NRS 639.1374 by the
+10 State Board of Pharmacy authorizing him or her to so prescribe;
+11 8. A pharmacist who [is] :
+12 (a) Is registered pursuant to NRS 639.28079 to prescribe and
+13 dispense drugs for medication-assisted treatment; or
+14 (b) Prescribes and dispenses drugs or devices or dispenses
+15 refills without the authorization of a practitioner, other than a
+16 pharmacist, in accordance with section 1 of this act; or
+17 9. A certified registered nurse anesthetist who orders,
+18 prescribes, possesses or administers controlled substances, poisons,
+19 dangerous drugs or devices in accordance with NRS 632.2397.
+20 Sec. 4. NRS 639.0747 is hereby amended to read as follows:
+21 639.0747 [1.] The Board shall adopt such regulations as are
+22 necessary to carry out the provisions of NRS 652.210 with regard to
+23 a registered pharmacist, including, without limitation, regulations
+24 that [:
+25 (a) Require a registered pharmacist to use only a fingerstick or
+26 oral or nasal swab to collect the specimens pursuant to NRS
+27 652.210; and
+28 (b) Set] set forth the procedures and requirements with which a
+29 registered pharmacist shall comply when manipulating a person for
+30 the collection of specimens or performing any laboratory test
+31 pursuant to NRS 652.210.
+32 [2. As used in this section, “fingerstick” means a procedure in
+33 which a finger is pricked with a lancet, small blade or other
+34 instrument to obtain a small quantity of blood for any laboratory test
+35 pursuant to NRS 652.210.]
+36 Sec. 5. NRS 639.2808 is hereby amended to read as follows:
+37 639.2808 1. A registered pharmacist [or a] may:
+38 (a) Order laboratory tests that are necessary for therapy that
+39 uses a drug approved by the Food and Drug Administration or to
+40 otherwise facilitate the care of a patient within the authorized
+41 scope of practice of the registered pharmacist; and
+42 (b) Perform any laboratory test that is classified as a waived
+43 test under 42 C.F.R. Part 493, Subpart A, including, without
+44 limitation, a blood glucose test using devices for monitoring
+45 approved by the Food and Drug Administration for use in the
+-
+*AB35*
+
+– 7 –
+1 home if such a test is performed in compliance with standards of
+2 practice recommended by the Association of Diabetes Care and
+3 Education Specialists.
+4 2. A registered intern pharmacist may perform a blood glucose
+5 test using devices for monitoring approved by the Food and Drug
+6 Administration for use in the home. The performance of such a test
+7 must be in compliance with standards of practice recommended by
+8 the [American] Association of Diabetes [Educators] Care and
+9 Education Specialists or its successor organization. The Board may
+10 adopt regulations authorizing a registered intern pharmacist to
+11 perform other activities described in subsection 1.
+12 Sec. 6. NRS 639.28085 is hereby amended to read as follows:
+13 639.28085 1. To the extent authorized by federal law, a
+14 pharmacist who meets the requirements prescribed by the Board
+15 pursuant to subsection 2 may, in accordance with the requirements
+16 of the protocol prescribed pursuant to subsection 2:
+17 (a) [Order and perform] Perform laboratory tests that are
+18 necessary for therapy that uses a drug approved by the United States
+19 Food and Drug Administration for preventing the acquisition of
+20 human immunodeficiency virus; and
+21 (b) Prescribe, dispense and administer any drug described in
+22 paragraph (a) to a patient.
+23 2. The Board shall adopt regulations:
+24 (a) Requiring a pharmacist who takes the actions authorized by
+25 this section to be covered by adequate liability insurance, as
+26 determined by the Board; and
+27 (b) Establishing a protocol for the actions authorized by this
+28 section.
+29 Sec. 7. NRS 652.125 is hereby amended to read as follows:
+30 652.125 1. The Board shall adopt regulations for the
+31 certification and licensure of laboratory directors and laboratory
+32 personnel who perform technical duties other than the collection of
+33 blood. The regulations must authorize a registered pharmacist to
+34 serve as the laboratory director of an exempt laboratory,
+35 regardless of whether the registered pharmacist has entered into a
+36 collaborative practice agreement.
+37 2. The Division shall, as a prerequisite for the renewal of a
+38 certificate or license, require the laboratory director and any
+39 laboratory personnel certified by the Division pursuant to this
+40 chapter to comply with the requirements for continuing education
+41 adopted by the Board.
+42 3. As used in this section:
+43 (a) “Collaborative practice agreement” has the meaning
+44 ascribed to it in NRS 639.0052.
+45 (b) “Exempt laboratory” means a laboratory:
+-
+*AB35*
+
+– 8 –
+1 (1) That is licensed pursuant to this chapter and the
+2 regulations adopted pursuant thereto;
+3 (2) That does not only perform testing for the human
+4 immunodeficiency virus; and
+5 (3) In which each test performed is:
+6 (I) Classified as a waived test pursuant to 42 C.F.R. Part
+7 493, Subpart A; or
+8 (II) Categorized as a provider-performed microscopy
+9 procedure pursuant to 42 C.F.R. § 493.19.
+10 Sec. 8. NRS 287.0271 is hereby amended to read as follows:
+11 287.0271 1. The governing body of any county, school
+12 district, municipal corporation, political subdivision, public
+13 corporation or other local governmental agency of the State of
+14 Nevada that provides health insurance through a plan of self-
+15 insurance shall provide coverage for:
+16 (a) Drugs approved by the United States Food and Drug
+17 Administration for preventing the acquisition of human
+18 immunodeficiency virus;
+19 (b) Laboratory testing that is necessary for therapy that uses
+20 such a drug; and
+21 (c) [The] Ordering laboratory testing described in paragraph
+22 (b) and the services described in NRS 639.28085, when provided by
+23 a pharmacist who participates in the network plan of the governing
+24 body.
+25 2. The governing body of any county, school district,
+26 municipal corporation, political subdivision, public corporation or
+27 other local governmental agency of the State of Nevada that
+28 provides health insurance through a plan of self-insurance shall
+29 reimburse a pharmacist who participates in the network plan of the
+30 governing body for the services described in [NRS 639.28085]
+31 paragraph (c) of subsection 1 at a rate equal to the rate of
+32 reimbursement provided to a physician, physician assistant or
+33 advanced practice registered nurse for similar services.
+34 3. The governing body of any county, school district,
+35 municipal corporation, political subdivision, public corporation or
+36 other local governmental agency of the State of Nevada that
+37 provides health insurance through a plan of self-insurance may
+38 subject the benefits required by subsection 1 to reasonable medical
+39 management techniques.
+40 4. The governing body of any county, school district,
+41 municipal corporation, political subdivision, public corporation or
+42 other local governmental agency of the State of Nevada that
+43 provides health insurance through a plan of self-insurance shall
+44 ensure that the benefits required by subsection 1 are made available
+-
+*AB35*
+
+– 9 –
+1 to an insured through a provider of health care who participates in
+2 the network plan of the governing body.
+3 5. A plan of self-insurance described in subsection 1 that is
+4 delivered, issued for delivery or renewed on or after January 1,
+5 2024, has the legal effect of including the coverage required by
+6 subsection 1, and any provision of the plan that conflicts with the
+7 provisions of this section is void.
+8 6. As used in this section:
+9 (a) “Medical management technique” means a practice which is
+10 used to control the cost or use of health care services or prescription
+11 drugs. The term includes, without limitation, the use of step therapy,
+12 prior authorization and categorizing drugs and devices based on
+13 cost, type or method of administration.
+14 (b) “Network plan” means a plan of self-insurance provided by
+15 the governing body of a local governmental agency under which the
+16 financing and delivery of medical care, including items and services
+17 paid for as medical care, are provided, in whole or in part, through a
+18 defined set of providers under contract with the governing body.
+19 The term does not include an arrangement for the financing of
+20 premiums.
+21 (c) “Provider of health care” has the meaning ascribed to it in
+22 NRS 629.031.
+23 Sec. 9. NRS 422.27235 is hereby amended to read as follows:
+24 422.27235 1. The Director shall include in the State Plan for
+25 Medicaid a requirement that the State pay the nonfederal share of
+26 expenditures incurred for:
+27 (a) Any laboratory testing that is necessary for therapy that uses
+28 a drug approved by the United States Food and Drug Administration
+29 for preventing the acquisition of human immunodeficiency virus.
+30 (b) The ordering of a laboratory test described in paragraph
+31 (a) by a pharmacist and the services of a pharmacist described in
+32 NRS 639.28085. The State must provide reimbursement for such
+33 services at a rate equal to the rate of reimbursement provided to a
+34 physician, physician assistant or advanced practice registered nurse
+35 for similar services.
+36 (c) Any service to test for, prevent or treat human
+37 immunodeficiency virus or hepatitis C provided by a provider of
+38 primary care if the service is covered when provided by a specialist
+39 and:
+40 (1) The service is within the scope of practice of the provider
+41 of primary care; or
+42 (2) The provider of primary care is capable of providing the
+43 service safely and effectively in consultation with a specialist and
+44 the provider engages in such consultation.
+-
+*AB35*
+
+– 10 –
+1 2. The Director shall include in the State Plan for Medicaid a
+2 requirement that the State reimburse an advanced practice registered
+3 nurse or a physician assistant for any service to test for, prevent or
+4 treat human immunodeficiency virus or hepatitis C at a rate equal to
+5 the rate of reimbursement provided to a physician for similar
+6 services.
+7 3. As used in this section, “primary care” means the practice of
+8 family medicine, pediatrics, internal medicine, obstetrics and
+9 gynecology and midwifery.
+10 Sec. 10. NRS 453.126 is hereby amended to read as follows:
+11 453.126 “Practitioner” means:
+12 1. A physician, dentist, veterinarian or podiatric physician who
+13 holds a license to practice his or her profession in this State and is
+14 registered pursuant to this chapter.
+15 2. An advanced practice registered nurse who holds a
+16 certificate from the State Board of Pharmacy authorizing him or her
+17 to dispense or to prescribe and dispense controlled substances.
+18 3. A scientific investigator or a pharmacy, hospital or other
+19 institution licensed, registered or otherwise authorized in this State
+20 to distribute, dispense, conduct research with respect to, to
+21 administer, or use in teaching or chemical analysis, a controlled
+22 substance in the course of professional practice or research.
+23 4. A euthanasia technician who is licensed by the Nevada State
+24 Board of Veterinary Medical Examiners and registered pursuant to
+25 this chapter, while he or she possesses or administers sodium
+26 pentobarbital pursuant to his or her license and registration.
+27 5. A physician assistant who:
+28 (a) Holds a license from the Board of Medical Examiners; and
+29 (b) Is authorized by the Board to possess, administer, prescribe
+30 or dispense controlled substances under the supervision of a
+31 physician as required by chapter 630 of NRS.
+32 6. A physician assistant who:
+33 (a) Holds a license from the State Board of Osteopathic
+34 Medicine; and
+35 (b) Is authorized by the Board to possess, administer, prescribe
+36 or dispense controlled substances under the supervision of an
+37 osteopathic physician as required by chapter 633 of NRS.
+38 7. An optometrist who is certified by the Nevada State Board
+39 of Optometry to prescribe and administer pharmaceutical agents
+40 pursuant to NRS 636.288, when the optometrist prescribes or
+41 administers pharmaceutical agents within the scope of his or her
+42 certification.
+43 8. A certified registered nurse anesthetist who orders,
+44 prescribes, possesses or administers controlled substances in
+45 accordance with NRS 632.2397.
+-
+*AB35*
+
+– 11 –
+1 9. A pharmacist who [is] :
+2 (a) Is registered pursuant to NRS 639.28079 to prescribe and
+3 dispense drugs for medication-assisted treatment [.] ; or
+4 (b) Prescribes and dispenses drugs or devices or dispenses
+5 refills without the authorization of a practitioner, other than a
+6 pharmacist, in accordance with section 1 of this act.
+7 Sec. 11. NRS 453.128 is hereby amended to read as follows:
+8 453.128 1. “Prescription” means:
+9 (a) An order given individually for the person for whom
+10 prescribed, directly from a physician, physician assistant licensed
+11 pursuant to chapter 630 or 633 of NRS, dentist, podiatric physician,
+12 optometrist, advanced practice registered nurse, certified registered
+13 nurse anesthetist, pharmacist registered pursuant to NRS 639.28079
+14 or acting in accordance with section 1 of this act or veterinarian, or
+15 his or her agent, to a pharmacist or indirectly by means of an order
+16 signed by the practitioner or an electronic transmission from the
+17 practitioner to a pharmacist; or
+18 (b) A chart order written for an inpatient specifying drugs which
+19 he or she is to take home upon his or her discharge.
+20 2. The term does not include a chart order written for an
+21 inpatient for use while he or she is an inpatient.
+22 Sec. 12. NRS 453.226 is hereby amended to read as follows:
+23 453.226 1. Every practitioner or other person who dispenses
+24 any controlled substance within this State or who proposes to
+25 engage in the dispensing of any controlled substance within this
+26 State shall obtain biennially a registration issued by the Board in
+27 accordance with its regulations. A person must present proof that he
+28 or she is authorized to access the database of the program
+29 established pursuant to NRS 453.162 before the Board may issue or
+30 renew a registration.
+31 2. A person registered by the Board in accordance with the
+32 provisions of NRS 453.011 to 453.552, inclusive, to dispense or
+33 conduct research with controlled substances may possess, dispense
+34 or conduct research with those substances to the extent authorized
+35 by the registration and in conformity with the other provisions of
+36 those sections.
+37 3. The following persons are not required to register and may
+38 lawfully possess and distribute controlled substances pursuant to the
+39 provisions of NRS 453.011 to 453.552, inclusive:
+40 (a) An agent or employee of a registered dispenser of a
+41 controlled substance if he or she is acting in the usual course of his
+42 or her business or employment;
+43 (b) A common or contract carrier or warehouseman, or an
+44 employee thereof, whose possession of any controlled substance is
+45 in the usual course of business or employment;
+-
+*AB35*
+
+– 12 –
+1 (c) An ultimate user or a person in possession of any controlled
+2 substance pursuant to a lawful order of a physician, physician
+3 assistant licensed pursuant to chapter 630 or 633 of NRS, dentist,
+4 advanced practice registered nurse, certified registered nurse
+5 anesthetist, podiatric physician, pharmacist registered pursuant to
+6 NRS 639.28079 or acting in accordance with section 1 of this act
+7 or veterinarian or in lawful possession of a schedule V substance; or
+8 (d) A physician who:
+9 (1) Holds a locum tenens license issued by the Board of
+10 Medical Examiners or a temporary license issued by the State Board
+11 of Osteopathic Medicine; and
+12 (2) Is registered with the Drug Enforcement Administration
+13 at a location outside this State.
+14 4. The Board may waive the requirement for registration of
+15 certain dispensers if it finds it consistent with the public health and
+16 safety.
+17 5. A separate registration is required at each principal place of
+18 business or professional practice where the applicant dispenses
+19 controlled substances.
+20 6. The Board may inspect the establishment of a registrant or
+21 applicant for registration in accordance with the Board’s regulations.
+22 Sec. 13. NRS 453.336 is hereby amended to read as follows:
+23 453.336 1. Except as otherwise provided in subsection 6, a
+24 person shall not knowingly or intentionally possess a controlled
+25 substance, unless the substance was obtained directly from, or
+26 pursuant to, a prescription or order of a physician, physician
+27 assistant licensed pursuant to chapter 630 or 633 of NRS, dentist,
+28 podiatric physician, optometrist, advanced practice registered nurse,
+29 certified registered nurse anesthetist, pharmacist registered pursuant
+30 to NRS 639.28079 or acting in accordance with section 1 of this
+31 act or veterinarian while acting in the course of his or her
+32 professional practice, or except as otherwise authorized by the
+33 provisions of NRS 453.005 to 453.552, inclusive.
+34 2. Except as otherwise provided in subsections 3, 4 and 5 and
+35 in NRS 453.3363, and unless a greater penalty is provided in NRS
+36 212.160, 453.3385, 453.3387 or 453.339, a person who violates this
+37 section:
+38 (a) For a first or second offense, if the controlled substance is
+39 listed in schedule I or II and the quantity possessed is less than 14
+40 grams, or if the controlled substance is listed in schedule III, IV or V
+41 and the quantity possessed is less than 28 grams, is guilty of
+42 possession of a controlled substance and shall be punished for a
+43 category E felony as provided in NRS 193.130. In accordance with
+44 NRS 176.211, the court shall defer judgment upon the consent of the
+45 person.
+-
+*AB35*
+
+– 13 –
+1 (b) For a third or subsequent offense, if the controlled substance
+2 is listed in schedule I or II and the quantity possessed is less than 14
+3 grams, or if the controlled substance is listed in schedule III, IV or V
+4 and the quantity possessed is less than 28 grams, or if the offender
+5 has previously been convicted two or more times in the aggregate of
+6 any violation of the law of the United States or of any state, territory
+7 or district relating to a controlled substance, is guilty of possession
+8 of a controlled substance and shall be punished for a category D
+9 felony as provided in NRS 193.130, and may be further punished by
+10 a fine of not more than $20,000.
+11 (c) If the controlled substance is listed in schedule I or II and the
+12 quantity possessed is 14 grams or more, but less than 28 grams, or if
+13 the controlled substance is listed in schedule III, IV or V and the
+14 quantity possessed is 28 grams or more, but less than 200 grams, is
+15 guilty of low-level possession of a controlled substance and shall be
+16 punished for a category C felony as provided in NRS 193.130.
+17 (d) If the controlled substance is listed in schedule I or II and the
+18 quantity possessed is 28 grams or more, but less than 42 grams, or if
+19 the controlled substance is listed in schedule III, IV or V and the
+20 quantity possessed is 200 grams or more, is guilty of mid-level
+21 possession of a controlled substance and shall be punished for a
+22 category B felony by imprisonment in the state prison for a
+23 minimum term of not less than 1 year and a maximum term of not
+24 more than 10 years and by a fine of not more than $50,000.
+25 (e) If the controlled substance is listed in schedule I or II and the
+26 quantity possessed is 42 grams or more, but less than 100 grams, is
+27 guilty of high-level possession of a controlled substance and shall be
+28 punished for a category B felony by imprisonment in the state prison
+29 for a minimum term of not less than 2 years and a maximum term of
+30 not more than 15 years and by a fine of not more than $50,000.
+31 3. Unless a greater penalty is provided in NRS 212.160,
+32 453.337 or 453.3385, a person who is convicted of the possession of
+33 flunitrazepam or gamma-hydroxybutyrate, or any substance for
+34 which flunitrazepam or gamma-hydroxybutyrate is an immediate
+35 precursor, is guilty of a category B felony and shall be punished by
+36 imprisonment in the state prison for a minimum term of not less
+37 than 1 year and a maximum term of not more than 6 years.
+38 4. Unless a greater penalty is provided pursuant to NRS
+39 212.160, a person who is convicted of the possession of 1 ounce or
+40 less of marijuana is guilty of a misdemeanor and shall be punished
+41 by:
+42 (a) Performing not more than 24 hours of community service;
+43 (b) Attending the live meeting described in paragraph (a) of
+44 subsection 2 of NRS 484C.530 and complying with any other
+45 requirements set forth in that section; or
+-
+*AB35*
+
+– 14 –
+1 (c) Being required to undergo an evaluation in accordance with
+2 subsection 1 of NRS 484C.350,
+3  or any combination thereof.
+4 5. Unless a greater penalty is provided pursuant to NRS
+5 212.160, a person who is convicted of the possession of more than 1
+6 ounce, but less than 50 pounds, of marijuana or more than one-
+7 eighth of an ounce, but less than one pound, of concentrated
+8 cannabis is guilty of a category E felony and shall be punished as
+9 provided in NRS 193.130.
+10 6. It is not a violation of this section if a person possesses a
+11 trace amount of a controlled substance and that trace amount is in or
+12 on a hypodermic device obtained from a sterile hypodermic device
+13 program pursuant to NRS 439.985 to 439.994, inclusive.
+14 7. The court may grant probation to or suspend the sentence of
+15 a person convicted of violating this section.
+16 8. If a person fulfills the terms and conditions imposed for a
+17 violation of subsection 4, the court shall, without a hearing, order
+18 sealed all documents, papers and exhibits in that person’s record,
+19 minute book entries and entries on dockets, and other documents
+20 relating to the case in the custody of such other agencies and
+21 officers as are named in the court’s order. The court shall cause a
+22 copy of the order to be sent to each agency or officer named in the
+23 order. Each such agency or officer shall notify the court in writing
+24 of its compliance with the order.
+25 9. As used in this section:
+26 (a) “Controlled substance” includes flunitrazepam, gamma-
+27 hydroxybutyrate and each substance for which flunitrazepam or
+28 gamma-hydroxybutyrate is an immediate precursor.
+29 (b) “Marijuana” does not include concentrated cannabis.
+30 (c) “Sterile hypodermic device program” has the meaning
+31 ascribed to it in NRS 439.986.
+32 Sec. 14. NRS 453.375 is hereby amended to read as follows:
+33 453.375 1. A controlled substance may be possessed and
+34 administered by the following persons:
+35 (a) A practitioner.
+36 (b) A registered nurse licensed to practice professional nursing
+37 or licensed practical nurse, at the direction of a physician, physician
+38 assistant, dentist, podiatric physician or advanced practice registered
+39 nurse, or pursuant to a chart order, for administration to a patient at
+40 another location.
+41 (c) A paramedic:
+42 (1) As authorized by regulation of:
+43 (I) The State Board of Health in a county whose
+44 population is less than 100,000; or
+-
+*AB35*
+
+– 15 –
+1 (II) A county or district board of health in a county whose
+2 population is 100,000 or more; and
+3 (2) In accordance with any applicable regulations of:
+4 (I) The State Board of Health in a county whose
+5 population is less than 100,000;
+6 (II) A county board of health in a county whose
+7 population is 100,000 or more; or
+8 (III) A district board of health created pursuant to NRS
+9 439.362 or 439.370 in any county.
+10 (d) A respiratory therapist, at the direction of a physician or
+11 physician assistant.
+12 (e) An anesthesiologist assistant, at the direction of a
+13 supervising anesthesiologist or supervising osteopathic
+14 anesthesiologist.
+15 (f) A medical student, student in training to become a physician
+16 assistant or anesthesiologist assistant, student nurse in the course of
+17 his or her studies at an accredited college of medicine or approved
+18 school of professional or practical nursing, at the direction of a
+19 physician or physician assistant and:
+20 (1) In the presence of a physician, physician assistant or a
+21 registered nurse; or
+22 (2) Under the supervision of a physician, physician assistant
+23 or a registered nurse if the student is authorized by the college or
+24 school to administer the substance outside the presence of a
+25 physician, physician assistant or nurse.
+26  A medical student or student nurse may administer a controlled
+27 substance in the presence or under the supervision of a registered
+28 nurse alone only if the circumstances are such that the registered
+29 nurse would be authorized to administer it personally.
+30 (g) An ultimate user or any person whom the ultimate user
+31 designates pursuant to a written agreement.
+32 (h) Any person designated by the head of a correctional
+33 institution.
+34 (i) A veterinary technician at the direction of his or her
+35 supervising veterinarian.
+36 (j) In accordance with applicable regulations of the State Board
+37 of Health, an employee of a residential facility for groups, as
+38 defined in NRS 449.017, pursuant to a written agreement entered
+39 into by the ultimate user.
+40 (k) In accordance with applicable regulations of the State Board
+41 of Pharmacy, an animal control officer, a wildlife biologist or an
+42 employee designated by a federal, state or local governmental
+43 agency whose duties include the control of domestic, wild and
+44 predatory animals.
+-
+*AB35*
+
+– 16 –
+1 (l) A person who is enrolled in a training program to become a
+2 paramedic, respiratory therapist or veterinary technician if the
+3 person possesses and administers the controlled substance in the
+4 same manner and under the same conditions that apply, respectively,
+5 to a paramedic, respiratory therapist or veterinary technician who
+6 may possess and administer the controlled substance, and under the
+7 direct supervision of a person licensed or registered to perform the
+8 respective medical art or a supervisor of such a person.
+9 (m) A registered pharmacist . [pursuant to written guidelines and
+10 protocols developed pursuant to NRS 639.2629 or a collaborative
+11 practice agreement, as defined in NRS 639.0052.]
+12 2. As used in this section:
+13 (a) “Accredited college of medicine” means:
+14 (1) A medical school that is accredited by the Liaison
+15 Committee on Medical Education of the American Medical
+16 Association and the Association of American Medical Colleges or
+17 their successor organizations; or
+18 (2) A school of osteopathic medicine, as defined in
+19 NRS 633.121.
+20 (b) “Anesthesiologist assistant” means a person who holds a
+21 license issued pursuant to NRS 630.2683 or 633.4254 or a
+22 temporary license issued pursuant to NRS 630.2685 or 633.4262.
+23 Sec. 15. NRS 453.381 is hereby amended to read as follows:
+24 453.381 1. In addition to the limitations imposed by NRS
+25 453.256 and 453.3611 to 453.3648, inclusive, a physician, physician
+26 assistant, dentist, advanced practice registered nurse, certified
+27 registered nurse anesthetist, podiatric physician or pharmacist
+28 registered pursuant to NRS 639.28079 or acting in accordance with
+29 section 1 of this act may prescribe or administer controlled
+30 substances only for a legitimate medical purpose and in the usual
+31 course of his or her professional practice, and he or she shall not
+32 prescribe, administer or dispense a controlled substance listed in
+33 schedule II for himself or herself, his or her spouse or his or her
+34 children except in cases of emergency.
+35 2. A veterinarian, in the course of his or her professional
+36 practice only, and not for use by a human being, may prescribe,
+37 possess and administer controlled substances, and the veterinarian
+38 may cause them to be administered by a veterinary technician under
+39 the direction and supervision of the veterinarian.
+40 3. A euthanasia technician, within the scope of his or her
+41 license, and not for use by a human being, may possess and
+42 administer sodium pentobarbital.
+43 4. A pharmacist shall not fill an order which purports to be a
+44 prescription if the pharmacist has reason to believe that it was not
+45 issued in the usual course of the professional practice of a physician,
+-
+*AB35*
+
+– 17 –
+1 physician assistant, dentist, advanced practice registered nurse,
+2 certified registered nurse anesthetist, podiatric physician, pharmacist
+3 registered pursuant to NRS 639.28079 or acting in accordance with
+4 section 1 of this act or veterinarian.
+5 5. Any person who has obtained from a physician, physician
+6 assistant, dentist, advanced practice registered nurse, certified
+7 registered nurse anesthetist, podiatric physician, pharmacist
+8 registered pursuant to NRS 639.28079 or acting in accordance with
+9 section 1 of this act or veterinarian any controlled substance for
+10 administration to a patient during the absence of the physician,
+11 physician assistant, dentist, advanced practice registered nurse,
+12 certified registered nurse anesthetist, podiatric physician, pharmacist
+13 or veterinarian shall return to him or her any unused portion of the
+14 substance when it is no longer required by the patient.
+15 6. A manufacturer, wholesale supplier or other person legally
+16 able to furnish or sell any controlled substance listed in schedule II
+17 shall not provide samples of such a controlled substance to
+18 registrants.
+19 7. A salesperson of any manufacturer or wholesaler of
+20 pharmaceuticals shall not possess, transport or furnish any
+21 controlled substance listed in schedule II.
+22 8. A person shall not dispense a controlled substance in
+23 violation of a regulation adopted by the Board.
+24 Sec. 16. NRS 454.00958 is hereby amended to read as
+25 follows:
+26 454.00958 “Practitioner” means:
+27 1. A physician, dentist, veterinarian or podiatric physician who
+28 holds a valid license to practice his or her profession in this State.
+29 2. A pharmacy, hospital or other institution licensed or
+30 registered to distribute, dispense, conduct research with respect to or
+31 to administer a dangerous drug in the course of professional practice
+32 in this State.
+33 3. When relating to the prescription of poisons, dangerous
+34 drugs and devices:
+35 (a) An advanced practice registered nurse who holds a certificate
+36 from the State Board of Pharmacy permitting him or her so to
+37 prescribe; or
+38 (b) A physician assistant who holds a license from the Board of
+39 Medical Examiners or the State Board of Osteopathic Medicine and
+40 a certificate from the State Board of Pharmacy permitting him or her
+41 so to prescribe.
+42 4. An optometrist who is certified to prescribe and administer
+43 pharmaceutical agents pursuant to NRS 636.288 when the
+44 optometrist prescribes or administers dangerous drugs which are
+45 within the scope of his or her certification.
+-
+*AB35*
+
+– 18 –
+1 5. A dental hygienist who holds a valid license to practice
+2 dental hygiene in this State and:
+3 (a) Is authorized to prescribe and dispense the dangerous drugs
+4 listed in NRS 631.3105 in accordance with the provisions of that
+5 section and the regulations adopted pursuant thereto; and
+6 (b) Holds a certificate issued by the State Board of Pharmacy
+7 pursuant to NRS 639.1374 authorizing him or her to so prescribe.
+8 6. A certified registered nurse anesthetist who orders,
+9 prescribes, possesses or administers poisons, dangerous drugs or
+10 devices in accordance with NRS 632.2397.
+11 7. A pharmacist who [is] :
+12 (a) Is registered pursuant to NRS 639.28079 to prescribe and
+13 dispense drugs for medication-assisted treatment [.] ; or
+14 (b) Prescribes and dispenses drugs or devices or dispenses
+15 refills without the authorization of a practitioner, other than a
+16 pharmacist, in accordance with section 1 of this act.
+17 Sec. 17. NRS 454.213 is hereby amended to read as follows:
+18 454.213 1. Except as otherwise provided in NRS 454.217, a
+19 drug or medicine referred to in NRS 454.181 to 454.371, inclusive,
+20 may be possessed and administered by:
+21 (a) A practitioner.
+22 (b) A physician assistant licensed pursuant to chapter 630 or 633
+23 of NRS or an anesthesiologist assistant, at the direction of his or her
+24 supervising physician or supervising anesthesiologist or supervising
+25 osteopathic anesthesiologist, as applicable, or a licensed dental
+26 hygienist or expanded function dental assistant acting in the office
+27 of and under the supervision of a dentist.
+28 (c) Except as otherwise provided in paragraph (d), a registered
+29 nurse licensed to practice professional nursing or licensed practical
+30 nurse, at the direction of a prescribing physician, physician assistant
+31 licensed pursuant to chapter 630 or 633 of NRS, dentist, podiatric
+32 physician or advanced practice registered nurse, or pursuant to a
+33 chart order, for administration to a patient at another location.
+34 (d) In accordance with applicable regulations of the Board, a
+35 registered nurse licensed to practice professional nursing or licensed
+36 practical nurse who is:
+37 (1) Employed by a health care agency or health care facility
+38 that is authorized to provide emergency care, or to respond to the
+39 immediate needs of a patient, in the residence of the patient; and
+40 (2) Acting under the direction of the medical director of that
+41 agency or facility who works in this State.
+42 (e) A medication aide - certified at a designated facility under
+43 the supervision of an advanced practice registered nurse or
+44 registered nurse and in accordance with standard protocols
+45 developed by the State Board of Nursing. As used in this paragraph,
+-
+*AB35*
+
+– 19 –
+1 “designated facility” has the meaning ascribed to it in
+2 NRS 632.0145.
+3 (f) Except as otherwise provided in paragraph (g), an advanced
+4 emergency medical technician or a paramedic, as authorized by
+5 regulation of the State Board of Pharmacy and in accordance with
+6 any applicable regulations of:
+7 (1) The State Board of Health in a county whose population
+8 is less than 100,000;
+9 (2) A county board of health in a county whose population is
+10 100,000 or more; or
+11 (3) A district board of health created pursuant to NRS
+12 439.362 or 439.370 in any county.
+13 (g) An advanced emergency medical technician or a paramedic
+14 who holds an endorsement issued pursuant to NRS 450B.1975,
+15 under the direct supervision of a local health officer or a designee of
+16 the local health officer pursuant to that section.
+17 (h) A respiratory therapist employed in a health care facility.
+18 The therapist may possess and administer respiratory products only
+19 at the direction of a physician.
+20 (i) A dialysis technician, under the direction or supervision of a
+21 physician or registered nurse only if the drug or medicine is used for
+22 the process of renal dialysis.
+23 (j) A medical student or student nurse in the course of his or her
+24 studies at an accredited college of medicine or approved school of
+25 professional or practical nursing, at the direction of a physician and:
+26 (1) In the presence of a physician or a registered nurse; or
+27 (2) Under the supervision of a physician or a registered nurse
+28 if the student is authorized by the college or school to administer the
+29 drug or medicine outside the presence of a physician or nurse.
+30  A medical student or student nurse may administer a dangerous
+31 drug in the presence or under the supervision of a registered nurse
+32 alone only if the circumstances are such that the registered nurse
+33 would be authorized to administer it personally.
+34 (k) Any person designated by the head of a correctional
+35 institution.
+36 (l) An ultimate user or any person designated by the ultimate
+37 user pursuant to a written agreement.
+38 (m) A holder of a license to engage in radiation therapy and
+39 radiologic imaging issued pursuant to chapter 653 of NRS, at the
+40 direction of a physician and in accordance with any conditions
+41 established by regulation of the Board.
+42 (n) A chiropractic physician, but only if the drug or medicine is
+43 a topical drug used for cooling and stretching external tissue during
+44 therapeutic treatments.
+-
+*AB35*
+
+– 20 –
+1 (o) A physical therapist, but only if the drug or medicine is a
+2 topical drug which is:
+3 (1) Used for cooling and stretching external tissue during
+4 therapeutic treatments; and
+5 (2) Prescribed by a licensed physician for:
+6 (I) Iontophoresis; or
+7 (II) The transmission of drugs through the skin using
+8 ultrasound.
+9 (p) In accordance with applicable regulations of the State Board
+10 of Health, an employee of a residential facility for groups, as
+11 defined in NRS 449.017, pursuant to a written agreement entered
+12 into by the ultimate user.
+13 (q) A veterinary technician or a veterinary assistant at the
+14 direction of his or her supervising veterinarian.
+15 (r) [In accordance with applicable regulations of the Board, a
+16 registered pharmacist who:
+17 (1) Is trained in and certified to carry out standards and
+18 practices for immunization programs;
+19 (2) Is authorized to administer immunizations pursuant to
+20 written protocols from a physician; and
+21 (3) Administers immunizations in compliance with:
+22 (I) Except where modified by the State Board of Health
+23 pursuant to sub-subparagraph (III), the version of “Standards for
+24 Immunization Practices” recommended by the National Vaccine
+25 Advisory Committee of the United States Department of Health and
+26 Human Services that was in effect on January 1, 2025;
+27 (II) Except where modified by the State Board of Health
+28 pursuant to sub-subparagraph (III), the recommendations of the
+29 Advisory Committee on Immunization Practices of the Centers for
+30 Disease Control and Prevention in effect on January 1, 2025; and
+31 (III) Any modifications to the standards and
+32 recommendations listed in sub-subparagraphs (I) and (II) or any
+33 additional standards or recommendations as the State Board of
+34 Health may prescribe pursuant to subsection 2.
+35 (s)] A registered pharmacist . [pursuant to written guidelines and
+36 protocols developed pursuant to NRS 639.2629 or a collaborative
+37 practice agreement, as defined in NRS 639.0052.
+38 (t)] (s) A person who is enrolled in a training program to
+39 become a physician assistant or anesthesiologist assistant licensed
+40 pursuant to chapter 630 or 633 of NRS, dental hygienist, advanced
+41 emergency medical technician, paramedic, respiratory therapist,
+42 dialysis technician, physical therapist or veterinary technician or to
+43 obtain a license to engage in radiation therapy and radiologic
+44 imaging pursuant to chapter 653 of NRS if the person possesses and
+45 administers the drug or medicine in the same manner and under the
+-
+*AB35*
+
+– 21 –
+1 same conditions that apply, respectively, to a physician assistant or
+2 anesthesiologist assistant licensed pursuant to chapter 630 or 633 of
+3 NRS, dental hygienist, advanced emergency medical technician,
+4 paramedic, respiratory therapist, dialysis technician, physical
+5 therapist, veterinary technician or person licensed to engage in
+6 radiation therapy and radiologic imaging who may possess and
+7 administer the drug or medicine, and under the direct supervision of
+8 a person licensed or registered to perform the respective medical art
+9 or a supervisor of such a person.
+10 [(u)] (t) A medical assistant, in accordance with applicable
+11 regulations of the:
+12 (1) Board of Medical Examiners, at the direction of the
+13 prescribing physician and under the supervision of a physician or
+14 physician assistant.
+15 (2) State Board of Osteopathic Medicine, at the direction of
+16 the prescribing physician and under the supervision of a physician
+17 or physician assistant.
+18 2. [The State Board of Health may, by regulation, modify any
+19 standard or recommendation described in subparagraph (3) of
+20 paragraph (r) of subsection 1 or adopt such additional standards and
+21 recommendations for the administration of immunizations by
+22 registered pharmacists as the Board deems necessary.
+23 3.] As used in this section, “accredited college of medicine”
+24 has the meaning ascribed to it in NRS 453.375.
+25 Sec. 18. NRS 689A.0437 is hereby amended to read as
+26 follows:
+27 689A.0437 1. An insurer that offers or issues a policy of
+28 health insurance shall include in the policy coverage for:
+29 (a) All drugs approved by the United States Food and Drug
+30 Administration for preventing the acquisition of human
+31 immunodeficiency virus or treating human immunodeficiency virus
+32 or hepatitis C in the form recommended by the prescribing
+33 practitioner, regardless of whether the drug is included in the
+34 formulary of the insurer;
+35 (b) Laboratory testing that is necessary for therapy that uses a
+36 drug to prevent the acquisition of human immunodeficiency virus;
+37 (c) Any service to test for, prevent or treat human
+38 immunodeficiency virus or hepatitis C provided by a provider of
+39 primary care if the service is covered when provided by a specialist
+40 and:
+41 (1) The service is within the scope of practice of the provider
+42 of primary care; or
+43 (2) The provider of primary care is capable of providing the
+44 service safely and effectively in consultation with a specialist and
+45 the provider engages in such consultation; and
+-
+*AB35*
+
+– 22 –
+1 (d) [The] Ordering laboratory testing described in paragraph
+2 (b) and the services described in NRS 639.28085, when provided by
+3 a pharmacist who participates in the network plan of the insurer.
+4 2. An insurer that offers or issues a policy of health insurance
+5 shall reimburse:
+6 (a) A pharmacist who participates in the network plan of the
+7 insurer for the services described in [NRS 639.28085] paragraph
+8 (d) of subsection 1 at a rate equal to the rate of reimbursement
+9 provided to a physician, physician assistant or advanced practice
+10 registered nurse for similar services.
+11 (b) An advanced practice registered nurse or a physician
+12 assistant who participates in the network plan of the insurer for any
+13 service to test for, prevent or treat human immunodeficiency virus
+14 or hepatitis C at a rate equal to the rate of reimbursement provided
+15 to a physician for similar services.
+16 3. An insurer shall not:
+17 (a) Subject the benefits required by subsection 1 to medical
+18 management techniques, other than step therapy;
+19 (b) Limit the covered amount of a drug described in paragraph
+20 (a) of subsection 1;
+21 (c) Refuse to cover a drug described in paragraph (a) of
+22 subsection 1 because the drug is dispensed by a pharmacy through
+23 mail order service; or
+24 (d) Prohibit or restrict access to any service or drug to treat
+25 human immunodeficiency virus or hepatitis C on the same day on
+26 which the insured is diagnosed.
+27 4. An insurer shall ensure that the benefits required by
+28 subsection 1 are made available to an insured through a provider of
+29 health care who participates in the network plan of the insurer.
+30 5. A policy of health insurance subject to the provisions of this
+31 chapter that is delivered, issued for delivery or renewed on or after
+32 January 1, 2024, has the legal effect of including the coverage
+33 required by subsection 1, and any provision of the policy that
+34 conflicts with the provisions of this section is void.
+35 6. As used in this section:
+36 (a) “Medical management technique” means a practice which is
+37 used to control the cost or use of health care services or prescription
+38 drugs. The term includes, without limitation, the use of step therapy,
+39 prior authorization and categorizing drugs and devices based on
+40 cost, type or method of administration.
+41 (b) “Network plan” means a policy of health insurance offered
+42 by an insurer under which the financing and delivery of medical
+43 care, including items and services paid for as medical care, are
+44 provided, in whole or in part, through a defined set of providers
+-
+*AB35*
+
+– 23 –
+1 under contract with the insurer. The term does not include an
+2 arrangement for the financing of premiums.
+3 (c) “Primary care” means the practice of family medicine,
+4 pediatrics, internal medicine, obstetrics and gynecology and
+5 midwifery.
+6 (d) “Provider of health care” has the meaning ascribed to it in
+7 NRS 629.031.
+8 Sec. 19. NRS 689B.0312 is hereby amended to read as
+9 follows:
+10 689B.0312 1. An insurer that offers or issues a policy of
+11 group health insurance shall include in the policy coverage for:
+12 (a) All drugs approved by the United States Food and Drug
+13 Administration for preventing the acquisition of human
+14 immunodeficiency virus or treating human immunodeficiency virus
+15 or hepatitis C in the form recommended by the prescribing
+16 practitioner, regardless of whether the drug is included in the
+17 formulary of the insurer;
+18 (b) Laboratory testing that is necessary for therapy that uses a
+19 drug to prevent the acquisition of human immunodeficiency virus;
+20 (c) Any service to test for, prevent or treat human
+21 immunodeficiency virus or hepatitis C provided by a provider of
+22 primary care if the service is covered when provided by a specialist
+23 and:
+24 (1) The service is within the scope of practice of the provider
+25 of primary care; or
+26 (2) The provider of primary care is capable of providing the
+27 service safely and effectively in consultation with a specialist and
+28 the provider engages in such consultation; and
+29 (d) [The] Ordering laboratory testing described in paragraph
+30 (b) and the services described in NRS 639.28085, when provided by
+31 a pharmacist who participates in the network plan of the insurer.
+32 2. An insurer that offers or issues a policy of group health
+33 insurance shall reimburse:
+34 (a) A pharmacist who participates in the network plan of the
+35 insurer for the services described in [NRS 639.28085] paragraph
+36 (d) of subsection 1 at a rate equal to the rate of reimbursement
+37 provided to a physician, physician assistant or advanced practice
+38 registered nurse for similar services.
+39 (b) An advanced practice registered nurse or a physician
+40 assistant who participates in the network plan of the insurer for any
+41 service to test for, prevent or treat human immunodeficiency virus
+42 or hepatitis C at a rate equal to the rate of reimbursement provided
+43 to a physician for similar services.
+44 3. An insurer shall not:
+-
+*AB35*
+
+– 24 –
+1 (a) Subject the benefits required by subsection 1 to medical
+2 management techniques, other than step therapy;
+3 (b) Limit the covered amount of a drug described in paragraph
+4 (a) of subsection 1;
+5 (c) Refuse to cover a drug described in paragraph (a) of
+6 subsection 1 because the drug is dispensed by a pharmacy through
+7 mail order service; or
+8 (d) Prohibit or restrict access to any service or drug to treat
+9 human immunodeficiency virus or hepatitis C on the same day on
+10 which the insured is diagnosed.
+11 4. An insurer shall ensure that the benefits required by
+12 subsection 1 are made available to an insured through a provider of
+13 health care who participates in the network plan of the insurer.
+14 5. A policy of group health insurance subject to the provisions
+15 of this chapter that is delivered, issued for delivery or renewed on or
+16 after January 1, 2024, has the legal effect of including the coverage
+17 required by subsection 1, and any provision of the policy that
+18 conflicts with the provisions of this section is void.
+19 6. As used in this section:
+20 (a) “Medical management technique” means a practice which is
+21 used to control the cost or use of health care services or prescription
+22 drugs. The term includes, without limitation, the use of step therapy,
+23 prior authorization and categorizing drugs and devices based on
+24 cost, type or method of administration.
+25 (b) “Network plan” means a policy of group health insurance
+26 offered by an insurer under which the financing and delivery of
+27 medical care, including items and services paid for as medical care,
+28 are provided, in whole or in part, through a defined set of providers
+29 under contract with the insurer. The term does not include an
+30 arrangement for the financing of premiums.
+31 (c) “Primary care” means the practice of family medicine,
+32 pediatrics, internal medicine, obstetrics and gynecology and
+33 midwifery.
+34 (d) “Provider of health care” has the meaning ascribed to it in
+35 NRS 629.031.
+36 Sec. 20. NRS 689C.1671 is hereby amended to read as
+37 follows:
+38 689C.1671 1. A carrier that offers or issues a health benefit
+39 plan shall include in the plan coverage for:
+40 (a) All drugs approved by the United States Food and Drug
+41 Administration for preventing the acquisition of human
+42 immunodeficiency virus or treating human immunodeficiency virus
+43 or hepatitis C in the form recommended by the prescribing
+44 practitioner, regardless of whether the drug is included in the
+45 formulary of the carrier;
+-
+*AB35*
+
+– 25 –
+1 (b) Laboratory testing that is necessary for therapy that uses a
+2 drug to prevent the acquisition of human immunodeficiency virus;
+3 (c) Any service to test for, prevent or treat human
+4 immunodeficiency virus or hepatitis C provided by a provider of
+5 primary care if the service is covered when provided by a specialist
+6 and:
+7 (1) The service is within the scope of practice of the provider
+8 of primary care; or
+9 (2) The provider of primary care is capable of providing the
+10 service safely and effectively in consultation with a specialist and
+11 the provider engages in such consultation; and
+12 (d) [The] Ordering laboratory testing described in paragraph
+13 (b) and the services described in NRS 639.28085, when provided by
+14 a pharmacist who participates in the health benefit plan of the
+15 carrier.
+16 2. A carrier that offers or issues a health benefit plan shall
+17 reimburse:
+18 (a) A pharmacist who participates in the health benefit plan of
+19 the carrier for the services described in [NRS 639.28085] paragraph
+20 (d) of subsection 1 at a rate equal to the rate of reimbursement
+21 provided to a physician, physician assistant or advanced practice
+22 registered nurse for similar services.
+23 (b) An advanced practice registered nurse or a physician
+24 assistant who participates in the network plan of the carrier for any
+25 service to test for, prevent or treat human immunodeficiency virus
+26 or hepatitis C at a rate equal to the rate of reimbursement provided
+27 to a physician for similar services.
+28 3. A carrier shall not:
+29 (a) Subject the benefits required by subsection 1 to medical
+30 management techniques, other than step therapy;
+31 (b) Limit the covered amount of a drug described in paragraph
+32 (a) of subsection 1;
+33 (c) Refuse to cover a drug described in paragraph (a) of
+34 subsection 1 because the drug is dispensed by a pharmacy through
+35 mail order service; or
+36 (d) Prohibit or restrict access to any service or drug to treat
+37 human immunodeficiency virus or hepatitis C on the same day on
+38 which the insured is diagnosed.
+39 4. A carrier shall ensure that the benefits required by
+40 subsection 1 are made available to an insured through a provider of
+41 health care who participates in the network plan of the carrier.
+42 5. A health benefit plan subject to the provisions of this chapter
+43 that is delivered, issued for delivery or renewed on or after
+44 January 1, 2024, has the legal effect of including the coverage
+-
+*AB35*
+
+– 26 –
+1 required by subsection 1, and any provision of the plan that conflicts
+2 with the provisions of this section is void.
+3 6. As used in this section:
+4 (a) “Medical management technique” means a practice which is
+5 used to control the cost or use of health care services or prescription
+6 drugs. The term includes, without limitation, the use of step therapy,
+7 prior authorization and categorizing drugs and devices based on
+8 cost, type or method of administration.
+9 (b) “Network plan” means a health benefit plan offered by a
+10 carrier under which the financing and delivery of medical care,
+11 including items and services paid for as medical care, are provided,
+12 in whole or in part, through a defined set of providers under contract
+13 with the carrier. The term does not include an arrangement for the
+14 financing of premiums.
+15 (c) “Primary care” means the practice of family medicine,
+16 pediatrics, internal medicine, obstetrics and gynecology and
+17 midwifery.
+18 (d) “Provider of health care” has the meaning ascribed to it in
+19 NRS 629.031.
+20 Sec. 21. NRS 695A.1843 is hereby amended to read as
+21 follows:
+22 695A.1843 1. A society that offers or issues a benefit
+23 contract shall include in the benefit coverage for:
+24 (a) All drugs approved by the United States Food and Drug
+25 Administration for preventing the acquisition of human
+26 immunodeficiency virus or treating human immunodeficiency virus
+27 or hepatitis C in the form recommended by the prescribing
+28 practitioner, regardless of whether the drug is included in the
+29 formulary of the society;
+30 (b) Laboratory testing that is necessary for therapy that uses a
+31 drug to prevent the acquisition of human immunodeficiency virus;
+32 (c) Any service to test for, prevent or treat human
+33 immunodeficiency virus or hepatitis C provided by a provider of
+34 primary care if the service is covered when provided by a specialist
+35 and:
+36 (1) The service is within the scope of practice of the provider
+37 of primary care; or
+38 (2) The provider of primary care is capable of providing the
+39 service safely and effectively in consultation with a specialist and
+40 the provider engages in such consultation; and
+41 (d) [The] Ordering laboratory testing described in paragraph
+42 (b) and the services described in NRS 639.28085, when provided by
+43 a pharmacist who participates in the network plan of the society.
+44 2. A society that offers or issues a benefit contract shall
+45 reimburse:
+-
+*AB35*
+
+– 27 –
+1 (a) A pharmacist who participates in the network plan of the
+2 society for the services described in [NRS 639.28085] paragraph
+3 (d) of subsection 1 at a rate equal to the rate of reimbursement
+4 provided to a physician, physician assistant or advanced practice
+5 registered nurse for similar services.
+6 (b) An advanced practice registered nurse or a physician
+7 assistant who participates in the network plan of the society for any
+8 service to test for, prevent or treat human immunodeficiency virus
+9 or hepatitis C at a rate equal to the rate of reimbursement provided
+10 to a physician for similar services.
+11 3. A society shall not:
+12 (a) Subject the benefits required by subsection 1 to medical
+13 management techniques, other than step therapy;
+14 (b) Limit the covered amount of a drug described in paragraph
+15 (a) of subsection 1;
+16 (c) Refuse to cover a drug described in paragraph (a) of
+17 subsection 1 because the drug is dispensed by a pharmacy through
+18 mail order service; or
+19 (d) Prohibit or restrict access to any service or drug to treat
+20 human immunodeficiency virus or hepatitis C on the same day on
+21 which the insured is diagnosed.
+22 4. A society shall ensure that the benefits required by
+23 subsection 1 are made available to an insured through a provider of
+24 health care who participates in the network plan of the society.
+25 5. A benefit contract subject to the provisions of this chapter
+26 that is delivered, issued for delivery or renewed on or after
+27 January 1, 2024, has the legal effect of including the coverage
+28 required by subsection 1, and any provision of the plan that conflicts
+29 with the provisions of this section is void.
+30 6. As used in this section:
+31 (a) “Medical management technique” means a practice which is
+32 used to control the cost or use of health care services or prescription
+33 drugs. The term includes, without limitation, the use of step therapy,
+34 prior authorization and categorizing drugs and devices based on
+35 cost, type or method of administration.
+36 (b) “Network plan” means a benefit contract offered by a society
+37 under which the financing and delivery of medical care, including
+38 items and services paid for as medical care, are provided, in whole
+39 or in part, through a defined set of providers under contract with the
+40 society. The term does not include an arrangement for the financing
+41 of premiums.
+42 (c) “Primary care” means the practice of family medicine,
+43 pediatrics, internal medicine, obstetrics and gynecology and
+44 midwifery.
+-
+*AB35*
+
+– 28 –
+1 (d) “Provider of health care” has the meaning ascribed to it in
+2 NRS 629.031.
+3 Sec. 22. NRS 695B.1924 is hereby amended to read as
+4 follows:
+5 695B.1924 1. A hospital or medical services corporation that
+6 offers or issues a policy of health insurance shall include in the
+7 policy coverage for:
+8 (a) All drugs approved by the United States Food and Drug
+9 Administration for preventing the acquisition of human
+10 immunodeficiency virus or treating human immunodeficiency virus
+11 or hepatitis C in the form recommended by the prescribing
+12 practitioner, regardless of whether the drug is included in the
+13 formulary of the hospital or medical services organization;
+14 (b) Laboratory testing that is necessary for therapy using a drug
+15 to prevent the acquisition of human immunodeficiency virus;
+16 (c) Any service to test for, prevent or treat human
+17 immunodeficiency virus or hepatitis C provided by a provider of
+18 primary care if the service is covered when provided by a specialist
+19 and:
+20 (1) The service is within the scope of practice of the provider
+21 of primary care; or
+22 (2) The provider of primary care is capable of providing the
+23 service safely and effectively in consultation with a specialist and
+24 the provider engages in such consultation; and
+25 (d) [The] Ordering laboratory testing described in paragraph
+26 (b) and the services described in NRS 639.28085, when provided by
+27 a pharmacist who participates in the network plan of the hospital or
+28 medical services corporation.
+29 2. A hospital or medical services corporation that offers or
+30 issues a policy of health insurance shall reimburse:
+31 (a) A pharmacist who participates in the network plan of the
+32 hospital or medical services corporation for the services described in
+33 [NRS 639.28085] paragraph (d) of subsection 1 at a rate equal to
+34 the rate of reimbursement provided to a physician, physician
+35 assistant or advanced practice registered nurse for similar services.
+36 (b) An advanced practice registered nurse or a physician
+37 assistant who participates in the network plan of the hospital or
+38 medical services corporation for any service to test for, prevent or
+39 treat human immunodeficiency virus or hepatitis C at a rate equal to
+40 the rate of reimbursement provided to a physician for similar
+41 services.
+42 3. A hospital or medical services corporation shall not:
+43 (a) Subject the benefits required by subsection 1 to medical
+44 management techniques, other than step therapy;
+-
+*AB35*
+
+– 29 –
+1 (b) Limit the covered amount of a drug described in paragraph
+2 (a) of subsection 1;
+3 (c) Refuse to cover a drug described in paragraph (a) of
+4 subsection 1 because the drug is dispensed by a pharmacy through
+5 mail order service; or
+6 (d) Prohibit or restrict access to any service or drug to treat
+7 human immunodeficiency virus or hepatitis C on the same day on
+8 which the insured is diagnosed.
+9 4. A hospital or medical services corporation shall ensure that
+10 the benefits required by subsection 1 are made available to an
+11 insured through a provider of health care who participates in the
+12 network plan of the hospital or medical services corporation.
+13 5. A policy of health insurance subject to the provisions of this
+14 chapter that is delivered, issued for delivery or renewed on or after
+15 January 1, 2024, has the legal effect of including the coverage
+16 required by subsection 1, and any provision of the policy that
+17 conflicts with the provisions of this section is void.
+18 6. As used in this section:
+19 (a) “Medical management technique” means a practice which is
+20 used to control the cost or use of health care services or prescription
+21 drugs. The term includes, without limitation, the use of step therapy,
+22 prior authorization and categorizing drugs and devices based on
+23 cost, type or method of administration.
+24 (b) “Network plan” means a policy of health insurance offered
+25 by a hospital or medical services corporation under which the
+26 financing and delivery of medical care, including items and services
+27 paid for as medical care, are provided, in whole or in part, through a
+28 defined set of providers under contract with the hospital or medical
+29 services corporation. The term does not include an arrangement for
+30 the financing of premiums.
+31 (c) “Primary care” means the practice of family medicine,
+32 pediatrics, internal medicine, obstetrics and gynecology and
+33 midwifery.
+34 (d) “Provider of health care” has the meaning ascribed to it in
+35 NRS 629.031.
+36 Sec. 23. NRS 695C.1743 is hereby amended to read as
+37 follows:
+38 695C.1743 1. A health maintenance organization that offers
+39 or issues a health care plan shall include in the plan coverage for:
+40 (a) All drugs approved by the United States Food and Drug
+41 Administration for preventing the acquisition of human
+42 immunodeficiency virus or treating human immunodeficiency virus
+43 or hepatitis C in the form recommended by the prescribing
+44 practitioner, regardless of whether the drug is included in the
+45 formulary of the health maintenance organization;
+-
+*AB35*
+
+– 30 –
+1 (b) Laboratory testing that is necessary for therapy that uses a
+2 drug to prevent the acquisition of human immunodeficiency virus;
+3 (c) Any service to test for, prevent or treat human
+4 immunodeficiency virus or hepatitis C provided by a provider of
+5 primary care if the service is covered when provided by a specialist
+6 and:
+7 (1) The service is within the scope of practice of the provider
+8 of primary care; or
+9 (2) The provider of primary care is capable of providing the
+10 service safely and effectively in consultation with a specialist and
+11 the provider engages in such consultation; and
+12 (d) [The] Ordering laboratory testing described in paragraph
+13 (b) and the services described in NRS 639.28085, when provided by
+14 a pharmacist who participates in the network plan of the health
+15 maintenance organization.
+16 2. A health maintenance organization that offers or issues a
+17 health care plan shall reimburse:
+18 (a) A pharmacist who participates in the network plan of the
+19 health maintenance organization for the services described in [NRS
+20 639.28085] paragraph (d) of subsection 1 at a rate equal to the rate
+21 of reimbursement provided to a physician, physician assistant or
+22 advanced practice registered nurse for similar services.
+23 (b) An advanced practice registered nurse or a physician
+24 assistant who participates in the network plan of the health
+25 maintenance organization for any service to test for, prevent or treat
+26 human immunodeficiency virus or hepatitis C at a rate equal to the
+27 rate of reimbursement provided to a physician for similar services.
+28 3. A health maintenance organization shall not:
+29 (a) Subject the benefits required by subsection 1 to medical
+30 management techniques, other than step therapy;
+31 (b) Limit the covered amount of a drug described in paragraph
+32 (a) of subsection 1;
+33 (c) Refuse to cover a drug described in paragraph (a) of
+34 subsection 1 because the drug is dispensed by a pharmacy through
+35 mail order service; or
+36 (d) Prohibit or restrict access to any service or drug to treat
+37 human immunodeficiency virus or hepatitis C on the same day on
+38 which the enrollee is diagnosed.
+39 4. A health maintenance organization shall ensure that the
+40 benefits required by subsection 1 are made available to an enrollee
+41 through a provider of health care who participates in the network
+42 plan of the health maintenance organization.
+43 5. A health care plan subject to the provisions of this chapter
+44 that is delivered, issued for delivery or renewed on or after
+45 January 1, 2024, has the legal effect of including the coverage
+-
+*AB35*
+
+– 31 –
+1 required by subsection 1, and any provision of the plan that conflicts
+2 with the provisions of this section is void.
+3 6. As used in this section:
+4 (a) “Medical management technique” means a practice which is
+5 used to control the cost or use of health care services or prescription
+6 drugs. The term includes, without limitation, the use of step therapy,
+7 prior authorization and categorizing drugs and devices based on
+8 cost, type or method of administration.
+9 (b) “Network plan” means a health care plan offered by a health
+10 maintenance organization under which the financing and delivery of
+11 medical care, including items and services paid for as medical care,
+12 are provided, in whole or in part, through a defined set of providers
+13 under contract with the health maintenance organization. The term
+14 does not include an arrangement for the financing of premiums.
+15 (c) “Primary care” means the practice of family medicine,
+16 pediatrics, internal medicine, obstetrics and gynecology and
+17 midwifery.
+18 (d) “Provider of health care” has the meaning ascribed to it in
+19 NRS 629.031.
+20 Sec. 24. NRS 695G.1705 is hereby amended to read as
+21 follows:
+22 695G.1705 1. A managed care organization that offers or
+23 issues a health care plan shall include in the plan coverage for:
+24 (a) All drugs approved by the United States Food and Drug
+25 Administration for preventing the acquisition of human
+26 immunodeficiency virus or treating human immunodeficiency virus
+27 or hepatitis C in the form recommended by the prescribing
+28 practitioner, regardless of whether the drug is included in the
+29 formulary of the managed care organization;
+30 (b) Laboratory testing that is necessary for therapy that uses a
+31 drug to prevent the acquisition of human immunodeficiency virus;
+32 (c) Any service to test for, prevent or treat human
+33 immunodeficiency virus or hepatitis C provided by a provider of
+34 primary care if the service is covered when provided by a specialist
+35 and:
+36 (1) The service is within the scope of practice of the provider
+37 of primary care; or
+38 (2) The provider of primary care is capable of providing the
+39 service safely and effectively in consultation with a specialist and
+40 the provider engages in such consultation; and
+41 (d) [The] Ordering laboratory testing described in paragraph
+42 (b) and the services described in NRS 639.28085, when provided by
+43 a pharmacist who participates in the network plan of the managed
+44 care organization.
+-
+*AB35*
+
+– 32 –
+1 2. A managed care organization that offers or issues a health
+2 care plan shall reimburse:
+3 (a) A pharmacist who participates in the network plan of the
+4 managed care organization for the services described in [NRS
+5 639.28085] paragraph (d) of subsection 1 at a rate equal to the rate
+6 of reimbursement provided to a physician, physician assistant or
+7 advanced practice registered nurse for similar services.
+8 (b) An advanced practice registered nurse or a physician
+9 assistant who participates in the network plan of the managed care
+10 organization for any service to test for, prevent or treat human
+11 immunodeficiency virus or hepatitis C at a rate equal to the rate of
+12 reimbursement provided to a physician for similar services.
+13 3. A managed care organization shall not:
+14 (a) Subject the benefits required by subsection 1 to medical
+15 management techniques, other than step therapy;
+16 (b) Limit the covered amount of a drug described in paragraph
+17 (a) of subsection 1;
+18 (c) Refuse to cover a drug described in paragraph (a) of
+19 subsection 1 because the drug is dispensed by a pharmacy through
+20 mail order service; or
+21 (d) Prohibit or restrict access to any service or drug to treat
+22 human immunodeficiency virus or hepatitis C on the same day on
+23 which the insured is diagnosed.
+24 4. A managed care organization shall ensure that the benefits
+25 required by subsection 1 are made available to an insured through a
+26 provider of health care who participates in the network plan of the
+27 managed care organization.
+28 5. A health care plan subject to the provisions of this chapter
+29 that is delivered, issued for delivery or renewed on or after
+30 January 1, 2024, has the legal effect of including the coverage
+31 required by subsection 1, and any provision of the plan that conflicts
+32 with the provisions of this section is void.
+33 6. As used in this section:
+34 (a) “Medical management technique” means a practice which is
+35 used to control the cost or use of health care services or prescription
+36 drugs. The term includes, without limitation, the use of step therapy,
+37 prior authorization and categorizing drugs and devices based on
+38 cost, type or method of administration.
+39 (b) “Network plan” means a health care plan offered by a
+40 managed care organization under which the financing and delivery
+41 of medical care, including items and services paid for as medical
+42 care, are provided, in whole or in part, through a defined set of
+43 providers under contract with the managed care organization. The
+44 term does not include an arrangement for the financing of
+45 premiums.
+-
+*AB35*
+
+– 33 –
+1 (c) “Primary care” means the practice of family medicine,
+2 pediatrics, internal medicine, obstetrics and gynecology and
+3 midwifery.
+4 (d) “Provider of health care” has the meaning ascribed to it in
+5 NRS 629.031.
+6 Sec. 25. 1. This section becomes effective upon passage and
+7 approval.
+8 2. Sections 1 to 24, inclusive, of this act become effective:
+9 (a) Upon passage and approval for the purpose of adopting any
+10 regulations and performing any other preparatory administrative
+11 tasks that are necessary to carry out the provisions of this act; and
+12 (b) On January 1, 2028, for all other purposes.
+H
+-
+*AB35*

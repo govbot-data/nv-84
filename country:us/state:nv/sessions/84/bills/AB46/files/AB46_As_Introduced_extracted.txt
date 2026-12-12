@@ -1,0 +1,665 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 46
+ASSEMBLY BILL NO. 46–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to governmental
+administration. (BDR 18-534)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to governmental administration; reorganizing and
+clarifying the provisions governing contested cases;
+revising requirements relating to the consideration of a
+petition to request the adoption, filing, amendment or
+repeal of any regulation; revising the procedure and
+requirements for the recusal and replacement of members
+of a governing body of an agency hearing a contested
+case; prohibiting a member of the governing body of an
+agency from participating in certain actions in a contested
+case under certain circumstances; authorizing certain
+public bodies to restrict public comment concerning
+contested cases under certain circumstances; revising
+requirements relating to the service of certain documents;
+revising requirements related to the persons a regulatory
+body employs; eliminating the applicability of certain
+provisions governing meetings of public bodies to certain
+investigations; prescribing a standard of review for an
+award of attorney’s fees and costs; and providing other
+matters properly relating thereto.
+-
+*AB46*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 Existing law enacts the Nevada Administrative Procedure Act, which
+2 establishes procedural requirements for the adoption of regulations and adjudication
+3 of contested cases by certain agencies of the Executive Department of the State
+4 Government. (Chapter 233B of NRS) Existing law defines the term “contested
+5 case” to mean a proceeding in which the legal rights, duties or privileges of a party
+6 are required by law to be determined by an agency after an opportunity for hearing,
+7 or in which an administrative penalty may be imposed. (NRS 233B.032, 622A.020)
+8 Section 3 of this bill clarifies that the term: (1) means a proceeding in which the
+9 legal rights, duties or privileges of a party are required by law to be determined by
+10 an agency after an opportunity for hearing; and (2) does not include the grant,
+11 denial or renewal of a license or a final decision of an agency approving or denying
+12 an application for issuance or renewal of a license, unless notice and opportunity
+13 for a hearing are required by law to be provided to the applicant. Sections 9 and 16
+14 of this bill make conforming changes to account for the reorganization of the
+15 definition of “contested case” in section 3. Sections 19 and 20 of this bill make
+16 conforming changes to account for the reorganization of provisions governing
+17 contested cases in section 9.
+18 Section 5 of this bill clarifies that the record in a contested case includes any
+19 decision, opinion or report by the governing body of the agency that presides at a
+20 hearing for a contested case.
+21 Existing law requires an officer of an agency who is disqualified from
+22 participating in the adjudication of any contested case which is subject to judicial
+23 review to notify the appointing authority of the officer. The appointing authority is
+24 required to appoint a person to replace the officer within 5 working days after
+25 receiving the notice. (NRS 233B.122) Section 6 of this bill instead provides that if
+26 a member of a governing body of any agency recuses himself or herself, the
+27 quorum of the governing body of the agency is reduced as though the member who
+28 recused himself or herself was not a member of the governing body of the agency.
+29 If the quorum of the governing body of the agency is reduced to less than three
+30 members, section 6 requires the Chair of the governing body of the agency to send
+31 written notice to the appointing authority. Section 6 further requires the appointing
+32 authority to appoint as many persons as necessary to serve in the place of the
+33 recused members to ensure that the quorum of the governing body of the agency is
+34 at least three members. Section 6 requires each person appointed to serve in the
+35 place of a recused member to have the same qualifications required by law of the
+36 member the person replaces or, substantially similar qualifications, as determined
+37 by the appointing authority. Section 6 applies the provisions governing the
+38 abstention of a public officer to a member of the governing body of an agency.
+39 Existing law establishes a procedure for an agency to make a proposal for a
+40 decision in a contested case when a majority of the officials of the agency have not
+41 heard the case or read the record of the case. (NRS 233B.124) Section 7 of this bill
+42 eliminates this procedure and instead prohibits a member of the governing body of
+43 an agency from participating in the continuation of the contested case and rendering
+44 the final decision until the member reads the record and reviews any exhibits and
+45 evidence admitted in the previous proceedings of the case.
+46 Existing law prohibits certain persons from communicating about a contested
+47 case in certain circumstances. (NRS 233B.126, 622A.340) Sections 8 and 18 of
+48 this bill authorize certain public bodies to restrict public comment at a meeting of
+49 the public body if the public comment concerns an issue of fact or law in a
+50 contested case until the public body has reached a final decision on the contested
+51 case and any pending judicial proceedings concerning the contested case have
+52 concluded. Section 1 of this bill defines the term “public body.” Section 2 of this
+53 bill applies the definitions in existing law and section 1 to the provisions of law
+54 governing administrative procedure.
+-
+*AB46*
+
+– 3 –
+55 Section 9 eliminates the requirement that the license of a person who is
+56 applying for a new license with reference to any activity of a continuing nature
+57 does not expire until the application for the new license has been determined by the
+58 agency or the last day for seeking review of the agency’s order. (NRS 233B.127)
+59 Section 9 also prohibits the Chair of a governing body of an agency from
+60 participating in the adjudication of a contested case if the Chair issues a summary
+61 suspension of a license in the contested case.
+62 Section 10 of this bill clarifies that: (1) a petition for judicial review is required
+63 to name as respondent the agency that rendered the final decision and be served in
+64 accordance with the Nevada Rules of Civil Procedure; and (2) the petition for
+65 judicial review and any cross-petitions for judicial review are required to be served
+66 on the agency, the Attorney General or a person designated by the Attorney
+67 General and every party. (NRS 233B.130)
+68 Existing law requires a petitioner or cross-petitioner who is seeking judicial
+69 review to serve and file a memorandum of points and authorities within 40 days
+70 after the agency gives written notice to the parties that the record of the proceeding
+71 under review has been filed with the court. (NRS 233B.133) Section 11 of this bill
+72 instead requires the memorandum of points and authorities to be served and filed
+73 within 40 days after the party who filed the petition for judicial review transmitted
+74 the transcript of evidence or the agency that rendered the decision transmitted the
+75 remainder of the record of the proceeding, whichever is later.
+76 Existing law prohibits a regulatory body from employing a person whose
+77 immediate relative is a licensee of the regulatory body, unless the regulatory body
+78 implements policies and procedures to prevent the person from participating in any
+79 activities that are directly related to the licensee. (NRS 622.210) Section 12 of this
+80 bill additionally prohibits the regulatory body from employing a person who is an
+81 active or inactive licensee of the regulatory body. Section 13 of this bill removes
+82 the prohibition that a person who is employed as an executive director or executive
+83 secretary, or in a position with similar powers and duties, is not the immediate
+84 relative of a member or employee of the regulatory body or a licensee of the
+85 regulatory body. (NRS 622.220)
+86 Section 14 of this bill eliminates the applicability of certain provisions
+87 governing public meetings to proceedings relating to an investigation conducted to
+88 determine whether to proceed with disciplinary action against a licensee where the
+89 licensee requested that such proceedings be conducted pursuant to those provisions.
+90 (NRS 622.320)
+91 Section 15 of this bill provides that the standard of review for an award of
+92 attorney’s fees and costs to an agency is an abuse of discretion standard.
+93 (NRS 622.400)
+94 Section 17 of this bill prescribes requirements for the service of a written notice
+95 of a contested case adjudicated by a regulatory body with the authority to regulate
+96 an occupation or profession. (NRS 622A.300)
+97 Existing law authorizes a person to petition an agency to request the adoption,
+98 filing, amendment or repeal of any regulation. Existing law further requires an
+99 agency, within 30 days after the submission of such a petition, to either deny the
+100 petition in writing or initiate regulation-making proceedings. (NRS 233B.100)
+101 Section 4 of this bill instead requires an agency that is governed by a public body
+102 to consider the petition at: (1) the next regularly scheduled meeting of the public
+103 body if the petition is submitted 30 days or more before such meeting; or (2) the
+104 second regularly scheduled meeting of the public body after the date the petition
+105 was filed, if the petition is submitted less than 30 days before a regularly scheduled
+106 meeting of the public body. Section 4 further requires such an agency to either
+107 deny the petition or initiate regulation-making proceedings within 30 days after the
+108 meeting at which the petition is considered. If the agency is not governed by a
+-
+*AB46*
+
+– 4 –
+109 public body, section 4 increases to 60 days the period of time the agency has to
+110 either deny the petition or initiate regulation-making proceedings.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 233B of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 “Public body” has the meaning ascribed to it in subsection 5 of
+4 NRS 241.015.
+5 Sec. 2. NRS 233B.030 is hereby amended to read as follows:
+6 233B.030 As used in this chapter, unless the context otherwise
+7 requires, the words and terms defined in NRS 233B.031 to
+8 233B.0385, inclusive, and section 1 of this act, have the meanings
+9 ascribed to them in those sections.
+10 Sec. 3. NRS 233B.032 is hereby amended to read as follows:
+11 233B.032 1. “Contested case” means a proceeding, including
+12 but not restricted to rate making and licensing, in which the legal
+13 rights, duties or privileges of a party are required by law to be
+14 determined by an agency after an opportunity for hearing . [, or in
+15 which an administrative penalty may be imposed.]
+16 2. Except as otherwise provided in this subsection, the term
+17 does not include the grant, denial or renewal of a license or a final
+18 decision of an agency approving or denying an application for
+19 issuance or renewal of a license, unless notice and an opportunity
+20 for a hearing are required by law to be provided to the applicant
+21 before the grant, denial or renewal of the license.
+22 Sec. 4. NRS 233B.100 is hereby amended to read as follows:
+23 233B.100 1. Any interested person may petition an agency
+24 requesting the adoption, filing, amendment or repeal of any
+25 regulation and shall accompany the petition with relevant data,
+26 views and arguments. Each agency shall prescribe by regulation the
+27 form for such petitions and the procedure for their submission,
+28 consideration and disposition. Upon submission of such a petition
+29 [,] :
+30 (a) If the agency is governed by a public body and the petition
+31 is submitted:
+32 (1) Thirty days or more before a regularly scheduled
+33 meeting of the public body, the agency shall consider the petition
+34 at such meeting; or
+35 (2) Less than 30 days before a regularly scheduled meeting
+36 of the public body, the agency shall consider the petition at the
+37 second regularly scheduled meeting of the public body after the
+38 date the petition was filed,
+-
+*AB46*
+
+– 5 –
+1  within 30 days after the meeting at which the petition is
+2 considered, the agency shall either deny the petition in writing,
+3 stating its reasons, or initiate regulation-making proceedings.
+4 (b) If the agency is not governed by a public body, the agency
+5 shall within [30] 60 days either deny the petition in writing, stating
+6 its reasons, or initiate regulation-making proceedings.
+7 2. Any regulation of any agency is subject to amendment or
+8 suspension by the Governor pursuant to the provisions of
+9 NRS 416.060.
+10 Sec. 5. NRS 233B.121 is hereby amended to read as follows:
+11 233B.121 1. In a contested case, all parties must be afforded
+12 an opportunity for hearing after reasonable notice.
+13 2. The notice must include:
+14 (a) A statement of the time, place and nature of the hearing.
+15 (b) A statement of the legal authority and jurisdiction under
+16 which the hearing is to be held.
+17 (c) A reference to the particular sections of the statutes and
+18 regulations involved.
+19 (d) A short and plain statement of the matters asserted. If the
+20 agency or other party is unable to state the matters in detail at the
+21 time the notice is served, the initial notice may be limited to a
+22 statement of the issues involved. Thereafter, upon application, a
+23 more definite and detailed statement must be furnished.
+24 3. Any party is entitled to be represented by counsel.
+25 4. Opportunity must be afforded all parties to respond and
+26 present evidence and argument on all issues involved. An agency
+27 may by regulation authorize the payment of fees and reimbursement
+28 for mileage to witnesses in the same amounts and under the same
+29 conditions as for witnesses in the courts of this state.
+30 5. Unless precluded by law, informal disposition may be made
+31 of any contested case by stipulation, agreed settlement, consent
+32 order or default. If an informal disposition is made, the parties may
+33 waive the requirement for findings of fact and conclusions of law.
+34 6. The voluntary surrender of a license in a contested case shall
+35 be deemed to constitute disciplinary action against the licensee.
+36 7. The record in a contested case must include:
+37 (a) All pleadings, motions and intermediate rulings.
+38 (b) Evidence received or considered.
+39 (c) A statement of matters officially noticed.
+40 (d) Questions and offers of proof and objections, and rulings
+41 thereon.
+42 (e) Proposed findings and exceptions.
+43 (f) Any decision, opinion or report by the hearing officer or
+44 governing body of the agency presiding at the hearing.
+-
+*AB46*
+
+– 6 –
+1 8. Oral proceedings, or any part thereof, must be transcribed on
+2 request of any party. The party making the request shall pay all the
+3 costs for the transcription.
+4 9. Findings of fact must be based exclusively on a
+5 preponderance of the evidence and on matters officially noticed.
+6 Sec. 6. NRS 233B.122 is hereby amended to read as follows:
+7 233B.122 1. No agency member who acts as an investigator
+8 or prosecutor in any contested case may take any part in the
+9 adjudication of such case.
+10 2. If [an officer] a member of the governing body of an agency
+11 [disqualifies] recuses himself or herself [or is disqualified from
+12 participating in the adjudication of any contested case in which a
+13 decision will be rendered which is subject to judicial review, the
+14 officer] pursuant to subsection 1 or NRS 233B.127 or 281A.420,
+15 the quorum of the governing body of the agency shall be reduced
+16 as though the member who recused himself or herself was not a
+17 member of the governing body of the agency.
+18 3. If the quorum of the governing body of the agency is
+19 reduced to less than three members, the Chair of the governing
+20 body of the agency or his or her designee, shall send [within 3
+21 working days after the disqualification a] written notice [of it] to the
+22 authority which appointed [him or her] the members who were
+23 recused to the agency. The appointing authority shall within [5] 15
+24 working days after receiving the notice appoint a person to serve in
+25 the place of the [disqualified officer] recused member only for the
+26 purpose of participating in the adjudication of the contested case.
+27 The appointing authority shall appoint as many persons as
+28 necessary to ensure that the quorum of the governing body of the
+29 agency is at least three members.
+30 [3. The]
+31 4. Each person appointed under subsection [2] 3 shall have the
+32 same qualifications required by law of the [officer] member of the
+33 governing body of the agency whom the person replaces , or
+34 substantially similar qualifications, as determined by the
+35 appointing authority, and is entitled to the same immunities, salary
+36 and per diem and travel expenses allowed to [that officer.] a
+37 member of the governing body of the agency.
+38 5. For the purposes of this section, the provisions of NRS
+39 281A.420 apply to an agency member in the same manner as if the
+40 agency member were a public officer.
+41 Sec. 7. NRS 233B.124 is hereby amended to read as follows:
+42 233B.124 Where, in the continuation of a contested case [,] or
+43 before the final decision in a contested case is rendered, a
+44 [majority] member of the [officials] governing body of the agency
+45 [who are] that is authorized to render the final decision [have] has
+-
+*AB46*
+
+– 7 –
+1 not heard the case or read the record [, the decision, if adverse to a
+2 party to the proceeding other than the agency itself, shall not be
+3 made until a proposal for decision is served upon the parties, and an
+4 opportunity is afforded to each party adversely affected to file,
+5 within 20 days, exceptions and present briefs and oral argument to
+6 the officials who are to render the decision. The proposal for
+7 decision shall contain a statement of the reasons therefor and of each
+8 issue of fact or law necessary to the proposed decision, prepared by
+9 the person who conducted the hearing or one who has read the
+10 record. The parties by written stipulation may waive compliance
+11 with this section.] of previous proceedings in the case, the member
+12 shall not participate in the continuation of the contested case and
+13 the final decision may not be rendered until the member has read
+14 the record and reviewed any exhibits and evidence admitted in the
+15 previous proceedings of the case.
+16 Sec. 8. NRS 233B.126 is hereby amended to read as follows:
+17 233B.126 1. Unless required for the disposition of ex parte
+18 matters authorized by law, members or employees of an agency
+19 assigned to render a decision or to make findings of fact and
+20 conclusions of law in a contested case shall not communicate,
+21 directly or indirectly, in connection with any issue of fact, with any
+22 person or party, nor, in connection with any issue of law, with any
+23 party or the party’s representative, except upon notice and
+24 opportunity to all parties to participate. An agency member may,
+25 subject to the provisions of NRS 233B.123:
+26 [1.] (a) Communicate with other members of the agency.
+27 [2.] (b) Have the aid and advice of one or more personal
+28 assistants.
+29 2. A public body may restrict public comment at a meeting of
+30 the public body if the public comment concerns an issue of fact or
+31 law in a contested case that is before the public body for
+32 adjudication. A public body shall not impose such a restriction on
+33 public comment after the public body has reached a final decision
+34 on the contested case and any pending judicial proceedings
+35 concerning the contested case have concluded.
+36 Sec. 9. NRS 233B.127 is hereby amended to read as follows:
+37 233B.127 1. [The provisions of NRS 233B.121 to 233B.150,
+38 inclusive, do not apply to the grant, denial or renewal of a license
+39 unless notice and opportunity for hearing are required by law to be
+40 provided to the applicant before the grant, denial or renewal of the
+41 license.
+42 2.] When a licensee has made timely and sufficient application
+43 for the renewal of a license , [or for a new license with reference to
+44 any activity of a continuing nature,] the existing license does not
+45 expire until the application for renewal has been finally determined
+-
+*AB46*
+
+– 8 –
+1 by the agency and, in case the application for renewal is denied or
+2 the terms of the new license issued pursuant to the application for
+3 renewal limited, until the last day for seeking review of the agency
+4 order denying the application for renewal or limiting the terms of
+5 the new license or a later date fixed by order of the reviewing court.
+6 [3.] 2. No revocation [,] or suspension [, annulment or
+7 withdrawal] of any license is lawful unless, before the institution of
+8 agency proceedings, the agency gave notice by certified mail to the
+9 licensee of facts or conduct which warrant the intended action, and
+10 the licensee was given an opportunity to show compliance with all
+11 lawful requirements for the retention of the license. If the agency
+12 finds that public health, safety or welfare imperatively require
+13 emergency action, and incorporates a finding to that effect in its
+14 order, summary suspension of a license may be ordered pending
+15 proceedings for revocation or other action. An agency’s order of
+16 summary suspension may be issued by the agency or by the Chair of
+17 the governing body of the agency. If the order of summary
+18 suspension is issued by the Chair of the governing body of the
+19 agency, the Chair shall not participate in any further proceedings of
+20 the agency relating to that order [.] or any further adjudication of
+21 the contested case. Proceedings relating to the order of summary
+22 suspension must be instituted and determined within 45 days after
+23 the date of the order unless the agency and the licensee mutually
+24 agree in writing to a longer period.
+25 Sec. 10. NRS 233B.130 is hereby amended to read as follows:
+26 233B.130 1. Any party who is:
+27 (a) Identified as a party of record by an agency in an
+28 administrative proceeding; and
+29 (b) Aggrieved by a final decision in a contested case,
+30  is entitled to judicial review of the decision. Where appeal is
+31 provided within an agency, only the decision at the highest level
+32 is reviewable unless a decision made at a lower level in the agency
+33 is made final by statute. Any preliminary, procedural or intermediate
+34 act or ruling by an agency in a contested case is reviewable if review
+35 of the final decision of the agency would not provide an adequate
+36 remedy.
+37 2. Petitions for judicial review must:
+38 (a) Name as respondents the agency that rendered the final
+39 decision and all parties of record to the administrative proceeding;
+40 (b) Be instituted by filing a petition in the district court in and
+41 for Carson City, in and for the county in which the aggrieved party
+42 resides or in and for the county where the agency proceeding
+43 occurred;
+44 (c) Be served in accordance with Rule 5 of the Nevada Rules
+45 of Civil Procedure upon:
+-
+*AB46*
+
+– 9 –
+1 (1) The Attorney General, or a person designated by the
+2 Attorney General, at the Office of the Attorney General in Carson
+3 City; and
+4 (2) The person serving in the office of administrative head of
+5 the named agency; and
+6 (d) Be filed within 30 days after service of the final decision of
+7 the agency.
+8  Cross-petitions for judicial review must be filed within 10 days
+9 after service of a petition for judicial review.
+10 3. The agency and any party desiring to participate in the
+11 judicial review must file a statement of intent to participate in the
+12 petition for judicial review and serve the statement upon the agency
+13 and every party within 20 days after service of the petition.
+14 4. A petition for rehearing or reconsideration must be filed
+15 within 15 days after the date of service of the final decision. An
+16 order granting or denying the petition must be served on all parties
+17 at least 5 days before the expiration of the time for filing the petition
+18 for judicial review. If the petition is granted, the subsequent order
+19 shall be deemed the final order for the purpose of judicial review.
+20 5. The petition for judicial review and any cross-petitions for
+21 judicial review must be served upon the agency , the Attorney
+22 General, or a person designated by the Attorney General, and
+23 every party within 45 days after the filing of the petition, unless,
+24 upon a showing of good cause, the district court extends the time for
+25 such service. If the proceeding involves a petition for judicial review
+26 or cross-petition for judicial review of a final decision of the State
+27 Contractors’ Board, the district court may, on its own motion or the
+28 motion of a party, dismiss from the proceeding any agency or
+29 person who:
+30 (a) Is named as a party in the petition for judicial review or
+31 cross-petition for judicial review; and
+32 (b) Was not a party to the administrative proceeding for which
+33 the petition for judicial review or cross-petition for judicial review
+34 was filed.
+35 6. The provisions of this chapter are the exclusive means of
+36 judicial review of, or judicial action concerning, a final decision in a
+37 contested case involving an agency to which this chapter applies.
+38 Sec. 11. NRS 233B.133 is hereby amended to read as follows:
+39 233B.133 1. A petitioner or cross-petitioner who is seeking
+40 judicial review must serve and file a memorandum of points and
+41 authorities within 40 days after [the agency gives written notice to
+42 the parties that the record of the proceeding under review has been
+43 filed with the court.] :
+-
+*AB46*
+
+– 10 –
+1 (a) The party who filed the petition for judicial review
+2 transmitted the transcript of the evidence pursuant to paragraph
+3 (a) of subsection 1 of NRS 233B.131; or
+4 (b) The agency that rendered the decision transmitted the
+5 remainder of the record of the proceeding pursuant to paragraph
+6 (b) of subsection 1 of NRS 233B.131,
+7  whichever is later.
+8 2. The respondent or cross-petitioner shall serve and file a
+9 reply memorandum of points and authorities within 30 days after
+10 service of the memorandum of points and authorities.
+11 3. The petitioner or cross-petitioner may serve and file reply
+12 memoranda of points and authorities within 30 days after service of
+13 the reply memorandum.
+14 4. Within 7 days after the expiration of the time within which
+15 the petitioner is required to reply, any party may request a hearing.
+16 Unless a request for hearing has been filed, the matter shall be
+17 deemed submitted.
+18 5. All memoranda of points and authorities filed in proceedings
+19 involving petitions for judicial review must be in the form provided
+20 for appellate briefs in Rule 28 of the Nevada Rules of Appellate
+21 Procedure.
+22 6. The court, for good cause, may extend the times allowed in
+23 this section for filing memoranda.
+24 Sec. 12. NRS 622.210 is hereby amended to read as follows:
+25 622.210 [Except as otherwise provided in NRS 622.220, a] A
+26 regulatory body may not employ a person who is an active or
+27 inactive licensee of the regulatory body or whose immediate
+28 relative is [a] an active or inactive licensee of the regulatory body,
+29 unless the regulatory body implements policies and procedures to
+30 prevent the person who is employed by the regulatory body from
+31 participating in any activities that are directly related to the person
+32 or the licensee [.] , as applicable.
+33 Sec. 13. NRS 622.220 is hereby amended to read as follows:
+34 622.220 If a regulatory body employs a person as an executive
+35 director or executive secretary or in a position with powers and
+36 duties similar to those of an executive director or executive
+37 secretary, the person:
+38 1. Must possess a level of education or experience, or a
+39 combination of both, to qualify the person to perform the
+40 administrative and managerial tasks required of the position;
+41 2. Must be a resident of this State; and
+42 3. Must not be employed by another regulatory body as an
+43 executive director or executive secretary or in a position with
+44 powers and duties similar to those of an executive director or
+45 executive secretary . [; and
+-
+*AB46*
+
+– 11 –
+1 4. Must not be the immediate relative of:
+2 (a) A member or employee of the regulatory body; or
+3 (b) A licensee of the regulatory body.]
+4 Sec. 14. NRS 622.320 is hereby amended to read as follows:
+5 622.320 1. The provisions of chapter 241 of NRS requiring a
+6 meeting to be noticed and open to members of the public do not
+7 apply to proceedings relating to an investigation conducted to
+8 determine whether to proceed with disciplinary action against a
+9 licensee . [, unless the licensee requests that the proceedings be
+10 conducted pursuant to those provisions.]
+11 2. If the regulatory body decides to proceed with disciplinary
+12 action against the licensee, all proceedings that are conducted after
+13 that decision and are related to that disciplinary action are subject to
+14 the provisions of chapter 241 of NRS.
+15 Sec. 15. NRS 622.400 is hereby amended to read as follows:
+16 622.400 1. Except as otherwise provided in this section, a
+17 regulatory body may recover from a person reasonable attorney’s
+18 fees and costs that are incurred by the regulatory body as part of its
+19 investigative, administrative and disciplinary proceedings against
+20 the person if the regulatory body:
+21 (a) Enters a final order in which it finds that the person has
+22 violated any provision of this title which the regulatory body has the
+23 authority to enforce, any regulation adopted pursuant thereto or any
+24 order of the regulatory body; or
+25 (b) Enters into a consent or settlement agreement in which the
+26 regulatory body finds or the person admits or does not contest that
+27 the person has violated any provision of this title which the
+28 regulatory body has the authority to enforce, any regulation adopted
+29 pursuant thereto or any order of the regulatory body.
+30 2. A regulatory body may not recover any attorney’s fees and
+31 costs pursuant to subsection 1 from a person who was subject to an
+32 investigative, administrative or disciplinary proceeding of the
+33 regulatory body unless the regulatory body submits an itemized
+34 statement of the fees and costs to the person.
+35 3. The standard of review for an appeal of an award of
+36 attorney’s fees and costs is an abuse of discretion standard.
+37 4. As used in this section, “costs” means:
+38 (a) Costs of an investigation.
+39 (b) Costs for photocopies, facsimiles, long distance telephone
+40 calls and postage and delivery.
+41 (c) Fees for hearing officers and court reporters at any
+42 depositions or hearings.
+43 (d) Fees for expert witnesses and other witnesses at any
+44 depositions or hearings.
+-
+*AB46*
+
+– 12 –
+1 (e) Fees for necessary interpreters at any depositions or
+2 hearings.
+3 (f) Fees for service and delivery of process and subpoenas.
+4 (g) Expenses for research, including, without limitation,
+5 reasonable and necessary expenses for computerized services for
+6 legal research.
+7 Sec. 16. NRS 622A.020 is hereby amended to read as follows:
+8 622A.020 [1.] “Contested case” and “case” have the meaning
+9 ascribed to “contested case” in NRS 233B.032.
+10 [2. A final decision of a regulatory body approving or denying
+11 an application for issuance or renewal of a license is not a contested
+12 case for the purposes of this chapter.]
+13 Sec. 17. NRS 622A.300 is hereby amended to read as follows:
+14 622A.300 1. To initiate the prosecution of a contested case,
+15 the prosecutor shall file a charging document with the regulatory
+16 body and serve the licensee with the charging document.
+17 2. The regulatory body shall determine whether the case will be
+18 heard by the regulatory body or a hearing panel or officer.
+19 3. The regulatory body or hearing panel or officer shall provide
+20 the licensee with written notice of the case pursuant to NRS
+21 233B.121 . [and 241.0333.] Such notice must be:
+22 (a) Delivered personally to the licensee at least 21 calendar
+23 days before the hearing; or
+24 (b) Sent by certified mail to the last known address of the
+25 licensee at least 30 calendar days before the hearing.
+26 4. If the case is heard by a hearing panel or officer, the hearing
+27 panel or officer shall follow the procedures established by this
+28 chapter and any other applicable statutory and regulatory provisions
+29 governing the case. The hearing panel or officer shall prepare
+30 written findings and recommendations and serve the findings and
+31 recommendations on the parties and the regulatory body for its
+32 review.
+33 5. The findings and recommendations of the hearing panel or
+34 officer do not become final unless they are approved by the
+35 regulatory body after review. In reviewing the findings and
+36 recommendations of the hearing panel or officer, the regulatory
+37 body may:
+38 (a) Approve the findings and recommendations, with or without
+39 modification;
+40 (b) Reject the findings and recommendations and remand the
+41 case to the hearing panel or officer;
+42 (c) Reject the findings and recommendations and order a hearing
+43 de novo before the regulatory body; or
+44 (d) Take any other action that the regulatory body deems
+45 appropriate to resolve the case.
+-
+*AB46*
+
+– 13 –
+1 6. If the case is heard by the regulatory body, the regulatory
+2 body shall follow the procedures established by this chapter and any
+3 other applicable statutory and regulatory provisions governing the
+4 case.
+5 7. The regulatory body or the hearing panel or officer, with the
+6 approval of the regulatory body, may consolidate two or more cases
+7 if it appears that the cases involve common issues of law or fact and
+8 the interests of the parties will not be prejudiced by the
+9 consolidation.
+10 Sec. 18. NRS 622A.340 is hereby amended to read as follows:
+11 622A.340 1. A party shall not communicate either directly or
+12 indirectly with any member of the regulatory body, any member of
+13 the hearing panel or the hearing officer about any issue of fact or
+14 law related to the case unless the communication:
+15 [1.] (a) Is part of a pleading, motion or other document that is
+16 properly filed and served on all parties; or
+17 [2.] (b) Occurs while all parties are present or occurs during a
+18 meeting or hearing for which all parties have been given proper
+19 notice, whether or not all parties are present at that meeting or
+20 hearing.
+21 2. A regulatory body may restrict public comment at a
+22 meeting of the regulatory body if the public comment concerns an
+23 issue of fact or law in a contested case that is before the regulatory
+24 body for adjudication. A regulatory body shall not impose such a
+25 restriction on public comment once the regulatory body has
+26 reached a final decision on the contested case and any pending
+27 judicial proceedings concerning the contested case have
+28 concluded.
+29 Sec. 19. NRS 630.326 is hereby amended to read as follows:
+30 630.326 1. If an investigation by the Board regarding a
+31 physician, genetic counselor, perfusionist, physician assistant,
+32 anesthesiologist assistant or practitioner of respiratory care
+33 reasonably determines that the health, safety or welfare of the public
+34 or any patient served by the licensee is at risk of imminent or
+35 continued harm, the Board may:
+36 (a) Summarily restrict the practice of the licensee, including,
+37 without limitation, restricting or suspending the ability of the
+38 licensee to prescribe and dispense controlled substances, practice in
+39 a specialty area, perform specific tasks or procedures or treat a
+40 specific population of patients pending the conclusion of a hearing
+41 to consider a formal charging document filed against the licensee; or
+42 (b) In accordance with subsection [3] 2 of NRS 233B.127,
+43 summarily suspend the license of the licensee pending the
+44 conclusion of a hearing to consider a formal charging document
+45 against the licensee. The order of summary suspension may be
+-
+*AB46*
+
+– 14 –
+1 issued only by the Board or an investigative committee of the
+2 Board.
+3 2. If the Board or an investigative committee of the Board
+4 issues an order summarily suspending the license of a licensee or
+5 restricting the practice of a licensee pursuant to subsection 1 and the
+6 Board requires the licensee to submit to a mental or physical
+7 examination or an examination testing his or her competence to
+8 practice, the examination must be conducted and the results
+9 obtained not later than 30 days after the order is issued.
+10 Sec. 20. NRS 645B.720 is hereby amended to read as follows:
+11 645B.720 Before conducting a hearing, the Commissioner
+12 may, to the fullest extent permitted by the Constitution of the United
+13 States and the Constitution of this State:
+14 1. Order a summary suspension of a license pursuant to
+15 subsection [3] 2 of NRS 233B.127; and
+16 2. Take any other action against a licensee or other person that
+17 is necessary to protect the health, safety or welfare of the public.
+H
+-
+*AB46*

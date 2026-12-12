@@ -1,0 +1,1918 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 5
+SENATE BILL NO. 5–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE DIVISION OF STATE LIBRARY,
+ARCHIVES AND PUBLIC RECORDS OF THE
+DEPARTMENT OF ADMINISTRATION)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises the name of the Division of State Library,
+Archives and Public Records of the Department of
+Administration. (BDR 18-113)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the Division of State Library, Archives and
+Public Records; renaming the Division of State Library,
+Archives and Public Records of the Department of
+Administration to the Division of State Library and
+Archives; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law creates the Division of State Library, Archives and Public Records
+2 of the Department of Administration. (NRS 232.213) Section 1 of this bill revises
+3 the name of the Division of State Library, Archives and Public Records to the
+4 Division of State Library and Archives. Sections 2-83 of this bill make conforming
+5 changes to reflect the change in name.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 232.213 is hereby amended to read as follows:
+2 232.213 1. The Department of Administration is hereby
+3 created.
+4 2. The Department consists of a Director and the following:
+-
+*SB5*
+
+– 2 –
+1 (a) Risk Management Division.
+2 (b) Hearings Division, which consists of hearing officers,
+3 compensation officers and appeals officers.
+4 (c) State Public Works Division.
+5 (d) Purchasing Division.
+6 (e) Administrative Services Division.
+7 (f) Division of Human Resource Management.
+8 (g) Division of State Library [,] and Archives . [and Public
+9 Records.]
+10 (h) Fleet Services Division.
+11 (i) Public Employees’ Deferred Compensation Program.
+12 (j) Mail Services Division.
+13 Sec. 2. NRS 232.215 is hereby amended to read as follows:
+14 232.215 The Director:
+15 1. Shall appoint an Administrator of the:
+16 (a) Risk Management Division;
+17 (b) State Public Works Division;
+18 (c) Purchasing Division;
+19 (d) Administrative Services Division;
+20 (e) Division of Human Resource Management;
+21 (f) Division of State Library [,] and Archives ; [and Public
+22 Records;]
+23 (g) Fleet Services Division; and
+24 (h) Mail Services Division.
+25 2. Shall, with the concurrence of the Governor and the
+26 Committee to Administer the Public Employees’ Deferred
+27 Compensation Program, appoint the Executive Officer of the Public
+28 Employees’ Deferred Compensation Program.
+29 3. Shall serve as Chief of the Hearings Division and shall
+30 appoint the hearing officers and compensation officers. The Director
+31 may designate one of the appeals officers in the Division to
+32 supervise the administrative, technical and procedural activities of
+33 the Division.
+34 4. Is responsible for the administration, through the divisions
+35 of the Department, of the provisions of chapters 233F, 242 and 284
+36 of NRS, NRS 287.250 to 287.370, inclusive, and chapters 331, 333,
+37 336, 338, 341 and 378 of NRS and all other provisions of law
+38 relating to the functions of the divisions of the Department.
+39 5. Is responsible for the administration of the laws of this State
+40 relating to the negotiation and procurement of medical services and
+41 other benefits for state agencies.
+42 6. Has such other powers and duties as are provided by law.
+43 Sec. 3. NRS 232.2165 is hereby amended to read as follows:
+44 232.2165 1. The Administrator of:
+45 (a) The State Public Works Division;
+-
+*SB5*
+
+– 3 –
+1 (b) The Purchasing Division;
+2 (c) The Administrative Services Division;
+3 (d) The Division of Human Resource Management;
+4 (e) The Division of State Library [,] and Archives ; [and Public
+5 Records;]
+6 (f) The Fleet Services Division; and
+7 (g) The Mail Services Division,
+8  of the Department serves at the pleasure of the Director and is in
+9 the unclassified service of the State.
+10 2. The Executive Officer of the Public Employees’ Deferred
+11 Compensation Program appointed pursuant to NRS 232.215 is in the
+12 unclassified service of the State and serves at the pleasure of the
+13 Director, except that he or she may be removed by a majority vote
+14 of the Committee to Administer the Public Employees’ Deferred
+15 Compensation Program.
+16 Sec. 4. NRS 232.217 is hereby amended to read as follows:
+17 232.217 Unless federal law or regulation otherwise requires,
+18 the Administrator of the:
+19 1. State Public Works Division;
+20 2. Purchasing Division;
+21 3. Division of Human Resource Management;
+22 4. Division of State Library [,] and Archives ; [and Public
+23 Records;] and
+24 5. Fleet Services Division,
+25  may appoint a Deputy and a Chief Assistant in the unclassified
+26 service of the State, who shall not engage in any other gainful
+27 employment or occupation except as otherwise provided in
+28 NRS 284.143.
+29 Sec. 5. NRS 232.219 is hereby amended to read as follows:
+30 232.219 1. The Department of Administration’s Operating
+31 Fund for Administrative Services is hereby created as an internal
+32 service fund.
+33 2. The operating budget of each of the following entities must
+34 include an amount representing that entity’s share of the operating
+35 costs of the central accounting function of the Department:
+36 (a) State Public Works Division;
+37 (b) Purchasing Division;
+38 (c) Hearings Division;
+39 (d) Risk Management Division;
+40 (e) Division of Human Resource Management;
+41 (f) Division of State Library [,] and Archives ; [and Public
+42 Records;]
+43 (g) Fleet Services Division;
+44 (h) Public Employees’ Deferred Compensation Program; and
+45 (i) Mail Services Division.
+-
+*SB5*
+
+– 4 –
+1 3. All money received for the central accounting services of the
+2 Department must be deposited in the State Treasury for credit to the
+3 Operating Fund.
+4 4. All expenses of the central accounting function of the
+5 Department must be paid from the Fund as other claims against the
+6 State are paid.
+7 Sec. 6. NRS 233B.040 is hereby amended to read as follows:
+8 233B.040 1. To the extent authorized by the statutes
+9 applicable to it, each agency may adopt reasonable regulations to aid
+10 it in carrying out the functions assigned to it by law and shall adopt
+11 such regulations as are necessary to the proper execution of those
+12 functions. If adopted and filed in accordance with the provisions of
+13 this chapter, the following regulations have the force of law and
+14 must be enforced by all peace officers:
+15 (a) The Nevada Administrative Code; and
+16 (b) Temporary and emergency regulations.
+17  In every instance, the power to adopt regulations to carry out a
+18 particular function is limited by the terms of the grant of authority
+19 pursuant to which the function was assigned.
+20 2. Every regulation adopted by an agency must include:
+21 (a) A citation of the authority pursuant to which it, or any part of
+22 it, was adopted; and
+23 (b) The address of the agency and, to the extent not elsewhere
+24 provided in the regulation, a brief explanation of the procedures for
+25 obtaining clarification of the regulation or relief from the strict
+26 application of any of its terms, if the agency is authorized by a
+27 specific statute to grant such relief, or otherwise dealing with the
+28 agency in connection with the regulation.
+29 3. An agency may adopt by reference in a regulation material
+30 published by another authority in book or pamphlet form if:
+31 (a) It files one copy of the publication with the Secretary of
+32 State and one copy with the State Library [,] and Archives [and
+33 Public Records] Administrator, and makes at least one copy
+34 available for public inspection with its regulations; and
+35 (b) The reference discloses the source and price for purchase of
+36 the publication.
+37  An agency shall not attempt to incorporate any other material in a
+38 regulation by reference.
+39 4. An agency shall adopt a proposed regulation not later than 2
+40 years after the date on which the proposed regulation is submitted to
+41 the Legislative Counsel pursuant to subsection 1 of NRS 233B.063.
+42 If an agency does not adopt a proposed regulation within the time
+43 prescribed by this subsection, the executive head of the agency shall
+44 appear personally before the Legislative Commission and explain
+45 why the proposed regulation has not been adopted.
+-
+*SB5*
+
+– 5 –
+1 Sec. 7. NRS 233B.0607 is hereby amended to read as follows:
+2 233B.0607 1. The agency shall at the time of giving the
+3 notice of intent to act upon a regulation required pursuant to
+4 NRS 233B.060:
+5 (a) Deposit one copy of the notice and text of the proposed
+6 regulation with the State Library [,] and Archives [and Public
+7 Records] Administrator;
+8 (b) Keep at least one copy of the notice and text available in
+9 each of its offices from the date of the notice to the date of the
+10 hearing, for inspection and copying by the public; and
+11 (c) Post a copy of the notice and text of the proposed regulation
+12 on the Internet website of the agency.
+13 2. The agency shall provide in print or an electronic format a
+14 copy of the notice of intent to act upon a regulation required
+15 pursuant to NRS 233B.060 and the text of the proposed regulation
+16 to any person who requests a copy from the agency.
+17 3. The text of the proposed regulation so disseminated must
+18 include the entire text of any section of the Nevada Administrative
+19 Code which is proposed for amendment or repeal.
+20 4. After the final version of an adopted regulation is received,
+21 each librarian may discard the deposited copy of the text of the
+22 proposed regulation.
+23 Sec. 8. NRS 233B.065 is hereby amended to read as follows:
+24 233B.065 1. The Legislative Counsel shall prescribe the
+25 numbering, page size, style and typography of the Nevada
+26 Administrative Code. For convenience of reproduction in the
+27 Nevada Administrative Code, the Legislative Counsel may prescribe
+28 the same matters in original agency regulations.
+29 2. The Legislative Counsel shall cause to be included in the
+30 Nevada Administrative Code the:
+31 (a) Date on which an agency last completed a review of its
+32 regulations pursuant to paragraph (e) of subsection 1 of NRS
+33 233B.050; and
+34 (b) Citation of authority pursuant to which the agency adopted
+35 each section of a permanent regulation.
+36 3. The Legislative Counsel shall prepare or cause the State
+37 Printer to prepare such sets of the Nevada Administrative Code and
+38 of supplementary pages as are required from time to time. A set
+39 must be provided to and kept respectively:
+40 (a) By the Secretary of State as the master copy;
+41 (b) By the State Library [,] and Archives [and Public Records]
+42 Administrator for public use;
+43 (c) By the Attorney General for his or her use and that of the
+44 Executive Department; and
+-
+*SB5*
+
+– 6 –
+1 (d) By the Legislative Counsel for his or her use and that of the
+2 Legislature.
+3  The Legislative Commission may direct the preparation of
+4 additional sets or pages, or both, and specify the places where those
+5 sets or parts of sets are to be kept and the uses to be made of them.
+6 4. The Legislative Counsel shall, without charge, provide:
+7 (a) A complete set of the Nevada Administrative Code, upon
+8 request, to each person who is on July 1, 1985, or who becomes
+9 after that date a member of the Legislature; and
+10 (b) To each Legislator who has so acquired the Nevada
+11 Administrative Code, the replacement or supplementary pages
+12 which are issued during the Legislator’s term of office.
+13 5. Each agency shall reimburse the Legislative Counsel Bureau
+14 and the State Printing Office for their respective costs in preparing
+15 and keeping current that agency’s portion of the Nevada
+16 Administrative Code in the number of copies required for official
+17 and public use. If additional sets or pages are sold, the Legislative
+18 Commission shall set sale prices sufficient to recover at least the
+19 cost of production and distribution of the additional sets or pages.
+20 Sec. 9. NRS 233B.0653 is hereby amended to read as follows:
+21 233B.0653 1. The Legislative Counsel shall prepare and
+22 publish or cause to be prepared and published a Register of
+23 Administrative Regulations. The Register must include the
+24 following information regarding each permanent regulation adopted
+25 by an agency:
+26 (a) The proposed and adopted text of the regulation and any
+27 revised version of the regulation;
+28 (b) The notice of intent to act upon the regulation set forth in
+29 NRS 233B.0603;
+30 (c) The written notice of adoption of the regulation required
+31 pursuant to NRS 233B.064;
+32 (d) The informational statement required pursuant to NRS
+33 233B.066; and
+34 (e) The effective date of the regulation, as determined pursuant
+35 to NRS 233B.070.
+36  In carrying out the duties set forth in this subsection, the
+37 Legislative Counsel may use the services of the State Printing
+38 Office.
+39 2. The Legislative Counsel shall publish the Register not less
+40 than 10 times per year but not more than once every 2 weeks.
+41 3. The Register must be provided to and maintained by:
+42 (a) The Secretary of State;
+43 (b) The Attorney General;
+44 (c) The Supreme Court Law Library;
+45 (d) The State Library [,] and Archives ; [and Public Records;]
+-
+*SB5*
+
+– 7 –
+1 (e) Each county clerk;
+2 (f) Each county library; and
+3 (g) The Legislative Counsel Bureau.
+4 4. The Legislative Counsel may sell an additional copy of the
+5 Register to any person or governmental entity that requests a copy,
+6 at a price which does not exceed the cost of publishing the
+7 additional copy.
+8 5. The Legislative Counsel is immune from civil liability
+9 which may result from failure to include any information in the
+10 Register.
+11 Sec. 10. NRS 233B.070 is hereby amended to read as follows:
+12 233B.070 1. A permanent regulation becomes effective when
+13 the Legislative Counsel files with the Secretary of State the original
+14 of the final draft or revision of a regulation, except as otherwise
+15 provided in NRS 293.247 or where a later date is specified in the
+16 regulation.
+17 2. Except as otherwise provided in NRS 233B.0633, an agency
+18 that has adopted a temporary regulation may not file the temporary
+19 regulation with the Secretary of State until 35 days after the date on
+20 which the temporary regulation was adopted by the agency. A
+21 temporary regulation becomes effective when the agency files with
+22 the Secretary of State the original of the final draft or revision of the
+23 regulation, together with the informational statement prepared
+24 pursuant to NRS 233B.066. The agency shall also file a copy of the
+25 temporary regulation with the Legislative Counsel, together with the
+26 informational statement prepared pursuant to NRS 233B.066.
+27 3. An emergency regulation becomes effective when the
+28 agency files with the Secretary of State the original of the final draft
+29 or revision of an emergency regulation, together with the
+30 informational statement prepared pursuant to NRS 233B.066. The
+31 agency shall also file a copy of the emergency regulation with the
+32 Legislative Counsel, together with the informational statement
+33 prepared pursuant to NRS 233B.066.
+34 4. The Secretary of State shall maintain the original of the final
+35 draft or revision of each regulation in a permanent file to be used
+36 only for the preparation of official copies.
+37 5. The Secretary of State shall file, with the original of each
+38 agency’s rules of practice, the current statement of the agency
+39 concerning the date and results of its most recent review of those
+40 rules.
+41 6. Immediately after each permanent or temporary regulation is
+42 filed, the agency shall deliver one copy of the final draft or revision,
+43 bearing the stamp of the Secretary of State indicating that it has
+44 been filed, including material adopted by reference which is not
+45 already filed with the State Library [,] and Archives [and Public
+-
+*SB5*
+
+– 8 –
+1 Records] Administrator, to the State Library [,] and Archives [and
+2 Public Records] Administrator for use by the public.
+3 7. Each agency shall furnish a copy of all or part of that part of
+4 the Nevada Administrative Code which contains its regulations, to
+5 any person who requests a copy, and may charge a reasonable fee
+6 for the copy based on the cost of reproduction if it does not have
+7 money appropriated or authorized for that purpose.
+8 8. An agency which publishes any regulations included in the
+9 Nevada Administrative Code shall use the exact text of the
+10 regulation as it appears in the Nevada Administrative Code,
+11 including the leadlines and numbers of the sections. Any other
+12 material which an agency includes in a publication with its
+13 regulations must be presented in a form which clearly distinguishes
+14 that material from the regulations.
+15 Sec. 11. NRS 218A.350 is hereby amended to read as follows:
+16 218A.350 1. The Nevada Legislature Oral History Program
+17 is hereby established, to be administered by the Research Division.
+18 2. Within the limits of money available, the Research Division
+19 shall cause the conduct and preservation of oral histories of current
+20 and former Legislators.
+21 3. The Research Division shall:
+22 (a) Prepare a plan setting forth any oral histories proposed to be
+23 conducted during a biennium and submit the plan to the Legislative
+24 Commission for its approval.
+25 (b) With the approval of the Legislative Commission, adopt
+26 procedures for the conduct and preservation of the oral histories and
+27 any related materials, including, without limitation, books, papers,
+28 documents, records, photographs and recordings.
+29 (c) With the approval of the Legislative Commission, adopt
+30 policies:
+31 (1) Governing the acceptance by the Research Division of
+32 oral histories of current and former Legislators and any related
+33 materials submitted by any person or public or private entity. Such
+34 policies must include, without limitation, policies relating to the
+35 format for submitting, and the standards for the acceptance of, such
+36 an oral history and any related materials.
+37 (2) Governing the release to the public of oral histories
+38 conducted or accepted pursuant to this section and any related
+39 materials.
+40 (3) Governing the transfer of oral histories conducted or
+41 accepted pursuant to this section and any related materials to the
+42 Division of State Library [,] and Archives [and Public Records] of
+43 the Department of Administration pursuant to subsection 6.
+44 (4) Necessary to carry out the Program.
+-
+*SB5*
+
+– 9 –
+1 4. The Director may accept any gifts, grants or donations for
+2 the support of the Program. All money received for the Program
+3 pursuant to this subsection must be credited to the Legislative Fund.
+4 The Legislative Counsel Bureau shall maintain separate accounting
+5 records for the receipt and expenditure of that money.
+6 5. An oral history conducted or accepted for the Program
+7 pursuant to this section and any related materials are confidential
+8 and may only be released to the public pursuant to the policy
+9 adopted pursuant to subsection 3.
+10 6. The Research Division may transfer an oral history
+11 conducted or accepted for the Program pursuant to this section and
+12 any related materials to the Division of State Library [,] and
+13 Archives [and Public Records] of the Department of Administration
+14 for preservation.
+15 7. On or before September 1 of each even-numbered year, for
+16 the biennium ending June 30 of such year, the Research Division
+17 shall submit a report to the Legislative Commission concerning the
+18 activities of the Program during that biennium.
+19 Sec. 12. NRS 218D.915 is hereby amended to read as follows:
+20 218D.915 1. The following persons, offices or organizations,
+21 upon request, are entitled to receive free of charge in any 1 calendar
+22 year one copy of any bill, resolution, daily history, daily journal or
+23 index:
+24 (a) Elected state officers.
+25 (b) Offices of all state departments and agencies.
+26 (c) County clerks, sheriffs, treasurers, assessors, recorders and
+27 auditors.
+28 (d) Offices of other county officials.
+29 (e) Municipal officers.
+30 (f) Districts and other governmental agencies.
+31 (g) Justices of the peace.
+32 (h) The Division of State Library [,] and Archives [and Public
+33 Records] of the Department of Administration.
+34 (i) County and city libraries and libraries of the Nevada System
+35 of Higher Education.
+36 (j) Accredited members of the press.
+37 2. Upon approval of the committee of the Senate or the
+38 Assembly which has jurisdiction of issues relating to legislative
+39 functions, additional copies must be provided to these persons,
+40 offices or organizations without charge, except for the cost of any
+41 handling and postage as determined by the Director.
+42 3. Township, school and municipal officials may have
+43 distributed, free of charge, the number of copies of any legislative
+44 measure or publication that is approved by the committee of the
+-
+*SB5*
+
+– 10 –
+1 Senate or the Assembly which has jurisdiction of issues relating to
+2 legislative functions.
+3 Sec. 13. NRS 236.035 is hereby amended to read as follows:
+4 236.035 1. The Governor may annually proclaim the third
+5 week in September to be “Constitution Week” and September 17 to
+6 be “Constitution Day” to commemorate the historical contributions
+7 that the United States Constitution has made to citizens and its
+8 significance in preserving the individual freedoms, liberties and
+9 common welfare of the people who live in the United States of
+10 America.
+11 2. The proclamation may:
+12 (a) Call upon the news media, educators, state and local officers,
+13 professional, business and labor leaders, and others in positions of
+14 authority or influence to bring to the attention of the citizens of this
+15 State the importance of the United States Constitution in shaping
+16 and articulating the basic values that underlie the unique character
+17 of American civilization and culture, based on the belief that
+18 sovereignty emanates from the people who comprise a society and
+19 that governmental authority is based upon the consent of the
+20 governed;
+21 (b) Encourage elected and appointed officers and employees at
+22 all levels of government and in all public and educational
+23 institutions to develop new programs and new ideas by which the
+24 citizens of this State and nation can:
+25 (1) Better understand and improve the effectiveness of all
+26 branches of government established within the American
+27 constitutional system; and
+28 (2) Increase the extent and quality of their participation in the
+29 development of public policy and the improvement of the operation
+30 of government at all levels;
+31 (c) Encourage citizens of this State to assist elected and
+32 appointed officers and employees at all levels of government, and in
+33 all public and educational institutions, to develop new programs and
+34 new ideas to increase the extent and quality of the participation of
+35 the citizens of this State in the development of public policy and the
+36 improvement of the operation of government at all levels;
+37 (d) Direct interested citizens and appropriate officers and
+38 agencies to develop recommendations by which federal, state and
+39 local policies for the preservation of historical records can be
+40 formulated and put into effect, so that the cultural and informational
+41 resources that are essential to a constitutional form of government
+42 are preserved and made accessible to present and future generations
+43 of citizens;
+44 (e) Remind all citizens that the preservation of the American
+45 constitutional form of government, and the freedom and liberty
+-
+*SB5*
+
+– 11 –
+1 guaranteed by the United States Constitution, are based upon the
+2 responsibility of each citizen to uphold and defend the Constitution;
+3 and
+4 (f) Request all citizens to submit any information they may have
+5 concerning a program, activity, event, proposal or any other action
+6 to increase the extent and quality of participation of citizens in the:
+7 (1) Development of public policy; and
+8 (2) Improvement of the operation of government at all levels,
+9  to the Division of State Library [,] and Archives [and Public
+10 Records] of the Department of Administration.
+11 Sec. 14. NRS 239.005 is hereby amended to read as follows:
+12 239.005 As used in this chapter, unless the context otherwise
+13 requires:
+14 1. “Actual cost” means the direct cost incurred by a
+15 governmental entity in the provision of a public record, including,
+16 without limitation, the cost of ink, toner, paper, media and postage.
+17 The term does not include a cost that a governmental entity incurs
+18 regardless of whether or not a person requests a copy of a particular
+19 public record.
+20 2. “Agency of the Executive Department” means an agency,
+21 board, commission, bureau, council, department, division, authority
+22 or other unit of the Executive Department of the State Government.
+23 The term does not include the Nevada System of Higher Education.
+24 3. “Committee” means the Committee to Approve Schedules
+25 for the Retention and Disposition of Official State Records.
+26 4. “Division” means the Division of State Library [,] and
+27 Archives [and Public Records] of the Department of Administration.
+28 5. “Governmental entity” means:
+29 (a) An elected or appointed officer of this State or of a political
+30 subdivision of this State;
+31 (b) An institution, board, commission, bureau, council,
+32 department, division, authority or other unit of government of this
+33 State, including, without limitation, an agency of the Executive
+34 Department, or of a political subdivision of this State;
+35 (c) A university foundation, as defined in NRS 396.405;
+36 (d) An educational foundation, as defined in NRS 388.750, to
+37 the extent that the foundation is dedicated to the assistance of public
+38 schools; or
+39 (e) A library foundation, as defined in NRS 379.0056, to the
+40 extent that the foundation is dedicated to the assistance of a public
+41 library.
+42 6. “Official state record” includes, without limitation:
+43 (a) Papers, unpublished books, maps and photographs;
+44 (b) Information stored on magnetic tape or computer, laser or
+45 optical disc;
+-
+*SB5*
+
+– 12 –
+1 (c) Materials that are capable of being read by a machine,
+2 including, without limitation, microforms and audio and visual
+3 materials; and
+4 (d) Materials that are made or received by a state agency and
+5 preserved by that agency or its successor as evidence of the
+6 organization, operation, policy or any other activity of that agency
+7 or because of the information contained in the material.
+8 7. “Privatization contract” means a contract executed by or on
+9 behalf of a governmental entity which authorizes a private entity to
+10 provide public services that are:
+11 (a) Substantially similar to the services provided by the public
+12 employees of the governmental entity; and
+13 (b) In lieu of the services otherwise authorized or required to be
+14 provided by the governmental entity.
+15 Sec. 15. NRS 239.008 is hereby amended to read as follows:
+16 239.008 1. The head of each agency of the Executive
+17 Department shall designate one or more employees of the agency to
+18 act as records official for the agency.
+19 2. A records official designated pursuant to subsection 1 shall
+20 carry out the duties imposed pursuant to this chapter on the agency
+21 of the Executive Department that designated him or her with respect
+22 to a request to inspect, copy or receive a copy of a public book or
+23 record of the agency.
+24 3. The State Library [,] and Archives [and Public Records]
+25 Administrator, pursuant to NRS 378.255 and in cooperation with the
+26 Attorney General, shall prescribe:
+27 (a) The form for a request by a person to inspect, copy or
+28 receive a copy of a public book or record of an agency of the
+29 Executive Department pursuant to NRS 239.0107;
+30 (b) The form for the written notice required to be provided by an
+31 agency of the Executive Department pursuant to paragraph (b), (c)
+32 or (d) of subsection 1 of NRS 239.0107; and
+33 (c) By regulation the procedures with which a records official
+34 must comply in carrying out his or her duties.
+35 4. Each agency of the Executive Department shall make
+36 available on any website maintained by the agency on the Internet or
+37 its successor the forms and procedures prescribed by the State
+38 Library [,] and Archives [and Public Records] Administrator and
+39 the Attorney General pursuant to subsection 3.
+40 Sec. 16. NRS 239.051 is hereby amended to read as follows:
+41 239.051 1. Unless destruction of a particular record without
+42 reproduction is authorized by a schedule adopted pursuant to NRS
+43 239.080 or 239.125, any custodian of public records in this State
+44 may destroy documents, instruments, papers, books and any other
+45 records or writings in the custodian’s custody only if an image of
+-
+*SB5*
+
+– 13 –
+1 those records or writings has been placed on microfilm or has been
+2 saved in an electronic recordkeeping system which permits the
+3 retrieval of the information contained in the records or writings and
+4 the reproduction of the records or writings. A reproduction of an
+5 image of a record or writing that has been placed on microfilm or
+6 saved pursuant to this section shall be deemed to be the original
+7 record or writing, regardless of whether the original exists.
+8 2. A microfilmed image made pursuant to this section must be
+9 made on film which complies with minimum standards of quality
+10 approved by the American National Standards Institute and the
+11 Association for Information and Image Management.
+12 3. Any image of a record or writing which is saved in an
+13 electronic recordkeeping system pursuant to this section must
+14 comply with any applicable regulations adopted by the State Library
+15 [,] and Archives [and Public Records] Administrator pursuant to
+16 NRS 378.255 relating to the management of records.
+17 4. A microfilmed image of a record or writing made pursuant
+18 to this section or an image of the record or writing saved in an
+19 electronic recordkeeping system pursuant to this section must be
+20 durable, accurate, complete and clear.
+21 5. If, pursuant to this section, an image of a record or writing is
+22 placed on microfilm or is saved in an electronic recordkeeping
+23 system, the custodian of the record or writing shall:
+24 (a) Promptly store at least one copy of the microfilm or any
+25 tape, disc or other medium used for the storage of the saved image
+26 in a manner and place:
+27 (1) Such as to protect it reasonably from loss or damage; and
+28 (2) Which complies with any applicable regulations adopted
+29 by the State Library [,] and Archives [and Public Records]
+30 Administrator pursuant to NRS 378.255 relating to the management
+31 of records; and
+32 (b) Maintain for the use of authorized persons a copy of a
+33 reproduction of the record or writing.
+34 Sec. 17. NRS 239.073 is hereby amended to read as follows:
+35 239.073 1. The Committee to Approve Schedules for the
+36 Retention and Disposition of Official State Records, consisting of
+37 six members, is hereby created.
+38 2. The Committee consists of:
+39 (a) The Secretary of State;
+40 (b) The Attorney General;
+41 (c) The Director of the Department of Administration;
+42 (d) The State Library [,] and Archives [and Public Records]
+43 Administrator;
+44 (e) The Chief of the Governor’s Technology Office within the
+45 Office of the Governor; and
+-
+*SB5*
+
+– 14 –
+1 (f) One member who is a representative of the general public
+2 appointed by the Governor.
+3  All members of the Committee, except the representative of the
+4 general public, are ex officio members of the Committee.
+5 3. The Secretary of State or a person designated by the
+6 Secretary of State shall serve as Chair of the Committee. The State
+7 Library [,] and Archives [and Public Records] Administrator shall
+8 serve as Secretary of the Committee and prepare and maintain the
+9 records of the Committee.
+10 4. The Committee shall meet at least quarterly and may meet
+11 upon the call of the Chair.
+12 5. An ex officio member of the Committee may designate a
+13 person to represent the ex officio member at any meeting of the
+14 Committee. The person designated may exercise all the duties,
+15 rights and privileges of the member that the person represents.
+16 6. The Committee may adopt rules and regulations for its
+17 management.
+18 Sec. 18. NRS 239.085 is hereby amended to read as follows:
+19 239.085 1. The Director of the Department of Transportation
+20 shall, in cooperation with the Division, develop a schedule for the
+21 retention and disposition of each type of official state record in the
+22 care, custody and control of the Department of Transportation.
+23 2. A record which has historical or permanent value must be
+24 preserved permanently by the Department of Transportation or
+25 submitted to the State Library [,] and Archives [and Public Records]
+26 Administrator for preservation in the archives.
+27 3. The Department of Transportation shall keep a record
+28 showing when any official state record mentioned in subsection 1
+29 was destroyed, and the kind and nature of it.
+30 Sec. 19. NRS 239.090 is hereby amended to read as follows:
+31 239.090 1. Subject to the provisions of subsection 2, a state
+32 official may, with the prior approval of the State Library [,] and
+33 Archives [and Public Records] Administrator, submit any obsolete
+34 official books, documents, original papers, newspaper files, printed
+35 books or other records not in current use in his or her office to the
+36 Division.
+37 2. A state officer shall first obtain the consent and approval of
+38 the Governor. Any other state official shall obtain the consent of the
+39 department head under which the state official operates.
+40 3. The Division may return a submission or any part thereof, if
+41 the submission has no historical or permanent value.
+42 4. If the State Library [,] and Archives [and Public Records]
+43 Administrator finds that any record so submitted has historical or
+44 permanent value and accepts it as an accession to the archives, the
+45 right to control and possession of it vests in the State Library [,] and
+-
+*SB5*
+
+– 15 –
+1 Archives [and Public Records] Administrator, and the submitting
+2 official is not entitled to reclaim it. If records are transferred to the
+3 Division by a state official only for the purpose of having the
+4 records stored safely on the state official’s behalf, the state official
+5 has constructive custody of the records and retains the right to
+6 control access to them.
+7 Sec. 20. NRS 239.123 is hereby amended to read as follows:
+8 239.123 1. As an alternative to the destruction of old records,
+9 the records, with the consent of the governing body and the State
+10 Library [,] and Archives [and Public Records] Administrator, may
+11 be submitted to the Division.
+12 2. The custodian of records shall maintain an accounting of all
+13 old records disposed of pursuant to subsection 1, indicating the
+14 nature or identity of the records as well as the date of submission to
+15 the Division.
+16 3. The Division may return the records so submitted, or any
+17 part thereof, if they have no historical or permanent value.
+18 4. Records so submitted may be reclaimed, in whole or in part,
+19 by the local government if:
+20 (a) The Division did not acquire title to them in an agreement
+21 between the State Library [,] and Archives [and Public Records]
+22 Administrator and the local government; and
+23 (b) The local government serves written notice upon the
+24 Division of its intention to reclaim the records and pays the cost of
+25 transportation for the return.
+26 Sec. 21. NRS 239.125 is hereby amended to read as follows:
+27 239.125 1. A local governmental entity may establish a
+28 program for the management of records, including the adoption of
+29 schedules for the retention of records and procedures for
+30 microfilming, which must be approved by the governing body and
+31 comply with the applicable provisions of this chapter and any
+32 regulations adopted pursuant thereto.
+33 2. The State Library [,] and Archives [and Public Records]
+34 Administrator shall adopt regulations to carry out a program to
+35 establish and approve minimum periods of retention for records of
+36 local governments. The proposed regulations or any amendment
+37 thereto must be submitted to the Committee on Local Government
+38 Finance, established pursuant to NRS 354.105, for its advice and
+39 recommendations.
+40 Sec. 22. NRS 239.340 is hereby amended to read as follows:
+41 239.340 1. In addition to any relief awarded pursuant to NRS
+42 239.011, if a court determines that a governmental entity willfully
+43 failed to comply with the provisions of this chapter concerning a
+44 request to inspect, copy or receive a copy of a public book or record,
+45 the court must impose on the governmental entity a civil penalty of:
+-
+*SB5*
+
+– 16 –
+1 (a) For a first violation within a 10-year period, $1,000.
+2 (b) For a second violation within a 10-year period, $5,000.
+3 (c) For a third or subsequent violation within a 10-year period,
+4 $10,000.
+5 2. A civil penalty imposed pursuant to subsection 1 must be
+6 deposited in and accounted for separately in the State General Fund.
+7 The money in the account may be used only by the Division of State
+8 Library [,] and Archives [and Public Records] of the Department of
+9 Administration to improve access to public records, and is hereby
+10 authorized for expenditure as a continuing appropriation for this
+11 purpose.
+12 3. The rights and remedies recognized by this section are in
+13 addition to any other rights or remedies that may exist in law or in
+14 equity.
+15 Sec. 23. NRS 244.1615 is hereby amended to read as follows:
+16 244.1615 A board of county commissioners may institute a
+17 program or sponsor an activity, event or any other action designed
+18 to increase the extent and quality of participation of the residents of
+19 the county in the development of public policy and the improvement
+20 of the operation of government at all levels. The board may submit a
+21 report of any action taken pursuant to this section to the Division of
+22 State Library [,] and Archives [and Public Records] of the
+23 Department of Administration.
+24 Sec. 24. NRS 327.120 is hereby amended to read as follows:
+25 327.120 The Board consists of:
+26 1. Nine voting members, which include one representative of
+27 each of the following agencies or organizations:
+28 (a) Bureau of Mines and Geology of the State of Nevada.
+29 (b) Faculty of the University of Nevada, Reno.
+30 (c) Faculty of the University of Nevada, Las Vegas.
+31 (d) Division of State Library [,] and Archives [and Public
+32 Records] of the Department of Administration.
+33 (e) Department of Transportation of the State.
+34 (f) State Department of Conservation and Natural Resources.
+35 (g) Division of Museums and History of the Department of
+36 Tourism and Cultural Affairs.
+37 (h) Department of Native American Affairs of the State.
+38 (i) Inter-Tribal Council of Nevada, Inc., or its successor
+39 organization.
+40  Each agency or organization shall designate a representative and
+41 one alternative representative for this purpose.
+42 2. Three nonvoting members who shall serve in an advisory
+43 capacity to the Board, which include one representative of each of
+44 the following agencies:
+45 (a) United States Bureau of Land Management.
+-
+*SB5*
+
+– 17 –
+1 (b) United States Forest Service.
+2 (c) United States National Park Service.
+3 3. An Executive Secretary who is a nonvoting member of the
+4 Board. The voting members of the Board shall select the Executive
+5 Secretary.
+6 Sec. 25. NRS 378.005 is hereby amended to read as follows:
+7 378.005 As used in this chapter:
+8 1. “Administrator” means the State Library [,] and Archives
+9 [and Public Records] Administrator.
+10 2. “Department” means the Department of Administration.
+11 3. “Director” means the Director of the Department.
+12 4. “Division” means the Division of State Library [,] and
+13 Archives [and Public Records] of the Department.
+14 Sec. 26. NRS 378.010 is hereby amended to read as follows:
+15 378.010 The State Library [,] and Archives [and Public
+16 Records] Administrator:
+17 1. Is appointed by, responsible to, and serves at the pleasure of
+18 the Director.
+19 2. Must be appointed on the basis of merit.
+20 3. Is in the unclassified service of the State.
+21 Sec. 27. NRS 378.020 is hereby amended to read as follows:
+22 378.020 The State Library [,] and Archives [and Public
+23 Records] Administrator must:
+24 1. Be a graduate of a library school accredited by the American
+25 Library Association or be certified by the Academy of Certified
+26 Archivists; and
+27 2. Have at least 5 years of library or archival experience in an
+28 administrative capacity.
+29 Sec. 28. NRS 378.050 is hereby amended to read as follows:
+30 378.050 The State Library [,] and Archives [and Public
+31 Records] Administrator shall submit a biennial report to the
+32 Governor and the Legislature of the condition, operation and
+33 functioning of the State Library [,] and Archives . [and Public
+34 Records.]
+35 Sec. 29. NRS 378.060 is hereby amended to read as follows:
+36 378.060 The State Library [,] and Archives [and Public
+37 Records] Administrator shall employ such librarians, archivists and
+38 other technical, clerical and operational staff as the execution of the
+39 duties of the Administrator and the maintenance and operation of
+40 the State Library [,] and Archives [and Public Records] may
+41 require.
+42 Sec. 30. NRS 378.070 is hereby amended to read as follows:
+43 378.070 The State Library [,] and Archives [and Public
+44 Records] Administrator may designate the hours that the State
+-
+*SB5*
+
+– 18 –
+1 Library [,] and Archives [and Public Records] must be open for the
+2 use of the public.
+3 Sec. 31. NRS 378.080 is hereby amended to read as follows:
+4 378.080 1. The State Library [,] and Archives [and Public
+5 Records] Administrator is responsible for the State Library [,] and
+6 Archives . [and Public Records.]
+7 2. The State Library [,] and Archives [and Public Records]
+8 Administrator shall:
+9 (a) Administer the State Library [,] and Archives [and Public
+10 Records] in accordance with the law. The State Library [,] and
+11 Archives [and Public Records] must also be administered in
+12 accordance with good library practice.
+13 (b) Withdraw from the State Library [, Archives’] and [Public
+14 Records’] Archives’ collection and dispose of items no longer
+15 needed.
+16 (c) Maintain the State Library [,] and Archives , [and Public
+17 Records,] including the selection, acquisition, circulation and
+18 custody of books, periodicals, pamphlets, films, recordings, papers
+19 and other materials and equipment.
+20 (d) Maintain a comprehensive collection and reference service
+21 to meet the reference needs of public officers, departments or
+22 agencies of the State, and other libraries and related agencies.
+23 (e) Make and enforce regulations necessary for the
+24 administration, government and protection of the State Library [,]
+25 and Archives [and Public Records] and all property belonging
+26 thereto.
+27 (f) Issue official lists of publications of the State and other
+28 bibliographical and informational publications as appropriate.
+29 3. The State Library [,] and Archives [and Public Records]
+30 Administrator may:
+31 (a) Borrow from, lend to and exchange books and other library
+32 and informational materials with other libraries and related agencies.
+33 (b) Accept, administer and distribute, in accordance with the
+34 terms thereof, any money, materials or other aid granted,
+35 appropriated or made available to the State Library [,] and Archives
+36 [and Public Records] for library purposes by the United States or
+37 any of its agencies or by any other source, public or private.
+38 Sec. 32. NRS 378.081 is hereby amended to read as follows:
+39 378.081 1. The State Library [,] and Archives [and Public
+40 Records] Administrator is responsible for the statewide program of
+41 development and coordination of library and informational services.
+42 2. The State Library [,] and Archives [and Public Records]
+43 Administrator shall:
+44 (a) Collect, compile and publish statistics and information
+45 concerning the operation of libraries in this State.
+-
+*SB5*
+
+– 19 –
+1 (b) Carry out continuing studies and analyses of library
+2 problems.
+3 (c) Maintain a clearinghouse of information, data and other
+4 materials in the field of library and informational services.
+5 (d) Provide advice and technical assistance to public libraries,
+6 other libraries, agencies of the State, political subdivisions, planning
+7 groups and other agencies and organizations.
+8 (e) Make available to public libraries advice and technical
+9 assistance with respect to programs of public relations.
+10 (f) Assist and cooperate with other state agencies and officials,
+11 local governments, federal agencies and organizations in carrying
+12 out programs involving library and informational services.
+13 (g) Encourage and assist the efforts of libraries and local
+14 governments to develop mutual and cooperative solutions to
+15 problems with respect to library and informational services.
+16 (h) Administer such funds as may be made available by the
+17 Legislature for improvement of public library services, interlibrary
+18 cooperation or for other library and information-transfer services.
+19 (i) Subject to the approval of local governing bodies, designate
+20 certain libraries as resource center libraries and develop and
+21 encourage cooperative steps to link these centers with other libraries
+22 in a reference and information network.
+23 3. The State Library [,] and Archives [and Public Records]
+24 Administrator may contract with agencies, organizations, libraries,
+25 library schools, boards of education and universities, public and
+26 private, within or outside this State, for library services, facilities,
+27 research or any other related purposes.
+28 Sec. 33. NRS 378.083 is hereby amended to read as follows:
+29 378.083 The State Library [,] and Archives [and Public
+30 Records] Administrator shall develop:
+31 1. Standards for public libraries which will serve as
+32 recommendations for those libraries with respect to services,
+33 resources, personnel and programs to provide sources of information
+34 to persons of all ages, including persons with disabilities and
+35 disadvantaged persons, and encourage continuing education beyond
+36 the years of formal education. The standards must take into
+37 account the differences in size and resources among the public
+38 libraries of the State.
+39 2. A statewide master plan for public libraries, including plans
+40 for levels of library services and resources, which is developed
+41 through a continuing process of planning in which representatives
+42 from public libraries throughout the State participate. The master
+43 plan must be designed to extend 5 years into the future and must be
+44 made current at least every 2 years.
+-
+*SB5*
+
+– 20 –
+1 Sec. 34. NRS 378.087 is hereby amended to read as follows:
+2 378.087 1. The State Library [,] and Archives [and Public
+3 Records] Administrator shall establish a program to provide grants
+4 of money to the public libraries of this State for the purchase or
+5 acquisition of books, library materials and computer databases. The
+6 money must be provided by legislative appropriation, accounted for
+7 separately and administered by the State Library [,] and Archives
+8 [and Public Records] Administrator.
+9 2. The State Library [,] and Archives [and Public Records]
+10 Administrator shall, within the limits of legislative appropriation,
+11 provide such grants based on the following:
+12 (a) If the requesting library has a budget for materials which is
+13 $10,000 or less, the requesting library is eligible to receive a base
+14 grant of $1,000, plus a matching grant in an amount that is not more
+15 than 75 percent of its budget for materials.
+16 (b) If the requesting library has a budget for materials which is
+17 more than $10,000 but less than $75,000, the requesting library is
+18 eligible to receive a base grant of $5,000, plus a matching grant in
+19 an amount that is not more than 50 percent of its budget for
+20 materials.
+21 (c) If the requesting library has a budget for materials which is
+22 $75,000 or more but less than $150,000, the requesting library is
+23 eligible to receive a base grant of $10,000, plus a matching grant in
+24 an amount that is not more than 33 1/3 percent of its budget for
+25 materials.
+26 (d) If the requesting library has a budget for materials which is
+27 $150,000 or more but less than $500,000, the requesting library is
+28 eligible to receive a base grant of $15,000, plus a matching grant in
+29 an amount that is not more than 25 percent of its budget for
+30 materials.
+31 (e) If the requesting library has a budget for materials which is
+32 $500,000 or more, the requesting library is eligible to receive a base
+33 grant of $25,000, plus a matching grant in the first year it receives a
+34 grant pursuant to this paragraph in an amount that is not more than
+35 10 percent of its budget for materials. The amount of the matching
+36 grant provided in any year may be increased by 10 percent in each
+37 succeeding year, except that in no event may the matching grant
+38 provided in any year exceed 25 percent of the library’s budget for
+39 materials in that year.
+40 3. The State Library [,] and Archives [and Public Records]
+41 Administrator shall adopt such regulations as are necessary to:
+42 (a) Establish a procedure pursuant to which a public library may
+43 apply to receive a grant pursuant to this section;
+44 (b) Determine the eligibility of a public library to receive such a
+45 grant; and
+-
+*SB5*
+
+– 21 –
+1 (c) Determine the exact amount of a grant to be awarded to a
+2 public library.
+3 4. Money granted pursuant to this section must not supplant or
+4 cause to be reduced any other source of funding for a public library
+5 and must be used exclusively by the public library to purchase or
+6 acquire books, library materials and computer databases.
+7 5. For the purposes of this section, “public library” does not
+8 include a library operated within the Nevada System of Higher
+9 Education.
+10 Sec. 35. NRS 378.090 is hereby amended to read as follows:
+11 378.090 Any gift of money to the State Library [,] and
+12 Archives [and Public Records] or to the State of Nevada for its
+13 library or archives which the State Library [,] and Archives [and
+14 Public Records] Administrator is authorized to accept must be
+15 deposited in the State Treasury in a fund to be known as the Gift
+16 Fund for the State Library [,] and Archives . [and Public Records.]
+17 This Fund is a continuing fund without reversion, and money in the
+18 Fund must be used for those purposes only and expended in
+19 accordance with the terms of the gift. Any interest and income
+20 earned on the money in the Fund, after deducting any applicable
+21 charges, must be credited to the Fund.
+22 Sec. 36. NRS 378.100 is hereby amended to read as follows:
+23 378.100 The State Library [,] and Archives [and Public
+24 Records] Administrator is authorized to accept and direct the
+25 disbursement of money appropriated by an act of Congress and
+26 apportioned to the State for libraries. That federal money must be
+27 deposited in the State Treasury for credit to the appropriate account
+28 of the State Library [,] and Archives . [and Public Records.]
+29 Sec. 37. NRS 378.110 is hereby amended to read as follows:
+30 378.110 Money collected by the State Library [,] and Archives
+31 [and Public Records] Administrator from fines must be deposited in
+32 the appropriated fund of the State Library [,] and Archives , [and
+33 Public Records,] and may be credited to those budgeted items
+34 designated by the State Library [,] and Archives [and Public
+35 Records] Administrator.
+36 Sec. 38. NRS 378.130 is hereby amended to read as follows:
+37 378.130 Funds to carry out the provisions of this chapter must
+38 be provided by legislative appropriation from the General Fund, and
+39 must be paid out on claims as other claims against the State are paid.
+40 All claims must be approved by the State Library [,] and Archives
+41 [and Public Records] Administrator before they are paid.
+42 Sec. 39. NRS 378.170 is hereby amended to read as follows:
+43 378.170 1. There is hereby created within the State Library
+44 [,] and Archives [and Public Records] a State Publications
+45 Distribution Center.
+-
+*SB5*
+
+– 22 –
+1 2. The State Library [,] and Archives [and Public Records]
+2 Administrator:
+3 (a) Except as otherwise provided in paragraph (b), may adopt
+4 such regulations as may be necessary to carry out the purposes of
+5 the Center.
+6 (b) Shall adopt regulations prescribing the procedures for
+7 submitting an electronic version of a publication to the Center
+8 pursuant to NRS 378.180.
+9 Sec. 40. NRS 378.180 is hereby amended to read as follows:
+10 378.180 1. Except as otherwise provided in this subsection,
+11 every state agency shall, upon release of each of its publications,
+12 provide the Center with an electronic version of the publication. If a
+13 publication is available only in paper form, the state agency shall
+14 deposit 10 copies of the publication with the Center.
+15 2. Except as otherwise provided in this subsection, every local
+16 government shall, upon release of each of its publications, provide
+17 the Center with an electronic version of the publication. If a
+18 publication is available only in paper form, the local government
+19 shall deposit six copies of the publication with the Center.
+20 3. If a publication is available only in paper form at the time
+21 copies are deposited with the Center pursuant to subsection 1 or 2,
+22 every state agency and local government shall, upon release of the
+23 publication in an electronic format or medium, provide the Center
+24 with an electronic version of the publication.
+25 4. If a state agency or local government provides an electronic
+26 version of a publication to the Center pursuant to this section, the
+27 state agency or local government shall:
+28 (a) Include, in a conspicuous location at or near the beginning of
+29 the publication, the date on which the publication was initially
+30 released by the state agency or local government; and
+31 (b) Submit the electronic version of the publication in
+32 accordance with regulations adopted by the State Library [,] and
+33 Archives [and Public Records] Administrator pursuant to
+34 NRS 378.170.
+35 Sec. 41. NRS 378.190 is hereby amended to read as follows:
+36 378.190 1. The Center may enter into depository agreements
+37 with any library in this State that is open and accessible to the
+38 general public.
+39 2. The State Library [,] and Archives [and Public Records]
+40 Administrator shall establish standards for eligibility as a depository
+41 library pursuant to subsection 1. Such standards may include and
+42 take into account, without limitation:
+43 (a) The type of library;
+44 (b) The ability of the library to preserve publications and to
+45 make them available for public use; and
+-
+*SB5*
+
+– 23 –
+1 (c) The geographical location of the library, to assure that the
+2 publications are conveniently accessible to residents in all areas of
+3 the State.
+4 Sec. 42. NRS 378.200 is hereby amended to read as follows:
+5 378.200 1. After receipt of any publication from a state
+6 agency or local government pursuant to NRS 378.180, the Center
+7 shall distribute copies of that publication to depository libraries.
+8 2. The Center shall retain sufficient copies in the State Library
+9 [,] and Archives [and Public Records] for preservation and use by
+10 the public. The remaining copies must be used for distribution in
+11 accordance with any agreements entered into with other states and
+12 the Library of Congress for the exchange of publications, and for
+13 lending to those libraries that are not depository libraries.
+14 Sec. 43. NRS 378.210 is hereby amended to read as follows:
+15 378.210 The Center shall make available on the Internet
+16 website of the State Library [,] and Archives [and Public Records]
+17 the titles of the publications received by the Center pursuant to
+18 NRS 378.180.
+19 Sec. 44. NRS 378.240 is hereby amended to read as follows:
+20 378.240 The State Library [,] and Archives [and Public
+21 Records] Administrator shall, within the limits of legislative
+22 appropriations:
+23 1. Maintain and properly equip safe and secure premises and
+24 vaults at the seat of government for the preservation and use of
+25 material deposited in the archives.
+26 2. Employ persons in the classified service of the State to
+27 preserve, index and aid in the use of material deposited in the
+28 archives.
+29 3. Give an appropriate receipt for material received by him or
+30 her for the archives.
+31 4. Subject to the provisions of NRS 378.310 and subsection 4
+32 of NRS 239.090, make material deposited in the archives readily
+33 available for use.
+34 5. Receive into the archives any material when directed to do
+35 so by the Committee to Approve Schedules for the Retention and
+36 Disposition of Official State Records created pursuant to
+37 NRS 239.073.
+38 6. Receive into the archives and preserve oral histories of
+39 current and former Legislators and any related materials transferred
+40 from the Research Division of the Legislative Counsel Bureau
+41 pursuant to NRS 218A.350.
+42 Sec. 45. NRS 378.245 is hereby amended to read as follows:
+43 378.245 1. The State Library [,] and Archives [and Public
+44 Records] Administrator has custody of and shall carefully preserve
+45 in the Division:
+-
+*SB5*
+
+– 24 –
+1 (a) The enrolled copy of the Constitution of the State of Nevada.
+2 (b) The proceedings and all papers of the two Constitutional
+3 Conventions held for the purpose of framing a Constitution of this
+4 State.
+5 (c) The manuscripts containing the enrolled acts and joint
+6 resolutions and journals of the Legislature of this State and the
+7 Territory of Nevada.
+8 (d) The records, papers and documents of Carson County, Utah
+9 Territory, and all other books, records and documents which, by the
+10 laws of the Territory of Nevada, were required to be deposited and
+11 kept in the office of the Secretary of the Territory of Nevada.
+12 (e) All the books, records, parchments, maps, registers, papers
+13 and other material required to be deposited or kept in the Division.
+14 2. The State Library [,] and Archives [and Public Records]
+15 Administrator shall not permit the original papers and other material
+16 to be taken out of the archives unless he or she determines that the
+17 circumstances ensure the safety and integrity of the papers and other
+18 material.
+19 Sec. 46. NRS 378.250 is hereby amended to read as follows:
+20 378.250 The State Library [,] and Archives [and Public
+21 Records] Administrator may:
+22 1. Receive into the archives material from a state agency if the
+23 State Library [,] and Archives [and Public Records] Administrator
+24 finds that it is of historical value.
+25 2. With the approval of the Committee to Approve Schedules
+26 for the Retention and Disposition of Official State Records created
+27 pursuant to NRS 239.073, return to the state agency from which it
+28 was received, material in the archives which the State Library [,]
+29 and Archives [and Public Records] Administrator finds is not of
+30 historical value.
+31 3. Receive into the archives material which has been directed
+32 to be deposited in the archives by an order or resolution of the
+33 governing body of a local governmental entity, if the State Library
+34 [,] and Archives [and Public Records] Administrator finds that it is
+35 of historical value.
+36 4. With the approval of the Committee to Approve Schedules
+37 for the Retention and Disposition of Official State Records, turn
+38 over to:
+39 (a) Any agency in the Department; or
+40 (b) The Nevada System of Higher Education,
+41  material in the archives which the State Library [,] and Archives
+42 [and Public Records] Administrator finds to be surplus, not properly
+43 in the archives or appropriate to be kept elsewhere.
+44 5. Expend a gift of money the State Library [,] and Archives
+45 [and Public Records] Administrator is authorized to accept for the
+-
+*SB5*
+
+– 25 –
+1 purpose specified by the donor or, if no purpose is specified, in a
+2 manner which will further the purposes of the Division.
+3 Sec. 47. NRS 378.255 is hereby amended to read as follows:
+4 378.255 The State Library [,] and Archives [and Public
+5 Records] Administrator may:
+6 1. Adopt regulations and establish standards, procedures and
+7 techniques for the effective management of records.
+8 2. Make continuing surveys of current practices for the
+9 management of records and recommend improvements in those
+10 practices, including the use of space, equipment and supplies to
+11 create, maintain and store records.
+12 3. Establish standards for the preparation of schedules
+13 providing for the retention of state records of continuing value and
+14 for the prompt and orderly disposition of state records which no
+15 longer possess sufficient administrative, fiscal, legal or research
+16 value to warrant their further retention.
+17 4. Establish, maintain and operate a center for storing and
+18 retrieving records for state agencies pending the acceptance of the
+19 records by the Division or the disposition of the records in any other
+20 manner prescribed by law.
+21 5. Establish a program for providing microfilming and digital
+22 imaging services for the records of the Legislative and Judicial
+23 Branches of State Government, upon request.
+24 6. Establish a program of planning and preparation to assist
+25 state agencies and local governments in providing protection for
+26 records essential for the continuation or re-establishment of
+27 government in the event of a disaster.
+28 7. Provide advice and technical assistance to state agencies,
+29 local governmental agencies and, if requested, the Legislative and
+30 Judicial Branches of State Government concerning any aspect of
+31 managing records.
+32 8. Through the Division, inspect the physical nature of, and
+33 information contained in, governmental records in the custody of a
+34 state or local governmental agency which are not confidential or
+35 privileged.
+36 9. Through the Division, inspect the physical nature of, and
+37 information contained in, confidential or privileged governmental
+38 records in the custody of a state or local governmental agency if the
+39 inspection is necessary to carry out the provisions of subsection 3, 5,
+40 6 or 7 and if the inspection is not prohibited by any federal law or
+41 regulation. Inspections must be logged as required pursuant to NRS
+42 239C.230. The Division shall not disclose any confidential or
+43 privileged information in governmental records inspected pursuant
+44 to this subsection, and such inspection does not alter, affect,
+-
+*SB5*
+
+– 26 –
+1 abrogate or waive the confidential or privileged status of the
+2 information.
+3 10. With the approval of the Committee to Approve Schedules
+4 for the Retention and Disposition of Official State Records created
+5 pursuant to NRS 239.073, bring an action to obtain possession of
+6 the records of a state or local governmental agency which are:
+7 (a) Of historical value and are not being properly cared for; or
+8 (b) Privately held.
+9  In an action to recover a record which is privately held, it is
+10 rebuttably presumed that a governmental record which appears to be
+11 the original of a document received or the file copy of a document
+12 made by a governmental agency is governmental property.
+13 Sec. 48. NRS 378.270 is hereby amended to read as follows:
+14 378.270 1. Subject to the provisions of NRS 378.310 and
+15 subsection 4 of NRS 239.090, the State Library [,] and Archives
+16 [and Public Records] Administrator shall furnish, on request, to a
+17 person who has paid the proper fees for it, a copy of material not
+18 deemed confidential in the archives, and may certify it if required.
+19 2. The State Library [,] and Archives [and Public Records]
+20 Administrator may charge a reasonable fee for searching archives of
+21 the State and for producing copies of and for certifying copies of
+22 material in the archives.
+23 Sec. 49. NRS 378.280 is hereby amended to read as follows:
+24 378.280 1. Except as otherwise provided in subsection 2, the
+25 State Library [,] and Archives [and Public Records] Administrator
+26 shall establish and administer a program for the efficient and
+27 economical creation, use, maintenance, retention, preservation,
+28 including, without limitation, microfilming and digital imaging, and
+29 disposition of the records of the Executive Branch of the
+30 Government of the State of Nevada.
+31 2. The Director of the Department of Transportation may
+32 establish a program for the management of the Department’s
+33 records, if the Director confers with the State Library [,] and
+34 Archives [and Public Records] Administrator regarding the
+35 program. The program must incorporate generally accepted
+36 practices for managing records.
+37 Sec. 50. NRS 378.310 is hereby amended to read as follows:
+38 378.310 Whenever a constitutional officer or former
+39 constitutional officer has deposited records relating to the office,
+40 other than public records, in the Division upon a condition that
+41 access to the records be restricted until the end of a specified period,
+42 the State Library [,] and Archives [and Public Records]
+43 Administrator shall maintain the restrictions as prescribed in the
+44 agreement, but no such restrictions may validly extend more than 25
+45 years after the creation of the records.
+-
+*SB5*
+
+– 27 –
+1 Sec. 51. NRS 378.320 is hereby amended to read as follows:
+2 378.320 Except for documents which have been accepted into
+3 the archives and over which the State Library [,] and Archives [and
+4 Public Records] Administrator is vested with the right of control and
+5 possession, the State Library [,] and Archives [and Public Records]
+6 Administrator shall not destroy a record transferred to the Division
+7 by a state agency unless:
+8 1. The State Library [,] and Archives [and Public Records]
+9 Administrator first consults with the proper official of the
+10 transferring agency; and
+11 2. The destruction is carried out in accordance with a schedule
+12 for retention and disposal which has been approved by the
+13 Committee to Approve Schedules for the Retention and Disposition
+14 of Official State Records created pursuant to NRS 239.073.
+15 Sec. 52. NRS 378A.030 is hereby amended to read as follows:
+16 378A.030 The State Historical Records Advisory Board,
+17 consisting of the State Library [,] and Archives [and Public
+18 Records] Administrator and nine members appointed by the
+19 Governor, is hereby created. The State Library [,] and Archives [and
+20 Public Records] Administrator shall serve as a nonvoting member of
+21 the Board and Secretary to the Board. The Board is responsible to
+22 the Governor and may make recommendations to the Legislature.
+23 Sec. 53. NRS 378A.040 is hereby amended to read as follows:
+24 378A.040 1. The Governor shall appoint to the Board:
+25 (a) The person who is in charge of the archives and records of
+26 the Division of State Library [,] and Archives [and Public Records]
+27 of the Department of Administration. This person is the State
+28 Historical Records Coordinator for the purposes of 36 C.F.R. §
+29 1206.42 and shall serve as Chair of the Board.
+30 (b) A person in charge of a state-funded historical agency who
+31 has responsibilities related to archives or records, or to both archives
+32 and records.
+33 (c) Seven other members, at least three of whom must have
+34 experience in the administration of historical records or archives.
+35 These members must represent as broadly as possible the various
+36 public and private archive and research institutions and
+37 organizations in the State.
+38 2. After the initial terms, the Chair serves for 4 years and each
+39 other appointed member serves for 3 years. Members of the Board
+40 may be reappointed.
+41 Sec. 54. NRS 378A.050 is hereby amended to read as follows:
+42 378A.050 1. The Board shall meet regularly at least three
+43 times a year and, within the limits of legislative appropriations, may
+44 hold additional meetings upon the call of the Chair.
+-
+*SB5*
+
+– 28 –
+1 2. Each member of the Board who is not an employee of the
+2 State is entitled to receive a salary of $80 for each day’s attendance
+3 at a meeting of the Board.
+4 3. Payments of salaries must be made upon itemized and
+5 verified claims approved by the State Library [,] and Archives [and
+6 Public Records] Administrator from money appropriated to the State
+7 Library [,] and Archives . [and Public Records.]
+8 Sec. 55. NRS 378A.060 is hereby amended to read as follows:
+9 378A.060 The Board shall:
+10 1. Examine and assess archives and public records programs
+11 and the facilities, professional staffs and auxiliary personnel that
+12 support such programs.
+13 2. Review and evaluate applications made by political
+14 subdivisions and private organizations for grants from the Account
+15 for Historical Records to improve the preservation of historical
+16 records.
+17 3. Make recommendations to the State Library [,] and
+18 Archives [and Public Records] Administrator for approval of
+19 applications for grants from the Account for Historical Records.
+20 4. Publish any material pertaining to its work as it deems
+21 appropriate.
+22 Sec. 56. NRS 378A.070 is hereby amended to read as follows:
+23 378A.070 1. The Account for Historical Records is hereby
+24 created in the State General Fund to be administered by the State
+25 Library [,] and Archives [and Public Records] Administrator.
+26 Money in the Account may be expended only for grants to promote
+27 and preserve historical recordkeeping and for carrying out the
+28 provisions of this chapter.
+29 2. All money received by the Board from any source must be
+30 deposited in the State Treasury to the credit of the Account.
+31 3. All claims against the Account must be paid as other claims
+32 against the State are paid.
+33 Sec. 57. NRS 378A.090 is hereby amended to read as follows:
+34 378A.090 The Board shall promptly file copies of any and all
+35 of its reports, studies, documents and publications, regardless of
+36 form of issue, with the State Library [,] and Archives . [and Public
+37 Records.]
+38 Sec. 58. NRS 378A.100 is hereby amended to read as follows:
+39 378A.100 The State Library [,] and Archives [and Public
+40 Records] Administrator shall maintain the records of the Board at
+41 the State Library [,] and Archives . [and Public Records.]
+42 Sec. 59. NRS 379.007 is hereby amended to read as follows:
+43 379.007 The purpose of certifying the personnel of public
+44 libraries is to protect the general welfare of the people of this State.
+45 Any certificate issued by the State Library [,] and Archives [and
+-
+*SB5*
+
+– 29 –
+1 Public Records] Administrator is a revocable privilege and no
+2 holder of a certificate acquires any vested right therein.
+3 Sec. 60. NRS 379.0073 is hereby amended to read as follows:
+4 379.0073 1. The State Library [,] and Archives [and Public
+5 Records] Administrator shall adopt regulations establishing
+6 standards for the certification by the State Library [,] and Archives
+7 [and Public Records] Administrator of the personnel of public
+8 libraries in this State.
+9 2. The regulations must include:
+10 (a) Standards for the certification of various categories of library
+11 personnel, based upon their educational backgrounds, work
+12 experience and job descriptions.
+13 (b) The qualifications required for certification, including the
+14 courses of study or training required for each category of
+15 certification.
+16 3. The regulations may include:
+17 (a) Provisions governing the issuance of conditional certificates
+18 to personnel of public libraries before the completion of all courses
+19 of study or other requirements for certification.
+20 (b) Provisions governing the issuance of provisional certificates
+21 pursuant to NRS 379.0077.
+22 4. The regulations must provide that they do not apply to a
+23 public library unless the governing authority of the library has
+24 approved the regulations for use by the library.
+25 Sec. 61. NRS 379.0075 is hereby amended to read as follows:
+26 379.0075 1. The State Library [,] and Archives [and Public
+27 Records] Administrator shall not deny the application of a person
+28 for certification by the State Library [,] and Archives [and Public
+29 Records] Administrator pursuant to the regulations adopted pursuant
+30 to NRS 379.0073 based solely on his or her immigration or
+31 citizenship status.
+32 2. Notwithstanding the provisions of NRS 379.0077, an
+33 applicant for certification by the State Library [,] and Archives [and
+34 Public Records] Administrator who does not have a social security
+35 number must provide an alternative personally identifying number,
+36 including, without limitation, his or her individual taxpayer
+37 identification number, when completing an application for a
+38 certification.
+39 3. The State Library [,] and Archives [and Public Records]
+40 Administrator shall not disclose to any person who is not employed
+41 by the State Library [,] and Archives [and Public Records]
+42 Administrator the social security number or alternative personally
+43 identifying number, including, without limitation, an individual
+44 taxpayer identification number, of an applicant for a license for any
+45 purpose except:
+-
+*SB5*
+
+– 30 –
+1 (a) Tax purposes;
+2 (b) Licensing purposes; and
+3 (c) Enforcement of an order for the payment of child support.
+4 4. A social security number or alternative personally
+5 identifying number, including, without limitation, an individual
+6 taxpayer identification number, provided to the State Library [,] and
+7 Archives [and Public Records] Administrator is confidential and is
+8 not a public record for the purposes of chapter 239 of NRS.
+9 Sec. 62. NRS 379.0077 is hereby amended to read as follows:
+10 379.0077 1. An application for certification by the State
+11 Library [,] and Archives [and Public Records] Administrator must
+12 include the social security number of the applicant.
+13 2. Every applicant for certification by the State Library [,] and
+14 Archives [and Public Records] Administrator shall submit with the
+15 application a complete set of his or her fingerprints and written
+16 permission authorizing the State Library [,] and Archives [and
+17 Public Records] Administrator to forward the fingerprints to the
+18 Central Repository for Nevada Records of Criminal History for
+19 submission to the Federal Bureau of Investigation for its report. The
+20 State Library [,] and Archives [and Public Records] Administrator
+21 may issue a provisional certificate pending receipt of the report if
+22 the Administrator determines that the applicant is otherwise
+23 qualified.
+24 Sec. 63. NRS 379.0078 is hereby amended to read as follows:
+25 379.0078 1. An applicant for the issuance or renewal of
+26 certification shall submit to the State Library [,] and Archives [and
+27 Public Records] Administrator the statement prescribed by the
+28 Division of Social Services of the Department of Human Services
+29 pursuant to NRS 425.520. The statement must be completed and
+30 signed by the applicant.
+31 2. The State Library [,] and Archives [and Public Records]
+32 Administrator shall include the statement required pursuant to
+33 subsection 1 in:
+34 (a) The application or any other forms that must be submitted
+35 for the issuance or renewal of the certification; or
+36 (b) A separate form prescribed by the State Library [,] and
+37 Archives [and Public Records] Administrator.
+38 3. A certificate may not be issued or renewed by the State
+39 Library [,] and Archives [and Public Records] Administrator if the
+40 applicant:
+41 (a) Fails to submit the statement required pursuant to subsection
+42 1; or
+43 (b) Indicates on the statement submitted pursuant to subsection
+44 1 that the applicant is subject to a court order for the support of a
+45 child and is not in compliance with the order or a plan approved by
+-
+*SB5*
+
+– 31 –
+1 the district attorney or other public agency enforcing the order for
+2 the repayment of the amount owed pursuant to the order.
+3 4. If an applicant indicates on the statement submitted pursuant
+4 to subsection 1 that the applicant is subject to a court order for the
+5 support of a child and is not in compliance with the order or a plan
+6 approved by the district attorney or other public agency enforcing
+7 the order for the repayment of the amount owed pursuant to the
+8 order, the State Library [,] and Archives [and Public Records]
+9 Administrator shall advise the applicant to contact the district
+10 attorney or other public agency enforcing the order to determine the
+11 actions that the applicant may take to satisfy the arrearage.
+12 Sec. 64. NRS 379.00785 is hereby amended to read as
+13 follows:
+14 379.00785 1. The State Library [,] and Archives [and Public
+15 Records] Administrator shall develop and implement a process by
+16 which a person with a criminal history may petition the State
+17 Library [,] and Archives [and Public Records] Administrator to
+18 review the criminal history of the person to determine if the person’s
+19 criminal history will disqualify the person from obtaining a
+20 certification pursuant to NRS 379.0073.
+21 2. Not later than 90 days after a petition is submitted to the
+22 State Library [,] and Archives [and Public Records] Administrator
+23 pursuant to subsection 1, the State Library [,] and Archives [and
+24 Public Records] Administrator shall inform the person of the
+25 determination of the State Library [,] and Archives [and Public
+26 Records] Administrator of whether the person’s criminal history
+27 will disqualify the person from obtaining a certification. The State
+28 Library [,] and Archives [and Public Records] Administrator is not
+29 bound by his or her determination of disqualification or qualification
+30 and may rescind such a determination at any time.
+31 3. The State Library [,] and Archives [and Public Records]
+32 Administrator may provide instructions to a person who receives a
+33 determination of disqualification to remedy the determination of
+34 disqualification. A person may resubmit a petition pursuant to
+35 subsection 1 not earlier than 6 months after receiving instructions
+36 pursuant to this subsection if the person remedies the determination
+37 of disqualification.
+38 4. A person with a criminal history may petition the State
+39 Library [,] and Archives [and Public Records] Administrator at any
+40 time, including, without limitation, before obtaining any education
+41 or paying any fee required to obtain a certification from the State
+42 Library [,] and Archives [and Public Records] Administrator.
+43 5. A person may submit a new petition to the State Library [,]
+44 and Archives [and Public Records] Administrator not earlier than 2
+45 years after the final determination of the initial petition submitted to
+-
+*SB5*
+
+– 32 –
+1 the State Library [,] and Archives [and Public Records]
+2 Administrator.
+3 6. The State Library [,] and Archives [and Public Records]
+4 Administrator may impose a fee of up to $50 upon the person to
+5 fund the administrative costs in complying with the provisions of
+6 this section. The State Library [,] and Archives [and Public
+7 Records] Administrator may waive such fees or allow such fees to
+8 be covered by funds from a scholarship or grant.
+9 7. The State Library [,] and Archives [and Public Records]
+10 Administrator may post on its Internet website:
+11 (a) The requirements to obtain a certification from the State
+12 Library [,] and Archives [and Public Records] Administrator; and
+13 (b) A list of crimes, if any, that would disqualify a person from
+14 obtaining a certification from the State Library [,] and Archives
+15 [and Public Records] Administrator.
+16 8. The State Library [,] and Archives [and Public Records]
+17 Administrator may request the criminal history record of a person
+18 who petitions the State Library [,] and Archives [and Public
+19 Records] Administrator for a determination pursuant to subsection
+20 1. To the extent consistent with federal law, if the State Library [,]
+21 and Archives [and Public Records] Administrator makes such a
+22 request of a person, the State Library [,] and Archives [and Public
+23 Records] Administrator shall require the person to submit his or her
+24 criminal history record which includes a report from:
+25 (a) The Central Repository for Nevada Records of Criminal
+26 History; and
+27 (b) The Federal Bureau of Investigation.
+28 9. A person who petitions the State Library [,] and Archives
+29 [and Public Records] Administrator for a determination pursuant to
+30 subsection 1 shall not submit false or misleading information to the
+31 State Library [,] and Archives [and Public Records] Administrator.
+32 10. The State Library [,] and Archives [and Public Records]
+33 Administrator shall, on or before the 20th day of January, April,
+34 July and October, submit to the Director of the Legislative Counsel
+35 Bureau in an electronic format prescribed by the Director, a report
+36 that includes:
+37 (a) The number of petitions submitted to the State Library [,]
+38 and Archives [and Public Records] Administrator pursuant to
+39 subsection 1;
+40 (b) The number of determinations of disqualification made by
+41 the State Library [,] and Archives [and Public Records]
+42 Administrator pursuant to subsection 1;
+43 (c) The reasons for such determinations; and
+-
+*SB5*
+
+– 33 –
+1 (d) Any other information that is requested by the Director or
+2 which the State Library [,] and Archives [and Public Records]
+3 Administrator determines would be helpful.
+4 11. The Director shall transmit a compilation of the
+5 information received pursuant to subsection 10 to the Legislative
+6 Commission quarterly, unless otherwise directed by the
+7 Commission.
+8 Sec. 65. NRS 379.0079 is hereby amended to read as follows:
+9 379.0079 1. In addition to any other requirements set forth in
+10 this chapter, an applicant for the renewal of certification by the State
+11 Library [,] and Archives [and Public Records] Administrator must
+12 indicate in the application submitted to the State Library [,] and
+13 Archives [and Public Records] Administrator whether the applicant
+14 has a state business license. If the applicant has a state business
+15 license, the applicant must include in the application the business
+16 identification number assigned by the Secretary of State upon
+17 compliance with the provisions of chapter 76 of NRS.
+18 2. Certification may not be renewed by the State Library [,]
+19 and Archives [and Public Records] Administrator if:
+20 (a) The applicant fails to submit the information required by
+21 subsection 1; or
+22 (b) The State Controller has informed the State Library [,] and
+23 Archives [and Public Records] Administrator pursuant to subsection
+24 5 of NRS 353C.1965 that the applicant owes a debt to an agency
+25 that has been assigned to the State Controller for collection and the
+26 applicant has not:
+27 (1) Satisfied the debt;
+28 (2) Entered into an agreement for the payment of the debt
+29 pursuant to NRS 353C.130; or
+30 (3) Demonstrated that the debt is not valid.
+31 3. As used in this section:
+32 (a) “Agency” has the meaning ascribed to it in NRS 353C.020.
+33 (b) “Debt” has the meaning ascribed to it in NRS 353C.040.
+34 Sec. 66. NRS 379.008 is hereby amended to read as follows:
+35 379.008 1. Except as otherwise provided in NRS 239.0115,
+36 an application to the State Library [,] and Archives [and Public
+37 Records] Administrator for certification and all documents in the
+38 file of the State Library [,] and Archives [and Public Records]
+39 Administrator relating to an application, including:
+40 (a) The applicant’s health records;
+41 (b) The applicant’s fingerprints and any report from the Federal
+42 Bureau of Investigation;
+43 (c) Transcripts of the applicant’s records at colleges or other
+44 educational institutions;
+45 (d) Correspondence concerning the application; and
+-
+*SB5*
+
+– 34 –
+1 (e) Other personal information concerning the applicant,
+2  are confidential.
+3 2. It is unlawful to disclose or release the information in an
+4 application or a related document except pursuant to the written
+5 authorization of the applicant.
+6 3. The State Library [,] and Archives [and Public Records]
+7 Administrator shall, upon request, make available the file of the
+8 applicant for inspection by the applicant during regular business
+9 hours.
+10 Sec. 67. NRS 379.0082 is hereby amended to read as follows:
+11 379.0082 1. If the State Library [,] and Archives [and Public
+12 Records] Administrator receives a copy of a court order issued
+13 pursuant to NRS 425.540 that provides for the suspension of all
+14 professional, occupational and recreational licenses, certificates and
+15 permits issued to a person who has been certified by the State
+16 Library [,] and Archives [and Public Records] Administrator, the
+17 State Library [,] and Archives [and Public Records] Administrator
+18 shall deem that person’s certification to be suspended at the end of
+19 the 30th day after the date on which the court order was issued
+20 unless the State Library [,] and Archives [and Public Records]
+21 Administrator receives a letter issued by the district attorney or
+22 other public agency pursuant to NRS 425.550 to the person who has
+23 been certified by the State Library [,] and Archives [and Public
+24 Records] Administrator stating that the person has complied with
+25 the subpoena or warrant or has satisfied the arrearage pursuant to
+26 NRS 425.560.
+27 2. The State Library [,] and Archives [and Public Records]
+28 Administrator shall reinstate the certification of a person that has
+29 been suspended by a district court pursuant to NRS 425.540 if the
+30 State Library [,] and Archives [and Public Records] Administrator
+31 receives a letter issued by the district attorney or other public agency
+32 pursuant to NRS 425.550 to the person whose certification was
+33 suspended stating that the person whose certification was suspended
+34 has complied with the subpoena or warrant or has satisfied the
+35 arrearage pursuant to NRS 425.560.
+36 Sec. 68. NRS 379.0083 is hereby amended to read as follows:
+37 379.0083 The State Library [,] and Archives [and Public
+38 Records] Administrator may adopt regulations establishing fees:
+39 1. Of not more than $5 for the issuance and renewal of a
+40 certificate. The fee for issuing a duplicate certificate must be the
+41 same as for issuing the original. The money received from such fees
+42 must be paid into the State General Fund.
+43 2. To cover the amount charged by the Federal Bureau of
+44 Investigation for processing the fingerprints of an applicant. The
+45 money received from such fees must be deposited with the State
+-
+*SB5*
+
+– 35 –
+1 Treasurer for credit to the appropriate account of the Division of
+2 State Library [,] and Archives [and Public Records] of the
+3 Department of Administration.
+4 Sec. 69. NRS 379.0087 is hereby amended to read as follows:
+5 379.0087 1. The State Library [,] and Archives [and Public
+6 Records] Administrator shall adopt regulations setting forth
+7 standards for the approval of a course of study or training offered by
+8 an educational institution to qualify a person for certification.
+9 2. Except as otherwise provided in subsection 3, the State
+10 Library [,] and Archives [and Public Records] Administrator shall,
+11 upon the application of an educational institution or as the State
+12 Library [,] and Archives [and Public Records] Administrator
+13 determines necessary, review and evaluate a course of study or
+14 training offered by an educational institution to qualify a person for
+15 certification. If the course of study or training meets the standards
+16 established by the State Library [,] and Archives [and Public
+17 Records] Administrator, it must be approved by the State Library [,]
+18 and Archives [and Public Records] Administrator.
+19 3. In lieu of reviewing and evaluating a course of study or
+20 training, the State Library [,] and Archives [and Public Records]
+21 Administrator may approve a course of study or training which is
+22 approved by a national agency for accreditation.
+23 4. If the State Library [,] and Archives [and Public Records]
+24 Administrator denies or withdraws approval of a course of study or
+25 training, the educational institution is entitled to a hearing and
+26 judicial review of the decision of the State Library [,] and Archives
+27 [and Public Records] Administrator.
+28 Sec. 70. NRS 379.009 is hereby amended to read as follows:
+29 379.009 The State Library [,] and Archives [and Public
+30 Records] Administrator shall file with the governing authority of
+31 each public library in this State a directory of all personnel who hold
+32 certificates, and shall advise the governing authority from time to
+33 time, as necessary, of changes or additions to the directory.
+34 Sec. 71. NRS 379.147 is hereby amended to read as follows:
+35 379.147 As used in NRS 379.147 to 379.149, inclusive,
+36 “library” includes public libraries, school libraries where authorized
+37 by school districts, academic libraries, special libraries and the State
+38 Library [,] and Archives . [and Public Records.]
+39 Sec. 72. NRS 379.150 is hereby amended to read as follows:
+40 379.150 A library operated pursuant to the provisions of this
+41 chapter may enter into agreements with the State Library [,] and
+42 Archives [and Public Records] Administrator, where the objective
+43 of the agreements is the improvement of library service.
+-
+*SB5*
+
+– 36 –
+1 Sec. 73. NRS 380.153 is hereby amended to read as follows:
+2 380.153 1. The State Library [,] and Archives [and Public
+3 Records] Administrator shall adopt by regulation a list of legal
+4 books and materials which are considered primary sources and
+5 which the State Library [,] and Archives [and Public Records]
+6 Administrator has determined must be available in every county to
+7 the inhabitants of that county.
+8 2. Each board of county commissioners shall ensure that all of
+9 the legal books and materials listed by the State Library [,] and
+10 Archives [and Public Records] Administrator are accessible to the
+11 inhabitants of the county:
+12 (a) By making them available for use during normal business
+13 hours in either the law library or a public library; or
+14 (b) Pursuant to an agreement with another library which has
+15 them.
+16  The place where those legal books and materials are located must
+17 be plainly marked as an area accessible to the general public.
+18 Sec. 74. NRS 380.190 is hereby amended to read as follows:
+19 380.190 1. Whenever the board of county commissioners of
+20 any county in which a law library has been established pursuant to
+21 the provisions of this chapter desires to discontinue the law library,
+22 the board of county commissioners shall discontinue the law library
+23 by the enactment of an ordinance. The ordinance must provide for:
+24 (a) The discontinuance of the law library.
+25 (b) The transfer of the law library books to the chambers of the
+26 district judge or judges of the county or to other appropriate
+27 locations in the county.
+28 (c) The keeping thereafter of such books in the judges’
+29 chambers or other locations.
+30 (d) The transfer of all money in the law library fund to the
+31 county school district fund.
+32 (e) The abolishment of the offices of law library trustees, if any.
+33 2. After such an ordinance takes effect, the county clerk shall
+34 not set aside the fees provided for in NRS 380.110.
+35 3. The discontinuance of a law library does not alter the duty of
+36 the board of county commissioners to provide, at a publicly
+37 accessible location, all legal books and materials which the State
+38 Library [,] and Archives [and Public Records] Administrator has
+39 determined, pursuant to NRS 380.153, must be available in every
+40 county.
+41 Sec. 75. NRS 380A.031 is hereby amended to read as follows:
+42 380A.031 1. The State Council on Libraries and Literacy is
+43 hereby created. The Council is advisory to the Division of State
+44 Library [,] and Archives [and Public Records] of the Department of
+45 Administration.
+-
+*SB5*
+
+– 37 –
+1 2. The Council consists of 11 members appointed by the
+2 Governor. Unless specifically appointed to a shorter term, the term
+3 of office of a member of the Council is 3 years and commences on
+4 July 1 of the year of appointment. The terms of office of the
+5 members of the Council must be staggered to result in, as nearly as
+6 possible, the appointment of three or four members to the Council
+7 on July 1 of each year.
+8 Sec. 76. NRS 380A.061 is hereby amended to read as follows:
+9 380A.061 The Council shall elect a Chair and a Vice Chair at
+10 the first meeting held after July 1 of each year. The State Library [,]
+11 and Archives [and Public Records] Administrator shall serve as
+12 Secretary of the Council but is not entitled to a vote. The Secretariat
+13 is the State Library [,] and Archives , [and Public Records,] where
+14 all files and records of the Council must be maintained.
+15 Sec. 77. NRS 380A.071 is hereby amended to read as follows:
+16 380A.071 1. The Council may meet regularly at least twice
+17 each year and, within the limits of legislative appropriations, may
+18 hold additional meetings upon the call of the Chair.
+19 2. Each member of the Council is entitled to receive a salary of
+20 not more than $80, as fixed by the Council, for each day’s
+21 attendance at a meeting of the Council.
+22 3. While engaged in the business of the Council, each member
+23 and employee of the Council is entitled to receive the per diem
+24 allowance and travel expenses provided for state officers and
+25 employees generally.
+26 4. Payments must be made upon itemized and verified claims
+27 approved by the State Library [,] and Archives [and Public Records]
+28 Administrator from money appropriated to the State Library [,] and
+29 Archives . [and Public Records.]
+30 Sec. 78. NRS 380A.081 is hereby amended to read as follows:
+31 380A.081 The Council may:
+32 1. Examine and overview the whole state of libraries,
+33 librarianship, library education, library resources, and all allied and
+34 cognate activities and prepare a record of its findings.
+35 2. Require public libraries to provide necessary library
+36 statistics and reports and to make recommendations for the
+37 advancement of libraries.
+38 3. Report biennially to the Governor and Legislature. The
+39 report must be filed on or before January 1 of each odd-numbered
+40 year.
+41 4. Publish material pertaining to its work that it may order
+42 issued.
+43 5. Review plans and applications submitted by libraries and
+44 political subdivisions for state grants-in-aid and make
+-
+*SB5*
+
+– 38 –
+1 recommendations to the State Library [,] and Archives [and Public
+2 Records] Administrator concerning approval.
+3 6. Examine and evaluate the programs for literacy in this State.
+4 7. Establish a plan for coordinating programs and activities for
+5 promoting and increasing literacy in this State.
+6 Sec. 79. NRS 380A.101 is hereby amended to read as follows:
+7 380A.101 All gifts of money which the Council is authorized
+8 to accept must be deposited in the State Treasury in a nonreverting
+9 gift fund and expended in accordance with the budget laws of the
+10 State of Nevada upon properly itemized and verified claims
+11 approved by the State Library [,] and Archives [and Public Records]
+12 Administrator and the Council.
+13 Sec. 80. NRS 380A.111 is hereby amended to read as follows:
+14 380A.111 The Council shall promptly file copies of any and all
+15 of its reports, studies, documents and publications, regardless of
+16 form of issue, with the State Library [,] and Archives . [and Public
+17 Records.]
+18 Sec. 81. NRS 381.245 is hereby amended to read as follows:
+19 381.245 The Nevada Historical Society shall preserve as is
+20 deemed appropriate all old and obsolete property and obsolete and
+21 noncurrent public records presented to it by the State Library [,] and
+22 Archives [and Public Records] Administrator from the archives and
+23 records of the Division of State Library [,] and Archives [and Public
+24 Records] of the Department of Administration.
+25 Sec. 82. NRS 385.345 is hereby amended to read as follows:
+26 385.345 1. The position of Coordinator of the Use of
+27 Libraries and Related Technical Systems is hereby created. The
+28 Superintendent of Public Instruction may:
+29 (a) Assign the duties of the Coordinator to an employee of the
+30 Department of Education; or
+31 (b) Appoint a Coordinator.
+32 2. The Coordinator of the Use of Libraries and Related
+33 Technical Systems shall:
+34 (a) Coordinate the use of public libraries by local school
+35 districts;
+36 (b) Coordinate services offered by the libraries in each school
+37 district;
+38 (c) Advise school districts on the proper use and management of
+39 libraries in the school districts and the services offered by those
+40 libraries;
+41 (d) In conjunction with the Division of State Library [,] and
+42 Archives [and Public Records] of the Department of Administration,
+43 coordinate the loan of materials and supplies between libraries;
+44 (e) Offer libraries assistance in the automation of their access to
+45 and use of technical materials;
+-
+*SB5*
+
+– 39 –
+1 (f) Develop a library of audiovisual software and software for
+2 computers for the use of school libraries; and
+3 (g) Offer technical expertise to school libraries regarding such
+4 subjects as the new methods of gathering and retaining information.
+5 Sec. 83. NRS 412.052 is hereby amended to read as follows:
+6 412.052 The Adjutant General:
+7 1. Shall supervise the preparation and submission of all returns
+8 and reports pertaining to the militia of the State required by the
+9 United States.
+10 2. Is the channel of official military correspondence with the
+11 Governor, and, on or before November 1 of each even-numbered
+12 year, shall report to the Governor the transactions, expenditures and
+13 condition of the Nevada National Guard. The report must include
+14 the report of the United States Property and Fiscal Officer.
+15 3. Is the custodian of records of officers and enlisted personnel
+16 and all other records and papers required by law or regulations to be
+17 filed in the office of the Adjutant General. The Adjutant General
+18 may deposit with the Division of State Library [,] and Archives [and
+19 Public Records] of the Department of Administration for
+20 safekeeping records of the office that are used for historical
+21 purposes rather than the administrative purposes assigned to the
+22 office by law.
+23 4. Shall attest all military commissions issued and keep a roll
+24 of all commissioned officers, with dates of commission and all
+25 changes occurring in the commissioned forces.
+26 5. Shall record, authenticate and communicate to units and
+27 members of the militia all orders, instructions and regulations.
+28 6. Shall cause to be procured, printed and circulated to those
+29 concerned all books, blank forms, laws, regulations or other
+30 publications governing the militia necessary to the proper
+31 administration, operation and training of it or to carry out the
+32 provisions of this chapter.
+33 7. Shall keep an appropriate seal of office and affix its
+34 impression to all certificates of record issued from his or her office.
+35 8. Shall render such professional aid and assistance and
+36 perform such military duties, not otherwise assigned, as may be
+37 ordered by the Governor.
+38 Sec. 84. The Legislative Counsel shall, in preparing
+39 supplements to the Nevada Administrative Code, appropriately
+40 change any references to an officer, agency or other entity whose
+41 name is changed or whose responsibilities are transferred pursuant
+42 to the provisions of this act to refer to the appropriate officer,
+43 agency or other entity.
+44 Sec. 85. 1. Any administrative regulations adopted by an
+45 officer or an agency whose name has been changed or whose
+-
+*SB5*
+
+– 40 –
+1 responsibilities have been transferred pursuant to the provisions of
+2 this act to another officer or agency remain in force until amended
+3 by the officer or agency to which the responsibility for the adoption
+4 of the regulations has been transferred.
+5 2. Any contracts or other agreements entered into by an officer
+6 or agency whose name has been changed or whose responsibilities
+7 have been transferred pursuant to the provisions of this act to
+8 another officer or agency are binding upon the officer or agency to
+9 which the responsibility for the administration of the provisions of
+10 the contract or other agreement has been transferred. Such contracts
+11 and other agreements may be enforced by the officer or agency to
+12 which the responsibility for the enforcement of the provisions of the
+13 contract or other agreement has been transferred.
+14 3. Any action taken by an officer or agency whose name has
+15 been changed or whose responsibilities have been transferred
+16 pursuant to the provisions of this act to another officer or agency
+17 remains in effect as if taken by the officer or agency to which the
+18 responsibility for the enforcement of such actions has been
+19 transferred.
+H
+-
+*SB5*

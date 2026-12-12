@@ -1,0 +1,352 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 48
+ASSEMBLY BILL NO. 48–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF ELKO COUNTY)
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to sanitation.
+(BDR 40-554)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to sanitation; authorizing a board of county
+commissioners, with the approval of the Nevada Health
+Authority, to designate the building and safety department
+of the county to enforce and administer certain provisions
+governing residential individual systems for disposal of
+sewage; authorizing an approved county to adopt certain
+ordinances and regulations; authorizing the Authority to
+provide certain training and technical assistance, perform
+certain audits and reviews and take certain disciplinary
+action against an approved county under certain
+circumstances; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the State Board of Health to adopt regulations to control
+2 the use of a residential individual system for disposal of sewage in this State, except
+3 in health districts where a district board of health has adopted such regulations.
+4 (NRS 444.650) Section 8 of this bill authorizes a board of county commissioners,
+5 with the approval of the Nevada Health Authority, to adopt an ordinance or enter
+6 into an interlocal agreement designating the building and safety department of the
+7 county to administer and enforce those regulations of the State Board and any more
+8 stringent conditions imposed by the county. Section 8 prohibits the Authority from
+9 granting such approval unless the Authority determines that: (1) the building and
+10 safety department has the capacity to perform all functions necessary to administer
+11 and enforce the regulations of the State Board; and (2) the standards enforced by
+-
+*AB48*
+
+– 2 –
+12 the building and safety department will be at least as stringent as those regulations.
+13 Section 8 authorizes an approved county to impose conditions governing
+14 residential individual systems for disposal of sewage that are more stringent than
+15 the regulations of the State Board. Section 8 authorizes the building and safety
+16 department of an approved county to make certain arrangements to utilize persons
+17 who are not employees of the building and safety department to enforce and
+18 administer such conditions and the regulations of the State Board. Section 9 of this
+19 bill provides for the transfer of certain responsibilities relating to the permitting of
+20 residential individual systems for disposal of sewage when: (1) the board of county
+21 commissioners of an approved county designates the building and safety
+22 department of the county to enforce regulations and ordinances governing
+23 residential individual systems for disposal of sewage; or (2) the approval of an
+24 approved county ceases to be valid. Section 10 of this bill establishes certain
+25 authority of the Authority relating to approved counties, including authorizing the
+26 Authority to: (1) require corrective action if the building and safety department of
+27 an approved county fails to comply with provisions of law and regulations
+28 governing residential individual systems for disposal of sewage; (2) suspend or
+29 revoke the approval of an approved county for failure to take a required corrective
+30 action or repeated violations; and (3) summarily suspend the approval of an
+31 approved county if necessary to protect the health, safety or welfare of the public or
+32 any person. Section 11 of this bill requires the State Board to adopt regulations
+33 necessary to carry out sections 8-10 of this bill.
+34 Sections 3-7 of this bill define certain terms used in sections 3-11, and section
+35 2 of this bill establishes the applicability of those definitions. Section 12 of this bill
+36 makes a conforming change to eliminate a definition that is duplicative of the
+37 definition set forth in section 7.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 444 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 11, inclusive, of this
+3 act.
+4 Sec. 2. As used in NRS 444.650 and sections 2 to 11,
+5 inclusive, of this act, unless the context otherwise requires, the
+6 words and terms defined in sections 3 to 7, inclusive, of this act
+7 have the meanings ascribed to them in those sections.
+8 Sec. 3. “Approval” means approval granted by the Authority
+9 for the building and safety department of an approved county to
+10 carry out the functions set forth in subsection 1 of section 8 of this
+11 act.
+12 Sec. 4. “Approved county” means a county that has been
+13 granted approval by the Authority.
+14 Sec. 5. “Authority” means the Nevada Health Authority.
+15 Sec. 6. “Building and safety department” means an agency
+16 of a county that is responsible for ensuring the safety of buildings
+17 located within the county.
+18 Sec. 7. “Residential individual system for disposal of
+19 sewage” means an individual system for disposal of sewage from a
+-
+*AB48*
+
+– 3 –
+1 parcel of land, including all structures thereon, that is zoned for
+2 single-family residential use.
+3 Sec. 8. 1. Upon the approval of the Authority, a board of
+4 county commissioners may, by ordinance or pursuant to an
+5 interlocal agreement, designate the building and safety department
+6 of the county to be responsible for the enforcement and
+7 administration of regulations adopted pursuant to NRS 444.650
+8 and any ordinances or regulations adopted pursuant to subsection
+9 3. Except as otherwise provided in subsection 5, such enforcement
+10 must include, without limitation:
+11 (a) Reviewing plans for residential individual systems for
+12 disposal of sewage;
+13 (b) If the regulations adopted pursuant to NRS 444.650
+14 provide for the issuance of permits to operate a residential
+15 individual system for disposal of sewage, issuing, suspending,
+16 revoking and denying such permits;
+17 (c) Conducting inspections to ensure compliance with the
+18 regulations adopted pursuant to NRS 444.650;
+19 (d) Enforcing the regulations adopted pursuant to
+20 NRS 444.650;
+21 (e) Maintaining relevant records;
+22 (f) Ensuring the quality of the functions performed by the
+23 building and safety department as they relate to the enforcement
+24 and administration of the regulations adopted pursuant to
+25 NRS 444.650;
+26 (g) Accepting and adjudicating, through a process prescribed
+27 by county ordinance or regulation, appeals from persons
+28 aggrieved by a decision of the building and safety department
+29 relating to the enforcement and administration of the regulations
+30 adopted pursuant to NRS 444.650; and
+31 (h) Taking such other actions as necessary to enforce and
+32 administer the regulations adopted pursuant to NRS 444.650.
+33 2. The Authority shall not grant approval pursuant to
+34 subsection 1 unless the Authority determines that:
+35 (a) The building and safety department has the personnel and
+36 capacity to perform all functions necessary to enforce and
+37 administer the regulations adopted pursuant to NRS 444.650,
+38 including, without limitation, the capacity to perform the duties set
+39 forth in subsection 1; and
+40 (b) The standards enforced by the building and safety
+41 department will be at least as stringent as the regulations adopted
+42 pursuant to NRS 444.650.
+43 3. The board of county commissioners or the building and
+44 safety department of an approved county may, as necessary to
+45 address the geological, hydrological and topographical
+-
+*AB48*
+
+– 4 –
+1 characteristics of the area or to protect public health, adopt an
+2 ordinance or regulation, as applicable, imposing conditions on
+3 residential individual systems for disposal of sewage that are more
+4 stringent than the regulations adopted pursuant to NRS 444.650.
+5 Such an ordinance or regulation must not conflict with the
+6 provisions of chapter 445A of NRS or any regulations adopted
+7 pursuant thereto or any other applicable laws or regulations
+8 relating to the control of water pollution.
+9 4. To carry out the functions set forth in subsection 1, the
+10 building and safety department of an approved county may utilize:
+11 (a) Shared employees with other agencies of the county;
+12 (b) Independent contractors; and
+13 (c) Interlocal agreements with:
+14 (1) Other agencies of the county;
+15 (2) Agencies of other counties; or
+16 (3) Agencies of cities and towns within the county or in
+17 other counties.
+18 5. In a county that designates the building and safety
+19 department of the county to carry out the functions set forth in
+20 subsection 1, the Authority remains responsible for matters
+21 relating to:
+22 (a) A partial or total variance from the requirements of the
+23 regulations adopted pursuant to NRS 444.650;
+24 (b) The installation of a residential individual system for
+25 disposal of sewage that is complex or unusual, as determined by
+26 the Authority; and
+27 (c) Substantial threats to public health and groundwater.
+28 6. The Authority shall not approve a county to designate a
+29 building and safety department to perform functions ascribed to a
+30 different entity in regulations adopted pursuant to NRS 444.650 by
+31 a district board of health in a health district in which the county is
+32 located unless the district board of health, the other entity and the
+33 building and safety department enter into an agreement to transfer
+34 the responsibility for performing those functions to the building
+35 and safety department.
+36 Sec. 9. 1. If the board of county commissioners of an
+37 approved county designates the building and safety department of
+38 the county to carry out the functions set forth in subsection 1 of
+39 section 8 of this act:
+40 (a) Any permit for a residential individual system for disposal
+41 of sewage that was issued by the Authority before the date of the
+42 designation remains valid after that date. The building and safety
+43 department shall assume the responsibility for enforcing the
+44 conditions, if any, of the permit.
+-
+*AB48*
+
+– 5 –
+1 (b) The building and safety department shall process any
+2 application for a permit for a residential individual system for
+3 disposal of sewage that is pending on the date of the designation
+4 without requiring any new or additional filings or submissions.
+5 (c) The Authority shall transfer to the building and safety
+6 department any documents or other information necessary for the
+7 building and safety department to perform the duties required by
+8 paragraph (b).
+9 2. If the approval of an approved county expires, is
+10 suspended, is revoked or otherwise ceases to be valid:
+11 (a) Any permit for a residential individual system for disposal
+12 of sewage that was issued by the building and safety department of
+13 the approved county before the date on which the approval of the
+14 approved county ceases to be valid remains valid after that date.
+15 The Authority shall, except as otherwise provided in subsection 3,
+16 assume the responsibility for enforcing the conditions, if any, of
+17 the permit.
+18 (b) The Authority shall process any application for a permit
+19 for a residential individual system for disposal of sewage that is
+20 pending before the building and safety department of the approved
+21 county on the date on which the approval of the county ceases to
+22 be valid without requiring any new or additional filings or
+23 submissions.
+24 (c) The building and safety department of the approved county
+25 shall transfer to the Authority any documents or other information
+26 necessary for the Authority to perform the duties required by
+27 paragraph (b).
+28 3. If the approval of an approved county expires, is revoked
+29 or otherwise ceases to be valid on a permanent basis, any
+30 ordinance or regulation adopted by the approved county pursuant
+31 to subsection 3 of section 8 of this act is void and will not be
+32 enforced by the Authority. This subsection must not be construed
+33 to prohibit the State Board of Health from adopting a regulation
+34 pursuant to NRS 444.650 that is similar or identical to an
+35 ordinance or regulation adopted by a county whose approval has
+36 ceased to be valid.
+37 Sec. 10. 1. The Authority may:
+38 (a) Provide relevant training and technical assistance to the
+39 staff of the building and safety department of an approved county;
+40 and
+41 (b) Review the records of and audit the building and safety
+42 department of an approved county as necessary to enforce the
+43 provisions of NRS 444.650 and sections 2 to 11, inclusive, of this
+44 act and the regulations adopted pursuant thereto.
+-
+*AB48*
+
+– 6 –
+1 2. If the Authority determines that the building and safety
+2 department of an approved county has failed to comply with the
+3 provisions of NRS 444.650 and sections 2 to 11, inclusive, of this
+4 act and the regulations adopted pursuant thereto, the Authority
+5 may require the building and safety department to take corrective
+6 action.
+7 3. If the building and safety department of an approved
+8 county has failed to take a corrective action required pursuant to
+9 subsection 2 or has repeatedly violated the provisions of NRS
+10 444.650 and sections 2 to 11, inclusive, of this act and the
+11 regulations adopted pursuant thereto, the Authority may suspend
+12 or revoke the approval granted to the approved county. Except as
+13 otherwise provided in subsection 4, the Authority must provide
+14 notice and the opportunity for a hearing to a board of county
+15 commissioners and the building and safety department of the
+16 approved county before taking such action.
+17 4. If an investigation by the Authority reasonably determines
+18 that the health, safety or welfare of the public or any person is at
+19 risk of imminent or continued harm, the Authority may summarily
+20 suspend the approval granted to an approved county pending the
+21 conclusion of a hearing to consider the long-term suspension or
+22 revocation of the approval.
+23 Sec. 11. 1. The State Board of Health shall adopt
+24 regulations to carry out the provisions of sections 8, 9 and 10 of
+25 this act. The regulations must:
+26 (a) Establish the procedure by which a board of county
+27 commissioners must demonstrate that the building and safety
+28 department of the county is capable of performing the functions
+29 described in subsection 1 of section 8 of this act, including,
+30 without limitation, the criteria that the Authority must use to make
+31 that determination;
+32 (b) Establish procedures for requiring corrective action or
+33 suspending or revoking the approval of an approved county
+34 pursuant to section 10 of this act; and
+35 (c) If the regulations adopted pursuant to NRS 444.650
+36 provide for the issuance of permits to operate a residential
+37 individual system for disposal of sewage, authorize the building
+38 and safety department of an approved county to collect fees for the
+39 issuance or renewal of such a permit and related functions.
+40 2. If the regulations adopted pursuant to NRS 444.650
+41 require a person who is responsible for inspecting or reviewing
+42 plans for a residential individual system for disposal of sewage to
+43 possess a credential, the regulations adopted pursuant to
+44 subsection 1 must authorize an employee or contractor of a
+45 building and safety department of an approved county who does
+-
+*AB48*
+
+– 7 –
+1 not hold such a credential to qualify by alternative means to
+2 perform those duties with appropriate technical oversight. Such
+3 alternative means for qualification may include, without
+4 limitation:
+5 (a) Relevant experience relating to building, plumbing,
+6 wastewater management, environmental health, construction or
+7 inspection, as appropriate;
+8 (b) Training approved by the Authority;
+9 (c) Continuing education;
+10 (d) A demonstration of competency through an examination,
+11 field evaluation, supervised work or another objective method; or
+12 (e) Any combination of the methods listed in paragraphs (a) to
+13 (d), inclusive.
+14 3. Any alternative means prescribed pursuant to subsection 2
+15 for a person to qualify to perform the duties listed in that
+16 subsection must be practical for persons located throughout this
+17 State, including, without limitation, persons in rural areas that are
+18 far from urban areas.
+19 Sec. 12. NRS 444.650 is hereby amended to read as follows:
+20 444.650 1. The State Board of Health shall adopt regulations
+21 to control the use of a residential individual system for disposal of
+22 sewage in this State. Those regulations are effective except in health
+23 districts in which a district board of health has adopted regulations
+24 to control the use of a residential individual system for disposal of
+25 sewage in that district.
+26 2. A board which adopts such regulations shall consider and
+27 take into account the geological, hydrological and topographical
+28 characteristics of the area within its jurisdiction.
+29 3. The regulations adopted pursuant to this section must not
+30 conflict with the provisions of NRS 445A.300 to 445A.730,
+31 inclusive, and any regulations adopted pursuant to those provisions.
+32 If any regulations adopted by the State Environmental Commission
+33 pursuant to subsection 2 of NRS 445A.425 impact residential
+34 individual systems for disposal of sewage, the State Board of Health
+35 shall adopt regulations consistent with such regulations adopted by
+36 the State Environmental Commission.
+37 [4. As used in this section, “residential individual system for
+38 disposal of sewage” means an individual system for disposal of
+39 sewage from a parcel of land, including all structures thereon, that is
+40 zoned for single-family residential use.]
+41 Sec. 13. 1. This section becomes effective upon passage and
+42 approval.
+43 2. Sections 1 to 12, inclusive, of this act become effective:
+-
+*AB48*
+
+– 8 –
+1 (a) Upon passage and approval for the purposes of adopting
+2 regulations and performing any other preparatory administrative
+3 tasks that are necessary to carry out the provisions of this act; and
+4 (b) On the date on which the regulations required to be adopted
+5 by the State Board of Health pursuant to section 11 of this act are
+6 filed with the Secretary of State pursuant to NRS 233B.070, for all
+7 other purposes.
+H
+-
+*AB48*

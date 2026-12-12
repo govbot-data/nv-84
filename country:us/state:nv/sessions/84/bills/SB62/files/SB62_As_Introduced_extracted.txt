@@ -1,0 +1,409 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 62
+SENATE BILL NO. 62–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE DEPARTMENT OF SENTENCING POLICY)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Makes various changes relating to criminal justice.
+(BDR 14-227)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to criminal justice; renaming the Department of
+Sentencing Policy; revising provisions relating to the
+calculation by the Nevada Sentencing Commission of the
+costs avoided by the enactment of certain legislation;
+revising provisions relating to certain reports submitted
+by the Sentencing Commission and district attorneys,
+respectively; revising provisions governing the
+dissemination of certain records of criminal history; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law creates the Department of Sentencing Policy. (NRS 176.01323)
+2 Section 1 of this bill changes the name of the Department of Sentencing Policy to
+3 the Department of Sentencing Policy and Analytics.
+4 Existing law requires the Nevada Sentencing Commission to submit a report to
+5 the Governor, the Director of the Legislative Counsel Bureau and the Chief Justice
+6 of the Nevada Supreme Court by January 15 of each odd-numbered year relating to
+7 the duties of the Sentencing Commission. (NRS 176.0134) Section 2 of this bill
+8 requires the report to be submitted by January 31 of each odd-numbered year.
+9 Existing law requires the Sentencing Commission to develop a formula to
+10 calculate for each fiscal year the amount of costs avoided by this State because of
+11 the enactment of Assembly Bill No. 236 of the 2019 Legislative Session.
+12 Specifically, existing law requires the Sentencing Commission to compare the
+13 number of persons projected by the Office of Finance to be in a facility or
+14 institution of the Department of Corrections in 2018 to the actual number of
+15 persons in the facility or institution each year. (NRS 176.0129, 176.01347)
+-
+*SB62*
+
+– 2 –
+16 Section 3 of this bill changes the baseline projection year for the formula from
+17 2018 to 2020.
+18 Existing law requires the district attorney for each county to prepare and submit
+19 a report to the Department of Sentencing Policy not later than February 1 of each
+20 year concerning each case filed during the previous calendar year that included
+21 certain charges for murder or voluntary manslaughter. In relevant part, existing law
+22 requires the report to include the age of the defendant, any codefendant or other
+23 person charged or suspected of having participated in the crime and the victim, as
+24 well as the date of filing or indictment. (NRS 178.750) Section 4 of this bill
+25 requires the report: (1) to be submitted by April 1 instead of February 1; (2) to
+26 include the date of birth instead of the age of the specified persons; and (3) to
+27 additionally include the date that the case is referred to the district attorney and the
+28 date of the final disposition of the case.
+29 Existing law requires an agency of criminal justice to disseminate records of
+30 criminal history to certain persons and governmental entities upon request. (NRS
+31 179A.100) Section 5 of this bill additionally authorizes the Department of
+32 Sentencing Policy to receive such records upon request.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 176.01323 is hereby amended to read as
+2 follows:
+3 176.01323 1. The Department of Sentencing Policy and
+4 Analytics is hereby created.
+5 2. The Executive Director of the Department must be
+6 appointed by the Governor from a list of three qualified persons
+7 recommended by the Sentencing Commission.
+8 3. The Executive Director:
+9 (a) Is in the unclassified service of this State;
+10 (b) Serves at the pleasure of the Sentencing Commission, except
+11 that the Executive Director may only be removed upon a finding by
+12 the Sentencing Commission that his or her performance is
+13 unsatisfactory; and
+14 (c) Shall devote his or her entire time and attention to the duties
+15 of his or her office and shall not engage in any other gainful
+16 employment or occupation.
+17 4. The Executive Director may, within the limits of money
+18 available for this purpose, employ or enter into a contract for the
+19 services of such employees or consultants as is necessary to carry
+20 out the provisions of NRS 176.0131 to 176.014, inclusive.
+21 Sec. 2. NRS 176.0134 is hereby amended to read as follows:
+22 176.0134 The Sentencing Commission shall:
+23 1. Evaluate and study the effectiveness and fiscal impact of
+24 various policies and practices regarding sentencing which are
+25 employed in this State and other states, including, without
+26 limitation, the use of plea bargaining, probation, programs of
+-
+*SB62*
+
+– 3 –
+1 enhanced supervision, programs of regimental discipline,
+2 imprisonment, sentencing recommendations, mandatory and
+3 minimum sentencing, mandatory sentencing for crimes involving
+4 the possession, manufacture and distribution of controlled
+5 substances, enhanced penalties for habitual criminals, parole, credits
+6 against sentences, residential confinement and alternatives to
+7 incarceration.
+8 2. Recommend changes in the structure of sentencing in this
+9 State which:
+10 (a) Are consistent with the public policy set forth in NRS
+11 176.0131; and
+12 (b) To the extent practicable and with consideration for their
+13 fiscal impact, incorporate general objectives and goals for
+14 sentencing.
+15 3. Facilitate the development and maintenance of a statewide
+16 sentencing database in collaboration with state and local agencies,
+17 using existing databases or resources where appropriate.
+18 4. Provide recommendations and advice to the Executive
+19 Director concerning the administration of the Department,
+20 including, without limitation:
+21 (a) Receiving reports from the Executive Director and providing
+22 advice to the Executive Director concerning measures to be taken by
+23 the Department to ensure compliance with the duties of the
+24 Sentencing Commission.
+25 (b) Reviewing information from the Department regarding
+26 sentencing of offenders in this State.
+27 (c) Requesting any audit, investigation or review the Sentencing
+28 Commission deems necessary to carry out the duties of the
+29 Sentencing Commission.
+30 (d) Coordinating with the Executive Director regarding the
+31 procedures for the identification and collection of data concerning
+32 the sentencing of offenders in this State.
+33 (e) Advising the Executive Director concerning any required
+34 reports and reviewing drafts of such reports.
+35 (f) Making recommendations to the Executive Director
+36 concerning the budget for the Department, improvements to the
+37 criminal justice system and legislation related to the duties of the
+38 Sentencing Commission.
+39 (g) Providing advice and recommendations to the Executive
+40 Director on any other matter.
+41 5. For each regular session of the Legislature, with the
+42 assistance of the Department, prepare a comprehensive report
+43 including the Sentencing Commission’s:
+44 (a) Recommended changes pertaining to sentencing;
+45 (b) Findings;
+-
+*SB62*
+
+– 4 –
+1 (c) Recommendations for proposed legislation;
+2 (d) Identification of outcomes resulting from the enactment of
+3 chapter 633, Statutes of Nevada 2019, that were tracked and
+4 assessed as required pursuant to paragraphs (a), (b) and (c) of
+5 subsection 1 of NRS 176.01343;
+6 (e) Identification of trends observed after the enactment of
+7 chapter 633, Statutes of Nevada 2019, that were tracked and
+8 assessed as required pursuant to paragraph (d) of subsection 1 of
+9 NRS 176.01343;
+10 (f) Identification of gaps in the State’s data tracking capabilities
+11 related to the criminal justice system and recommendations for
+12 filling any such gaps as required pursuant to paragraph (e) of
+13 subsection 1 of NRS 176.01343;
+14 (g) Recommendations for improvements, changes and budgetary
+15 adjustments; and
+16 (h) Additional recommendations for future legislation and
+17 policy options to enhance public safety and control corrections
+18 costs.
+19 6. Submit the report prepared pursuant to subsection 5 not later
+20 than January [15] 31 of each odd-numbered year to:
+21 (a) The Office of the Governor;
+22 (b) The Director of the Legislative Counsel Bureau for
+23 distribution to the Legislature; and
+24 (c) The Chief Justice of the Nevada Supreme Court.
+25 Sec. 3. NRS 176.01347 is hereby amended to read as follows:
+26 176.01347 1. The Sentencing Commission shall develop a
+27 formula to calculate for each fiscal year the amount of costs avoided
+28 by this State because of the enactment of chapter 633, Statutes of
+29 Nevada 2019. The formula must include, without limitation, a
+30 comparison of:
+31 (a) The annual projection of the number of persons who will be
+32 in a facility or institution of the Department of Corrections which
+33 was created by the Office of Finance pursuant to NRS 176.0129 for
+34 calendar year [2018;] 2020; and
+35 (b) The actual number of persons who are in a facility or
+36 institution of the Department of Corrections during each year.
+37 2. Not later than December 1 of each fiscal year, the
+38 Sentencing Commission shall, with the assistance of the
+39 Department, use the formula developed pursuant to subsection 1 to
+40 calculate the costs avoided by this State for the immediately
+41 preceding fiscal year because of the enactment of chapter 633,
+42 Statutes of Nevada 2019, and submit a statement of the amount of
+43 the costs avoided to the Governor and the Director of the Legislative
+44 Counsel Bureau for transmittal to the Interim Finance Committee.
+-
+*SB62*
+
+– 5 –
+1 3. Not later than August 1 of each even-numbered year, the
+2 Sentencing Commission shall, with the assistance of the
+3 Department, prepare a report containing the projected amount of
+4 costs avoided by this State for the next biennium because of the
+5 enactment of chapter 633, Statutes of Nevada 2019, and
+6 recommendations for the reinvestment of the amount of those costs
+7 to provide financial support to programs and services that address
+8 the behavioral health needs of persons involved in the criminal
+9 justice system in order to reduce recidivism. In preparing the report,
+10 the Sentencing Commission shall prioritize providing financial
+11 support to:
+12 (a) The Department of Corrections for programs for reentry of
+13 offenders and parolees into the community, programs for vocational
+14 training and employment of offenders, educational programs for
+15 offenders and transitional work programs for offenders;
+16 (b) The Division for services for offenders reentering the
+17 community, the supervision of probationers and parolees and
+18 programs of treatment for probationers and parolees that are proven
+19 by scientific research to reduce recidivism;
+20 (c) Any behavioral health field response grant program
+21 developed and implemented pursuant to NRS 289.675;
+22 (d) The Housing Division of the Department of Business and
+23 Industry to create or provide transitional housing for probationers
+24 and parolees and offenders reentering the community; and
+25 (e) The Nevada Local Justice Reinvestment Coordinating
+26 Council created by NRS 176.014 for the purpose of making grants
+27 to counties for programs and treatment that reduce recidivism of
+28 persons involved in the criminal justice system.
+29 4. Not later than August 1 of each even-numbered year, the
+30 Sentencing Commission shall submit the report prepared pursuant to
+31 subsection 3 to the Governor and to the Director of the Legislative
+32 Counsel Bureau for transmittal to the next regular session of the
+33 Legislature.
+34 Sec. 4. NRS 178.750 is hereby amended to read as follows:
+35 178.750 1. The district attorney for each county shall prepare
+36 and submit a report, on a form approved by the Department of
+37 Sentencing Policy and Analytics created by NRS 176.01323, to the
+38 Department of Sentencing Policy and Analytics not later than
+39 [February] April 1 of each year concerning each case filed during
+40 the previous calendar year that included a charge for murder or
+41 voluntary manslaughter. The district attorney shall exclude from the
+42 report any charge for manslaughter that resulted from a death in a
+43 crash involving a motor vehicle.
+44 2. The report required pursuant to subsection 1 must include,
+45 without limitation [:] , the following information, as applicable:
+-
+*SB62*
+
+– 6 –
+1 (a) The name, [age,] date of birth, gender and race of the
+2 defendant;
+3 (b) The [age,] date of birth, gender and race of any codefendant
+4 or other person charged or suspected of having participated in the
+5 homicide and in any alleged related offense;
+6 (c) The [age,] date of birth, gender and race of the victim of the
+7 homicide and any alleged related offense;
+8 (d) The date of the homicide and of any alleged related offense;
+9 (e) The date that the case was referred to the district attorney;
+10 (f) The date of filing of the information or indictment;
+11 [(f)] (g) The case number and court in which the case was
+12 prosecuted;
+13 [(g)] (h) Whether or not the prosecutor filed a notice of intent to
+14 seek the death penalty and, if so, when the prosecutor filed the
+15 notice;
+16 [(h)] (i) The final disposition of the case , including the date of
+17 final disposition and whether or not the case was tried before a jury;
+18 [(i)] (j) The race, ethnicity and gender of each member of the
+19 jury, if the case was tried by a jury; and
+20 [(j)] (k) The identity of:
+21 (1) Each prosecuting attorney who participated in the
+22 decision to file the initial charges against the defendant;
+23 (2) Each prosecuting attorney who participated in the
+24 decision to offer or accept a plea, if applicable;
+25 (3) Each prosecuting attorney who participated in the
+26 decision to seek the death penalty, if applicable; and
+27 (4) Each person outside the office of the district attorney who
+28 was consulted in determining whether to seek the death penalty or to
+29 accept or reject a plea, if any.
+30 3. If all the information required pursuant to subsection [1] 2
+31 cannot be provided because the case is still in progress, an
+32 additional report must be filed with the Department of Sentencing
+33 Policy and Analytics each time a subsequent report is filed until all
+34 the information, to the extent available, has been provided.
+35 Sec. 5. NRS 179A.100 is hereby amended to read as follows:
+36 179A.100 1. The following records of criminal history may
+37 be disseminated by an agency of criminal justice without any
+38 restriction pursuant to this chapter:
+39 (a) Any which reflect records of conviction only; and
+40 (b) Any which pertain to an incident for which a person is
+41 currently within the system of criminal justice, including parole or
+42 probation.
+43 2. Without any restriction pursuant to this chapter, a record of
+44 criminal history or the absence of such a record may be:
+-
+*SB62*
+
+– 7 –
+1 (a) Disclosed among agencies which maintain a system for the
+2 mutual exchange of criminal records.
+3 (b) Furnished by one agency to another to administer the system
+4 of criminal justice, including the furnishing of information by a
+5 police department to a district attorney.
+6 (c) Reported to the Central Repository.
+7 3. An agency of criminal justice shall disseminate to a
+8 prospective employer, upon request, records of criminal history
+9 concerning a prospective employee or volunteer which are the result
+10 of a name-based inquiry and which:
+11 (a) Reflect convictions only; or
+12 (b) Pertain to an incident for which the prospective employee or
+13 volunteer is currently within the system of criminal justice,
+14 including parole or probation.
+15 4. Records of criminal history must be disseminated by an
+16 agency of criminal justice, upon request, to the following persons or
+17 governmental entities:
+18 (a) The person who is the subject of the record of criminal
+19 history for the purposes of NRS 179A.150.
+20 (b) The person who is the subject of the record of criminal
+21 history when the subject is a party in a judicial, administrative,
+22 licensing, disciplinary or other proceeding to which the information
+23 is relevant.
+24 (c) The Nevada Gaming Control Board.
+25 (d) The State Board of Nursing.
+26 (e) The Private Investigator’s Licensing Board to investigate an
+27 applicant for a license.
+28 (f) A public administrator or a person employed or contracted
+29 with pursuant to NRS 253.125, as applicable, to carry out the duties
+30 as prescribed in chapter 253 of NRS.
+31 (g) A public guardian to investigate a protected person or
+32 proposed protected person or persons who may have knowledge of
+33 assets belonging to a protected person or proposed protected person.
+34 (h) Any agency of criminal justice of the United States or of
+35 another state or the District of Columbia.
+36 (i) Any public utility subject to the jurisdiction of the Public
+37 Utilities Commission of Nevada when the information is necessary
+38 to conduct a security investigation of an employee or prospective
+39 employee or to protect the public health, safety or welfare.
+40 (j) Persons and agencies authorized by statute, ordinance,
+41 executive order, court rule, court decision or court order as
+42 construed by appropriate state or local officers or agencies.
+43 (k) Any person or governmental entity which has entered into a
+44 contract to provide services to an agency of criminal justice relating
+45 to the administration of criminal justice, if authorized by the
+-
+*SB62*
+
+– 8 –
+1 contract, and if the contract also specifies that the information will
+2 be used only for stated purposes and that it will be otherwise
+3 confidential in accordance with state and federal law and regulation.
+4 (l) Any reporter or editorial employee who is employed or
+5 affiliated with a newspaper, press association or commercially
+6 operated, federally licensed radio or television station who requests
+7 a record of a named person or aggregate information for statistical
+8 purposes, excluding any personal identifying information, in a
+9 professional capacity for communication to the public.
+10 (m) Prospective employers if the person who is the subject of
+11 the information has given written consent to the release of that
+12 information by the agency which maintains it.
+13 (n) For the express purpose of research, evaluative or statistical
+14 programs pursuant to an agreement with an agency of criminal
+15 justice.
+16 (o) An agency which provides child welfare services, as defined
+17 in NRS 432B.030.
+18 (p) The Division of Social Services of the Department of Human
+19 Services or its designated representative, as needed to ensure the
+20 safety of investigators and caseworkers.
+21 (q) The Aging and Disability Services Division of the
+22 Department of Human Services or its designated representative, as
+23 needed to ensure the safety of investigators and caseworkers.
+24 (r) An agency of this or any other state or the Federal
+25 Government that is conducting activities pursuant to Part D of
+26 Subchapter IV of Chapter 7 of Title 42 of the Social Security Act,
+27 42 U.S.C. §§ 651 et seq.
+28 (s) The Commissioner of Insurance.
+29 (t) The Board of Medical Examiners.
+30 (u) The State Board of Osteopathic Medicine.
+31 (v) The Board of Massage Therapy and its Executive Director.
+32 (w) The Board of Examiners for Social Workers.
+33 (x) The State Board of Cosmetology and its Executive Director.
+34 (y) The Committee on Domestic Violence and Sexual Assault
+35 appointed pursuant to NRS 228.470 when, pursuant to NRS
+36 228.495, the Committee is reviewing the death of the victim of a
+37 crime that constitutes domestic violence pursuant to NRS 33.018.
+38 (z) The Department of Sentencing Policy and Analytics.
+39 (aa) A county coroner or medical examiner, as needed to
+40 conduct an investigation of the death of a person.
+41 5. Agencies of criminal justice in this State which receive
+42 information from sources outside this State concerning transactions
+43 involving criminal justice which occur outside Nevada shall treat the
+44 information as confidentially as is required by the provisions of this
+45 chapter.
+-
+*SB62*
+
+– 9 –
+1 Sec. 6. The Legislative Counsel shall:
+2 1. In preparing the reprint and supplements to the Nevada
+3 Revised Statutes, appropriately change any references to an officer,
+4 agency or other entity whose name is changed or whose
+5 responsibilities are transferred pursuant to the provisions of this act
+6 to refer to the appropriate officer, agency or other entity.
+7 2. In preparing supplements to the Nevada Administrative
+8 Code, appropriately change any references to an officer, agency or
+9 other entity whose name is changed or whose responsibilities are
+10 transferred pursuant to the provisions of this act to refer to the
+11 appropriate officer, agency or other entity.
+12 Sec. 7. The provisions of NRS 218D.380 do not apply to any
+13 provision of this act which adds or revises a requirement to submit a
+14 report to the Legislature.
+15 Sec. 8. This act becomes effective on July 1, 2027.
+H
+-
+*SB62*

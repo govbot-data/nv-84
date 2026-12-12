@@ -1,0 +1,84 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 20
+ASSEMBLY BILL NO. 20–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA SUPREME COURT)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions related to juvenile justice.
+(BDR 5-566)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to juvenile justice; revising provisions governing
+recommendations of juvenile judicial officers; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes a juvenile judicial officer to make findings of fact and
+2 recommendations in certain juvenile proceedings and establishes a process for
+3 review of those recommendations by the juvenile court. Existing law further
+4 provides that a recommendation of a juvenile judicial officer is not effective until
+5 expressly approved by the juvenile court. (NRS 62B.030) Section 1 of this bill
+6 instead provides that a recommendation of a juvenile judicial officer is effective
+7 upon issuance and remains in effect pending review by the juvenile court unless
+8 stayed by the juvenile court.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 62B.030 is hereby amended to read as
+2 follows:
+3 62B.030 1. The juvenile court may order a juvenile judicial
+4 officer to:
+5 (a) Swear witnesses.
+6 (b) Take evidence.
+7 (c) Make findings of fact and recommendations.
+-
+*AB20*
+
+– 2 –
+1 (d) Conduct all proceedings before the juvenile judicial officer
+2 in the same manner as a district judge conducts proceedings in a
+3 district court.
+4 2. Not later than 10 days after the evidence before a juvenile
+5 judicial officer is closed, the juvenile judicial officer shall file with
+6 the juvenile court:
+7 (a) All papers relating to the case;
+8 (b) Written findings of fact; and
+9 (c) Written recommendations.
+10 3. A juvenile judicial officer shall provide to the parent or
+11 guardian of the child, the attorney for the child, the district attorney,
+12 and any other person concerned, written notice of:
+13 (a) The findings of fact of the juvenile judicial officer;
+14 (b) The recommendations of the juvenile judicial officer;
+15 (c) The right to object to the recommendations of the juvenile
+16 judicial officer; and
+17 (d) The right to request a hearing de novo before the juvenile
+18 court as provided in subsection 4.
+19 4. After reviewing the recommendations of a juvenile judicial
+20 officer and any objection to the recommendations of the juvenile
+21 judicial officer, the juvenile court shall:
+22 (a) Approve the recommendations of the juvenile judicial
+23 officer, in whole or in part, and order the recommended disposition;
+24 (b) Reject the recommendations of the juvenile judicial officer,
+25 in whole or in part, and order such relief as may be appropriate; or
+26 (c) Direct a hearing de novo before the juvenile court if, not later
+27 than 5 days after the juvenile judicial officer provides notice of the
+28 recommendations of the juvenile judicial officer, a person who is
+29 entitled to such notice files with the juvenile court a request for a
+30 hearing de novo before the juvenile court.
+31 5. A recommendation of a juvenile judicial officer is [not]
+32 effective [until expressly approved] upon issuance and remains in
+33 effect pending review by the juvenile court [as evidenced] unless
+34 stayed by the [signature of a judge of the] juvenile court.
+35 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*AB20*

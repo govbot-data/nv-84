@@ -1,0 +1,87 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 55
+SENATE BILL NO. 55–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE CITY OF RENO)
+PREFILED NOVEMBER 12, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions related to certain redevelopment
+plans. (BDR 22-532)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to redevelopment; revising provisions relating to
+the termination of certain redevelopment plans; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 The Community Redevelopment Law prescribes procedures for the elimination
+2 of blighted areas in cities and counties. (Chapter 279 of NRS) Under this law, the
+3 governing body of a city or county is authorized to adopt a plan for the
+4 redevelopment of an area of the city or county that contains such blighted areas.
+5 (NRS 279.516-279.609) With certain exceptions, existing law requires the
+6 termination of a redevelopment plan, and any amendments to the plan, adopted on
+7 or after January 1, 1991, not later than 30 years after the date on which the original
+8 redevelopment plan is adopted. (NRS 279.439) Section 1 of this bill extends to a
+9 maximum of 45 years the date of the termination of such a redevelopment plan, and
+10 any amendments to the plan, adopted on or after January 1, 1991, by an agency of a
+11 city whose population is 150,000 or more located in a county whose population is
+12 100,000 or more but less than 700,000 (currently only the City of Reno).
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 279.439 is hereby amended to read as follows:
+2 279.439 1. Except as otherwise provided in [subsections 2, 3
+3 and 4,] this section, a redevelopment plan adopted on or after
+4 January 1, 1991, and any amendments to the plan must terminate not
+-
+*SB55*
+
+– 2 –
+1 later than 30 years after the date on which the original
+2 redevelopment plan is adopted.
+3 2. If a redevelopment area includes any real property conveyed
+4 by the Federal Government which contains an abandoned mine or
+5 milling operation with open pits, large volumes of mine overburden
+6 and tailings piles and mill facility foundations, or a hazardous level
+7 of contaminants, a redevelopment plan adopted on or after
+8 January 1, 1991, and any amendments to the plan must terminate not
+9 later than 45 years after the date of the conveyance of the real
+10 property if:
+11 (a) Within 15 years after the date on which the original
+12 redevelopment plan is adopted, the State enters into one or more
+13 agreements, with respect to the real property conveyed by the
+14 Federal Government, for mine remediation and reclamation; and
+15 (b) Before entering into any agreement for mine remediation and
+16 reclamation, the State consults with the legislative body of the
+17 community in which the real property is located.
+18 3. Except for a redevelopment area described in subsection 2, a
+19 redevelopment plan, and any amendments to the plan, adopted on or
+20 after January 1, 1991, by an agency of a county whose population is
+21 700,000 or more or a city whose population is 220,000 or more but
+22 less than 500,000 located in a county whose population is 700,000
+23 or more that meets the requirement of subsection 4 must terminate
+24 not later than 45 years after the date on which the original
+25 redevelopment plan is adopted.
+26 4. A redevelopment plan, and any amendments to the plan,
+27 may terminate on the date prescribed by subsection 3 only if the
+28 legislative body adopts an extension of the redevelopment plan by
+29 ordinance.
+30 5. Except for a redevelopment area described in subsection 2,
+31 a redevelopment plan, and any amendments to the plan, adopted
+32 on or after January 1, 1991, by an agency of a city whose
+33 population is 150,000 or more located in a county whose
+34 population is 100,000 or more but less than 700,000 must
+35 terminate not later than 45 years after the date on which the
+36 original redevelopment plan is adopted.
+37 Sec. 2. This act becomes effective upon passage and approval.
+H
+-
+*SB55*

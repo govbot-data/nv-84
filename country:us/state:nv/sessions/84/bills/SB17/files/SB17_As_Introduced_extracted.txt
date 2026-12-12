@@ -1,0 +1,136 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 17
+SENATE BILL NO. 17–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA SUPREME COURT)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to orders for protection
+against harassment in the workplace. (BDR 3-568)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public safety; revising provisions relating to the
+procedure for the issuance of a temporary order for
+protection against harassment in the workplace; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law: (1) authorizes a court to issue a temporary order for protection
+2 against harassment in the workplace; and (2) provides that such a temporary order
+3 must not be issued without the giving of security by the employer to pay for certain
+4 costs and damages that may be incurred or suffered by the person who allegedly
+5 committed the harassment if the person who allegedly committed the harassment is
+6 found to have been wrongfully enjoined or restrained. (NRS 33.270) Section 1 of
+7 this bill removes the requirement that the employer must provide such security
+8 before a court may issue a temporary order for protection against harassment in the
+9 workplace.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 33.270 is hereby amended to read as follows:
+2 33.270 1. The court may issue a temporary order for
+3 protection against harassment in the workplace if it appears to the
+4 satisfaction of the court from specific facts shown by a verified
+5 application filed pursuant to NRS 33.250 that harassment in the
+6 workplace has occurred.
+-
+*SB17*
+
+– 2 –
+1 2. Except as otherwise provided in subsection 4, a temporary
+2 order for protection against harassment in the workplace must not be
+3 issued without notice to the person who allegedly committed the
+4 harassment. [A temporary order for protection against harassment in
+5 the workplace must not be issued without the giving of security by
+6 the employer in an amount determined by the court to be sufficient
+7 to pay for such costs and damages as may be incurred or suffered by
+8 the person who allegedly committed the harassment if the person
+9 who allegedly committed the harassment is found to have been
+10 wrongfully enjoined or restrained.]
+11 3. The court may require the employer or the person who
+12 allegedly committed the harassment, or both, to appear before the
+13 court before determining whether to issue the temporary order for
+14 protection against harassment in the workplace.
+15 4. A court may issue a temporary order for protection against
+16 harassment in the workplace without written or oral notice to the
+17 person who allegedly committed the harassment or the person’s
+18 attorney only if:
+19 (a) A verified application is accompanied by an affidavit that
+20 contains specific facts which clearly show that immediate and
+21 irreparable injury, loss or damage will result to the employer, an
+22 employee of the employer while the employee performs the duties
+23 of the employee’s employment or a person who is present at the
+24 workplace of the employer before the person who allegedly
+25 committed the harassment or the person’s attorney can be heard in
+26 opposition; and
+27 (b) The employer and the employer’s attorney, if any, set forth
+28 in the affidavit:
+29 (1) The efforts, if any, that have been made to give notice to
+30 the person who allegedly committed the harassment; and
+31 (2) The facts supporting waiver of notice requirements.
+32 5. A temporary order for protection against harassment in the
+33 workplace that is granted, with or without notice, must expire not
+34 later than 15 days after the date on which the order is issued, unless
+35 extended pursuant to subsections 6 and 7.
+36 6. If a temporary order for protection against harassment in the
+37 workplace is granted, with or without notice, the employer or the
+38 employer’s authorized agent may apply for an extended order for
+39 protection against harassment in the workplace by filing a verified
+40 application for an extended order for protection against harassment
+41 in the workplace. If such an application is filed, the temporary order
+42 remains in effect until the hearing on the application for an extended
+43 order is held. The application must:
+-
+*SB17*
+
+– 3 –
+1 (a) In addition to the information required by subsection 2 of
+2 NRS 33.250, set forth the facts that provide the basis for granting an
+3 extended order for protection against harassment in the workplace;
+4 (b) Be filed before the expiration of the temporary order for
+5 protection against harassment in the workplace;
+6 (c) Be heard as soon as reasonably possible and not later than 10
+7 days after the date on which the application is filed with the court
+8 unless the court determines that there are compelling reasons to hold
+9 the hearing at a later date; and
+10 (d) Be dismissed if the court finds that the temporary order for
+11 protection against harassment in the workplace which is the basis of
+12 the application has been dissolved or has expired.
+13 7. At the hearing on an application filed pursuant to subsection
+14 6, the employer must present evidence sufficient to support the
+15 granting of the application for an extended order for protection
+16 against harassment in the workplace. At the hearing, the court may:
+17 (a) Dissolve or modify the temporary order for protection
+18 against harassment in the workplace; or
+19 (b) Grant an extended order for protection against harassment in
+20 the workplace.
+21 8. If granted, an extended order for protection against
+22 harassment in the workplace expires within such time, not to exceed
+23 1 year, as the court fixes.
+24 9. Upon 2 days’ notice to an employer who obtained a
+25 temporary order for protection against harassment in the workplace
+26 without notice or on such shorter notice to the employer as the court
+27 may prescribe, the person who allegedly committed the harassment
+28 may appear and move the dissolution or modification of the
+29 temporary order for protection against harassment in the workplace.
+30 Upon the filing of such a motion, the court shall proceed to hear and
+31 determine the motion as expeditiously as the ends of justice require.
+32 At the hearing, the court may dissolve, modify or extend the order.
+33 10. The court may award costs and reasonable attorney’s fees
+34 to the prevailing party in a matter brought pursuant to this section.
+35 11. If a court issues an extended order for protection against
+36 harassment in the workplace, an interlocutory appeal lies to the
+37 district court, which may affirm, modify or vacate the order in
+38 question. The appeal may be taken without bond, but its taking does
+39 not stay the effect or enforcement of the order.
+H
+-
+*SB17*

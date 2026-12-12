@@ -1,0 +1,80 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 16
+SENATE BILL NO. 16–COMMITTEE ON
+GROWTH AND INFRASTRUCTURE
+(ON BEHALF OF THE OFFICE OF TRAFFIC SAFETY
+OF THE DEPARTMENT OF PUBLIC SAFETY)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Growth and Infrastructure
+SUMMARY—Revises provisions relating to instructors for the
+Program for the Education of Motorcycle Riders.
+(BDR 43-164)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to motorcycles; revising certain requirements for
+licensure as an instructor for the Program for the
+Education of Motorcycle Riders; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Director of the Department of Public Safety to
+2 establish the Program for the Education of Motorcycle Riders. (NRS 486.372)
+3 Under the Program, the Director is required to approve courses of instruction
+4 related to the safe operation of motorcycles that are provided to certain eligible
+5 persons by certain public or private organizations. (NRS 486.372, 486.373,
+6 486.374) Existing law requires the courses to be taught by licensed instructors and
+7 establishes requirements for a person to become licensed as an instructor for the
+8 Program. Specifically, existing law requires such a person to: (1) be at least 21
+9 years old; (2) hold a motorcycle driver’s license or a motorcycle endorsement to a
+10 driver’s license issued by the Department; and (3) be certified as an instructor of
+11 motorcycle riders by a nationally recognized public or private organization which is
+12 approved by the Director. (NRS 486.375) This bill expands the eligibility
+13 requirements for a person to be licensed as an instructor for the Program by: (1)
+14 lowering the age requirement from 21 to 18 years old; and (2) expanding the
+15 jurisdictions from which a qualifying motorcycle driver’s license or motorcycle
+16 endorsement to a driver’s license may be issued to include any state or territory of
+17 the United States, or the District of Columbia.
+-
+*SB16*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 486.375 is hereby amended to read as follows:
+2 486.375 1. A person who:
+3 (a) Is at least [21] 18 years old;
+4 (b) Holds a valid motorcycle driver’s license issued by this
+5 State, another state or territory of the United States or the District
+6 of Columbia or a valid motorcycle endorsement to a driver’s license
+7 issued by [the Department;] this State, another state or territory of
+8 the United States or the District of Columbia; and
+9 (c) Is certified as an instructor of motorcycle riders by a
+10 nationally recognized public or private organization which is
+11 approved by the Director,
+12  may apply to the Department for a license as an instructor for the
+13 Program.
+14 2. The Department shall not license a person as an instructor if,
+15 within 2 years before the person submits an application for a license:
+16 (a) The person has accumulated three or more demerit points
+17 pursuant to the uniform system of demerit points established
+18 pursuant to NRS 483.473, or has been convicted of, or found to have
+19 committed, traffic violations of comparable number and severity in
+20 another jurisdiction; or
+21 (b) The person’s driver’s license was suspended or revoked in
+22 any jurisdiction.
+23 3. The Director shall adopt standards and procedures for the
+24 licensing of instructors for the Program.
+25 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*SB16*

@@ -1,0 +1,742 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 78
+ASSEMBLY BILL NO. 78–COMMITTEE
+ON GROWTH AND INFRASTRUCTURE
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Growth and Infrastructure
+SUMMARY—Revises provisions relating to public utilities.
+(BDR 58-549)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public utilities; authorizing a public utility to
+recover certain just and reasonable costs related to
+catastrophic wildfires and the mitigation of the risk of
+such fires through the issuance of securities payable from
+a fixed recovery charge; establishing requirements for the
+issuance of an order by the Public Utilities Commission
+of Nevada to authorize the issuance of such securities;
+and providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law prohibits a public utility from making changes to any schedule of
+2 rates or imposing any rate on its customers without the approval of the Public
+3 Utilities Commission of Nevada. (NRS 704.061-704.140) Existing law prohibits a
+4 privately-owned public utility from issuing any security, or assuming any
+5 obligation as a guarantor, endorser, surety or otherwise respecting the security of
+6 another person, unless authorized by a written order of the Commission. (NRS
+7 704.323) This bill authorizes a public utility to apply to the Commission for a
+8 financing order authorizing the public utility to recover certain catastrophic wildfire
+9 costs which the Commission determines are just and reasonable by issuing
+10 securities that are payable from certain fixed charges approved by the Commission
+11 that are paid by all customers of the utility.
+-
+*AB78*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 704 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. A public utility may apply to the Commission for a
+4 financing order authorizing the public utility to recover, through a
+5 fixed recovery charge, catastrophic wildfire costs which the
+6 Commission determines are just and reasonable. For the purposes
+7 of this section, catastrophic wildfire costs related to conduct by the
+8 public utility that was grossly negligent or reckless are not just and
+9 reasonable. Catastrophic wildfire costs which a public utility is
+10 approved to recover through a fixed recovery charge may not be
+11 recovered through any other rate or charge by the public utility.
+12 2. A financing order issued by the Commission pursuant to
+13 this section must include, without limitation, a procedure for the
+14 Commission to approve, in an expeditious manner, periodic
+15 adjustments to the fixed recovery charge as necessary to ensure
+16 the recovery by the public utility of all recovery costs. To ensure
+17 that such approval occurs in an expeditious manner, the
+18 Commission may exempt the adjustment to the fixed recovery
+19 charge from any provision of NRS 704.061 to 704.110, inclusive,
+20 which the Commission determines is not needed to protect the
+21 public interest.
+22 3. A financing order issued by the Commission pursuant to
+23 this section may authorize the issuance of recovery bonds which
+24 are secured by recovery property. Except as otherwise provided in
+25 this section, the provisions of NRS 704.322 to 704.328, inclusive,
+26 apply to an order for the issuance of recovery bonds contained
+27 within a financing order pursuant to this section. Recovery
+28 property constitutes a current property right, notwithstanding that
+29 the value of the property right depends on customers using the
+30 product of the public utility or the public utility performing certain
+31 services.
+32 4. As used in this section:
+33 (a) “Ancillary agreement” means a bond insurance policy,
+34 letter of credit, reserve account, surety bond, swap arrangement,
+35 hedging arrangement, liquidity or credit support arrangement or
+36 other similar agreement or arrangement entered into in
+37 connection with the issuance of recovery bonds that is designed to
+38 promote the credit quality and marketability of the recovery bonds
+39 or to mitigate the risk of an increase in interest rates.
+40 (b) “Catastrophic wildfire costs” means:
+41 (1) Costs and expenditures related to a catastrophic wildfire
+42 that is determined to have been caused by the negligence of the
+-
+*AB78*
+
+– 3 –
+1 public utility, not including costs and expenses related to grossly
+2 negligent or reckless conduct of the public utility;
+3 (2) Capital expenditures to mitigate the risk of catastrophic
+4 fire;
+5 (3) Federal income or franchise taxes associated with the
+6 fixed recovery charge authorized by the Commission in a
+7 financing order which are not approved as financing costs
+8 financed from the proceeds of recovery bonds;
+9 (4) Financing costs; and
+10 (5) Professional fees, consultant fees, redemption
+11 premiums, tender premiums and other costs incurred by a public
+12 utility in using the proceeds of recovery bonds to acquire
+13 outstanding securities of the public utility.
+14 (c) “Financing costs” means the costs to issue, service, repay
+15 or refinance recovery bonds, whether incurred or paid upon
+16 issuance of the recovery bonds or over the life of the recovery
+17 bonds. The term includes, without limitation:
+18 (1) Principal, interest and redemption premiums that are
+19 payable on recovery bonds;
+20 (2) Payment required under an ancillary agreement;
+21 (3) An amount required to fund or replenish reserve
+22 accounts or other accounts established under an indenture,
+23 ancillary agreement or other financing document relating to the
+24 recovery bonds;
+25 (4) Taxes, franchise fees or license fees imposed on fixed
+26 recovery charges; and
+27 (5) Costs related to issuing and servicing recovery bonds or
+28 the application for a financing order, including, without
+29 limitation, servicing fees and expenses, trustee fees and expenses,
+30 legal fees and expenses, accounting fees, administrative fees,
+31 underwriting and placement fees, financial advisory fees, original
+32 issue discount, capitalized interest, rating agency fees and any
+33 other related costs.
+34 (d) “Financing entity” means a public utility, or any
+35 subsidiary or affiliate of the public utility, that is authorized by the
+36 Commission to issue recovery bonds or acquire recovery property,
+37 or both.
+38 (e) “Fixed recovery charge” means a nonbypassable rate or
+39 other charge, including, without limitation, a rate or charge
+40 related to distribution, connection, disconnection or termination
+41 which is designed to allow the public utility to recover all recovery
+42 costs.
+43 (f) “Fixed recovery tax amounts” means the portion of the
+44 fixed recovery charge authorized by the Commission in a
+45 financing order that is needed to recover federal income and
+-
+*AB78*
+
+– 4 –
+1 franchise taxes associated with the fixed recovery charge but
+2 which are not approved as financing costs financed from the
+3 proceeds of recovery bonds.
+4 (g) “Recovery bonds” means bonds, notes, certificates of
+5 participation or beneficial interest, or other evidences of
+6 indebtedness or ownership, issued pursuant to an executed
+7 indenture or other agreement of a financing entity, the proceeds of
+8 which are used, directly or indirectly, to recover, finance or
+9 refinance recovery costs and that are directly or indirectly secured
+10 by, or payable from, recovery property.
+11 (h) “Recovery costs” means catastrophic wildfire costs which
+12 the Commission has determined to be just and reasonable and
+13 authorizes a public utility to recover through a fixed recovery
+14 charge pursuant to this section.
+15 (i) “Recovery property”:
+16 (1) Except as otherwise provided in subparagraph (2),
+17 means the right, title and interest of a public utility or its
+18 transferee:
+19 (I) In and to the fixed recovery charges authorized by a
+20 financing order, including, without limitation, the right to obtain
+21 adjustments to the fixed recovery charges as provided in the
+22 financing order.
+23 (II) To be paid the amount that is determined in a
+24 financing order to be the amount that the public utility or its
+25 transferee is lawfully entitled to receive and the proceeds thereof,
+26 and in and to all revenues, collections, claims, payments, money or
+27 proceeds of or arising from a fixed recovery charge that are the
+28 subject of a financing order.
+29 (2) Does not include the right to be paid any fixed recovery
+30 tax amounts.
+31 Sec. 2. NRS 704.100 is hereby amended to read as follows:
+32 704.100 1. Except as otherwise provided in NRS 704.075,
+33 704.68861 to 704.68887, inclusive, 704.7865 and 704.7867, or as
+34 may otherwise be provided by the Commission pursuant to NRS
+35 704.095, 704.097, 704.7621 or 704.9904 [:] , or section 1 of this
+36 act:
+37 (a) A public utility shall not make changes in any schedule,
+38 unless the public utility:
+39 (1) Files with the Commission an application to make the
+40 proposed changes and the Commission approves the proposed
+41 changes pursuant to NRS 704.110; or
+42 (2) Files the proposed changes with the Commission using a
+43 letter of advice in accordance with the provisions of paragraph (f)
+44 or (g).
+-
+*AB78*
+
+– 5 –
+1 (b) A public utility shall adjust its rates on a quarterly basis
+2 between annual rate adjustment applications pursuant to subsection
+3 8 of NRS 704.110 based on changes in the public utility’s recorded
+4 costs of natural gas purchased for resale.
+5 (c) An electric utility shall, between annual deferred energy
+6 accounting adjustment applications filed pursuant to NRS 704.187,
+7 adjust its rates on a quarterly basis pursuant to subsection 10 of
+8 NRS 704.110.
+9 (d) A public utility shall post copies of all proposed schedules
+10 and all new or amended schedules in the same offices and in
+11 substantially the same form, manner and places as required by NRS
+12 704.070 for the posting of copies of schedules that are currently in
+13 force.
+14 (e) A public utility may not set forth as justification for a rate
+15 increase any items of expense or rate base that previously have been
+16 considered and disallowed by the Commission, unless those items
+17 are clearly identified in the application and new facts or
+18 considerations of policy for each item are advanced in the
+19 application to justify a reversal of the prior decision of the
+20 Commission.
+21 (f) Except for a public utility that is a small-scale provider of
+22 last resort, if the proposed change in any schedule does not change
+23 any rate or will result in an increase in annual gross operating
+24 revenue in an amount that does not exceed $100,000:
+25 (1) The public utility may file the proposed change with the
+26 Commission using a letter of advice in lieu of filing an application;
+27 and
+28 (2) The Commission shall determine whether it should
+29 dispense with a hearing regarding the proposed change.
+30  A letter of advice filed pursuant to this paragraph must include a
+31 certification by the attorney for the public utility or an affidavit by
+32 an authorized representative of the public utility that to the best of
+33 the signatory’s knowledge, information and belief, formed after a
+34 reasonable inquiry, the proposed change in schedule does not
+35 change any rate or result in an increase in the annual gross operating
+36 revenue of the public utility in an amount that exceeds $100,000.
+37 (g) If the applicant is a small-scale provider of last resort and the
+38 proposed change in any schedule will result in an increase in annual
+39 gross operating revenue in an amount that does not exceed $50,000
+40 or 10 percent of the applicant’s annual gross operating revenue,
+41 whichever is less:
+42 (1) The small-scale provider of last resort may file the
+43 proposed change with the Commission using a letter of advice in
+44 lieu of filing an application if the small-scale provider of last resort:
+-
+*AB78*
+
+– 6 –
+1 (I) Includes with the letter of advice a certification by the
+2 attorney for the small-scale provider of last resort or an affidavit by
+3 an authorized representative of the small-scale provider of last resort
+4 that to the best of the signatory’s knowledge, information and belief,
+5 formed after a reasonable inquiry, the proposed change in schedule
+6 does not change any rate or result in an increase in the annual gross
+7 operating revenue of the small-scale provider of last resort in an
+8 amount that exceeds $50,000 or 10 percent, whichever is less;
+9 (II) Demonstrates that the proposed change in schedule is
+10 required by or directly related to a regulation or order of the Federal
+11 Communications Commission; and
+12 (III) Except as otherwise provided in subsection 2, files
+13 the letter of advice not later than 5 years after the Commission has
+14 issued a final order on a general rate application filed by the
+15 applicant in accordance with subsection 3 of NRS 704.110; and
+16 (2) The Commission shall determine whether it should
+17 dispense with a hearing regarding the proposed change.
+18  Not later than 10 business days after the filing of a letter of
+19 advice pursuant to subparagraph (1), the Regulatory Operations
+20 Staff of the Commission or any other interested party may file with
+21 the Commission a request that the Commission order an applicant to
+22 file a general rate application in accordance with subsection 3 of
+23 NRS 704.110. The Commission may hold a hearing to consider such
+24 a request.
+25 (h) In making the determination pursuant to paragraph (f) or (g),
+26 the Commission shall first consider all timely written protests, any
+27 presentation that the Regulatory Operations Staff of the Commission
+28 may desire to present, the application of the public utility and any
+29 other matters deemed relevant by the Commission.
+30 2. An applicant that is a small-scale provider of last resort may
+31 submit to the Commission a written request for a waiver of the 5-
+32 year period specified in sub-subparagraph (III) of subparagraph (1)
+33 of paragraph (g) of subsection 1. The Commission shall, not later
+34 than 90 days after receipt of such a request, issue an order approving
+35 or denying the request. The Commission may approve the request if
+36 the applicant provides proof satisfactory to the Commission that the
+37 applicant is not earning more than the rate of return authorized by
+38 the Commission and that it is in the public interest for the
+39 Commission to grant the request for a waiver. The Commission
+40 shall not approve a request for a waiver if the request is submitted
+41 later than 7 years after the issuance by the Commission of a final
+42 order on a general rate application filed by the applicant in
+43 accordance with subsection 3 of NRS 704.110. If the Commission
+44 approves a request for a waiver submitted pursuant to this
+45 subsection, the applicant shall file the letter of advice pursuant to
+-
+*AB78*
+
+– 7 –
+1 subparagraph (1) of paragraph (g) of subsection 1 not earlier than
+2 120 days after the date on which the applicant submitted the request
+3 for a waiver pursuant to this subsection, unless the order issued by
+4 the Commission approving the request for a waiver specifies a
+5 different period for the filing of the letter of advice.
+6 3. As used in this section, “electric utility” has the meaning
+7 ascribed to it in NRS 704.187.
+8 Sec. 3. NRS 704.110 is hereby amended to read as follows:
+9 704.110 Except as otherwise provided in NRS 704.075,
+10 704.68861 to 704.68887, inclusive, and 704.7865, or as may
+11 otherwise be provided by the Commission pursuant to NRS
+12 704.095, 704.097, 704.7621 or 704.9904 [:] , or section 1 of this
+13 act:
+14 1. If a public utility files with the Commission an application to
+15 make changes in any schedule, including, without limitation,
+16 changes that will result in a discontinuance, modification or
+17 restriction of service, the Commission shall investigate the propriety
+18 of the proposed changes to determine whether to approve or
+19 disapprove the proposed changes. If an electric utility files such an
+20 application and the application is a general rate application or an
+21 annual deferred energy accounting adjustment application, the
+22 Consumer’s Advocate shall be deemed a party of record.
+23 2. Except as otherwise provided in this subsection and
+24 subsection 3, if a public utility files with the Commission an
+25 application to make changes in any schedule, the Commission shall,
+26 not later than 210 days after the date on which the application is
+27 filed, issue a written order approving or disapproving, in whole or in
+28 part, the proposed changes. If the public utility is an electric utility,
+29 the Commission shall, not later than 300 days after the date on
+30 which the application is filed, issue a written order approving or
+31 disapproving, in whole or in part, the proposed changes.
+32 3. If a public utility files with the Commission a general rate
+33 application, the public utility shall submit with its application a
+34 statement showing the recorded results of revenues, expenses,
+35 investments and costs of capital for its most recent 12 months for
+36 which data were available when the application was prepared.
+37 Except as otherwise provided in subsection 4, in determining
+38 whether to approve or disapprove any increased rates, the
+39 Commission shall consider evidence in support of the increased
+40 rates based upon actual recorded results of operations for the same
+41 12 months, adjusted for increased revenues, any increased
+42 investment in facilities, increased expenses for depreciation, certain
+43 other operating expenses as approved by the Commission and
+44 changes in the costs of securities which are known and are
+45 measurable with reasonable accuracy at the time of filing and which
+-
+*AB78*
+
+– 8 –
+1 will become effective within 6 months after the last month of those
+2 12 months, but the public utility shall not place into effect any
+3 increased rates until the changes have been experienced and
+4 certified by the public utility to the Commission and the
+5 Commission has approved the increased rates. The Commission
+6 shall also consider evidence supporting expenses for depreciation,
+7 calculated on an annual basis, applicable to major components of the
+8 public utility’s plant placed into service during the recorded test
+9 period or the period for certification as set forth in the application.
+10 Adjustments to revenues, operating expenses and costs of securities
+11 must be calculated on an annual basis. Within 90 days after the date
+12 on which the certification required by this subsection is filed with
+13 the Commission, or within the period set forth in subsection 2,
+14 whichever time is longer, the Commission shall make such order in
+15 reference to the increased rates as is required by this chapter. The
+16 following public utilities shall each file a general rate application
+17 pursuant to this subsection based on the following schedule:
+18 (a) An electric utility that primarily serves less densely
+19 populated counties shall file a general rate application:
+20 (1) Not later than 5 p.m. on or before the first Monday in
+21 June 2019; and
+22 (2) At least once every 36 months thereafter or on a date
+23 specified in an alternative rate-making plan approved by the
+24 Commission pursuant to NRS 704.7621.
+25 (b) An electric utility that primarily serves densely populated
+26 counties shall file a general rate application:
+27 (1) Not later than 5 p.m. on or before the first Monday in
+28 June 2020; and
+29 (2) At least once every 36 months thereafter or on a date
+30 specified in an alternative rate-making plan approved by the
+31 Commission pursuant to NRS 704.7621.
+32 (c) A public utility that furnishes water for municipal, industrial
+33 or domestic purposes or services for the disposal of sewage, or both,
+34 which had an annual gross operating revenue of $2,000,000 or more
+35 for at least 1 year during the immediately preceding 3 years and
+36 which had not filed a general rate application with the Commission
+37 on or after July 1, 2005, shall file a general rate application on or
+38 before June 30, 2008, and at least once every 36 months thereafter
+39 unless waived by the Commission pursuant to standards adopted by
+40 regulation of the Commission. If a public utility furnishes both
+41 water and services for the disposal of sewage, its annual gross
+42 operating revenue for each service must be considered separately for
+43 determining whether the public utility meets the requirements of this
+44 paragraph for either service.
+-
+*AB78*
+
+– 9 –
+1 (d) A public utility that furnishes water for municipal, industrial
+2 or domestic purposes or services for the disposal of sewage, or both,
+3 which had an annual gross operating revenue of $2,000,000 or more
+4 for at least 1 year during the immediately preceding 3 years and
+5 which had filed a general rate application with the Commission on
+6 or after July 1, 2005, shall file a general rate application on or before
+7 June 30, 2009, and at least once every 36 months thereafter unless
+8 waived by the Commission pursuant to standards adopted by
+9 regulation of the Commission. If a public utility furnishes both
+10 water and services for the disposal of sewage, its annual gross
+11 operating revenue for each service must be considered separately for
+12 determining whether the public utility meets the requirements of this
+13 paragraph for either service.
+14  The Commission shall adopt regulations setting forth standards
+15 for waivers pursuant to paragraphs (c) and (d) and for including the
+16 costs incurred by the public utility in preparing and presenting the
+17 general rate application before the effective date of any change in
+18 rates.
+19 4. In addition to submitting the statement required pursuant to
+20 subsection 3, a public utility may submit with its general rate
+21 application a statement showing the effects, on an annualized basis,
+22 of all expected changes in circumstances. If such a statement is
+23 filed, it must include all increases and decreases in revenue and
+24 expenses which may occur within 210 days after the date on which
+25 its general rate application is filed with the Commission if such
+26 expected changes in circumstances are reasonably known and are
+27 measurable with reasonable accuracy. If a public utility submits
+28 such a statement, the public utility has the burden of proving that the
+29 expected changes in circumstances set forth in the statement are
+30 reasonably known and are measurable with reasonable accuracy.
+31 The Commission shall consider expected changes in circumstances
+32 to be reasonably known and measurable with reasonable accuracy if
+33 the expected changes in circumstances consist of specific and
+34 identifiable events or programs rather than general trends, patterns
+35 or developments, have an objectively high probability of occurring
+36 to the degree, in the amount and at the time expected, are primarily
+37 measurable by recorded or verifiable revenues and expenses and are
+38 easily and objectively calculated, with the calculation of the
+39 expected changes relying only secondarily on estimates, forecasts,
+40 projections or budgets. If the Commission determines that the public
+41 utility has met its burden of proof:
+42 (a) The Commission shall consider the statement submitted
+43 pursuant to this subsection and evidence relevant to the statement,
+44 including all reasonable projected or forecasted offsets in revenue
+45 and expenses that are directly attributable to or associated with the
+-
+*AB78*
+
+– 10 –
+1 expected changes in circumstances under consideration, in addition
+2 to the statement required pursuant to subsection 3 as evidence in
+3 establishing just and reasonable rates for the public utility; and
+4 (b) The public utility is not required to file with the Commission
+5 the certification that would otherwise be required pursuant to
+6 subsection 3.
+7 5. If a public utility files with the Commission an application to
+8 make changes in any schedule and the Commission does not issue a
+9 final written order regarding the proposed changes within the time
+10 required by this section, the proposed changes shall be deemed to be
+11 approved by the Commission.
+12 6. If a public utility files with the Commission a general rate
+13 application, the public utility, or a public utility affiliated with the
+14 public utility through common ownership, shall not file with the
+15 Commission another general rate application until all pending
+16 general rate applications filed by that public utility have been
+17 decided by the Commission unless, after application and hearing,
+18 the Commission determines that a substantial financial emergency
+19 would exist if the public utility or its affiliate is not permitted to file
+20 another general rate application sooner. The provisions of this
+21 subsection do not prohibit a public utility from filing with the
+22 Commission, while a general rate application is pending, an
+23 application to recover the increased cost of purchased fuel,
+24 purchased power, or natural gas purchased for resale pursuant to
+25 subsection 7, a quarterly rate adjustment pursuant to subsection 8 or
+26 10, any information relating to deferred accounting requirements
+27 pursuant to NRS 704.185 or an annual deferred energy accounting
+28 adjustment application pursuant to NRS 704.187, if the public utility
+29 is otherwise authorized to so file by those provisions.
+30 7. A public utility may file an application to recover the
+31 increased cost of purchased fuel, purchased power, or natural gas
+32 purchased for resale once every 30 days. The provisions of this
+33 subsection do not apply to:
+34 (a) An electric utility which is required to adjust its rates on a
+35 quarterly basis pursuant to subsection 10; or
+36 (b) A public utility which purchases natural gas for resale and
+37 which adjusts its rates on a quarterly basis pursuant to subsection 8.
+38 8. A public utility which purchases natural gas for resale must
+39 request approval from the Commission to adjust its rates on a
+40 quarterly basis between annual rate adjustment applications based
+41 on changes in the public utility’s recorded costs of natural gas
+42 purchased for resale. A public utility which purchases natural gas
+43 for resale and which adjusts its rates on a quarterly basis may
+44 request approval from the Commission to make quarterly
+45 adjustments to its deferred energy accounting adjustment. The
+-
+*AB78*
+
+– 11 –
+1 Commission shall approve or deny such a request not later than 120
+2 days after the application is filed with the Commission. The
+3 Commission may approve the request if the Commission finds that
+4 approval of the request is in the public interest. If the Commission
+5 approves a request to make quarterly adjustments to the deferred
+6 energy accounting adjustment of a public utility pursuant to this
+7 subsection, any quarterly adjustment to the deferred energy
+8 accounting adjustment must not exceed 2.5 cents per therm of
+9 natural gas. If the balance of the public utility’s deferred account
+10 varies by less than 5 percent from the public utility’s annual
+11 recorded costs of natural gas which are used to calculate quarterly
+12 rate adjustments, the deferred energy accounting adjustment must be
+13 set to zero cents per therm of natural gas.
+14 9. If the Commission approves a request to make any rate
+15 adjustments on a quarterly basis pursuant to subsection 8:
+16 (a) The public utility shall file written notice with the
+17 Commission before the public utility makes a quarterly rate
+18 adjustment. A quarterly rate adjustment is not subject to the
+19 requirements for notice and a hearing pursuant to NRS 703.320 or
+20 the requirements for a consumer session pursuant to subsection 1 of
+21 NRS 704.069.
+22 (b) The public utility shall provide written notice of each
+23 quarterly rate adjustment to its customers by including the written
+24 notice with a customer’s regular monthly bill or by electronic
+25 transmission pursuant to NRS 704.188. The public utility shall
+26 begin providing such written notice to its customers not later than 30
+27 days after the date on which the public utility files its written notice
+28 with the Commission pursuant to paragraph (a). The written notice
+29 required by this paragraph:
+30 (1) Must be printed separately, if included with the
+31 customer’s regular monthly bill, or the subject line of the electronic
+32 transmission must indicate that notice of a quarterly rate adjustment
+33 is included, if provided by electronic transmission pursuant to NRS
+34 704.188; and
+35 (2) Must include the following in clear and bold text:
+36 (I) The total amount of the increase or decrease in the
+37 public utility’s revenues from the rate adjustment, stated in dollars
+38 and as a percentage;
+39 (II) The amount of the monthly increase or decrease in
+40 charges for each class of customer or class of service, stated in
+41 dollars and as a percentage;
+42 (III) A statement that customers may send written
+43 comments or protests regarding the rate adjustment to the
+44 Commission;
+-
+*AB78*
+
+– 12 –
+1 (IV) A statement that the transactions and recorded costs
+2 of natural gas which are the basis for any quarterly rate adjustment
+3 will be reviewed for reasonableness and prudence in the next
+4 proceeding held by the Commission to review the annual rate
+5 adjustment application pursuant to paragraph (d); and
+6 (V) Any other information required by the Commission.
+7 (c) The public utility shall file an annual rate adjustment
+8 application with the Commission. The annual rate adjustment
+9 application is subject to the requirements for notice and a hearing
+10 pursuant to NRS 703.320 and the requirements for a consumer
+11 session pursuant to subsection 1 of NRS 704.069.
+12 (d) The proceeding regarding the annual rate adjustment
+13 application must include a review of each quarterly rate adjustment
+14 and the transactions and recorded costs of natural gas included in
+15 each quarterly filing and the annual rate adjustment application.
+16 There is no presumption of reasonableness or prudence for any
+17 quarterly rate adjustment or for any transactions or recorded costs of
+18 natural gas included in any quarterly rate adjustment or the annual
+19 rate adjustment application, and the public utility has the burden of
+20 proving reasonableness and prudence in the proceeding.
+21 (e) The Commission shall not allow the public utility to recover
+22 any recorded costs of natural gas which were the result of any
+23 practice or transaction that was unreasonable or was undertaken,
+24 managed or performed imprudently by the public utility, and the
+25 Commission shall order the public utility to adjust its rates if the
+26 Commission determines that any recorded costs of natural gas
+27 included in any quarterly rate adjustment or the annual rate
+28 adjustment application were not reasonable or prudent.
+29 10. An electric utility shall adjust its rates on a quarterly basis
+30 based on changes in the electric utility’s recorded costs of purchased
+31 fuel or purchased power. In addition to adjusting its rates on a
+32 quarterly basis, an electric utility may request approval from the
+33 Commission to make quarterly adjustments to its deferred energy
+34 accounting adjustment. The Commission shall approve or deny such
+35 a request not later than 120 days after the application is filed with
+36 the Commission. The Commission may approve the request if the
+37 Commission finds that approval of the request is in the public
+38 interest. If the Commission approves a request to make quarterly
+39 adjustments to the deferred energy accounting adjustment of an
+40 electric utility pursuant to this subsection, any quarterly adjustment
+41 to the deferred energy accounting adjustment must not exceed 0.25
+42 cents per kilowatt-hour of electricity. If the balance of the electric
+43 utility’s deferred account varies by less than 5 percent from the
+44 electric utility’s annual recorded costs for purchased fuel or
+45 purchased power which are used to calculate quarterly rate
+-
+*AB78*
+
+– 13 –
+1 adjustments, the deferred energy accounting adjustment must be set
+2 to zero cents per kilowatt-hour of electricity.
+3 11. A quarterly rate adjustment filed pursuant to subsection 10
+4 is subject to the following requirements:
+5 (a) The electric utility shall file written notice with the
+6 Commission on or before August 15, 2007, and every quarter
+7 thereafter of the quarterly rate adjustment to be made by the electric
+8 utility for the following quarter. The first quarterly rate adjustment
+9 by the electric utility will take effect on October 1, 2007, and each
+10 subsequent quarterly rate adjustment will take effect every quarter
+11 thereafter. The first quarterly adjustment to a deferred energy
+12 accounting adjustment must be made pursuant to an order issued by
+13 the Commission approving the application of an electric utility to
+14 make quarterly adjustments to its deferred energy accounting
+15 adjustment. A quarterly rate adjustment is not subject to the
+16 requirements for notice and a hearing pursuant to NRS 703.320 or
+17 the requirements for a consumer session pursuant to subsection 1 of
+18 NRS 704.069.
+19 (b) The electric utility shall provide written notice of each
+20 quarterly rate adjustment to its customers by including the written
+21 notice with a customer’s regular monthly bill or by electronic
+22 submission pursuant to NRS 704.188. The electric utility shall begin
+23 providing such written notice to its customers not later than 30 days
+24 after the date on which the electric utility files a written notice with
+25 the Commission pursuant to paragraph (a). The written notice
+26 required by this paragraph:
+27 (1) Must be printed separately, if included with the
+28 customer’s regular monthly bill, or the subject line of the electronic
+29 transmission must indicate that notice of a quarterly rate adjustment
+30 is included, if provided by electronic transmission pursuant to NRS
+31 704.188; and
+32 (2) Must include the following in clear and bold text:
+33 (I) The total amount of the increase or decrease in the
+34 electric utility’s revenues from the rate adjustment, stated in dollars
+35 and as a percentage;
+36 (II) The amount of the monthly increase or decrease in
+37 charges for each class of customer or class of service, stated in
+38 dollars and as a percentage;
+39 (III) A statement that customers may send written
+40 comments or protests regarding the rate adjustment to the
+41 Commission;
+42 (IV) A statement that the transactions and recorded costs
+43 of purchased fuel or purchased power which are the basis for any
+44 quarterly rate adjustment will be reviewed for reasonableness and
+45 prudence in the next proceeding held by the Commission to review
+-
+*AB78*
+
+– 14 –
+1 the annual deferred energy accounting adjustment application
+2 pursuant to paragraph (d); and
+3 (V) Any other information required by the Commission.
+4 (c) The electric utility shall file an annual deferred energy
+5 accounting adjustment application pursuant to NRS 704.187 with
+6 the Commission. The annual deferred energy accounting adjustment
+7 application is subject to the requirements for notice and a hearing
+8 pursuant to NRS 703.320 and the requirements for a consumer
+9 session pursuant to subsection 1 of NRS 704.069.
+10 (d) The proceeding regarding the annual deferred energy
+11 accounting adjustment application must include a review of each
+12 quarterly rate adjustment and the transactions and recorded costs of
+13 purchased fuel and purchased power included in each quarterly
+14 filing and the annual deferred energy accounting adjustment
+15 application. There is no presumption of reasonableness or prudence
+16 for any quarterly rate adjustment or for any transactions or recorded
+17 costs of purchased fuel and purchased power included in any
+18 quarterly rate adjustment or the annual deferred energy accounting
+19 adjustment application, and the electric utility has the burden of
+20 proving reasonableness and prudence in the proceeding.
+21 (e) The Commission shall not allow the electric utility to recover
+22 any recorded costs of purchased fuel and purchased power which
+23 were the result of any practice or transaction that was unreasonable
+24 or was undertaken, managed or performed imprudently by the
+25 electric utility, and the Commission shall order the electric utility to
+26 adjust its rates if the Commission determines that any recorded costs
+27 of purchased fuel and purchased power included in any quarterly
+28 rate adjustment or the annual deferred energy accounting adjustment
+29 application were not reasonable or prudent.
+30 12. If an electric utility files an annual deferred energy
+31 accounting adjustment application pursuant to subsection 11 and
+32 NRS 704.187 while a general rate application is pending, the
+33 electric utility shall:
+34 (a) Submit with its annual deferred energy accounting
+35 adjustment application information relating to the cost of service
+36 and rate design; and
+37 (b) Supplement its general rate application with the same
+38 information, if such information was not submitted with the general
+39 rate application.
+40 13. A utility facility identified in a 3-year plan submitted
+41 pursuant to NRS 704.741 and accepted by the Commission for
+42 acquisition or construction pursuant to NRS 704.751 and the
+43 regulations adopted pursuant thereto, or the retirement or
+44 elimination of a utility facility identified in an emissions reduction
+45 and capacity replacement plan submitted pursuant to NRS 704.7316
+-
+*AB78*
+
+– 15 –
+1 and accepted by the Commission for retirement or elimination
+2 pursuant to NRS 704.751 and the regulations adopted pursuant
+3 thereto, shall be deemed to be a prudent investment. The utility may
+4 recover all just and reasonable costs of planning and constructing, or
+5 retiring or eliminating, as applicable, such a facility. For the
+6 purposes of this subsection, a plan or an amendment to a plan shall
+7 be deemed to be accepted by the Commission only as to that portion
+8 of the plan or amendment accepted as filed or modified with the
+9 consent of the utility pursuant to NRS 704.751.
+10 14. In regard to any rate or schedule approved or disapproved
+11 pursuant to this section, the Commission may, after a hearing:
+12 (a) Upon the request of the utility, approve a new rate but delay
+13 the implementation of that new rate:
+14 (1) Until a date determined by the Commission; and
+15 (2) Under conditions as determined by the Commission,
+16 including, without limitation, a requirement that interest charges be
+17 included in the collection of the new rate; and
+18 (b) Authorize a utility to implement a reduced rate for low-
+19 income residential customers.
+20 15. The Commission may, upon request and for good cause
+21 shown, permit a public utility which purchases natural gas for resale
+22 or an electric utility to make a quarterly adjustment to its deferred
+23 energy accounting adjustment in excess of the maximum allowable
+24 adjustment pursuant to subsection 8 or 10.
+25 16. A public utility which purchases natural gas for resale or an
+26 electric utility that makes quarterly adjustments to its deferred
+27 energy accounting adjustment pursuant to subsection 8 or 10 may
+28 submit to the Commission for approval an application to discontinue
+29 making quarterly adjustments to its deferred energy accounting
+30 adjustment and to subsequently make annual adjustments to its
+31 deferred energy accounting adjustment. The Commission may
+32 approve an application submitted pursuant to this subsection if the
+33 Commission finds that approval of the application is in the public
+34 interest.
+35 17. As used in this section:
+36 (a) “Deferred energy accounting adjustment” means the rate of a
+37 public utility which purchases natural gas for resale or an electric
+38 utility that is calculated by dividing the balance of a deferred
+39 account during a specified period by the total therms or kilowatt-
+40 hours which have been sold in the geographical area to which the
+41 rate applies during the specified period, not including kilowatt-hours
+42 sold pursuant to an expanded solar access program established
+43 pursuant to NRS 704.7865.
+44 (b) “Electric utility” has the meaning ascribed to it in
+45 NRS 704.187.
+-
+*AB78*
+
+– 16 –
+1 (c) “Electric utility that primarily serves densely populated
+2 counties” means an electric utility that, with regard to the provision
+3 of electric service, derives more of its annual gross operating
+4 revenue in this State from customers located in counties whose
+5 population is 700,000 or more than it does from customers located
+6 in counties whose population is less than 700,000.
+7 (d) “Electric utility that primarily serves less densely populated
+8 counties” means an electric utility that, with regard to the provision
+9 of electric service, derives more of its annual gross operating
+10 revenue in this State from customers located in counties whose
+11 population is less than 700,000 than it does from customers located
+12 in counties whose population is 700,000 or more.
+H
+-
+*AB78*

@@ -1,0 +1,65 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 6
+SENATE BILL NO. 6–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE DIVISION OF PUBLIC AND BEHAVIORAL
+HEALTH OF THE DEPARTMENT OF HUMAN SERVICES)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to the Chief Medical
+Officer. (BDR 40-151)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public health; revising the qualifications of the
+Chief Medical Officer; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Director of the Department of Human Services to
+2 appoint a Chief Medical Officer. (NRS 439.085) Existing law requires the Chief
+3 Medical Officer to perform certain duties relating to public health and oversee the
+4 operation of certain mental health facilities operated by the State. (NRS 439.130)
+5 Existing law prescribes the qualifications that a person must satisfy to serve as the
+6 Chief Medical Officer, including a requirement that the Chief Medical Officer must
+7 be: (1) licensed in good standing or eligible for licensure as a physician or
+8 administrative physician in this State, the District of Columbia or any state or
+9 territory of the United States; or (2) a physician or administrative physician who
+10 has a master’s degree or doctoral degree in public health or a related field. (NRS
+11 439.095) This bill removes authorization for the Chief Medical Officer to be a
+12 physician or an administrative physician who has a master’s degree or doctoral
+13 degree in public health or a related field, thereby requiring the Chief Medical
+14 Officer to be licensed or eligible for licensure as a physician in this State, the
+15 District of Columbia or any state or territory of the United States.
+-
+*SB6*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 439.095 is hereby amended to read as follows:
+2 439.095 The Chief Medical Officer must:
+3 1. Be a citizen of the United States;
+4 2. Have not less than 5 years’ experience in behavioral health
+5 or public health in a managerial or supervisory capacity; and
+6 3. Be [:
+7 (a) Licensed] licensed in good standing or eligible for a license
+8 as a physician or administrative physician in Nevada , [;
+9 (b) Licensed in good standing or eligible for a license as a
+10 physician or administrative physician in] the District of Columbia or
+11 [in] any state or territory of the United States . [; or
+12 (c) A physician or administrative physician who has a master’s
+13 degree or doctoral degree in public health or a related field.]
+14 Sec. 2. This act becomes effective on July 1, 2027.
+H
+-
+*SB6*

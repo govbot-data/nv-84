@@ -1,0 +1,74 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 33
+ASSEMBLY BILL NO. 33–COMMITTEE
+ON GROWTH AND INFRASTRUCTURE
+(ON BEHALF OF THE JOINT INTERIM STANDING COMMITTEE
+ON GROWTH AND INFRASTRUCTURE)
+PREFILED NOVEMBER 4, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions governing regional transportation
+commissions. (BDR 22-434)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to regional transportation commissions;
+authorizing certain regional transportation commissions to
+engage in transportation projects and construct, develop
+and operate high-capacity transit systems; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes a regional transportation commission in a county whose
+2 population is 700,000 or more (currently Clark County) to: (1) provide grants of
+3 money to conduct research for and otherwise develop and implement certain
+4 transportation projects; (2) enter into agreements with private entities for certain
+5 transportation projects in accordance with federal law; (3) impose civil penalties for
+6 unauthorized parking at a transportation facility; and (4) impose fees for the use of
+7 services or facilities of the commission. Existing law further authorizes such a
+8 regional transportation commission to construct, develop and operate a high-
+9 capacity transit system with the approval of the county or city which owns any
+10 public right-of-way. (NRS 277A.430) Existing law also requires such a regional
+11 transportation commission to enter into agreements with other local governments to
+12 coordinate and collaborate on the development of a project or high-capacity transit
+13 system to share the costs related to such projects. (NRS 277A.440) Existing law
+14 also authorizes such a regional transportation commission to use a turnkey
+15 procurement process or competitive negotiation process in connection with a high-
+16 capacity transit project. (NRS 277A.450)
+17 Existing law provides that such a regional transportation commission may
+18 recommend the imposition of additional tax on the gross receipts of any retailer
+-
+*AB33*
+
+– 2 –
+19 from the sale of tangible personal property sold at retail. If the commission submits
+20 its recommendations to the board of county commissioners, the board of county
+21 commissioners may submit a question to the voters at the next general election
+22 asking whether the tax recommended by the commission should be imposed in the
+23 county. If a majority of the voters approve the question, the board of county
+24 commissioners is required to impose the approved tax at the rate specified in the
+25 question submitted to the voters. A board of county commissioners may only
+26 submit one such question to the voters, and any such general election must be held
+27 on or before December 31, 2028. (NRS 277A.470, 277A.480)
+28 Section 1 of this bill revises the applicability of the provisions governing
+29 transportation projects and high-capacity transit systems to apply to a regional
+30 transportation commission in a county whose population is 100,000 or more
+31 (currently Clark and Washoe Counties).
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 277A.410 is hereby amended to read as
+2 follows:
+3 277A.410 The provisions of NRS 277A.400 to 277A.490,
+4 inclusive, apply only to a commission in a county whose population
+5 is [700,000] 100,000 or more.
+H
+-
+*AB33*

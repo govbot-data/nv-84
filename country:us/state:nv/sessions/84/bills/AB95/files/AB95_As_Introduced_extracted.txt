@@ -1,0 +1,2667 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 95
+ASSEMBLY BILL NO. 95–COMMITTEE ON EDUCATION
+(ON BEHALF OF THE DEPARTMENT OF EDUCATION)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Revises certain provisions relating to public schools.
+(BDR 34-230)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to education; requiring the board of trustees of a
+school district and the governing bodies of certain charter
+schools and university schools for profoundly gifted
+pupils to adopt a policy concerning school counseling and
+comprehensive academic planning; requiring the
+development of and replacing requirements for academic
+plans for certain pupils with requirements for individual
+plans of study; revising provisions governing school
+counseling; revising provisions relating to educational
+programs, courses and services offered by public schools;
+revising provisions governing the attendance of pupils at
+public schools outside their zone of attendance; revising
+provisions governing participation in classes,
+extracurricular activities and sports for certain pupils;
+requiring the Nevada Interscholastic Activities
+Association to adopt certain regulations; revising
+provisions governing school schedules; revising
+provisions relating to career and technical education;
+requiring the Department of Education to conduct a study
+concerning regional career and technical education
+academies; repealing certain provisions relating to
+additional days or minutes of instruction for remedial
+education; and providing other matters properly relating
+thereto.
+-
+*AB95*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 Existing law requires the board of trustees of each school district to adopt a
+2 policy requiring the development of: (1) an academic plan for pupils enrolled in
+3 middle school or junior high school; and (2) a 4-year academic plan for pupils
+4 enrolled in grade 9. (NRS 388.165, 388.205) Existing law additionally requires the
+5 policy concerning a 4-year academic plan to require certain public schools to
+6 develop a procedure to identify certain categories of pupils. (NRS 388.205)
+7 Sections 8 and 9 of this bill eliminate the requirement to develop such academic
+8 plans. Section 8: (1) requires the board of trustees of each school district and the
+9 governing bodies of certain charter schools and university schools for profoundly
+10 gifted pupils to adopt a policy concerning school counseling and comprehensive
+11 academic planning; and (2) sets forth the required components of such a policy,
+12 which include, without limitation, a requirement that a pupil, in collaboration with a
+13 school counselor, develop an individual plan of study upon entry of the pupil to
+14 middle school or junior high school. Section 9: (1) requires such pupils to develop
+15 an individual plan of study pursuant to the policy developed pursuant to section 8;
+16 and (2) sets forth the required components of the individual plan of study. Finally,
+17 section 8 requires: (1) certain public schools to develop a plan that sets forth certain
+18 opportunities for career exploration and strategies to ensure that school counselors
+19 have sufficient time to perform certain duties; and (2) such a plan to be included
+20 within each plan to improve the achievement of pupils prepared by certain public
+21 schools. Section 1 of this bill makes a conforming change to reflect the inclusion of
+22 the individual plan of study in the plan to improve the achievement of pupils. (NRS
+23 385A.650) Sections 3 and 28 of this bill make conforming changes to reflect the
+24 requirement for certain policies developed pursuant to section 8 to require public
+25 schools to develop a procedure to identify certain categories of pupils. Section 29
+26 of this bill makes a conforming change to reflect the replacement of academic plans
+27 with individual plans of study.
+28 Existing law requires the board of trustees of each school district and authorizes
+29 the governing body of certain charter schools that operate as high schools to adopt a
+30 policy authorizing the establishment of individual graduation plans for certain
+31 pupils. (NRS 388.227) Section 11 of this bill instead requires the board of trustees
+32 of a school district and the governing body of each charter school that operates as a
+33 high school to adopt a policy to supplement the individual plan of study developed
+34 pursuant to section 9 for certain pupils, including, without limitation, pupils with
+35 disabilities, with an individual graduation plan.
+36 Sections 20 and 21 of this bill revise these provisions to provide for school
+37 counselors to assist pupils in developing an individual plan of study and, if
+38 applicable, an individual graduation plan.
+39 Beginning July 1, 2030, existing law requires certain public schools, including,
+40 without limitation, charter schools, to provide for the availability of a school
+41 counselor or an equivalent service and a comprehensive program for school
+42 counseling. (NRS 388.055) Section 5 of this bill requires such a comprehensive
+43 program to include a plan to assist pupils in developing an individual plan of study
+44 pursuant to section 9. Section 5 additionally requires each public school, including,
+45 without limitation, each charter school, in which fewer than 500 pupils are enrolled,
+46 that is located in a county whose population is less than 100,000 (currently all
+47 counties except Clark and Washoe Counties) and that provides instruction to pupils
+48 enrolled in any grade of grades 6 to 12, inclusive, to provide for the availability of:
+49 (1) a school counselor or an equivalent service on a part-time basis; and (2) a
+50 comprehensive program for school counseling.
+51 Existing law requires: (1) the board of trustees of each school district to provide
+52 notice regarding certain courses, programs and services available to pupils enrolled
+53 in the school district; and (2) each public school within the school district to post a
+54 notice at the school indicating the availability of such courses, programs and
+-
+*AB95*
+
+– 3 –
+55 services. (NRS 392.018) Section 23 of this bill requires the board of trustees to
+56 additionally include in such notice: (1) the educational programs, courses and
+57 services available at each school in the school district, including, without limitation,
+58 each charter school sponsored by the district and, to the extent such information is
+59 available, for each charter school located within the school district that is not
+60 sponsored by the school district; and (2) information concerning where parents and
+61 legal guardians may obtain information concerning certain educational programs,
+62 courses and services offered by certain charter schools. Section 23 also requires
+63 certain charter schools to prepare and post a notice concerning the availability of
+64 educational programs, courses and services at such charter schools.
+65 Existing law authorizes a pupil, under certain circumstances, to attend a public
+66 school outside the zone of attendance that the pupil is otherwise required to attend
+67 and requires the board of trustees of each school district to adopt policies and
+68 procedures governing such attendance that includes priority for certain pupils.
+69 (NRS 388.040) Section 4 of this bill additionally requires the board of trustees of a
+70 school district to: (1) give priority to pupils enrolled in a persistently dangerous
+71 school or who have been victims of a violent offense; (2) periodically publish the
+72 number of vacancies for each grade level at each public school; (3) consider
+73 whether certain educational programs should be expanded to additional schools;
+74 and (4) requires certain information concerning magnet schools, career and
+75 technical academies or dual enrollment high schools, which are not subject to open
+76 enrollment, to be provided in certain languages and with other information
+77 provided to pupils and their families.
+78 Section 2 of this bill requires the Nevada Interscholastic Activities Association
+79 to adopt regulations to prescribe the process by which a pupil who enrolls in a
+80 public school outside of the zone of attendance that the pupil is otherwise required
+81 to attend may request a waiver from the Association to become immediately
+82 eligible to participate in interscholastic activities at the school in which the pupil
+83 enrolls.
+84 Section 15 of this bill removes the requirement for each school district to create
+85 and maintain a list containing certain enrollment information for each public school
+86 in the district and to post the list on the Internet website maintained by the school
+87 district. (NRS 388A.456)
+88 Existing law requires, under certain circumstances, the governing body of a
+89 charter school to authorize a child enrolled in a public school or private school, or a
+90 homeschooled child, to participate in a class or extracurricular activity at the charter
+91 school. (NRS 388A.471) Section 16 of this bill expands these provisions to certain
+92 children enrolled in another charter school or a university school for profoundly
+93 gifted pupils.
+94 Existing law requires the board of trustees of a school district, under certain
+95 circumstances, to authorize a pupil enrolled in a charter school to participate in
+96 certain classes, extracurricular activities or sports at a public school within the
+97 school district. (NRS 388A.474) Section 17 of this bill: (1) extends the provisions
+98 governing participation in classes and extracurricular activities within the school
+99 district to certain pupils enrolled in a university school for profoundly gifted pupils,
+100 a specialty school or a public school in an adjoining school district in this State; and
+101 (2) extends certain provisions governing participation in sports to pupils enrolled in
+102 a university school for profoundly gifted pupils.
+103 Existing law requires the Department of Education to ensure that all public
+104 schools in this State use educational involvement accords that include certain
+105 information. (NRS 392.4575) Section 25 of this bill requires the educational
+106 involvement accords to: (1) include a description of how the parent or legal
+107 guardian will be engaged in the development of the individual plan of study for the
+108 pupil pursuant to section 9, including, without limitation, any dates for such
+109 engagement; (2) be accompanied by information concerning programs available
+-
+*AB95*
+
+– 4 –
+110 that provide academic and course planning; and (3) be accompanied by information
+111 concerning the opportunities for attendance at a public school outside the zone of
+112 attendance that the pupil is otherwise required to attend and the educational
+113 programs, courses and services available at each school in the school district.
+114 Existing law: (1) generally requires school districts to schedule and provide at
+115 least 180 days of free school each school year; and (2) authorizes the
+116 Superintendent of Public Instruction, upon application by the board of trustees of a
+117 school district, to authorize the school district to provide a program of instruction
+118 based on an alternative schedule. (NRS 388.090) Section 6 of this bill: (1) extends
+119 these provisions to the governing body of a charter school or university school for
+120 profoundly gifted pupils; (2) authorizes the Superintendent of Public Instruction to
+121 approve programs of instruction based on innovative schedules; and (3) requires the
+122 State Board of Education to adopt regulations governing programs of instruction
+123 based on alternative and innovative schedules. Sections 7, 18, 22, 24 and 27 of this
+124 bill make conforming changes to include references to innovative schedules.
+125 Section 14 of this bill eliminates provisions governing the number of days of
+126 instruction that a charter school is required to provide and the waiver of such
+127 requirements. (NRS 388A.366)
+128 Existing law: (1) provides that the State Board is the sole agency responsible
+129 for the administration of career and technical education in this State; and (2)
+130 authorizes the State Board to perform certain actions. (NRS 388.360) Section 12 of
+131 this bill provides that, when performing such actions, the State Board is required to
+132 collaborate with certain entities to review and, if necessary, revise policies and
+133 regulations concerning career and technical education for certain prescribed
+134 purposes.
+135 Existing law requires the State Board to adopt regulations establishing courses
+136 of study and the grade levels for which the courses of study apply for certain
+137 subjects. (NRS 389.021) Section 19 of this bill requires the State Board to adopt
+138 such regulations for courses of study in career exploration.
+139 Existing law requires: (1) each large school district (currently only the Clark
+140 County School District) to offer a Teacher Academy College Pathway Program at
+141 each high school in the school district with 250 or more pupils enrolled; and (2)
+142 each school district that offers the Program to offer dual credit courses in certain
+143 subjects which align with the requirements for obtaining a bachelor’s degree in
+144 education. (NRS 388.223) Section 10 of this bill provides that such dual credit
+145 courses must include, without limitation, advanced course work in school
+146 counseling, the provision of mental health services to pupils and teaching pupils
+147 enrolled in a program of bilingual education.
+148 Existing law creates within the Department a Career Pathways Oversight
+149 Committee and prescribes certain duties of the Committee, including, without
+150 limitation, evaluating programs for dual credit provided by institutions with the
+151 Nevada System of Higher Education. (NRS 388.402) Section 13 of this bill
+152 requires such an evaluation to include, without limitation: (1) an evaluation of the
+153 challenges associated with such programs and the timeline for implementation; (2)
+154 an analysis of the financial burdens and costs associated with such programs; and
+155 (3) recommendations to improve the use and implementation of such programs.
+156 Existing law requires the Board of Regents of the University of Nevada or its
+157 designee to consult with certain entities to establish statewide standards for
+158 awarding credit for military education, training or occupational experience. (NRS
+159 396.509) Section 26 of this bill requires such standards to include, without
+160 limitation, the identification of certain advanced course work or specialized
+161 programming.
+162 Section 30 of this bill requires the Department, in collaboration with school
+163 districts and charter schools in this State, to conduct a study concerning the
+164 feasibility of establishing at least one but not more than five regional career and
+-
+*AB95*
+
+– 5 –
+165 technical education academies to serve pupils in rural areas of this State. Section 30
+166 also: (1) sets forth the elements the study must consider; and (2) requires the
+167 Department, on or before July 1, 2030, to submit a report of the findings of the
+168 study to the Joint Interim Standing Committee on Education and publish the report
+169 on an Internet website maintained by the Department.
+170 Existing law requires the board of trustees of each school district to adopt a
+171 policy for each public high school to ensure that a counselor, administrator or other
+172 licensed educational personnel from the high school meets with pupils enrolled in
+173 grades 9 to 12, inclusive, each school year to review certain prescribed information.
+174 (NRS 388.208) Existing law also: (1) authorizes the Superintendent of Public
+175 Instruction to, upon application by the board of trustees of a school district,
+176 authorize additional days or minutes of instruction for certain programs of remedial
+177 education; and (2) prescribes requirements for a policy adopted by the board of
+178 trustees prescribing the minimum number of days or minutes of attendance for such
+179 a program of remedial education. (NRS 388.097) Section 31 of this bill repeals
+180 these provisions.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 385A.650 is hereby amended to read as
+2 follows:
+3 385A.650 1. The principal of each school, including, without
+4 limitation, each charter school, shall, in consultation with the
+5 employees of the school and the administrator designated pursuant
+6 to NRS 388.4081, prepare a plan to improve the achievement of the
+7 pupils enrolled in the school.
+8 2. The plan developed pursuant to subsection 1 must:
+9 (a) Include any information prescribed by regulation of the State
+10 Board;
+11 (b) Be developed in accordance with the provisions of
+12 NRS 388.885;
+13 (c) Be informed by the results of the surveys conducted pursuant
+14 to NRS 385A.950;
+15 (d) Include, without limitation, methods for:
+16 (1) Evaluating and improving the school climate in the
+17 school; and
+18 (2) Closing gaps in achievement, if any, between different
+19 demographic groups of pupils enrolled in the school, including,
+20 without limitation:
+21 (I) Pupils who are English learners and pupils who are
+22 proficient in English;
+23 (II) Pupils in foster care and pupils who are not in foster
+24 care; and
+25 (III) Pupils who are economically disadvantaged and
+26 pupils who are not economically disadvantaged; [and]
+27 (e) Comply with the provisions of 20 U.S.C. § 6311(d) [.] ; and
+-
+*AB95*
+
+– 6 –
+1 (f) Include the plan required by paragraph (c) of subsection 1
+2 of NRS 388.165.
+3 3. If at least 10 percent of the pupils enrolled in a school are
+4 English learners:
+5 (a) The primary goal of the plan developed pursuant to
+6 subsection 1 must be closing gaps in achievement, if any, between
+7 pupils who are English learners and pupils who are proficient in
+8 English; and
+9 (b) The plan developed pursuant to subsection 1 must, in
+10 addition to the requirements prescribed by subsection 2, include:
+11 (1) Attainable quantitative goals for improvement in the
+12 achievement of pupils who are newcomers to the English language,
+13 pupils who are short-term English learners and pupils who are long-
+14 term English learners, as designated by regulation of the State
+15 Board, and timelines for meeting those goals; and
+16 (2) Specific actions to improve the achievement of pupils
+17 who are English learners and plans to monitor those actions.
+18 4. The principal of each school shall, in consultation with the
+19 employees of the school and the administrator designated pursuant
+20 to NRS 388.4081:
+21 (a) Review the plan prepared pursuant to this section annually to
+22 evaluate the effectiveness of the plan; and
+23 (b) Based upon the evaluation of the plan, make revisions, as
+24 necessary, to ensure that the plan is designed to improve the
+25 academic achievement of pupils enrolled in the school.
+26 5. On or before the date prescribed by the Department, the
+27 principal of each school shall submit the plan or the revised plan, as
+28 applicable, to the:
+29 (a) Department;
+30 (b) Committee; and
+31 (c) Board of trustees of the school district in which the school is
+32 located or, if the school is a charter school, the sponsor of the
+33 charter school and the governing body of the charter school.
+34 6. As used in this section, “school climate” means the basis of
+35 which to measure the relationships between pupils and the parents
+36 or legal guardians of pupils and educational personnel, the cultural
+37 and linguistic competence of instructional materials and educational
+38 personnel, the emotional and physical safety of pupils and
+39 educational personnel and the social, emotional and academic
+40 development of pupils and educational personnel.
+41 Sec. 2. NRS 385B.060 is hereby amended to read as follows:
+42 385B.060 1. The Nevada Interscholastic Activities
+43 Association shall adopt rules and regulations in the manner provided
+44 for state agencies by chapter 233B of NRS as may be necessary to
+45 carry out the provisions of this chapter. The regulations must
+-
+*AB95*
+
+– 7 –
+1 include provisions governing the eligibility and participation of
+2 homeschooled children in interscholastic activities and events. In
+3 addition to the regulations governing eligibility, a homeschooled
+4 child who wishes to participate must have on file with the school
+5 district in which the child resides a current notice of intent of a
+6 homeschooled child to participate in programs and activities
+7 pursuant to NRS 388D.070.
+8 2. The Nevada Interscholastic Activities Association shall
+9 adopt regulations setting forth:
+10 (a) The standards of safety for each event, competition or other
+11 activity engaged in by a spirit squad of a school that is a member of
+12 the Nevada Interscholastic Activities Association, which must
+13 substantially comply with the spirit rules of the National Federation
+14 of State High School Associations, or its successor organization;
+15 [and]
+16 (b) The qualifications required for a person to become a coach
+17 of a spirit squad [.] ; and
+18 (c) The process for a pupil who enrolls in a school outside his
+19 or her zone of attendance pursuant to paragraph (e) of subsection
+20 2 of NRS 388.040 to request a waiver from the Nevada
+21 Interscholastic Activities Association to become immediately
+22 eligible at the school in which the pupil is enrolled.
+23 3. If the Nevada Interscholastic Activities Association intends
+24 to adopt, repeal or amend a policy, rule or regulation concerning or
+25 affecting homeschooled children, the Association shall consult with
+26 the Northern Nevada Homeschool Advisory Council and the
+27 Southern Nevada Homeschool Advisory Council, or their successor
+28 organizations, to provide those Councils with a reasonable
+29 opportunity to submit data, opinions or arguments, orally or in
+30 writing, concerning the proposal or change. The Association shall
+31 consider all written and oral submissions respecting the proposal or
+32 change before taking final action.
+33 4. The Nevada Interscholastic Activities Association shall not
+34 adopt, repeal or amend any policy, practice, rule or regulation which
+35 concerns or affects pupils, public schools or school districts in a
+36 manner that does not conform with the requirements of subsection 1,
+37 and any action to adopt, repeal or amend a policy, practice, rule or
+38 regulation in violation of this subsection is void and unenforceable.
+39 5. The Nevada Interscholastic Activities Association may not
+40 establish a new conference, class, region or league or reclassify or
+41 realign a school within any conference, class, region or league
+42 unless the Association does so by regulation in a manner that
+43 conforms with the requirements of subsection 1.
+44 6. As used in this section, “spirit squad” means any team or
+45 other group of persons that is formed for the purpose of:
+-
+*AB95*
+
+– 8 –
+1 (a) Leading cheers or rallies to encourage support for a team that
+2 participates in a sport that is sanctioned by the Nevada
+3 Interscholastic Activities Association; or
+4 (b) Participating in a competition against another team or other
+5 group of persons to determine the ability of each team or group of
+6 persons to engage in an activity specified in paragraph (a).
+7 Sec. 3. NRS 385B.135 is hereby amended to read as follows:
+8 385B.135 1. A pupil who transfers from a school to another
+9 school is immediately eligible to participate and practice in any
+10 sanctioned sport or other interscholastic activity or event at the
+11 school to which the pupil transfers if the pupil, or a parent or legal
+12 guardian of the pupil, submits to the Nevada Interscholastic
+13 Activities Association a request for a waiver of any period of
+14 ineligibility based on transferring schools, the Nevada
+15 Interscholastic Activities Association approves the request pursuant
+16 to this section and the pupil is otherwise eligible to participate and
+17 practice in the sanctioned sport or other interscholastic activity or
+18 event. If the Nevada Interscholastic Activities Association does not
+19 take action on a request submitted pursuant to this section within 30
+20 days after the request is submitted, the request shall be deemed
+21 approved.
+22 2. The Nevada Interscholastic Activities Association shall
+23 approve a request submitted pursuant to subsection 1 if the pupil, or
+24 the parent or legal guardian of the pupil, establishes by a
+25 preponderance of the evidence that the pupil transferred to the
+26 school because:
+27 (a) Of the order or decree of a court of competent jurisdiction
+28 that directly or indirectly results in the pupil transferring schools,
+29 including, without limitation, any order issued pursuant to chapter
+30 432B of NRS.
+31 (b) The pupil was a victim of assault or bullying at the school
+32 in which he or she was previously enrolled and the assault or
+33 bullying was likely to continue if the pupil had remained enrolled at
+34 the school, as established by evidence submitted pursuant to
+35 subsection 3.
+36 (c) The pupil was enrolled in an academic program or a Junior
+37 Reserve Officers’ Training Corp Program that was discontinued by
+38 the school in which he or she was previously enrolled.
+39 (d) The pupil was a member of a team that participates in a
+40 sanctioned sport that was diminished or eliminated due to budgetary
+41 or administrative decisions for the school from which the pupil is
+42 transferring.
+43 (e) The pupil is in the custody of an agency which provides
+44 child welfare services, as defined in NRS 432B.030, and changes
+45 residences as a result of a change related to his or her placement.
+-
+*AB95*
+
+– 9 –
+1 (f) The pupil is a homeless pupil, as determined by a school
+2 pursuant to NRS [388.205,] 388.165, and has changed residences.
+3 (g) The parent or legal guardian was discharged or released from
+4 the uniformed service under conditions other than dishonorable and
+5 the pupil is returning to the school in which the pupil was previously
+6 enrolled or is transferring to a school in a school district in which
+7 the parent or legal guardian of the pupil resides.
+8 (h) The pupil was required by the board of trustees of a school
+9 district to transfer, and the decision of the board of trustees was not
+10 disciplinary.
+11 (i) The transfer is in the best interest of the pupil because of a
+12 mental health or emotional condition, as documented by a letter
+13 from:
+14 (1) The school counselor at the school in which the pupil is
+15 enrolled; and
+16 (2) A physician licensed pursuant to chapter 630 or 633 of
+17 NRS or a licensed psychologist.
+18 (j) The immediate family of the pupil is experiencing financial
+19 hardship, as verified by documentation of the financial status of the
+20 parent or legal guardian of the pupil, which may include, without
+21 limitation, documentation specifically relating to the status of the
+22 pupil as a homeless pupil under the McKinney-Vento Homeless
+23 Assistance Act of 1987, 42 U.S.C. §§ 11301 et seq.
+24 (k) The school in which the pupil was previously enrolled or the
+25 school district within which the school is located provided the
+26 public with notice stating that the school:
+27 (1) Will close permanently; or
+28 (2) Will be closed temporarily for purposes relating to a
+29 renovation or repair of the school.
+30 3. A request made pursuant to paragraph (b) of subsection 2
+31 must be accompanied by evidence of one or more substantiated
+32 incidents of assault or bullying of which the pupil who is the subject
+33 of the request was a victim. Such evidence may include, without
+34 limitation:
+35 (a) Documentation produced by the school where the pupil was
+36 previously enrolled, the school district in which that school was
+37 located or law enforcement; and
+38 (b) The testimony of witnesses or law enforcement.
+39 4. The rules and regulations of the Nevada Interscholastic
+40 Activities Association adopted pursuant to NRS 385B.060 must
+41 provide for adequate review procedures to review and determine
+42 whether to approve requests submitted pursuant to subsection 1. The
+43 review procedures must include, without limitation:
+44 (a) The review of a request submitted pursuant to subsection 1
+45 by the Executive Director, or such staff of the Nevada
+-
+*AB95*
+
+– 10 –
+1 Interscholastic Activities Association as the Executive Director may
+2 designate, and the approval of such a request, without a hearing
+3 before a hearing officer pursuant to NRS 385B.100, if the request
+4 and documentation submitted with the request establish by a
+5 preponderance of the evidence that the pupil is eligible for the
+6 waiver pursuant to subsection 2.
+7 (b) Upon the filing of a written appeal with the Executive
+8 Director pursuant to NRS 385B.100, the review by a hearing officer
+9 appointed pursuant to NRS 385B.100 of a decision denying a
+10 request submitted pursuant to subsection 1 and the conduct of a
+11 hearing before that hearing officer not later than 60 days after the
+12 date on which the Nevada Interscholastic Activities Association
+13 received the request pursuant to subsection 1.
+14 5. As used in this section:
+15 (a) “Financial hardship” does not include the loss or reduction of
+16 a scholarship, grant or other financial assistance provided for the
+17 purpose of enabling a pupil to attend a private school.
+18 (b) “Homeless pupil” means a homeless child or youth, as
+19 defined in 42 U.S.C. § 11434a(2).
+20 Sec. 4. NRS 388.040 is hereby amended to read as follows:
+21 388.040 1. Except as otherwise provided in subsection 2, the
+22 board of trustees of a school district that includes more than one
+23 school which offers instruction in the same grade or grades may
+24 zone the school district and determine which pupils must attend
+25 each school.
+26 2. The establishment of zones pursuant to subsection 1 does
+27 not preclude a pupil from attending a:
+28 (a) Charter school;
+29 (b) University school for profoundly gifted pupils;
+30 (c) Public school outside the zone of attendance that the pupil is
+31 otherwise required to attend if the pupil is a child in foster care
+32 who is remaining in his or her school of origin pursuant to
+33 NRS 388E.105;
+34 (d) Public school outside the zone of attendance that the pupil is
+35 otherwise required to attend if the pupil has been issued a fictitious
+36 address pursuant to NRS 217.462 to 217.471, inclusive, or the
+37 parent or legal guardian with whom the pupil resides has been
+38 issued a fictitious address pursuant to NRS 217.462 to 217.471,
+39 inclusive; or
+40 (e) Public school outside the zone of attendance that the pupil is
+41 otherwise required to attend if the public school is not at capacity in
+42 the grade level of the pupil and the pupil is approved to attend the
+43 school pursuant to this section.
+44 3. The Superintendent of Public Instruction shall:
+-
+*AB95*
+
+– 11 –
+1 (a) Establish a process to review the policies and procedures of
+2 school districts adopted pursuant to paragraph (a) of subsection 4 to
+3 determine if such policies and procedures are consistent with the
+4 requirements of this section.
+5 (b) Ensure that any application of a school district for pupils to
+6 apply to attend a school outside the zone of attendance that the pupil
+7 is otherwise required to attend pursuant to paragraph (e) of
+8 subsection 2 is made available in the five most common languages
+9 other than English primarily spoken in households in this State as
+10 determined by the Superintendent of Public Instruction, which may
+11 include, without limitation, Spanish and Tagalog.
+12 (c) On or before the first day of each calendar quarter, publish,
+13 on the Internet website maintained by the Department, the number
+14 of vacancies for each grade level in each public school in this State.
+15 (d) On the Internet website maintained by the Department,
+16 annually publish data describing, for pupils who transferred between
+17 schools located in different zones of attendance pursuant to
+18 paragraph (e) of subsection 2:
+19 (1) The total number of pupils who transferred between
+20 schools located in different zones of attendance during the previous
+21 school year; and
+22 (2) For each public school, the number of pupils who
+23 transferred into and out of the school pursuant to paragraph (e) of
+24 subsection 2 during the previous school year.
+25 4. The board of trustees of each school district shall:
+26 (a) Adopt policies and procedures governing the attendance of
+27 pupils at schools outside the zone of attendance that a pupil is
+28 otherwise required to attend pursuant to paragraph (e) of subsection
+29 2. Such policies and procedures must:
+30 (1) Not deem a pupil ineligible to attend a public school
+31 outside the zone of attendance that the pupil is otherwise required to
+32 attend pursuant to paragraph (e) of subsection 2 on an arbitrary
+33 basis, including, without limitation, based on the home address of
+34 the pupil;
+35 (2) Require all public schools within the school district,
+36 except for magnet schools, career and technical academies and dual
+37 enrollment high schools, to be open to the attendance of pupils
+38 pursuant to paragraph (e) of subsection 2, subject to capacity;
+39 (3) Prohibit the assessment of any tuition or fees by a public
+40 school within the school district to a pupil who attends the school
+41 pursuant to paragraph (e) of subsection 2;
+42 (4) Include a procedure for pupils to apply to attend a public
+43 school outside the zone of attendance that the pupil is otherwise
+44 required to attend pursuant to paragraph (e) of subsection 2,
+45 including, without limitation, the date each year on which the school
+-
+*AB95*
+
+– 12 –
+1 district will begin accepting applications and the annual deadline by
+2 which an application must be submitted;
+3 (5) Not require a pupil to complete an application to attend a
+4 public school unless the pupil is requesting to attend a public school
+5 outside the zone of attendance that the pupil is otherwise required to
+6 attend;
+7 (6) Provide for the notification of a pupil and his or her
+8 parent or legal guardian, and the principals of the schools involved
+9 in the transfer of the pupil, if an application is approved; and
+10 (7) Include a method to determine which pupils to enroll in
+11 any grade level within a public school for which applications exceed
+12 the capacity limits established pursuant to paragraph (c), which:
+13 (I) Must give priority to pupils who live in the zone of
+14 attendance for a public school that received, in the immediately
+15 preceding school year, one of the two lowest ratings of performance
+16 pursuant to the statewide system of accountability for public schools
+17 [;] , or to pupils who are enrolled in a persistently dangerous
+18 school, as defined by the State Board pursuant to NRS 392.017, or
+19 are the victim of a violent offense while at school or on the
+20 grounds of the school in which the pupil is enrolled; and
+21 (II) Except as otherwise provided in sub-subparagraph (I),
+22 may include, without limitation, a lottery.
+23 (b) [On or before the first day of each calendar quarter, publish]
+24 Publish on the Internet website maintained by the school district the
+25 number of vacancies for each grade level in each public school in
+26 the school district [.] as follows:
+27 (1) For prekindergarten, kindergarten and elementary
+28 schools, on or before the first day of each calendar quarter; and
+29 (2) For middle schools, junior high schools and high
+30 schools, on or before the first day of each semester, on a date
+31 which provides pupils the opportunity to enroll in a school and
+32 earn a minimum of one-half unit of credit for each course in
+33 which the pupil enrolls.
+34 (c) Determine the capacity for each grade level within each
+35 public school in the school district in accordance with the provisions
+36 of this section and annually publish such capacity on the Internet
+37 website maintained by the school district not later than 90 days
+38 before the date on which the school district will begin accepting
+39 applications from pupils to attend a public school outside the zone
+40 of attendance that a pupil is otherwise required to attend. The
+41 capacity determined pursuant to this paragraph must not be reduced
+42 during the period in which the school district accepts such
+43 applications unless a significant change in circumstances, which was
+44 unforeseeable at the time the capacity was published pursuant to this
+45 section, necessitates such a change, including, without limitation, a
+-
+*AB95*
+
+– 13 –
+1 change in capacity due to an issue with the facilities of the public
+2 school. If the capacity of a public school is reduced during the
+3 period in which the school district accepts such applications, the
+4 board of trustees shall ensure that, not later than 15 days before
+5 the earliest date on which decisions on such applications are to be
+6 made, there is published on the Internet website maintained by the
+7 school district a written explanation of the change in circumstances
+8 which necessitated the reduction in capacity.
+9 (d) Require a public school in the school district to enroll a pupil
+10 whose application submitted in accordance with the policies and
+11 procedures adopted pursuant to paragraph (a) has been approved, so
+12 long as the public school has capacity at the grade level of the pupil
+13 without taking into consideration the capacity of any specialized
+14 program.
+15 (e) Allow a pupil whose application submitted in accordance
+16 with the policies and procedures adopted pursuant to paragraph (a)
+17 has been approved to permanently transfer to that public school
+18 without requiring an additional application in any subsequent school
+19 year.
+20 (f) Adopt a uniform methodology for calculating the capacity of
+21 each public school within the school district for the purposes of
+22 paragraph (c) [.] in accordance with the requirements prescribed
+23 by regulation of the Department. The methodology must be
+24 publicly documented, applied consistently across all public schools
+25 within the school district and published on the Internet website
+26 maintained by the school district. [The methodology adopted by a
+27 school district must calculate the capacity of each public school
+28 within the school district based on:
+29 (1) Maximum building occupancy; or
+30 (2) An occupancy level of not more than 1 person per 40
+31 square feet of instructional space.]
+32 (g) Prepare and submit an annual report to the Superintendent of
+33 Public Instruction describing:
+34 (1) The number of applications to attend a public school
+35 outside the zone of attendance that a pupil is otherwise required to
+36 attend that were received by the school district and the number of
+37 such applications that were approved or denied; and
+38 (2) For each application that was denied, the reason the board
+39 of trustees of the school district denied the application.
+40 (h) Consider, at a regular meeting of the board of trustees,
+41 whether an educational program identified in the written notice
+42 prepared pursuant to NRS 392.018 should be expanded to
+43 additional schools when demand for the program causes the
+44 number of applicants for a school to exceed the capacity
+45 calculated by the board of trustees pursuant to paragraph (c).
+-
+*AB95*
+
+– 14 –
+1 Such considerations must be incorporated into any strategic
+2 improvement plan developed by the board of trustees and any
+3 budgetary priorities established pursuant to NRS 387.301.
+4 5. The application process established by the board of trustees
+5 of a school district pursuant to subsection 4 must prohibit the
+6 consideration of any of the following factors in determining whether
+7 to approve an application:
+8 (a) The academic, artistic or athletic ability of a pupil;
+9 (b) The participation of a pupil in any extracurricular activity or
+10 the skill of a pupil in such an activity;
+11 (c) Whether a pupil is a pupil with a disability;
+12 (d) Whether a pupil is an English learner;
+13 (e) The address at which the pupil resides; or
+14 (f) Except as otherwise provided in this paragraph, whether a
+15 pupil has previously been subject to any disciplinary action. The
+16 board of trustees of a school district may deny the application of a
+17 pupil who, in the school year for which the application is submitted
+18 or in the immediately preceding school year, was suspended for 10
+19 or more days or expelled.
+20 6. If the board of trustees of a school district denies an
+21 application submitted pursuant to this section, the denial must be
+22 provided to the applicant in writing.
+23 7. If an application to attend a public school outside the zone of
+24 attendance that a pupil is otherwise required to attend is denied or
+25 no action is taken on the application, the parent or legal guardian of
+26 the pupil may appeal the denial or lack of action to the
+27 superintendent of the school district and he or she shall promptly ,
+28 in writing, approve or deny the application. The decision of the
+29 superintendent of the school district is final.
+30 [7.] 8. A magnet school, career and technical academy or
+31 dual enrollment high school shall make available information
+32 concerning application to attend the school in the five most
+33 common languages other than English primarily spoken in
+34 households in this State as determined by the Superintendent of
+35 Public Instruction, which may include, without limitation, Spanish
+36 and Tagalog and the board of trustees of each school district shall
+37 ensure that such information in those languages is provided with:
+38 (a) An academic plan provided pursuant to NRS 388.165 or
+39 388.205;
+40 (b) Information concerning educational programs, courses
+41 and services provided pursuant to NRS 392.018; and
+42 (c) An educational involvement accord pursuant to
+43 NRS 392.4575.
+-
+*AB95*
+
+– 15 –
+1 9. The board of trustees of a school district may accept gifts
+2 and grants to carry out the provisions of subsections 3 to 6,
+3 inclusive.
+4 [8.] 10. The State Board shall adopt regulations necessary to
+5 carry out the provisions of this section. The Department shall adopt
+6 regulations prescribing the requirements that the board of trustees
+7 of a school district must follow in calculating the capacity of each
+8 public school within the school district.
+9 [9.] 11. As used in this section:
+10 (a) “Expelled” has the meaning ascribed to “expel” or
+11 “expulsion” in NRS 392.4603.
+12 (b) “Instructional space” does not include:
+13 (1) A gymnasium;
+14 (2) A theater;
+15 (3) An administrative office;
+16 (4) A cafeteria; and
+17 (5) A storage space.
+18 (c) “Specialty school” has the meaning ascribed to it in
+19 NRS 388G.555.
+20 (d) “Suspended” has the meaning ascribed to “suspend” or
+21 “suspension” in NRS 392.4607.
+22 Sec. 5. NRS 388.055 is hereby amended to read as follows:
+23 388.055 1. Each public school, including, without limitation,
+24 each charter school, in which at least 500 pupils are enrolled that is
+25 located in a county whose population is less than 100,000 shall, to
+26 the extent that money is available for that purpose:
+27 (a) Employ a school counselor at the school on a full-time basis.
+28 (b) Provide for a comprehensive program for school counseling
+29 developed by a school counselor pursuant to NRS 391.293 [.] ,
+30 which must include, without limitation, a plan to assist pupils in
+31 developing the individual plan of study required pursuant to
+32 NRS 388.205.
+33 2. Each public school, including, without limitation, each
+34 charter school, in which fewer than 500 pupils are enrolled, that is
+35 located in a county whose population is less than 100,000 and that
+36 provides instruction to pupils enrolled in any grade of grades 6 to
+37 12, inclusive, shall, to the extent that money is available for that
+38 purpose:
+39 (a) Provide for the availability of a school counselor or an
+40 equivalent service at the school on a part-time basis that is
+41 sufficient to meet the needs of the pupils enrolled in the school.
+42 (b) Provide for a comprehensive program for school
+43 counseling developed by a school counselor pursuant to NRS
+44 391.293, which must include, without limitation, a plan to assist
+-
+*AB95*
+
+– 16 –
+1 pupils in developing the individual plan of study required
+2 pursuant to NRS 388.205.
+3 3. Each public school, including, without limitation, each
+4 charter school, located in a county whose population is 100,000 or
+5 more shall:
+6 (a) Provide for the availability of a school counselor or an
+7 equivalent service at the school on a full-time basis.
+8 (b) Provide for a comprehensive program for school counseling
+9 developed by a counselor pursuant to NRS 391.293 [.] , which must
+10 include, without limitation, a plan to assist pupils in developing
+11 the individual plan of study required pursuant to NRS 388.205.
+12 Sec. 6. NRS 388.090 is hereby amended to read as follows:
+13 388.090 1. Except as otherwise provided in this section and
+14 NRS 388D.330, boards of trustees of school districts shall schedule
+15 and provide a minimum of 180 days of free school in the districts
+16 under their charge.
+17 2. [Except for an alternative schedule described in subsection
+18 3, the] The Superintendent of Public Instruction may, upon
+19 application by the board of trustees of a school district [,] or the
+20 governing body of a charter school or university school for
+21 profoundly gifted pupils, authorize the school district , charter
+22 school or university school for profoundly gifted pupils to provide
+23 a program of instruction based on an alternative or innovative
+24 schedule if the number of minutes of instruction to be provided is
+25 equal to or greater than the number of minutes of instruction that
+26 would be provided in a program of instruction consisting of 180
+27 school days. The Superintendent of Public Instruction shall notify
+28 the board of trustees of the school district or the governing body of
+29 the charter school or university school for profoundly gifted pupils
+30 of the approval or denial of the application not later than 30 days
+31 after the Superintendent of Public Instruction receives the
+32 application. An alternative or innovative schedule proposed
+33 pursuant to this subsection must be developed in accordance with
+34 chapter 288 of NRS.
+35 3. [The Superintendent of Public Instruction may, upon
+36 application by the board of trustees of a school district, authorize a
+37 reduction of not more than 15 school days in that particular district
+38 to establish or maintain an alternative schedule consisting of a 12-
+39 month school program if the board of trustees demonstrates that the
+40 proposed alternative schedule for the program provides for a number
+41 of minutes of instruction that is equal to or greater than that which
+42 would be provided under a program consisting of 180 school days.
+43 4. The Superintendent of Public Instruction may, upon
+44 application by a board of trustees, authorize the addition of minutes
+45 of instruction to any scheduled day of free school if days of free
+-
+*AB95*
+
+– 17 –
+1 school are lost because of any interscholastic activity. Not more than
+2 5 days of free school so lost may be rescheduled in this manner. The
+3 provisions of this subsection do not apply to an alternative schedule
+4 approved pursuant to subsection 2.
+5 5.] The number of minutes of instruction required for a
+6 particular group of pupils in a program of instruction based on an
+7 alternative or innovative schedule approved pursuant to this section
+8 and NRS 388.095 [and 388.097] must be determined by multiplying
+9 the appropriate minimum daily period of instruction established by
+10 the State Board by regulation for that particular group of pupils by
+11 180.
+12 [6.] 4. Each school year must contain at least [4] 5 days of
+13 professional [development] learning for educational personnel .
+14 [assigned to each elementary school. At least 3 days of such
+15 professional development must be devoted to training on methods
+16 and skills necessary to achieve the goals of the plan for the school
+17 prepared pursuant to NRS 385A.955.]
+18 5. The State Board shall adopt regulations to carry out the
+19 provisions of subsection 2 governing programs of instruction
+20 based on alternative and innovative schedules. Such regulations
+21 must, without limitation, prescribe requirements for programs of
+22 instruction based on innovative schedules that provide:
+23 (a) Schools with autonomy in developing schedules and
+24 curricula for pupils enrolled in grades 7 to 12, inclusive; and
+25 (b) Pupils with opportunities not available in a program of
+26 instruction that consists of 180 school days.
+27 Sec. 7. NRS 388.095 is hereby amended to read as follows:
+28 388.095 1. Each school district shall schedule at least 3
+29 contingent days of school, or its equivalent if the school district
+30 operates under an alternative or innovative schedule authorized
+31 pursuant to NRS 388.090, in addition to the number of days
+32 required by NRS 388.090, which must be used if a natural disaster,
+33 inclement weather or an accident necessitates the closing of a
+34 majority of the facilities within the district. The 3 contingent days of
+35 school, or its equivalent, may be scheduled as:
+36 (a) Full days of school;
+37 (b) An equivalent number of minutes of instruction added to any
+38 scheduled day of instruction, except that the minutes added must not
+39 be less than 30 minutes per school day; or
+40 (c) Any combination thereof.
+41 2. If more than 3 days of free school or minutes of instruction
+42 equaling 3 days of free school, or the equivalent if the school district
+43 operates under an alternative or innovative schedule authorized
+44 pursuant to NRS 388.090, are lost because a natural disaster,
+45 inclement weather or an accident necessitates the closing of a
+-
+*AB95*
+
+– 18 –
+1 majority of the facilities within a school district, the Superintendent
+2 of Public Instruction, upon application by the school district, may
+3 permit the additional days or equivalent minutes of instruction lost
+4 to be counted as school days in session. The application must be
+5 submitted in the manner prescribed by the Superintendent of Public
+6 Instruction.
+7 3. The State Board shall adopt regulations providing
+8 procedures for changing schedules of instruction to be used if a
+9 natural disaster, inclement weather or an accident necessitates the
+10 closing of a particular school within a school district.
+11 Sec. 8. NRS 388.165 is hereby amended to read as follows:
+12 388.165 1. The board of trustees of each school district and
+13 the governing body of each charter school and university school
+14 for profoundly gifted pupils that operates as a middle school,
+15 junior high school or high school shall adopt a policy [for each
+16 middle school and junior high school in the school district to
+17 develop an academic plan for] concerning school counseling and
+18 comprehensive academic planning. The policy must:
+19 (a) Require each pupil [enrolled in the grade level at which the]
+20 upon entry into middle school or junior high school [initially enrolls
+21 pupils. The academic] to, in collaboration with a school counselor,
+22 develop an individual plan [must set forth:
+23 (a) The specific educational goals that the pupil intends to
+24 achieve before promotion to high school;
+25 (b) An identification of the courses required for promotion to
+26 high school;
+27 (c) An identification of all honors courses, career and technical
+28 education courses and other educational programs, courses and
+29 pathways available to the pupil which will assist in the advancement
+30 of the education of the pupil; and
+31 (d) A description of the expectations of the teachers of pupils
+32 who are enrolled in middle school or junior high school.
+33 2. The policy must require] of study pursuant to NRS 388.205
+34 that provides for the education and career goals of the pupil for
+35 grades 7 to 12, inclusive, and the first year after graduation from
+36 high school;
+37 (b) Require each pupil [enrolled in his or her initial year at the
+38 middle school or junior high school] and the pupil’s parent or legal
+39 guardian to:
+40 [(a)] (1) Have sufficient opportunities to work in consultation
+41 with a school counselor to develop an [academic] individual plan of
+42 study for the pupil;
+43 [(b)] (2) Review and sign the [academic] individual plan [;] of
+44 study; and
+-
+*AB95*
+
+– 19 –
+1 [(c)] (3) Review the [academic] individual plan of study at least
+2 once each school year [until the pupil is promoted to high school in
+3 consultation with the school counselor and revise the plan as
+4 necessary.
+5 3. If a pupil enrolls in a middle school or junior high school
+6 after the initial year of enrollment for that middle school or junior
+7 high school, an academic plan must be developed for that pupil with
+8 appropriate modifications for the grade level of the pupil.
+9 4. An academic plan for a pupil must be used as a guide for the
+10 pupil and the pupil’s parent or legal guardian to plan, monitor and
+11 manage the pupil’s educational development and make
+12 determinations of the appropriate courses of study for the pupil. If
+13 the pupil does not satisfy all the educational goals set forth in the
+14 academic plan, the pupil is eligible for promotion to high school if
+15 the pupil otherwise satisfies the requirements for promotion to high
+16 school.] in which the pupil is enrolled in grades 7 to 12, inclusive;
+17 (c) Require each middle school, junior high school and high
+18 school to develop and, as applicable, include in the plan developed
+19 pursuant to NRS 385A.650 a plan that sets forth:
+20 (1) Opportunities for pupils to participate in activities for
+21 career exploration during school hours, including, without
+22 limitation, assessments to identify the personal strengths and
+23 career interests of pupils and opportunities for pupils to work with
+24 school counselors to receive guidance concerning career
+25 exploration and the development of an individual plan of study;
+26 and
+27 (2) Strategies to ensure that the workload of school
+28 counselors allows sufficient time to provide pupils with support,
+29 including, without limitation, support concerning career
+30 exploration;
+31 (d) Provide for the collaboration, as applicable, between school
+32 counselors and individualized education program teams to ensure
+33 that the academic plans and goals of a pupil set forth in an
+34 individualized education program align with and inform the
+35 individual plan of study developed by the pupil; and
+36 (e) Require each middle school, junior high school and high
+37 school, as applicable, to incorporate into the individual plan of
+38 study for each pupil any plans developed as part of a course or
+39 program, including, without limitation, a course or program of
+40 career and technical education or a work-based learning program.
+41 2. The policy adopted pursuant to subsection 1 must require
+42 each public school in the school district to:
+43 (a) Develop a procedure to identify homeless pupils,
+44 unaccompanied pupils, pupils who live in foster care, at-risk
+45 pupils and pupils who are English learners; and
+-
+*AB95*
+
+– 20 –
+1 (b) Review the individual plan of study for each pupil
+2 identified pursuant to paragraph (a) and adjust the plan as
+3 appropriate to maximize the accrual of credits by the pupil and the
+4 progress of the pupil towards graduation.
+5 3. As used in this section:
+6 (a) “At-risk pupil” has the meaning ascribed to it in
+7 NRS 387.1211.
+8 (b) “English learner” has the meaning ascribed to it in 20
+9 U.S.C. § 7801(20).
+10 (c) “Foster care” has the meaning ascribed to it in 45 C.F.R. §
+11 1355.20.
+12 (d) “Homeless pupil” has the meaning ascribed to the term
+13 “homeless children and youths” in 42 U.S.C. § 11434a(2).
+14 (e) “Individualized education program” has the meaning
+15 ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+16 (f) “Individualized education program team” has the meaning
+17 ascribed to it in 20 U.S.C. § 1414(d)(1)(B).
+18 (g) “Unaccompanied pupil” has the meaning ascribed to the
+19 term “unaccompanied youth” in 42 U.S.C. § 11434a(6).
+20 Sec. 9. NRS 388.205 is hereby amended to read as follows:
+21 388.205 1. [The board of trustees of each school district shall
+22 adopt a policy for each public school in the school district in which
+23 ninth grade pupils are] Each pupil enrolled [to develop a 4-year
+24 academic] in a middle school or junior high school, including,
+25 without limitation, a charter school or university school for
+26 profoundly gifted pupils that operates as a middle school or junior
+27 high school, shall, in collaboration with a school counselor,
+28 develop an individual plan [for each of those pupils.] of study that
+29 sets forth the educational and career goals of the pupil for grades
+30 7 to 12, inclusive, and the first year after graduation from high
+31 school. Except as otherwise provided in subsection 4, the [policy]
+32 pupil must [require each public school to provide each pupil with an
+33 academic] develop the individual plan of study at the beginning of
+34 the pupil’s [ninth] seventh grade year. [The academic] Each
+35 individual plan of study developed pursuant to this section must
+36 [set] :
+37 (a) Set forth the specific educational and career goals
+38 [established pursuant to subsection 7 each year] of the pupil,
+39 including, without limitation, any postsecondary educational or
+40 career goals, and the steps that the pupil intends to take in order to
+41 achieve those goals [. The plan may include, without limitation, the
+42 designation of a career pathway and enrollment in dual credit
+43 courses, career and technical education courses, advanced placement
+44 courses and honors courses.
+-
+*AB95*
+
+– 21 –
+1 2. The policy must ensure that each pupil enrolled in ninth
+2 grade and the pupil’s parent or legal guardian are provided with, to
+3 the extent practicable,] ;
+4 (b) Provide the pupil with information regarding:
+5 [(a)] (1) The educational programs, courses and services
+6 available to the pupil, including, without limitation, advanced
+7 placement courses, honors courses, international baccalaureate
+8 courses, dual credit courses, career and technical education courses,
+9 including, without limitation, career and technical skills-building
+10 programs, the types of diplomas available and any other educational
+11 programs, [pathways or] courses or services available to the pupil
+12 and identified on the written notice prepared pursuant to NRS
+13 392.018 which will assist the pupil in the advancement of his or her
+14 education;
+15 [(b) The requirements for graduation from high school with a
+16 diploma and the types of diplomas available;]
+17 (2) Activities for career exploration available to pupils
+18 enrolled in grades 7 to 12, inclusive, that are appropriate for the
+19 grade level of the pupil;
+20 (3) The supports and interventions available to pupils,
+21 including, without limitation, services for English learners; and
+22 (4) Resources available to ensure that the individual plan of
+23 study may be used as a guide for the pupil and the parent or legal
+24 guardian of the pupil to plan, monitor and manage the
+25 educational and occupational development of the pupil and make
+26 determinations of the appropriate courses of study for the pupil;
+27 (c) Identify the courses of study required for promotion to the
+28 next grade or graduation from high school;
+29 (d) Set forth a description of the expectations of teachers for
+30 each grade level;
+31 (e) Consider the results of any assessments administered to the
+32 pupil and the grades earned by the pupil to determine the subject
+33 areas in which the pupil is proficient and the strengths of the
+34 pupil;
+35 (f) As applicable, align with the academic plans and goals of a
+36 pupil set forth in an individualized education program; and
+37 (g) Be reviewed, updated and signed by the pupil and the
+38 parent or legal guardian of the pupil, in collaboration with a
+39 school counselor, at least once each school year in which the pupil
+40 is enrolled in grades 7 to 12, inclusive, to ensure that the
+41 individual plan of study complies with the requirements set forth
+42 in this subsection and subsections 2 and 3, as applicable.
+43 2. In addition to the requirements of subsection 1, an
+44 individual plan of study developed for pupils enrolled in grades 7
+45 and 8 must include, without limitation:
+-
+*AB95*
+
+– 22 –
+1 (a) A plan to ensure the successful completion of any
+2 requirements for courses of study in career exploration prescribed
+3 by the State Board pursuant to NRS 389.021;
+4 (b) Information concerning:
+5 (1) The opportunities for a pupil to enroll in a public school
+6 outside the zone of attendance that the pupil is otherwise required
+7 to attend pursuant to paragraph (e) of subsection 2 of
+8 NRS 388.040;
+9 (2) The charter schools within the school district in which
+10 the pupil is enrolled and the educational programs offered by such
+11 charter schools; and
+12 (3) The educational programs, courses and services
+13 identified on the written notice prepared by the board of trustees of
+14 the school district in which the pupil is enrolled pursuant to NRS
+15 392.018; and
+16 (c) A plan to support the pupil in making a successful
+17 transition from middle school or junior high school to high school
+18 which must include, without limitation, an introduction to ninth
+19 grade course work and programs.
+20 3. An individual plan of study developed for pupils enrolled
+21 in grades 9 to 12, inclusive, must include, without limitation:
+22 (a) The requirements for admission to the Nevada System of
+23 Higher Education, including, without limitation, the average score
+24 on the college and career readiness assessment administered
+25 pursuant to NRS 390.610 of students admitted to each community
+26 college, state college or university in the Nevada System of Higher
+27 Education, and the eligibility requirements for a Governor Guinn
+28 Millennium Scholarship;
+29 [(d)] (b) The Free Application for Federal Student Aid and
+30 advice concerning how to finance enrollment in an institution that
+31 provides postsecondary and vocational education; [and
+32 (e) The charter schools within the school district.
+33 3. The policy required by subsection 1 must require each pupil
+34 enrolled in ninth grade and the pupil’s parent or legal guardian to:
+35 (a) Be notified of opportunities to work in consultation with a
+36 school counselor to develop and review an academic plan for the
+37 pupil;
+38 (b) Sign the academic plan; and
+39 (c) Review the academic plan at least once each school year in
+40 consultation with a school counselor and revise the plan if
+41 necessary.]
+42 (c) Specific postsecondary education and career goals of the
+43 pupil and the steps that the pupil intends to take in order to
+44 achieve those goals, including, without limitation, a plan for the
+45 first year after graduation from high school which may include,
+-
+*AB95*
+
+– 23 –
+1 without limitation, enrolling in an institution of higher education,
+2 entering into active military service or entering the workforce; and
+3 (d) The requirements set forth in subsection 1.
+4 4. If a pupil enrolls in a middle school, junior high school or
+5 high school [after ninth grade,] and has not previously developed
+6 an individual plan of study, an [academic] individual plan of study
+7 must be developed for that pupil as soon as reasonably practicable
+8 with appropriate modifications for the grade level of the pupil.
+9 [5. If an academic plan for a pupil includes enrollment in a dual
+10 credit course, the plan must address how the dual credit course will
+11 enable the pupil to achieve his or her postgraduation goals.
+12 6. An academic plan for a pupil must be used as a guide for the
+13 pupil and the parent or legal guardian of the pupil to plan, monitor
+14 and manage the pupil’s educational and occupational development
+15 and make determinations of the appropriate courses of study for the
+16 pupil. If a pupil does not satisfy all the goals set forth in the
+17 academic plan, the pupil is eligible to graduate and receive a high
+18 school diploma if the pupil otherwise satisfies the requirements for a
+19 diploma.
+20 7. Except as otherwise provided in subsection 4, a school
+21 counselor shall establish specific educational goals for each pupil in
+22 consultation with the pupil and the parent or legal guardian of the
+23 pupil, to the extent practicable, at the beginning of each pupil’s
+24 ninth grade year and as a part of the review conducted pursuant to
+25 paragraph (c) of subsection 3.
+26 8. The policy adopted pursuant to subsection 1 must require
+27 each public school in the school district to:
+28 (a) Develop a procedure to identify a homeless pupil,
+29 unaccompanied pupil or pupil who lives in foster care; and
+30 (b) Review the academic plan for each such pupil and adjust the
+31 plan as appropriate to maximize the accrual of credits by the pupil
+32 and the progress of the pupil towards graduation.
+33 9. As used in this section:
+34 (a) “Foster care” has the meaning ascribed to it in 45 C.F.R. §
+35 1355.20.
+36 (b) “Homeless pupil” has the meaning ascribed to the term
+37 “homeless children and youths” in 42 U.S.C. § 11434a(2).
+38 (c) “Unaccompanied pupil” has the meaning ascribed to the term
+39 “unaccompanied youth” in 42 U.S.C. § 11434a(6).]
+40 Sec. 10. NRS 388.223 is hereby amended to read as follows:
+41 388.223 1. Except as otherwise provided in subsection 2,
+42 each large school district shall offer a Teacher Academy College
+43 Pathway Program at every high school in the school district with
+44 250 or more pupils enrolled that will enable interested pupils in
+45 grades 9 to 12, inclusive, to prepare for employment in professions
+-
+*AB95*
+
+– 24 –
+1 in K-12 education. A large school district may offer a Program at
+2 high schools with fewer than 250 pupils. A school district that is not
+3 a large school district may offer a Program at one or more high
+4 schools in the school district.
+5 2. A large school district is not required to offer a Program at a
+6 specialty school.
+7 3. A large school district, and a school district that is not a
+8 large school district which elects to offer the Program, shall:
+9 (a) Advertise the Program and the benefits of participation in the
+10 Program.
+11 (b) Ensure that at least one licensed teacher is assigned full-time
+12 to implement and teach the Program at each high school in the
+13 school district which offers such a Program and at which more than
+14 two class periods of the Program are offered, except that such a
+15 teacher may also serve as the person designated pursuant to NRS
+16 388.401 to coordinate the career pathways programs at the high
+17 school.
+18 (c) Assess each pupil entering grade 9 who is or will be enrolled
+19 in a high school which offers such a Program and who is interested
+20 in participating in the Program, identify any barriers, including,
+21 without limitation, academic, financial, socioeconomic and
+22 transportation barriers, to the participation in and completion of the
+23 Program by such interested pupils and, if such barriers are
+24 identified, inform the pupil and the parents or legal guardian of the
+25 pupil of any programs and services which are available to help the
+26 pupil to overcome such barriers and provide such programs and
+27 services to the pupil.
+28 (d) Offer internships at elementary, junior high or middle
+29 schools in the school district to qualified pupils in grades 11 and 12
+30 who participate in the Program.
+31 (e) Offer employment as a paraprofessional to qualified high
+32 school graduates who have completed the Program and are enrolled
+33 in a program to become a teacher at an institution in the Nevada
+34 System of Higher Education.
+35 (f) For qualified applicants for employment with the school
+36 district who have completed the Program and who have submitted a
+37 timely application, provide an offer of employment or decline to
+38 provide an offer of employment to such an applicant not later than
+39 January 31 of the year immediately preceding the school year for
+40 which the applicant applied for employment.
+41 (g) Enter into an agreement with the Board of Regents of the
+42 University of Nevada to:
+43 (1) Enable pupils who participate in the Program to earn up
+44 to 12 units of college credit for courses taken and internships
+45 engaged in as part of the Program and, to the extent that money is
+-
+*AB95*
+
+– 25 –
+1 available, the provision of such courses and internships at no cost or
+2 reduced cost to the pupil.
+3 (2) Establish qualifications for teachers of the school district
+4 who teach courses in the Program which are eligible for college
+5 credit, which may include, without limitation, a minimum of 4 years
+6 of classroom teaching experience or a master’s degree.
+7 (3) Guarantee the admission of otherwise academically
+8 qualified pupils who complete the Program to institutions in the
+9 Nevada System of Higher Education.
+10 (4) Provide programs, services, scholarships and financial aid
+11 to assist pupils who participate in the Program in applying for
+12 admission to institutions in the Nevada System of Higher Education
+13 and completing the Program at such an institution.
+14 (h) Offer dual credit courses at each high school in the school
+15 district which offers the Program:
+16 (1) In subjects which align with the requirements for
+17 obtaining a bachelor’s degree in education [;] , including, without
+18 limitation, advanced course work relating to school counseling,
+19 the provision of mental health services to pupils and teaching
+20 pupils enrolled in a program of bilingual education; and
+21 (2) In sufficient quantity that a pupil may obtain at least 12
+22 units of college credit through the Program.
+23 (i) Inform pupils who participate in the Program and the parents
+24 and legal guardians of such pupils about programs, services,
+25 scholarships and financial aid which are available to assist pupils in
+26 applying for admission to institutions in the Nevada System of
+27 Higher Education and completing the Program at such an institution.
+28 4. A school district may apply to the State Board for an
+29 exemption from the provisions of paragraph (d) or (h) of subsection
+30 3 with respect to a high school which is not located in an
+31 incorporated city if the school district can demonstrate that the
+32 location of the high school makes compliance with those provisions
+33 impracticable.
+34 5. A large school district, and a school district that is not a
+35 large school district which elects to offer the Program, may enter
+36 into an agreement with the Board of Regents of the University of
+37 Nevada to provide a faculty mentor from the Nevada System of
+38 Higher Education to teachers of the school district who teach
+39 courses in the Program to ensure such courses align with the
+40 contents and rigor of equivalent courses taught at institutions within
+41 the Nevada System of Higher Education. If the provisions of this
+42 subsection conflict with the provisions of chapter 388G of NRS, the
+43 provisions of this subsection prevail.
+44 6. To complete the Program a pupil must:
+-
+*AB95*
+
+– 26 –
+1 (a) Successfully complete at least 2 academic years in a program
+2 of career and technical education established pursuant to NRS
+3 388.380 in the area of teaching or in approved dual credit courses in
+4 the area of teaching [;] , including, without limitation, school
+5 counseling, the provision of mental health services or teaching
+6 pupils enrolled in a program of bilingual education; and
+7 (b) Participate in at least 15 hours of paid or unpaid work-based
+8 learning which is relevant to the field of teaching , which includes,
+9 without limitation, school counseling, the provision of mental
+10 health services or teaching pupils enrolled in a program of
+11 bilingual education and which may include, without limitation, an
+12 internship offered pursuant to paragraph (d) of subsection 3 or a
+13 work-based learning opportunity provided pursuant to
+14 NRS 232.990.
+15 7. The State Board:
+16 (a) Shall adopt regulations that prescribe the curriculum for the
+17 Program which are consistent with the provisions of this section. To
+18 the extent a school district provides programs of career and
+19 technical education other than the Program, such programs of career
+20 and technical education must nonetheless be consistent with the
+21 regulations adopted pursuant to this paragraph, to the extent
+22 applicable.
+23 (b) May adopt such other regulations as are necessary to carry
+24 out the provisions of this section.
+25 8. A pupil who is enrolled in a high school within a school
+26 district, or a parent or legal guardian of such a pupil, who is
+27 aggrieved by a final decision regarding the implementation of the
+28 Program made by an administrator of the high school or the board of
+29 trustees may, within 30 days after the decision is rendered, make a
+30 written request to the board of trustees for a hearing for
+31 reconsideration of the decision. The board shall schedule the hearing
+32 within 30 days after receiving the request. The decision of the board
+33 of trustees after its reconsideration hearing is a final decision subject
+34 to judicial review as provided by law.
+35 9. As used in this section:
+36 (a) “Large school district” means any school district in this State
+37 which has more than 100,000 pupils enrolled in its public schools.
+38 (b) “Program” means the Teacher Academy College Pathway
+39 Program created pursuant to this section.
+40 (c) “Specialty school” means a public school that operates as a
+41 magnet school or program, a school or program for career and
+42 technical education, a school or program for special education or an
+43 alternative program of education.
+-
+*AB95*
+
+– 27 –
+1 Sec. 11. NRS 388.227 is hereby amended to read as follows:
+2 388.227 1. The board of trustees of each school district
+3 [shall,] and the governing body of each charter school that operates
+4 as a high school [and is in good standing with its sponsor may,]
+5 shall adopt a policy to [authorize the establishment of] supplement
+6 an individual plan of study developed pursuant to NRS 388.205 by
+7 establishing individual graduation plans for pupils , including,
+8 without limitation, pupils with disabilities, enrolled in a high school
+9 within the school district or operated by the charter school, as
+10 applicable, who:
+11 (a) Are deficient in credits and not likely to graduate according
+12 to schedule;
+13 (b) Have performed [poorly] below average or have not
+14 achieved proficiency on the college and career readiness assessment
+15 administered pursuant to NRS 390.610; [or]
+16 (c) Have attended or will attend school in another country [as a
+17 foreign exchange student] for at least one semester [.] ; or
+18 (d) Are English learners and have not met any established
+19 goals for improvement in proficiency in the English language.
+20 2. In addition to the conditions set forth in paragraphs (a) [, (b)
+21 and (c)] to (d), inclusive, of subsection 1, the Superintendent of
+22 Public Instruction may adopt regulations to establish other
+23 conditions for a pupil to be eligible for an individual graduation
+24 plan.
+25 3. [An] Except as otherwise provided in subsection 4, an
+26 individual graduation plan must establish [an academic] a plan [for
+27 a pupil] to allow [the] a pupil to graduate with a [standard] high
+28 school diploma not later than 3 semesters after the date on which the
+29 pupil was otherwise scheduled to graduate. [The]
+30 4. An individual graduation plan established for a pupil who
+31 is entitled to remain in high school beyond the date on which the
+32 pupil was otherwise scheduled to graduate, including, without
+33 limitation, a pupil who is an English learner or a pupil with a
+34 disability, must include a plan to allow the pupil to graduate with a
+35 high school diploma within the period during which the pupil is
+36 entitled to remain enrolled in high school.
+37 5. An individual graduation plan established pursuant to this
+38 section must include any conditions to which a pupil must agree to
+39 comply to remain enrolled in the high school. Such conditions may
+40 include, without limitation, any subjects that must be completed, the
+41 minimum number of units of credit in which the pupil must enroll
+42 each semester, the minimum grade point average that must be
+43 maintained by the pupil and any other conditions necessary to
+44 ensure that the pupil makes adequate progress to obtain a [standard]
+45 high school diploma within the time allowed.
+-
+*AB95*
+
+– 28 –
+1 [4. The Superintendent of Public Instruction shall make a
+2 determination each year concerning:
+3 (a) The number of credits by which a pupil must be deficient to
+4 be eligible for an individual graduation plan;
+5 (b) The maximum score on the college and career readiness
+6 assessment administered pursuant to NRS 390.610 that a pupil may
+7 receive to be eligible for an individual graduation plan; and
+8 (c) Any other conditions that must be met for participation in an
+9 individual graduation plan.
+10 5.] 6. An individual graduation plan may be withdrawn by the
+11 school district or charter school if the pupil is not making adequate
+12 progress as outlined in the individual graduation plan or for other
+13 good cause.
+14 [6.] 7. A pupil for whom an individual graduation plan has
+15 been established must be counted when calculating the graduation
+16 rates of pupils in the annual report of accountability for the school
+17 district or charter school in which the pupil is enrolled pursuant to
+18 NRS 385A.070 and the annual report of accountability prepared by
+19 the State Board pursuant to NRS 385A.400 for the year in which the
+20 pupil was scheduled to graduate until the pupil obtains a [standard]
+21 high school diploma and then must be counted for the appropriate
+22 year as determined by the Department pursuant to subsection [8.] 9.
+23 [7.] 8. A pupil for whom an individual graduation plan has
+24 been established must not be counted when calculating the
+25 graduation rates of pupils used to determine whether the sponsor of
+26 a charter school may take certain actions concerning the charter
+27 school pursuant to NRS 388A.330.
+28 [8.] 9. If a pupil for whom an individual graduation plan has
+29 been established:
+30 (a) Obtains a [standard] high school diploma within the time
+31 allowed by the individual graduation plan, the pupil must be counted
+32 as having received a [standard] high school diploma when
+33 calculating the graduation rates of pupils for the purposes of NRS
+34 388A.330, if applicable, in the annual report of accountability for
+35 the school district or charter school in which the pupil is enrolled
+36 pursuant to NRS 385A.070 and the annual report of accountability
+37 prepared by the State Board pursuant to NRS 385A.400 for the year
+38 in which the pupil graduates.
+39 (b) Fails to obtain a [standard] high school diploma within the
+40 time allowed by the individual graduation plan, the pupil must be
+41 counted as having failed to receive a [standard] high school diploma
+42 when calculating the graduation rates of pupils for the purpose of
+43 NRS 388A.330, if applicable, in the annual report of accountability
+44 for the school district or charter school in which the pupil is enrolled
+45 pursuant to NRS 385A.070 and the annual report of accountability
+-
+*AB95*
+
+– 29 –
+1 prepared by the State Board pursuant to NRS 385A.400 for the year
+2 in which the pupil was scheduled to graduate pursuant to his or her
+3 individual graduation plan.
+4 [9. Any pupil for whom an individual graduation plan has been
+5 established who receives a score on the college and career readiness
+6 assessment that is less than the score prescribed by the
+7 Superintendent of Public Instruction pursuant to paragraph (b) of
+8 subsection 4 must, unless his or her individual graduation plan
+9 provides otherwise, enroll in the maximum number of units of credit
+10 per semester allowed by the public school in which the pupil is
+11 enrolled.
+12 10. For the purposes of this section, a charter school for which
+13 the governing body has been reconstituted or the charter contract
+14 terminated or restarted in accordance with NRS 388A.285,
+15 388A.300 or 388A.330, as applicable, shall not be deemed to be in
+16 good standing unless the charter school is carrying out an
+17 improvement plan approved by the sponsor of the charter school and
+18 incorporated into the charter contract.]
+19 Sec. 12. NRS 388.360 is hereby amended to read as follows:
+20 388.360 1. The State Board is hereby designated as the sole
+21 state agency responsible for the administration of career and
+22 technical education in the State of Nevada. The State Board may:
+23 [1.] (a) Cooperate with any federal agency, board or department
+24 designated to administer the Acts of Congress apportioning federal
+25 money to the State of Nevada for career and technical education.
+26 [2.] (b) Establish policies and adopt regulations for the
+27 administration of any legislation enacted pursuant thereto by the
+28 State of Nevada.
+29 [3.] (c) Establish policies and adopt regulations for the
+30 administration of money provided by the Federal Government and
+31 the State of Nevada for the promotion, extension and improvement
+32 of career and technical education in Nevada.
+33 [4.] (d) Establish policies or regulations and formulate plans for
+34 the promotion of career and technical education in such subjects as
+35 are an essential and integral part of the system of public education in
+36 the State of Nevada.
+37 [5.] (e) Establish policies to provide for the preparation of
+38 teachers of such programs and subjects.
+39 [6.] (f) Approve positions for such persons as may be necessary
+40 to administer the federal act and provisions of this title enacted
+41 pursuant thereto for the State of Nevada.
+42 [7.] (g) Request the Superintendent of Public Instruction to
+43 make studies and investigations relating to career and technical
+44 education.
+-
+*AB95*
+
+– 30 –
+1 [8.] (h) Establish policies to promote and aid in the
+2 establishment by local communities of schools, departments or
+3 classes giving training in career and technical subjects.
+4 [9.] (i) Cooperate with local communities in the maintenance of
+5 such schools, departments or classes.
+6 [10.] (j) Prescribe qualifications for the teachers, directors and
+7 supervisors of career and technical subjects.
+8 [11.] (k) Provide for the certification of such teachers, directors
+9 and supervisors.
+10 [12.] (l) Establish policies or regulations to cooperate in the
+11 maintenance of classes supported and controlled by the public for
+12 the preparation of the teachers, directors and supervisors of career
+13 and technical subjects, or maintain such classes under its own
+14 direction and control.
+15 [13.] (m) Establish by regulation the qualifications required for
+16 persons engaged in the training of teachers for career and technical
+17 education.
+18 2. When performing any actions authorized pursuant to this
+19 section, the State Board must collaborate with the Department
+20 and, to the extent practicable, other appropriate agencies and
+21 organizations in this State to review and, if necessary, revise
+22 policies and regulations concerning career and technical
+23 education to ensure that educational programs, courses and
+24 services offered by public schools, including, without limitation,
+25 dual credit courses, programs of career and technical education
+26 and work-based learning programs, are aligned with:
+27 (a) Industry-recognized credentials, as identified by the
+28 Governor’s Office of Workforce Innovation pursuant to
+29 paragraph (d) of subsection 4 of NRS 232.975; and
+30 (b) Occupations or professions identified as being in demand
+31 within this State or any geographic area within this State in the
+32 report prepared by the Governor’s Office of Workforce Innovation
+33 pursuant to paragraph (l) of subsection 4 of NRS 232.975.
+34 Sec. 13. NRS 388.402 is hereby amended to read as follows:
+35 388.402 1. There is hereby created within the Department the
+36 Career Pathways Oversight Committee consisting of the following
+37 members:
+38 (a) The Executive Director of the Governor’s Office of
+39 Workforce Innovation, or his or her designee;
+40 (b) The Superintendent of Public Instruction, or his or her
+41 designee;
+42 (c) The superintendent of schools of each school district that is
+43 required to establish a Teacher Academy College Pathway Program
+44 pursuant to NRS 388.223, or his or her designee; and
+45 (d) The following four members appointed by the Governor:
+-
+*AB95*
+
+– 31 –
+1 (1) One member who is a teacher at a public school who is
+2 assigned to implement and teach a Teacher Academy College
+3 Pathway Program offered pursuant to NRS 388.223, nominated by
+4 the employee organization representing the plurality of teachers
+5 employed by a large school district;
+6 (2) One member who is a teacher at a public school who is
+7 assigned to implement and teach a Teacher Academy College
+8 Pathway Program offered pursuant to NRS 388.223, nominated by
+9 the employee organization representing the plurality of teachers
+10 employed by school districts in this State that are required to
+11 establish a Teacher Academy College Pathway Program pursuant to
+12 NRS 388.223, other than a large school district;
+13 (3) One member who is an administrator of a public school
+14 in a school district that is required to establish a Teacher Academy
+15 College Pathway Program pursuant to NRS 388.223, nominated by
+16 the Nevada Association of School Superintendents; and
+17 (4) One member who represents the Nevada System of
+18 Higher Education, nominated by the Board of Regents of the
+19 University of Nevada.
+20 2. The Committee shall:
+21 (a) Establish metrics to measure the short- and long-term
+22 success of the career pathways programs.
+23 (b) Evaluate the progress and success of the career pathways
+24 programs.
+25 (c) Evaluate programs for dual credit provided by institutions
+26 within the Nevada System of Higher Education. Such an evaluation
+27 must include, without limitation, an evaluation of the challenges
+28 associated with the programs, the timeline for implementing the
+29 programs and an analysis of the financial burdens and costs
+30 associated with the programs.
+31 (d) Make recommendations, as necessary, to improve the use
+32 and implementation of dual credit programs in this State.
+33 (e) Report the results of the evaluations conducted pursuant to
+34 paragraphs (b) and (c) to the State Board and the Joint Interim
+35 Standing Committee on Education on or before June 1 of each year.
+36 [(e)] (f) Identify the agency of this State with jurisdiction and
+37 expertise necessary to assist in the oversight and implementation of
+38 a career pathways program. An agency of this State identified
+39 pursuant to this paragraph shall oversee, implement and regulate the
+40 career pathways program.
+41 3. The Superintendent of Public Instruction shall appoint an
+42 employee of the Department to act as the Career Pathways
+43 Oversight Coordinator, who shall:
+44 (a) Provide technical support to assist in the implementation of
+45 career pathways programs.
+-
+*AB95*
+
+– 32 –
+1 (b) Assist in coordinating the efforts of entities involved in the
+2 implementation of career pathways programs, including, without
+3 limitation, the Department, school districts, the Nevada System of
+4 Higher Education, institutions within the System and the Governor’s
+5 Office of Workforce Innovation.
+6 4. As used in this section, “career pathways program” has the
+7 meaning ascribed to it in NRS 388.401.
+8 Sec. 14. NRS 388A.366 is hereby amended to read as follows:
+9 388A.366 1. A charter school shall:
+10 (a) Comply with all laws and regulations relating to
+11 discrimination and civil rights.
+12 (b) Remain nonsectarian, including, without limitation, in its
+13 educational programs, policies for admission and employment
+14 practices.
+15 (c) Refrain from charging tuition or fees, except for tuition or
+16 fees that the board of trustees of a school district is authorized to
+17 charge, levying taxes or issuing bonds.
+18 (d) Comply with any plan for desegregation ordered by a court
+19 that is in effect in the school district in which the charter school is
+20 located.
+21 (e) Comply with the provisions of chapter 241 of NRS.
+22 (f) [Except as otherwise provided in this paragraph, schedule
+23 and provide annually at least as many days of instruction as are
+24 required of other public schools located in the same school district
+25 as the charter school is located. The governing body of a charter
+26 school may submit a written request to the Superintendent of Public
+27 Instruction for a waiver from providing the days of instruction
+28 required by this paragraph. The Superintendent of Public Instruction
+29 may grant such a request if the governing body demonstrates to the
+30 satisfaction of the Superintendent that:
+31 (1) Extenuating circumstances exist to justify the waiver; and
+32 (2) The charter school will provide at least as many hours or
+33 minutes of instruction as would be provided under a program
+34 consisting of 180 days.
+35 (g)] Cooperate with the board of trustees of the school district in
+36 the administration of the examinations administered pursuant to
+37 NRS 390.105 and, if the charter school enrolls pupils at a high
+38 school grade level, the college and career readiness assessment
+39 administered pursuant to NRS 390.610 to the pupils who are
+40 enrolled in the charter school.
+41 [(h)] (g) Comply with applicable statutes and regulations
+42 governing the achievement and proficiency of pupils in this State.
+43 [(i)] (h) Provide instruction in the core academic subjects set
+44 forth in subsection 1 of NRS 389.018, as applicable for the grade
+45 levels of pupils who are enrolled in the charter school, and provide
+-
+*AB95*
+
+– 33 –
+1 at least the courses of study that are required of pupils by statute or
+2 regulation for promotion to the next grade or graduation from a
+3 public high school and require the pupils who are enrolled in the
+4 charter school to take those courses of study. This paragraph does
+5 not preclude a charter school from offering, or requiring the pupils
+6 who are enrolled in the charter school to take, other courses of study
+7 that are required by statute or regulation.
+8 [(j)] (i) If the parent or legal guardian of a child submits an
+9 application to enroll in kindergarten, first grade or second grade at
+10 the charter school, comply with NRS 392.040 regarding the ages for
+11 enrollment in those grades.
+12 [(k)] (j) Refrain from using public money to purchase real
+13 property or buildings without the approval of the sponsor.
+14 [(l)] (k) Hold harmless, indemnify and defend the sponsor of
+15 the charter school against any claim or liability arising from an act
+16 or omission by the governing body of the charter school or an
+17 employee or officer of the charter school. An action at law may not
+18 be maintained against the sponsor of a charter school for any cause
+19 of action for which the charter school has obtained liability
+20 insurance.
+21 [(m)] (l) Provide written notice to the parents or legal guardians
+22 of pupils in grades 9 to 12, inclusive, who are enrolled in the charter
+23 school of whether the charter school is accredited by the Northwest
+24 Accreditation Commission.
+25 [(n)] (m) Adopt a final budget in accordance with the
+26 regulations adopted by the Department. A charter school is not
+27 required to adopt a final budget pursuant to NRS 354.598 or
+28 otherwise comply with the provisions of chapter 354 of NRS.
+29 [(o)] (n) If the charter school provides a program of distance
+30 education pursuant to NRS 388.820 to 388.874, inclusive, comply
+31 with all statutes and regulations that are applicable to a program of
+32 distance education for purposes of the operation of the program.
+33 2. A charter school shall not provide instruction through a
+34 program of distance education to children who are exempt from
+35 compulsory enrollment and attendance pursuant to NRS 392.070.
+36 As used in this subsection, “distance education” has the meaning
+37 ascribed to it in NRS 388.826.
+38 Sec. 15. NRS 388A.456 is hereby amended to read as follows:
+39 388A.456 1. Before a charter school enrolls pupils who are
+40 eligible for enrollment pursuant to NRS 388A.453, a charter school
+41 may enroll a child who:
+42 (a) Is a sibling of a pupil who is currently enrolled in the charter
+43 school.
+44 (b) Was enrolled, free of charge and on the basis of a lottery
+45 system, in a prekindergarten program at the charter school or any
+-
+*AB95*
+
+– 34 –
+1 other early childhood educational program affiliated with the charter
+2 school.
+3 (c) Is a child of a person:
+4 (1) Who is employed by the charter school;
+5 (2) Who is a member of the committee to form the charter
+6 school;
+7 (3) Who is a member of the governing body of the charter
+8 school; or
+9 (4) Who resides on or is employed on the federal military
+10 installation, if the charter school is located on a federal military
+11 installation;
+12 (d) Is enrolled at a charter school with which the charter school
+13 has an articulation agreement, approved by the sponsor, providing
+14 for priority enrollment.
+15 (e) Is in a particular category of at-risk pupils and the child
+16 meets the eligibility for enrollment prescribed by the charter school
+17 for that particular category.
+18 (f) At the time his or her application is submitted, is enrolled in
+19 a public school of a school district with an enrollment that is more
+20 than 25 percent over the public school’s intended capacity, as
+21 [reported on the list maintained] calculated by the school district
+22 pursuant to paragraph (f) of subsection 4 [.] of NRS 388.040. If a
+23 charter school enrolls pupils who are enrolled in such a public
+24 school before enrolling other pupils who are eligible for enrollment,
+25 the charter school must enroll such pupils who reside within 2 miles
+26 of the charter school before enrolling other such pupils.
+27 (g) At the time his or her application is submitted, is enrolled in
+28 a public school that received an annual rating established as one of
+29 the two lowest ratings possible indicating underperformance of a
+30 public school, as determined by the Department pursuant to the
+31 statewide system of accountability for public schools for the most
+32 recent school year for which the public school received an annual
+33 rating. If a charter school enrolls pupils who are enrolled in such a
+34 public school before enrolling other pupils who are eligible for
+35 enrollment, the charter school must enroll such pupils who reside
+36 within 2 miles of the charter school before enrolling other such
+37 pupils.
+38 (h) Resides within the school district and within 2 miles of the
+39 charter school if the charter school is located in an area that the
+40 sponsor of the charter school determines includes a high percentage
+41 of children who are at risk. If space is available after the charter
+42 school enrolls pupils pursuant to this paragraph, the charter school
+43 may enroll children who reside outside the school district but within
+44 2 miles of the charter school if the charter school is located within
+-
+*AB95*
+
+– 35 –
+1 an area that the sponsor determines includes a high percentage of
+2 children who are at risk.
+3 (i) Has a parent or legal guardian who is a member of the
+4 military.
+5 2. If more pupils described in this section who are eligible
+6 apply for enrollment than the number of spaces available, the charter
+7 school shall determine which applicants to enroll pursuant to this
+8 section on the basis of a lottery system.
+9 3. A lottery held pursuant to subsection 2 must be held not
+10 sooner than 45 days after the date on which a charter school begins
+11 accepting applications for enrollment unless the sponsor of the
+12 charter school determines there is good cause to hold it sooner.
+13 4. [Each school district shall create and maintain a list which
+14 specifies for each public school of the school district, the maximum
+15 enrollment capacity for each school, the actual number of pupils
+16 enrolled at each school and the percentage by which enrollment at
+17 each school exceeds the intended enrollment capacity, if applicable.
+18 Each school district shall post the list on the Internet website
+19 maintained by the school district as soon as practicable after the
+20 count of pupils is completed pursuant to NRS 387.1223 but not later
+21 than November 1 of each year.
+22 5.] As used in this section, “member of the military” has the
+23 meaning ascribed to it in NRS 176A.043.
+24 Sec. 16. NRS 388A.471 is hereby amended to read as follows:
+25 388A.471 1. Except as otherwise provided in subsection 2,
+26 upon the request of a parent or legal guardian of a child who is
+27 enrolled in a public school of a school district , another charter
+28 school, a university school for profoundly gifted pupils or a private
+29 school, or a parent or legal guardian of a homeschooled child, the
+30 governing body of the charter school shall authorize the child to
+31 participate in a class that is not otherwise available to the child at his
+32 or her school or homeschool or participate in an extracurricular
+33 activity at the charter school if:
+34 (a) Space for the child in the class or extracurricular activity is
+35 available;
+36 (b) The parent or legal guardian demonstrates to the satisfaction
+37 of the governing body that the child is qualified to participate in the
+38 class or extracurricular activity; and
+39 (c) [The] In the case of a child who is a homeschooled child ,
+40 [and] a notice of intent of a homeschooled child to participate in
+41 programs and activities is filed for the child with the school district
+42 in which the child resides for the current school year pursuant to
+43 NRS 388D.070.
+44 2. If the governing body of a charter school authorizes a child
+45 to participate in a class or extracurricular activity pursuant to
+-
+*AB95*
+
+– 36 –
+1 subsection 1, the governing body is not required to provide
+2 transportation for the child to attend the class or activity. A charter
+3 school shall not authorize such a child to participate in a class or
+4 activity through a program of distance education provided by the
+5 charter school pursuant to NRS 388.820 to 388.874, inclusive.
+6 3. The governing body of a charter school may revoke its
+7 approval for a child to participate in a class or extracurricular
+8 activity at a charter school pursuant to subsection 1 if the governing
+9 body determines that the child has failed to comply with applicable
+10 statutes, or applicable rules and regulations. If the governing body
+11 so revokes its approval, neither the governing body nor the charter
+12 school is liable for any damages relating to the denial of services to
+13 the child.
+14 4. The governing body of a charter school may, before
+15 authorizing a homeschooled child to participate in a class or
+16 extracurricular activity pursuant to subsection 1, require proof of the
+17 identity of the child, including, without limitation, the birth
+18 certificate of the child or other documentation sufficient to establish
+19 the identity of the child.
+20 Sec. 17. NRS 388A.474 is hereby amended to read as follows:
+21 388A.474 1. Except as otherwise provided in subsection 2,
+22 upon the request of a parent or legal guardian of a pupil who is
+23 enrolled in a charter school, a university school for profoundly
+24 gifted pupils, a specialty school or a public school in an adjoining
+25 school district within this State, the board of trustees of the school
+26 district in which the pupil resides shall authorize the pupil to
+27 participate in a class that is not available to the pupil at the [charter
+28 school] school in which the pupil is currently enrolled or
+29 participate in an extracurricular activity, excluding sports, at a
+30 public school within the school district if:
+31 (a) Space for the pupil in the class or extracurricular activity is
+32 available; and
+33 (b) The parent or legal guardian demonstrates to the satisfaction
+34 of the board of trustees that the pupil is qualified to participate in the
+35 class or extracurricular activity.
+36 2. If the board of trustees of a school district authorizes a pupil
+37 to participate in a class or extracurricular activity, excluding sports,
+38 pursuant to subsection 1, the board of trustees is not required to
+39 provide transportation for the pupil to attend the class or activity.
+40 The provisions of subsection 1 do not apply to a pupil who is
+41 enrolled in a charter school and who desires to participate on a part-
+42 time basis in a program of distance education provided by the board
+43 of trustees of a school district pursuant to NRS 388.820 to 388.874,
+44 inclusive. Such a pupil must comply with NRS 388.858.
+-
+*AB95*
+
+– 37 –
+1 3. Upon the request of a parent or legal guardian of a pupil who
+2 is enrolled in a charter school [,] or university school for
+3 profoundly gifted pupils, the board of trustees of the school district
+4 in which the pupil resides shall authorize the pupil to participate in
+5 sports at the public school that he or she would otherwise be
+6 required to attend within the school district, or upon approval of the
+7 board of trustees, any public school within the same zone of
+8 attendance as the charter school or university school for profoundly
+9 gifted pupils if:
+10 (a) Space is available for the pupil to participate; and
+11 (b) The parent or legal guardian demonstrates to the satisfaction
+12 of the board of trustees that the pupil is qualified to participate.
+13 4. If the board of trustees of a school district authorizes a pupil
+14 to participate in sports pursuant to subsection 3, the board of trustees
+15 is not required to provide transportation for the pupil to participate
+16 unless there is space available on the transportation provided by the
+17 board of trustees and the parent of the pupil or the charter school or
+18 university school for profoundly gifted pupils makes arrangements
+19 for the pupil to be at a designated place to be picked up at a
+20 designated time.
+21 5. The board of trustees of a school district may revoke its
+22 approval for a pupil to participate in a class, extracurricular activity
+23 or sports at a public school pursuant to subsections 1 and 3 if the
+24 board of trustees or the public school determines that the pupil has
+25 failed to comply with applicable statutes, or applicable rules and
+26 regulations of the board of trustees, the public school or the Nevada
+27 Interscholastic Activities Association. If the board of trustees so
+28 revokes its approval, neither the board of trustees nor the public
+29 school is liable for any damages relating to the denial of services to
+30 the pupil.
+31 6. As used in this section, “specialty school” has the meaning
+32 ascribed to it in NRS 388G.555.
+33 Sec. 18. NRS 388D.200 is hereby amended to read as follows:
+34 388D.200 Except as otherwise provided in this section, if a
+35 child is exempt from compulsory enrollment and attendance
+36 pursuant to NRS 392.070 and the child is employed to work in the
+37 entertainment industry pursuant to a written contract for a period of
+38 more than 91 school days, or its equivalent if the child resides in a
+39 school district operating under an alternative or innovative schedule
+40 authorized pursuant to NRS 388.090, including, without limitation,
+41 employment with a motion picture company or employment with a
+42 production company hired by a casino or resort hotel, the entity that
+43 employs the child shall, upon the request of the parent or legal
+44 guardian of the child, pay the costs for the child to receive at least 3
+45 hours of tutoring per day for at least 5 days per week. In lieu of
+-
+*AB95*
+
+– 38 –
+1 tutoring, the parent or legal guardian of such a child may agree with
+2 the entity that employs the child that the entity will pay the costs for
+3 the child to receive other educational or instructional services which
+4 are equivalent to tutoring. The provisions of this section apply
+5 during the period of a child’s employment with an entity, regardless
+6 of whether the child has obtained the appropriate exemption from
+7 compulsory enrollment and attendance at the time his or her contract
+8 with the entity is under negotiation.
+9 Sec. 19. NRS 389.021 is hereby amended to read as follows:
+10 389.021 1. The State Board shall adopt regulations
+11 establishing courses of study and the grade levels for which the
+12 courses of study apply for:
+13 (a) The academic subjects set forth in NRS 389.018. A course of
+14 study in health prescribed pursuant to paragraph (c) of subsection 3
+15 of NRS 389.018 must, for pupils enrolled in middle school, junior
+16 high school or high school, including, without limitation, pupils
+17 enrolled in those grade levels at a charter school, include instruction
+18 in:
+19 (1) The administration of hands-only or compression-only
+20 cardiopulmonary resuscitation, including a psychomotor skill-based
+21 component, according to the guidelines of the American Red Cross
+22 or American Heart Association;
+23 (2) The use of an automated external defibrillator; and
+24 (3) Organ and tissue donation, including, without limitation:
+25 (I) How to register as a donor and the rules governing
+26 donor gifts in this State pursuant to NRS 451.500 to 451.598,
+27 inclusive;
+28 (II) The societal and individual benefits of organ and
+29 tissue donation; and
+30 (III) Facts about organ and tissue donation.
+31 (b) Citizenship and physical training for pupils enrolled in high
+32 school.
+33 (c) Physiology, hygiene and, except as otherwise prescribed by
+34 paragraph (a), cardiopulmonary resuscitation.
+35 (d) The prevention of suicide.
+36 (e) Instruction relating to child abuse.
+37 (f) The economics of the American system of free enterprise.
+38 (g) American Sign Language.
+39 (h) Environmental education.
+40 (i) Adult roles and responsibilities.
+41 (j) Career exploration, which may include, without limitation,
+42 courses of study in the arts and humanities, the Junior Reserve
+43 Officers’ Training Corps program and courses or programs of
+44 career and technical education.
+-
+*AB95*
+
+– 39 –
+1  A course of study established for paragraph (a) may include one
+2 or more of the subjects listed in paragraphs (b) to [(i),] (j), inclusive.
+3 2. A teacher who provides instruction pursuant to
+4 subparagraphs (1) and (2) of paragraph (a) of subsection 1 is not
+5 required to hold certification in the administration of
+6 cardiopulmonary resuscitation unless required by the board of
+7 trustees of the school district or the governing body of the charter
+8 school pursuant to NRS 391.092.
+9 3. The board of trustees of the school district, the governing
+10 body of the charter school or the governing body of the university
+11 school for profoundly gifted pupils may collaborate with entities to
+12 assist in the provision of the instruction required pursuant to
+13 paragraph (a) of subsection 1 and the provision of equipment
+14 necessary for the instruction, including, without limitation, fire
+15 departments, hospitals, colleges and universities and public health
+16 agencies.
+17 4. A pupil who is enrolled in a course of study in health
+18 through a program of distance education or a pupil with a disability
+19 who cannot perform the tasks included in the instruction required
+20 pursuant to paragraph (a) of subsection 1 is not required to complete
+21 the instruction to pass the course of study in health.
+22 Sec. 20. NRS 391.274 is hereby amended to read as follows:
+23 391.274 The board of trustees of each school district shall
+24 adopt a policy that sets forth the duties, roles and responsibilities of
+25 persons who are licensed pursuant to this chapter and employed as
+26 school counselors. The policy must:
+27 1. Be designed to ensure that school counselors are allotted
+28 sufficient time in each school year to carry out the duties relating to
+29 counseling, including, without limitation, assisting pupils with
+30 [academic planning;] the development of an individual plan of
+31 study required pursuant to NRS 388.205 and, if applicable, an
+32 individual graduation plan pursuant to NRS 388.227; and
+33 2. Limit the amount of time that school counselors are required
+34 to assist with test administration and test coordination at a public
+35 school.
+36 Sec. 21. NRS 391.293 is hereby amended to read as follows:
+37 391.293 1. A school counselor shall:
+38 (a) Design and deliver a comprehensive program for school
+39 counseling that promotes achievement of pupils; and
+40 (b) Devote not less than 80 percent of his or her time providing
+41 direct or indirect services to pupils.
+42 2. A school counselor may, through consultation or
+43 collaboration with other educational personnel or by providing
+44 direct services:
+-
+*AB95*
+
+– 40 –
+1 (a) Analyze data concerning the academic, career, social and
+2 emotional development of pupils to identify issues, needs and
+3 challenges of pupils;
+4 (b) Address needs relating to the academic, career, social and
+5 emotional development of all pupils;
+6 (c) Advocate for equitable access to a rigorous education for all
+7 pupils and work to remove systemic barriers to such access;
+8 (d) Deliver school counseling lessons through large-group,
+9 classroom, small-group and individual settings to promote pupil
+10 success;
+11 (e) Provide to individual pupils services relating to academic
+12 planning and goal setting [;] , including, without limitation,
+13 assisting pupils with the development of an individual plan of
+14 study required pursuant to NRS 388.205 and, if applicable, an
+15 individual graduation plan pursuant to NRS 388.227.
+16 (f) Provide peer facilitation, crisis counseling and short-term
+17 counseling to pupils in individual and small-group settings;
+18 (g) Provide referrals to a pupil and the parent or legal guardian
+19 of a pupil, as needed, for additional support services provided by the
+20 school or within the community;
+21 (h) Participate on committees within the school and the school
+22 district, as appropriate; and
+23 (i) Participate in planning for and implementing a response to a
+24 crisis at the school.
+25 3. Each school counselor must be supervised by a licensed
+26 administrator.
+27 Sec. 22. NRS 391.655 is hereby amended to read as follows:
+28 391.655 1. The demotion, suspension, dismissal and
+29 nonreemployment provisions of NRS 391.650 to 391.826, inclusive,
+30 do not apply to:
+31 (a) Substitute teachers; or
+32 (b) Adult education teachers.
+33 2. The admonition, demotion, suspension, dismissal and
+34 nonreemployment provisions of NRS 391.650 to 391.800, inclusive,
+35 do not apply to:
+36 (a) A probationary teacher. The policy for evaluations
+37 prescribed in NRS 391.685 and 391.725 applies to a probationary
+38 teacher.
+39 (b) A principal described in subsection 1 of NRS 391.717 with
+40 respect to his or her employment as a principal.
+41 (c) A principal who is employed at will pursuant to subsection 2
+42 of NRS 391.717.
+43 (d) A new employee who is employed as a probationary
+44 administrator primarily to provide administrative services at the
+45 school level and not primarily to provide direct instructional
+-
+*AB95*
+
+– 41 –
+1 services to pupils, regardless of whether licensed as a teacher or
+2 administrator, including, without limitation, a principal and vice
+3 principal.
+4  Insofar as the policy is consistent with the provisions of NRS
+5 391.717, the policy for evaluations prescribed in NRS 391.700 and
+6 391.725 applies to any administrator described in this subsection.
+7 3. The admonition, demotion and suspension provisions of
+8 NRS 391.650 to 391.800, inclusive, do not apply to a
+9 postprobationary teacher who is employed as a probationary
+10 administrator primarily to provide administrative services at the
+11 school level and not primarily to provide direct instructional
+12 services to pupils, regardless of whether licensed as a teacher or
+13 administrator, including, without limitation, a principal and vice
+14 principal, with respect to his or her employment in the
+15 administrative position. The policy for evaluations prescribed in
+16 NRS 391.700 and 391.725 applies to such a probationary
+17 administrator.
+18 4. The provisions of NRS 391.650 to 391.800, inclusive, do not
+19 apply to a teacher whose employment is suspended or terminated
+20 pursuant to subsection 3 of NRS 391.120 or NRS 391.3015 for
+21 failure to maintain a license in force.
+22 5. A licensed employee who is employed in a position fully
+23 funded by a federal or private categorical grant or to replace another
+24 licensed employee during that employee’s leave of absence is
+25 employed only for the duration of the grant or leave. Such a licensed
+26 employee and licensed employees who are employed on temporary
+27 contracts for 90 school days or less, or its equivalent in a school
+28 district operating under an alternative or innovative schedule
+29 authorized pursuant to NRS 388.090, to replace licensed employees
+30 whose employment has terminated after the beginning of the school
+31 year are entitled to credit for that time in fulfilling any period of
+32 probation and during that time the provisions of NRS 391.650 to
+33 391.826, inclusive, for demotion, suspension or dismissal apply to
+34 them.
+35 Sec. 23. NRS 392.018 is hereby amended to read as follows:
+36 392.018 1. The board of trustees of each school district shall
+37 prepare a written notice [which identifies all the advanced] for each
+38 school in the district, including, without limitation, each charter
+39 school sponsored by the district, and, to the extent that such
+40 information is available, for each charter school located within the
+41 school district that is not sponsored by the school district, that:
+42 (a) Identifies the educational programs, courses and services
+43 available to pupils enrolled in the school district, including,
+44 without limitation:
+-
+*AB95*
+
+– 42 –
+1 (1) Advanced placement courses, honors courses [,] and
+2 international baccalaureate courses [, dual] ;
+3 (2) Introductory and advanced career and technical
+4 education programs, career pathways programs and work-based
+5 learning programs;
+6 (3) Dual credit courses [, special] ;
+7 (4) Programs that provide innovative or personalized
+8 competency-based education;
+9 (5) Programs of distance education, programs of
+10 alternative education and programs that provide adult education;
+11 (6) Special education services [,] and gifted and talented
+12 programs ;
+13 (7) Extracurricular activities, including, without limitation,
+14 sports and the Junior Reserve Officers’ Training Corps program;
+15 (8) Programs of bilingual education and programs that
+16 provide course work in a world language;
+17 (9) Programs that provide advanced course work in
+18 mathematics, science, engineering, the arts, social studies or
+19 English language arts;
+20 (10) Programs for the award of state seals or endorsements
+21 to pupils who meet prescribed standards of academic achievement;
+22 and [any]
+23 (11) Any other educational programs , courses and services
+24 available to pupils enrolled in a school in the school district,
+25 including, without limitation, [to the extent information is available,
+26 programs, including, without limitation, dual credit courses, offered
+27 by] a charter [schools within the] school sponsored by the school
+28 district, which will assist in the advancement of the education of
+29 those pupils [.] ; and
+30 (b) If the information required for identification pursuant to
+31 paragraph (a) is not available for a charter school located within
+32 the school district that is not sponsored by the school district,
+33 informs parents and legal guardians where they may obtain
+34 information concerning educational programs, courses and
+35 services offered by each such charter school.
+36 2. The notice prepared pursuant to subsection 1 must:
+37 (a) Specify [where those] each public school within the school
+38 district, including, without limitation, each charter school
+39 sponsored by the district, at which the courses, services and
+40 programs described in subsection 1 are available ; [within the
+41 school district;]
+42 (b) Identify the grade level of pupils for which those courses,
+43 services and programs are available; and
+44 (c) Be posted on the Internet website maintained by the school
+45 district [.] or sponsor of the charter school, as applicable.
+-
+*AB95*
+
+– 43 –
+1 [2.] 3. Each public school , including, without limitation,
+2 each charter school sponsored by a school district, shall:
+3 (a) Prepare a written notice which identifies the courses,
+4 services and educational programs identified pursuant to subsection
+5 1 that are available at that public school;
+6 (b) Post in one or more conspicuous places at the school a notice
+7 indicating the availability and location of a complete list of the
+8 courses, services and educational programs:
+9 (1) Available within the school district, as identified pursuant
+10 to subsection [1;] 2; and
+11 (2) Available at that public school, as identified pursuant to
+12 paragraph (a); and
+13 (c) Ensure that the notices prepared pursuant to this section are
+14 made available to the parents and legal guardians of pupils enrolled
+15 in the school:
+16 (1) At the beginning of each school year or upon a pupil’s
+17 enrollment in public school, as applicable, including, without
+18 limitation, at meetings of parent organizations at the school and by
+19 distribution with other information that is sent home with pupils.
+20 (2) At parent-teacher conferences.
+21 [3.] 4. The notices prepared pursuant to [subsection]
+22 subsections 1 and 2 and paragraph (a) of subsection [2] 3 must be
+23 made available in such languages as the board of trustees of the
+24 school district deems necessary.
+25 Sec. 24. NRS 392.435 is hereby amended to read as follows:
+26 392.435 1. Unless excused because of religious belief or
+27 medical condition and except as otherwise provided in subsection 5,
+28 a child may not be enrolled in a public school within this State
+29 unless the child’s parents or guardian submit to the board of trustees
+30 of the school district in which the child resides or the governing
+31 body of the charter school in which the child has been accepted for
+32 enrollment a certificate stating that the child has been immunized
+33 and has received proper boosters for that immunization or is
+34 complying with the schedules established by regulation pursuant to
+35 NRS 439.550 for the following diseases:
+36 (a) Diphtheria;
+37 (b) Tetanus;
+38 (c) Pertussis if the child is under 6 years of age;
+39 (d) Poliomyelitis;
+40 (e) Rubella;
+41 (f) Rubeola; and
+42 (g) Such other diseases as the local board of health or the State
+43 Board of Health may determine.
+44 2. The certificate must show that the required vaccines and
+45 boosters were given and must bear the signature of a licensed
+-
+*AB95*
+
+– 44 –
+1 physician or the physician’s designee or a registered nurse or the
+2 nurse’s designee, attesting that the certificate accurately reflects the
+3 child’s record of immunization.
+4 3. If the requirements of subsection 1 can be met with one visit
+5 to a physician or clinic, procedures for conditional enrollment do not
+6 apply.
+7 4. A child may enter school conditionally if the parent or
+8 guardian submits a certificate from a physician or local health
+9 officer that the child is receiving the required immunizations. If a
+10 certificate from the physician or local health officer showing that the
+11 child has been fully immunized is not submitted to the appropriate
+12 school officers within 90 school days, or its equivalent in a school
+13 district operating under an alternative or innovative schedule
+14 authorized pursuant to NRS 388.090, after the child was
+15 conditionally admitted, the child must be excluded from school and
+16 may not be readmitted until the requirements for immunization have
+17 been met. A child who is excluded from school pursuant to this
+18 section is a neglected child for the purposes of NRS 432.097 to
+19 432.130, inclusive, and chapter 432B of NRS.
+20 5. A child who transfers to a school in this State from a school
+21 outside this State because of the military transfer of the parent or
+22 legal guardian of the child must be enrolled in school in this State
+23 regardless of whether the child has been immunized. Unless a
+24 different time frame is prescribed pursuant to NRS 388F.010, the
+25 parent or legal guardian shall submit a certificate from a physician
+26 or local health officer showing that the child:
+27 (a) If the requirements of subsection 1 can be met with one visit
+28 to a physician or clinic, has been fully immunized within 30 school
+29 days, or its equivalent in a school district operating under an
+30 alternative or innovative schedule authorized pursuant to NRS
+31 388.090, after the child was enrolled; or
+32 (b) If the requirements of subsection 1 cannot be met with one
+33 visit to a physician or clinic, is receiving the required immunizations
+34 within 30 school days, or its equivalent in a school district operating
+35 under an alternative or innovative schedule authorized pursuant to
+36 NRS 388.090, after the child was enrolled. A certificate from the
+37 physician or local health officer showing that the child has been
+38 fully immunized must be submitted to the appropriate school
+39 officers within 120 school days, or its equivalent in a school district
+40 operating under an alternative or innovative schedule authorized
+41 pursuant to NRS 388.090, after the child was enrolled.
+42  If the parent or legal guardian fails to submit the documentation
+43 required pursuant to this subsection, the child must be excluded
+44 from school and may not be readmitted until the requirements for
+45 immunization have been met. A child who is excluded from school
+-
+*AB95*
+
+– 45 –
+1 pursuant to this section is a neglected child for the purposes of NRS
+2 432.097 to 432.130, inclusive, and chapter 432B of NRS.
+3 6. Before December 31 of each year, each school district and
+4 the governing body of each charter school shall report to the
+5 Division of Public and Behavioral Health of the Department of
+6 Human Services, on a form furnished by the Division, the exact
+7 number of pupils who have completed the immunizations required
+8 by this section.
+9 7. The certificate of immunization must be included in the
+10 pupil’s academic or cumulative record and transferred as part of that
+11 record upon request.
+12 Sec. 25. NRS 392.4575 is hereby amended to read as follows:
+13 392.4575 1. The Department shall ensure that all public
+14 schools in this State use educational involvement accords that
+15 comply with the requirements of this section. The educational
+16 involvement accord must comply with the policy:
+17 (a) For parental involvement required by the federal Every
+18 Student Succeeds Act of 2015, as set forth in 20 U.S.C. § 6318.
+19 (b) For parental involvement and family engagement adopted by
+20 the State Board pursuant to NRS 392.457.
+21 2. Each educational involvement accord must include, without
+22 limitation:
+23 (a) A description of how the parent or legal guardian will be
+24 involved in the education of the pupil, including, without limitation:
+25 (1) Reading to the pupil, as applicable for the grade or
+26 reading level of the pupil;
+27 (2) Reviewing and checking the pupil’s homework; [and]
+28 (3) Contributing 5 hours of time each school year, including,
+29 without limitation, by attending school-related activities, parent-
+30 teacher association meetings, parent-teacher conferences,
+31 volunteering at the school and chaperoning school-sponsored
+32 activities [.] ; and
+33 (4) For pupils enrolled in grades 7 to 12, inclusive,
+34 engaging in the development of the individual plan of study
+35 developed for the pupil pursuant to NRS 388.205.
+36 (b) The responsibilities of a pupil in a public school, including,
+37 without limitation:
+38 (1) Reading each day before or after school, as applicable for
+39 the grade or reading level of the pupil;
+40 (2) Using all school equipment and property appropriately
+41 and safely;
+42 (3) Following the directions of any adult member of the staff
+43 of the school;
+44 (4) Completing and submitting homework in a timely
+45 manner; and
+-
+*AB95*
+
+– 46 –
+1 (5) Respecting himself or herself, others and all property.
+2 (c) The responsibilities of a public school and the
+3 administrators, teachers and other personnel employed at a school,
+4 including, without limitation:
+5 (1) Ensuring that each pupil is provided proper instruction,
+6 supervision and interaction;
+7 (2) Maximizing the educational and social experience of
+8 each pupil;
+9 (3) Carrying out the professional responsibility of educators
+10 to seek the best interest of each pupil; and
+11 (4) Making staff available to the parents and legal guardians
+12 of pupils to discuss the concerns of parents and legal guardians
+13 regarding the pupils.
+14 3. Each educational involvement accord must be accompanied
+15 by, without limitation:
+16 (a) Information describing how the parent or legal guardian may
+17 contact the pupil’s teacher and the principal of the school in which
+18 the pupil is enrolled;
+19 (b) The curriculum of the course or standards for the grade in
+20 which the pupil is enrolled, as applicable, including, without
+21 limitation, instructional materials, a calendar that indicates the
+22 dates of major examinations and the due dates of significant
+23 projects, if those dates are known by the teacher at the time that the
+24 information is distributed;
+25 (c) The homework and grading policies of the pupil’s teacher or
+26 school;
+27 (d) Directions for finding resource materials for the course or
+28 grade in which the pupil is enrolled, as applicable;
+29 (e) Suggestions for parents and legal guardians to assist pupils in
+30 their schoolwork at home;
+31 (f) The dates of scheduled conferences between teachers or
+32 administrators and the parents or legal guardians of the pupil [;] ,
+33 including, without limitation, any dates for engagement in the
+34 development of the individual plan of study for the pupil pursuant
+35 to subparagraph (4) of paragraph (a) of subsection 2;
+36 (g) The manner in which reports of the pupil’s progress will be
+37 delivered to the parent or legal guardian and how a parent or legal
+38 guardian may request a report of progress;
+39 (h) The classroom rules and policies;
+40 (i) The dress code of the school, if any;
+41 (j) The availability of assistance to parents who have limited
+42 proficiency in the English language;
+43 (k) Information describing the availability of free and reduced-
+44 price meals, including, without limitation, information regarding
+45 school breakfast, school lunch and summer meal programs;
+-
+*AB95*
+
+– 47 –
+1 (l) Opportunities for parents and legal guardians to become
+2 involved in the education of their children and to volunteer for the
+3 school or class; [and]
+4 (m) The code of honor relating to cheating prescribed pursuant
+5 to NRS 392.461 [.] ;
+6 (n) Information concerning programs available to pupils that
+7 provide academic and course planning, as applicable; and
+8 (o) Information concerning the opportunities for attendance at
+9 a public school outside the zone of attendance that the pupil is
+10 otherwise required to attend pursuant to paragraph (e) of
+11 subsection 2 of NRS 388.040 and the educational programs,
+12 courses and services available at each public school in the school
+13 district and identified on the written notice prepared by the board
+14 of trustees of the school district pursuant to NRS 392.018.
+15 4. The board of trustees of each school district shall adopt a
+16 policy providing for the development and distribution of the
+17 educational involvement accord. The policy adopted by a board of
+18 trustees must require each classroom teacher to:
+19 (a) Distribute the educational involvement accord to the parent
+20 or legal guardian of each pupil in the teacher’s class at the beginning
+21 of each school year or upon a pupil’s enrollment in the class, as
+22 applicable; and
+23 (b) Provide the parent or legal guardian with a reasonable
+24 opportunity to sign the educational involvement accord.
+25 Sec. 26. NRS 396.509 is hereby amended to read as follows:
+26 396.509 1. The Board of Regents or its designee shall, in
+27 consultation with the State approving agency designated pursuant to
+28 38 U.S.C. § 3671 , the Department and the American Council on
+29 Education, establish statewide standards for awarding credit for
+30 military education, training or occupational experience. Such
+31 standards must include, without limitation, the:
+32 (a) Identification of any military education, training or
+33 occupational experience listed on a Joint Services Transcript or an
+34 Air University or Community College of the Air Force transcript for
+35 which credit must be awarded;
+36 (b) Amount of credit that will be awarded for the completion of
+37 such education, training or occupational experience; [and]
+38 (c) Specific academic program in a community college, state
+39 college or university to which such credit is applicable [.] ; and
+40 (d) Identification of any advanced course work or specialized
+41 programming for which credit may be awarded that is completed
+42 by a pupil before he or she graduates from high school.
+43 2. Credit earned by a student for military education, training or
+44 occupational experience must be applicable toward the course work
+45 required of the student for the award of an associate’s degree,
+-
+*AB95*
+
+– 48 –
+1 baccalaureate degree or certificate at any university, state college or
+2 community college.
+3 Sec. 27. NRS 62E.430 is hereby amended to read as follows:
+4 62E.430 1. Except as otherwise provided in this section, if a
+5 child is adjudicated to be in need of supervision because the child is
+6 a habitual truant, the juvenile court shall:
+7 (a) The first time the child is adjudicated to be in need of
+8 supervision because the child is a habitual truant:
+9 (1) Order:
+10 (I) The child to pay a fine of not more than $100 or, if the
+11 parent or guardian of the child knowingly induced the child to be a
+12 habitual truant, order the parent or guardian to pay the fine; or
+13 (II) The child to perform not less than 8 hours but not
+14 more than 16 hours of community service; and
+15 (2) If the child is 14 years of age or older, order the
+16 suspension of the driver’s license of the child for at least 30 days but
+17 not more than 6 months. If the child does not possess a driver’s
+18 license, the juvenile court shall prohibit the child from applying for
+19 a driver’s license for 30 days:
+20 (I) Immediately following the date of the order if the child
+21 is eligible to apply for a driver’s license; or
+22 (II) After the date the child becomes eligible to apply for
+23 a driver’s license if the child is not eligible to apply for a driver’s
+24 license.
+25 (b) The second or any subsequent time the child is adjudicated
+26 to be in need of supervision because the child is a habitual truant:
+27 (1) Order:
+28 (I) The child to pay a fine of not more than $200 or, if the
+29 parent or guardian of the child knowingly induced the child to be a
+30 habitual truant, order the parent or guardian to pay the fine;
+31 (II) The child to perform not more than 10 hours of
+32 community service; or
+33 (III) Compliance with the requirements set forth in both
+34 sub-subparagraphs (I) and (II); and
+35 (2) If the child is 14 years of age or older, order the
+36 suspension of the driver’s license of the child for at least 60 days but
+37 not more than 1 year. If the child does not possess a driver’s license,
+38 the juvenile court shall prohibit the child from applying for a
+39 driver’s license for 60 days:
+40 (I) Immediately following the date of the order if the child
+41 is eligible to apply for a driver’s license; or
+42 (II) After the date the child becomes eligible to apply for
+43 a driver’s license if the child is not eligible to apply for a driver’s
+44 license.
+-
+*AB95*
+
+– 49 –
+1 2. The juvenile court may suspend the payment of a fine
+2 ordered pursuant to paragraph (a) of subsection 1 if the child attends
+3 school for 60 consecutive school days, or its equivalent in a school
+4 district operating under an alternative or innovative schedule
+5 authorized pursuant to NRS 388.090, after the imposition of the
+6 fine, or has a valid excuse acceptable to the child’s teacher or the
+7 principal for any absence from school within that period.
+8 3. The juvenile court may suspend the payment of a fine
+9 ordered pursuant to this section if the parent or guardian of a child is
+10 ordered to pay a fine by another court of competent jurisdiction in a
+11 case relating to or arising out of the same circumstances that caused
+12 the juvenile court to adjudicate the child in need of supervision.
+13 4. The community service ordered pursuant to this section must
+14 be performed at the child’s school of attendance, if practicable.
+15 5. If the juvenile court finds that the suspension of the driver’s
+16 license of a child pursuant to this section is not in the best interest of
+17 the child, the juvenile court may order the Department of Motor
+18 Vehicles to issue the child a restricted driver’s license pursuant to
+19 NRS 483.490.
+20 6. If the juvenile court issues an order requiring the
+21 Department of Motor Vehicles to issue a restricted driver’s license
+22 to a child pursuant to subsection 5, not later than 5 days after issuing
+23 the order, the juvenile court shall forward to the Department of
+24 Motor Vehicles a copy of the order.
+25 Sec. 28. NRS 424.019 is hereby amended to read as follows:
+26 424.019 The Division shall adopt regulations to ensure:
+27 1. That a school district is informed when a foster child is
+28 enrolled in an elementary school within the school district so that
+29 the elementary school may prepare an academic plan for the child as
+30 required pursuant to NRS 388.155.
+31 2. That the licensing authority receives a copy of an academic
+32 plan prepared for a foster child pursuant to NRS 388.155 [, 388.165]
+33 or an individual plan of study developed pursuant to NRS 388.205.
+34 Sec. 29. NRS 432B.580 is hereby amended to read as follows:
+35 432B.580 1. Except as otherwise provided in this section and
+36 NRS 432B.513, if a child is placed pursuant to NRS 432B.550 other
+37 than with a parent, the placement must be reviewed by the court at
+38 least semiannually, and within 90 days after a request by a party to
+39 any of the prior proceedings. Unless the parent, guardian or the
+40 custodian objects to the referral, the court may enter an order
+41 directing that the placement be reviewed by a panel appointed
+42 pursuant to NRS 432B.585.
+43 2. An agency acting as the custodian of the child shall, before
+44 any hearing for review of the placement of a child, submit a report
+-
+*AB95*
+
+– 50 –
+1 to the court, or to the panel if it has been designated to review the
+2 matter, which includes:
+3 (a) An evaluation of the progress of the child and the family of
+4 the child and any recommendations for further supervision,
+5 treatment or rehabilitation.
+6 (b) Information concerning the placement of the child in relation
+7 to the child’s siblings, including, without limitation:
+8 (1) Whether the child was placed together with the siblings;
+9 (2) Any efforts made by the agency to have the child placed
+10 together with the siblings;
+11 (3) Any actions taken by the agency to ensure that the child
+12 has contact with the siblings; and
+13 (4) If the child is not placed together with the siblings:
+14 (I) The reasons why the child is not placed together with
+15 the siblings; and
+16 (II) A plan for the child to visit the siblings, which must
+17 be presented at the first hearing to occur after the siblings are
+18 separated and approved by the court. The plan for visitation must be
+19 updated as necessary to reflect any change in the placement of the
+20 child or a sibling, including, without limitation, any such change
+21 that occurs after the termination of parental rights to the child or a
+22 sibling or the adoption of a sibling.
+23 (c) Information concerning the child’s education, including:
+24 (1) A copy of any academic plan , [or] individual graduation
+25 plan or individual plan of study developed for the child pursuant to
+26 NRS 388.155, [388.165,] 388.205 or 388.227;
+27 (2) The grade and school in which the child is enrolled;
+28 (3) The name of each school the child attended before
+29 enrolling in the school in which he or she is currently enrolled and
+30 the corresponding dates of attendance;
+31 (4) Whether the child has not completed or passed any
+32 course of instruction that the child should have completed or passed
+33 by the time the report is submitted, which has resulted in the child
+34 having a deficiency in credits;
+35 (5) A copy of any individualized education program
+36 developed for the child;
+37 (6) A copy of any plan developed in accordance with section
+38 504 of the Rehabilitation Act of 1973, 29 U.S.C. § 794;
+39 (7) A summary of any special education services received by
+40 the child;
+41 (8) A copy of the most recent report card of the child;
+42 (9) A statement of the number of credits earned by the child
+43 during the most recent semester, if applicable;
+-
+*AB95*
+
+– 51 –
+1 (10) A statement of the number of times the child has been
+2 absent from school during the current or most recent school year for
+3 which the child was enrolled in school;
+4 (11) The scores the child received on any academic
+5 assessments or standardized examinations administered to the child;
+6 (12) Any information provided by the educational decision
+7 maker appointed for the child pursuant to NRS 432B.462; and
+8 (13) Whether a request that the child receive special
+9 education services has been made and, if so, the outcome of such a
+10 request.
+11 (d) A copy of any explanations regarding medication that has
+12 been prescribed for the child that have been submitted by a foster
+13 home pursuant to NRS 424.0383.
+14 (e) Documentation of any accounting conducted pursuant to
+15 NRS 432.0385 within the immediately preceding 6 months.
+16 3. Except as otherwise provided in this subsection, a copy of
+17 the report submitted pursuant to subsection 2 must be given to the
+18 parents, the guardian ad litem and the attorney, if any, representing
+19 the parent or the child. If the child was delivered to a provider of
+20 emergency services pursuant to NRS 432B.630 and the parent has
+21 not appeared in the action, the report need not be sent to that parent.
+22 4. After a plan for visitation between a child and the siblings of
+23 the child submitted pursuant to subparagraph (4) of paragraph (b) of
+24 subsection 2 has been approved by the court, the agency which
+25 provides child welfare services must request the court to issue an
+26 order requiring the visitation set forth in the plan for visitation.
+27 Upon the issuance of such an order, the court shall provide each
+28 sibling of the child with the case number of the proceeding for the
+29 purpose of allowing the sibling to petition the court for visitation or
+30 enforcement of the order for visitation. If a person refuses to comply
+31 with or disobeys an order issued pursuant to this subsection, the
+32 person may be punished as for a contempt of court.
+33 5. The court or the panel shall hold a hearing to review the
+34 placement, unless the parent, guardian or custodian files a motion
+35 with the court to dispense with the hearing. If the motion is granted,
+36 the court or panel may make its determination from any report,
+37 statement or other information submitted to it.
+38 6. Except as otherwise provided in subsection 7 and subsection
+39 5 of NRS 432B.520, notice of the hearing must be filed with the
+40 court and must be given by first-class mail or any other means
+41 agreed upon in writing between the agency which provides child
+42 welfare services and the recipient of the notice to:
+43 (a) All the parties to any of the prior proceedings;
+44 (b) Any persons planning to adopt the child;
+-
+*AB95*
+
+– 52 –
+1 (c) A sibling of the child, if known, who has been granted a
+2 right to visitation of the child pursuant to this section or NRS
+3 127B.430 and his or her attorney, if any;
+4 (d) Any other relatives of the child or providers of foster care
+5 who are currently providing care to the child; and
+6 (e) The educational decision maker appointed for the child
+7 pursuant to NRS 432B.462.
+8 7. The notice of the hearing required to be filed and given
+9 pursuant to subsection 6:
+10 (a) Must include a statement indicating that if the child is placed
+11 for adoption the right to visitation of the child is subject to the
+12 provisions of NRS 127B.430;
+13 (b) Must not include any confidential information described in
+14 NRS 127A.230;
+15 (c) Need not be given to a parent whose rights have been
+16 terminated pursuant to chapter 128 of NRS or who has voluntarily
+17 relinquished the child for adoption pursuant to NRS 127B.230,
+18 127C.230 and 127D.130; and
+19 (d) Need not be given to a parent who delivered a child to a
+20 provider of emergency services pursuant to NRS 432B.630.
+21 8. The court or panel may require the presence of the child at
+22 the hearing and shall provide to each person to whom notice was
+23 given pursuant to subsection 6 a right to be heard at the hearing.
+24 9. The court or panel shall, after considering the report
+25 provided in subsection 2 and any other relevant evidence, determine
+26 based on a preponderance of the evidence:
+27 (a) The continuing necessity for and appropriateness of the
+28 placement;
+29 (b) The extent of compliance with the plan submitted pursuant
+30 to subsection 2 of NRS 432B.540;
+31 (c) Any progress which has been made in alleviating the
+32 problem which resulted in the placement of the child;
+33 (d) The date the child may be returned to, and safely maintained
+34 in, the home or placed for adoption or under a legal guardianship;
+35 and
+36 (e) Whether the child is making adequate academic progress and
+37 receiving the educational services or supports necessary to ensure
+38 the academic success of the child.
+39 10. If the child is placed in a qualified residential treatment
+40 program, the determination pursuant to paragraph (a) of subsection
+41 9 must include, without limitation, a finding on each factor
+42 prescribed by subsection 4 of NRS 432B.575.
+43 11. The provision of notice and a right to be heard pursuant to
+44 this section does not cause any person planning to adopt the child,
+45 any sibling of the child or any other relative, any adoptive parent of
+-
+*AB95*
+
+– 53 –
+1 a sibling of the child or a provider of foster care to become a party
+2 to the hearing.
+3 12. As used in this section, “individualized education program”
+4 has the meaning ascribed to it in 20 U.S.C. § 1414(d)(1)(A).
+5 Sec. 30. 1. The Department of Education shall, in
+6 collaboration with school districts and charter schools in this State,
+7 conduct a study on the feasibility of establishing, by 2035, at least
+8 one but not more than five regional career and technical education
+9 academies to serve pupils in rural areas of this State. The study must
+10 include, without limitation, considerations of:
+11 (a) The resources and other support necessary to establish and
+12 operate the regional career and technical education centers.
+13 (b) Potential sources of funding, including, without limitation,
+14 any necessary legislative appropriations.
+15 (c) Recommendations for statutory and regulatory changes that
+16 may be necessary to facilitate the establishment and operation of the
+17 regional career and technical education centers.
+18 2. On or before July 1, 2030, the Department shall:
+19 (a) Prepare and submit a report of its findings to the Director of
+20 the Legislative Counsel Bureau for transmittal to the Joint Interim
+21 Standing Committee on Education; and
+22 (b) Publish the report on an Internet website maintained by the
+23 Department.
+24 3. As used in this section, “rural area” has the meaning
+25 ascribed to it in 42 U.S.C. § 1490.
+26 Sec. 31. NRS 388.097 and 388.208 are hereby repealed.
+27 Sec. 32. 1. This section becomes effective upon passage and
+28 approval.
+29 2. Sections 3, 12 to 16, inclusive, 21, 26 and 28 to 31,
+30 inclusive, of this act become effective on July 1, 2027.
+31 3. Sections 10, 17 and 20 of this act become effective:
+32 (a) Upon passage and approval for the purpose of adopting any
+33 regulations and performing any other preparatory administrative
+34 tasks that are necessary to carry out the provisions of this act; and
+35 (b) On July 1, 2027, for all other purposes.
+36 4. Section 1 of this act becomes effective on July 1, 2028.
+37 5. Sections 2, 4, 6 to 9, inclusive, 11, 18, 22 to 25, inclusive,
+38 and 27 of this act become effective:
+39 (a) Upon passage and approval for the purpose of adopting any
+40 regulations and performing any other preparatory administrative
+41 tasks that are necessary to carry out the provisions of this act; and
+42 (b) On July 1, 2028, for all other purposes.
+43 6. Sections 5 and 19 of this act become effective on July 1,
+44 2030.
+-
+*AB95*
+
+– 54 –
+TEXT OF REPEALED SECTIONS
+388.097 Additional days or minutes of instruction for
+program of remedial education.
+1. The Superintendent of Public Instruction may, upon
+application by the board of trustees of a school district, authorize
+additional days or minutes of instruction for a program of remedial
+education that is fully paid for through the school district, including,
+without limitation, the provision of transportation.
+2. If the Superintendent of Public Instruction authorizes
+additional days or minutes pursuant to subsection 1, the board
+of trustees may adopt a policy prescribing the minimum number of
+days of attendance or the minimum number of minutes of
+attendance for a pupil who is determined to need such remedial
+education.
+3. If the board of trustees adopts a policy pursuant to
+subsection 2, the policy must include, without limitation:
+(a) The criteria for determining that a pupil be enrolled in the
+program of remedial education; and
+(b) The procedure pursuant to which parents and guardians will
+be notified of the pupil’s progress throughout the school year and a
+process for appealing a determination regarding a pupil’s need for
+remedial education.
+388.208 Annual review of academic plan; requirements for
+meeting to review academic plan; revision of academic plan for
+pupils requiring remediation.
+1. Except as otherwise provided in this subsection, the board of
+trustees of each school district shall adopt a policy for each public
+high school in the school district to ensure that a counselor,
+administrator or other licensed educational personnel from the
+public high school meets individually at least once each school year
+with each pupil enrolled in grades 9, 10, 11 and 12 in the public
+high school to review with the pupil the academic plan developed
+for the pupil pursuant to NRS 388.205. The parent or guardian of a
+pupil may elect to waive the requirements of this subsection on
+behalf of the pupil.
+2. At a meeting conducted pursuant to subsection 1, the
+counselor, administrator or other licensed educational personnel
+must use the results of the pupil’s college and career readiness
+assessment administered pursuant to NRS 390.610, if the results of
+the assessment are available at the time of the meeting, the results of
+-
+*AB95*
+
+– 55 –
+a preliminary National Merit Scholarship Qualifying Test, if the
+results of the test are available at the time of the meeting, and the
+pupil’s academic records, to review with the pupil the areas of his or
+her academic strengths and weaknesses, including, without
+limitation, areas where additional work in the subject areas tested on
+the assessment or test, as applicable, is necessary to prepare the
+pupil for college and career success without the need for
+remediation.
+3. If it is determined that the pupil requires remediation, the
+counselor, administrator or other licensed educational personnel
+must coordinate with the pupil and the pupil’s parent or legal
+guardian to revise the academic plan for the pupil to ensure that the
+pupil is prepared for college and career success before he or she
+graduates.
+H
+-
+*AB95*

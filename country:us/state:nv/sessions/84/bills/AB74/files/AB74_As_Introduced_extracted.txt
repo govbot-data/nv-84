@@ -1,0 +1,653 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 74
+ASSEMBLY BILL NO. 74–COMMITTEE ON EDUCATION
+(ON BEHALF OF THE CARSON CITY SCHOOL DISTRICT)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Revises provisions relating to the evaluation of
+certain educational personnel. (BDR 34-525)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to educational personnel; eliminating a
+requirement for certain administrative personnel to
+conduct reviews of certain evaluations conducted under
+the statewide performance evaluation system; exempting
+certain postprobationary teachers from the requirement to
+establish goals for educational growth under certain
+circumstances; revising provisions concerning
+conferences conducted with certain teachers receiving
+evaluations; revising the manner in and frequency at
+which certain postprobationary teachers are required to be
+evaluated under the statewide performance evaluation
+system; requiring the State Board of Education to
+prescribe certain standards concerning evaluations of
+teachers; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the State Board of Education to adopt regulations
+2 establishing a statewide performance evaluation system for evaluating the
+3 performance of teachers and certain other employees employed at a public school
+4 in a school district. (NRS 391.465)
+5 Existing law requires, after June 30, 2027, that each school associate
+6 superintendent who is designated to oversee the operation of designated local
+7 school precincts and each administrator who supervises schools within a school
+8 district to conduct, not later than the last day of each school year, a review of at
+-
+*AB74*
+
+– 2 –
+9 least 3 percent of all evaluations conducted under the statewide performance
+10 evaluation system for the licensed educational personnel of the school precincts or
+11 schools overseen by the school associate superintendent or administrator,
+12 respectively. If a school associate superintendent or administrator determines that
+13 an evaluation reviewed by the school associate superintendent or administrator, as
+14 applicable, was not conducted properly, existing law requires the administrator who
+15 conducted the evaluation to conduct a review of all evaluations conducted for
+16 licensed educational personnel assigned to the school precinct or school, as
+17 applicable, during the previous school year. (NRS 391.465) Section 1 of this bill
+18 eliminates these requirements.
+19 Existing law requires an evaluation of a teacher to include, in addition to
+20 certain other requirements, an evaluation of the instructional practice of the teacher
+21 in the classroom and an evaluation of the professional responsibilities of the teacher
+22 to support learning and promote the effectiveness of the school community. (NRS
+23 391.695) Existing regulations adopted by the State Board require: (1) an evaluation
+24 of a teacher in the domain of instructional practice and the domain of professional
+25 responsibilities to include an evaluation of the teacher in certain standards of
+26 performance established for each of those domains; (2) each school district to use a
+27 scoring matrix prescribed by the Department of Education to obtain a single score
+28 for the purposes of assigning a performance evaluation rating for each teacher; and
+29 (3) the scoring matrix prescribed by the Department to include the weights which
+30 must be assigned for the standards established by the State Board for each of those
+31 domains. (NAC 391.575, 391.576, 391.580) Existing law requires a
+32 postprobationary teacher to receive an evaluation conducted in accordance with the
+33 regulations adopted by the State Board each year, with certain exceptions.
+34 (NRS 391.690)
+35 Section 4 of this bill changes the manner in and frequency at which certain
+36 postprobationary teachers are required to be evaluated under the statewide
+37 performance evaluation system. Specifically, section 4 requires that a
+38 postprobationary teacher who receives an evaluation designating his or her overall
+39 performance as effective or highly effective, without a score of developing or
+40 ineffective for any standard in which he or she was evaluated, receive an
+41 abbreviated evaluation in the following school year. Under section 4, an
+42 abbreviated evaluation requires an evaluation of the performance of a
+43 postprobationary teacher in a certain number of instructional practice standards and
+44 professional responsibilities standards. Accordingly, section 5 of this bill requires:
+45 (1) the State Board to establish such instructional practice standards and
+46 professional responsibilities standards; and (2) the performance of a teacher in such
+47 standards be scored using a scoring matrix that designates the performance of the
+48 teacher in each standard as ineffective, developing, effective, or highly effective.
+49 Section 6 of this bill provides that the existing regulations adopted by the State
+50 Board establishing such standards satisfy the requirements of section 5.
+51 Existing law provides that a postprobationary teacher who receives an
+52 evaluation designating his or her overall performance as highly effective for 2
+53 consecutive school years must participate in an observation cycle in the
+54 immediately succeeding school year, rather than receive an evaluation for that
+55 school year. (NRS 391.690) Section 4 revises this exception to the evaluation
+56 requirement to instead provide that a postprobationary teacher who receives three
+57 consecutive evaluations designating his or her overall performance as highly
+58 effective, without a score of developing or ineffective for any standard in which he
+59 or she was evaluated: (1) is not required to receive an evaluation for the following 2
+60 school years; and (2) must participate in an observation cycle during each of the 2
+61 school years during which he or she is not required to receive an evaluation.
+62 Section 4 requires that the postprobationary teacher receive an abbreviated
+63 evaluation during the school year immediately following the second school year in
+-
+*AB74*
+
+– 3 –
+64 which he or she participated in the observation cycle. If the overall performance of
+65 the postprobationary teacher on that evaluation is again designated as highly
+66 effective, without a score of developing or ineffective for any standard, section 4
+67 deems that postprobationary teacher to have received three such consecutive
+68 evaluations, such that he or she would again not be required to receive an
+69 evaluation for the following 2 school years. Section 4 additionally establishes a
+70 similar exception to the evaluation requirement for a postprobationary teacher who
+71 receives three consecutive evaluations designating his or her performance as
+72 effective, without a score of developing or ineffective for any standard, except that
+73 the postprobationary teacher would be required to participate in the observation
+74 cycle in the school year immediately following the school year in which he or she
+75 receives a third such consecutive evaluation, or is deemed to have received a third
+76 such consecutive evaluation.
+77 Existing law requires each teacher at a school district to develop goals for
+78 educational growth for the pupils of the teacher to measure pupil growth for
+79 purposes relating to the evaluation of the teacher. (NRS 391.465, 391.480) Section
+80 2 of this bill exempts certain postprobationary teachers from the requirement to
+81 develop goals for educational growth during a school year in which the
+82 postprobationary teacher is not required to receive an evaluation under section 4.
+83 Existing law requires the person charged with the evaluation of a teacher to
+84 hold a conference with the teacher both before and after each scheduled observation
+85 of the teacher during the school year in which the teacher is being evaluated. (NRS
+86 391.680) Section 3 of this bill: (1) requires such a person charged with conducting
+87 a scheduled observation of certain postprobationary teachers to hold a conference
+88 with the postprobationary teachers after each such scheduled observation of the
+89 teachers; and (2) prohibits such a person charged with conducting a scheduled
+90 observation of certain postprobationary teachers from holding a conference with the
+91 postprobationary teachers before each such scheduled observation.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 391.465 is hereby amended to read as follows:
+2 391.465 1. The State Board shall, based upon the
+3 recommendations of the Teachers and Leaders Council of Nevada
+4 submitted pursuant to NRS 391.460, adopt regulations establishing a
+5 statewide performance evaluation system which incorporates
+6 multiple measures of an employee’s performance. Except as
+7 otherwise provided in subsection 3, the State Board shall prescribe
+8 the tools to be used by a school district for obtaining such measures.
+9 2. The statewide performance evaluation system must:
+10 (a) Require that an employee’s overall performance is
+11 determined to be:
+12 (1) Highly effective;
+13 (2) Effective;
+14 (3) Developing; or
+15 (4) Ineffective.
+16 (b) Include the criteria for making each designation identified in
+17 paragraph (a), which must include, without limitation, consideration
+-
+*AB74*
+
+– 4 –
+1 of whether the classes for which the employee is responsible exceed
+2 the applicable recommended ratios of pupils per licensed teacher
+3 prescribed by the State Board pursuant to NRS 388.890 and, if so,
+4 the degree to which the ratios affect:
+5 (1) The ability of the employee to carry out his or her
+6 professional responsibilities; and
+7 (2) The instructional practices of the employee.
+8 (c) Except as otherwise provided in subsections [2 and] 3 and 4
+9 of NRS 391.695 and subsections 2 and 3 of NRS 391.715, require
+10 that pupil growth, as determined pursuant to NRS 391.480:
+11 (1) Account for 15 percent of the evaluation of a teacher or
+12 administrator who provides direct instructional services to pupils at
+13 a school in a school district; and
+14 (2) For the purposes of calculating the rating used to evaluate
+15 a teacher or administrator pursuant to subparagraph (1), be used to
+16 evaluate a teacher or administrator using a points system in which
+17 the teacher or administrator who provides direct instructional
+18 services to pupils at a school in a school district:
+19 (I) Receives one point if not more than 20 percent of
+20 pupils to which he or she provides direct instructional services
+21 achieve satisfactory goals for educational growth established
+22 pursuant to NRS 391.480.
+23 (II) Receives two points if more than 20 percent but not
+24 more than 40 percent of pupils to which he or she provides direct
+25 instructional services achieve satisfactory goals for educational
+26 growth pursuant to NRS 391.480.
+27 (III) Receives three points if more than 40 percent but not
+28 more than 60 percent of pupils to which he or she provides direct
+29 instructional services achieve satisfactory goals for educational
+30 growth pursuant to NRS 391.480.
+31 (IV) Receives four points if more than 60 percent but not
+32 more than 80 percent of pupils to which he or she provides direct
+33 instructional services achieve satisfactory goals for educational
+34 growth pursuant to NRS 391.480.
+35 (V) Receives five points if more than 80 percent of pupils
+36 to which he or she provides direct instructional services achieve
+37 satisfactory goals for educational growth pursuant to NRS 391.480.
+38 (d) Include an evaluation of whether the teacher, or
+39 administrator who provides primarily administrative services at the
+40 school level or administrator at the district level who provides direct
+41 supervision of the principal of a school, and who does not provide
+42 primarily direct instructional services to pupils, regardless of
+43 whether the probationary administrator is licensed as a teacher or
+44 administrator, including, without limitation, a principal and vice
+45 principal or licensed educational employee, other than a teacher or
+-
+*AB74*
+
+– 5 –
+1 administrator, employs practices and strategies to involve and
+2 engage the parents and families of pupils.
+3 (e) Include a process for peer observations of teachers by
+4 qualified educational personnel which is designed to provide
+5 assistance to teachers in meeting the standards of effective teaching,
+6 and includes, without limitation, conducting observations,
+7 participating in conferences before and after observations of the
+8 teacher and providing information and resources to the teacher about
+9 strategies for effective teaching. The regulations must include the
+10 criteria for school districts to determine which educational personnel
+11 are qualified to conduct peer observations pursuant to the process.
+12 (f) Require a person who evaluates a teacher who is responsible
+13 for a number of pupils that exceeds the applicable recommended
+14 ratio of pupils per licensed teacher prescribed by the State Board
+15 pursuant to NRS 388.890, who is a postprobationary employee as
+16 defined in NRS 391.650 and whose performance on that evaluation
+17 is designated as effective or highly effective to, under the statewide
+18 performance evaluation system, award the teacher an additional
+19 weight for criteria relating to:
+20 (1) The manner in which the teacher structures a classroom
+21 environment;
+22 (2) The manner in which the teacher provides an opportunity
+23 for extended discourse;
+24 (3) The manner in which the teacher employs the cognitive
+25 abilities and skills of all pupils;
+26 (4) The manner in which the teacher engages with the
+27 families of pupils; and
+28 (5) The perception of pupils of the performance of the
+29 teacher,
+30  that is equivalent to the percentage by which the ratio of pupils
+31 for which the teacher is responsible exceeds the recommended ratio
+32 of pupils per licensed teacher. Any additional weight awarded to a
+33 teacher pursuant to this paragraph must not cause the score on a
+34 criterion to exceed the maximum score that would otherwise be
+35 possible on the criterion for a teacher rated as highly effective.
+36 (g) If an employee knowingly and willfully failed to comply
+37 with the provisions of NRS 388.1351, indicate any disciplinary
+38 actions taken against the employee pursuant to NRS 388.1354.
+39 3. A school district may apply to the State Board to use a
+40 performance evaluation system and tools that are different than the
+41 evaluation system and tools prescribed pursuant to subsection 1. The
+42 application must be in the form prescribed by the State Board and
+43 must include, without limitation, a description of the evaluation
+44 system and tools proposed to be used by the school district. The
+45 State Board may approve the use of the proposed evaluation system
+-
+*AB74*
+
+– 6 –
+1 and tools if it determines that the proposed evaluation system and
+2 tools apply standards and indicators that are equivalent to those
+3 prescribed by the State Board.
+4 4. An administrator at the district level who provides direct
+5 supervision of the principal of a school and who also serves as the
+6 superintendent of schools of a school district must not be evaluated
+7 using the statewide performance evaluation system.
+8 [5. A school associate superintendent or administrator who
+9 supervises schools within a school district shall, not later than the
+10 last day of each school year, conduct a review of at least 3 percent
+11 of all evaluations of licensed educational personnel conducted
+12 pursuant to this chapter for the local school precincts overseen by
+13 the school associate superintendent or the schools within a school
+14 district overseen by the administrator who supervises such schools.
+15 The review must be conducted using procedures and guidance
+16 developed by the Department, in consultation the Teachers and
+17 Leaders Council of Nevada created by NRS 391.455 and include,
+18 without limitation, for each evaluation selected:
+19 (a) A review of documents for the development of plans,
+20 observations, conferences, evidence and a summary of the
+21 evaluation; and
+22 (b) An interview with the administrator and person who was
+23 evaluated.
+24 6. If the school associate superintendent or administrator who
+25 supervises schools determines that an evaluation that was reviewed
+26 pursuant to subsection 5 was not conducted properly, the
+27 administrator who conducted the evaluation must conduct a review
+28 of all evaluations conducted for licensed educational personnel
+29 assigned to the relevant local school precinct or school during the
+30 previous school year.
+31 7. A school associate superintendent or administrator who
+32 supervises schools who conducts a review pursuant to subsection 5
+33 shall, on or before May 15 of each year, submit to the
+34 Superintendent of Public Instruction a report that:
+35 (a) Verifies that a review was conducted pursuant to
+36 subsection 5;
+37 (b) Describes the local school precincts or schools in which:
+38 (1) Evaluations were properly conducted; and
+39 (2) Evaluations were not properly conducted; and
+40 (c) A plan of action for each administrator who did not properly
+41 conduct an evaluation.
+42 8. As used in this section, “school associate superintendent”
+43 has the meaning ascribed to it in NRS 388G.550.]
+-
+*AB74*
+
+– 7 –
+1 Sec. 2. NRS 391.480 is hereby amended to read as follows:
+2 391.480 1. [Each] Except as otherwise provided in this
+3 subsection, each teacher at a school in a school district shall, in
+4 consultation with the principal of the school at which the teacher is
+5 employed or other administrator who is assigned by the principal,
+6 develop goals for educational growth for the pupils of the teacher
+7 for a specified period. A postprobationary teacher described in
+8 subsection 3 of NRS 391.690 is not required to develop goals
+9 for educational growth pursuant to this section for a school year
+10 in which the postprobationary teacher is not required to receive
+11 an evaluation pursuant to paragraph (a) of subsection 3 of
+12 NRS 391.690.
+13 2. Each principal, vice principal and other administrator who
+14 provides direct instructional services to pupils at a school in a school
+15 district shall, in consultation with his or her direct supervisor,
+16 develop goals for educational growth for the pupils at the school
+17 where the principal, vice principal or other administrator, as
+18 applicable, is employed for a specified period.
+19 3. The examinations administered pursuant to NRS 390.105
+20 must be used by a school or school district to measure the
+21 achievement of goals for educational growth established pursuant to
+22 this section for each teacher who provides instruction in English
+23 language arts, science or mathematics. If a teacher does not provide
+24 instruction in such subjects, a school or school district may use,
+25 without limitation, assessments that:
+26 (a) Are course-embedded;
+27 (b) Are teacher-developed; or
+28 (c) Align with the standards identified as the area of highest
+29 pupil need within an individual classroom.
+30 4. The board of trustees of each school district shall ensure that
+31 the goals for educational growth for pupils established pursuant to
+32 this section measure pupil growth in accordance with the criteria
+33 established by regulation of the State Board.
+34 5. Each teacher and administrator who establishes goals for
+35 educational growth for pupils pursuant to this section must be
+36 evaluated at the end of the specified period to determine the extent
+37 to which the goals for educational growth of the pupils were
+38 achieved. Such an evaluation must be conducted in accordance with
+39 the criteria established by regulation of the State Board for
+40 determining the level of pupil growth for the purposes of the
+41 statewide performance evaluation system. The State Board may
+42 establish by regulation the manner in which to include certain
+43 categories of pupils in the evaluation conducted pursuant to this
+44 subsection.
+-
+*AB74*
+
+– 8 –
+1 Sec. 3. NRS 391.680 is hereby amended to read as follows:
+2 391.680 1. It is the intent of the Legislature that a uniform
+3 system be developed for objective evaluation of teachers in each
+4 school district.
+5 2. Each board, following consultation with and involvement of
+6 elected representatives of the teachers or their designees, shall
+7 develop a policy for objective evaluations of teachers in narrative
+8 form. The policy must comply with the statewide performance
+9 evaluation system established by the State Board pursuant to NRS
+10 391.465. The policy may include an evaluation by the teacher,
+11 pupils, administrators or other teachers or any combination thereof.
+12 A copy of the policy adopted by the board must be filed with the
+13 Department. The primary purpose of an evaluation is to provide a
+14 format for constructive assistance. Evaluations, while not the sole
+15 criterion, must be used in the dismissal process.
+16 3. [The] Except as otherwise provided in subsection 4, the
+17 person charged with the evaluation of a teacher pursuant to NRS
+18 391.685 or 391.690 shall hold a conference with the teacher before
+19 and after each scheduled observation of the teacher during the
+20 school year.
+21 4. The person charged with conducting an observation cycle
+22 of a postprobationary teacher in accordance with paragraph (a) of
+23 subsection 3 or paragraph (a) of subsection 4 of NRS 391.690:
+24 (a) Shall hold a conference with the postprobationary teacher
+25 after each scheduled observation of the postprobationary teacher
+26 during the observation cycle; and
+27 (b) Shall not hold a conference with the postprobationary
+28 teacher before each scheduled observation of the postprobationary
+29 teacher during the observation cycle.
+30 Sec. 4. NRS 391.690 is hereby amended to read as follows:
+31 391.690 1. If a postprobationary teacher receives an
+32 evaluation designating his or her overall performance as developing
+33 or ineffective, the postprobationary teacher must receive one
+34 evaluation in the immediately succeeding school year which is
+35 based in part upon three observation cycles which must occur in
+36 accordance with the observation schedule set forth in subsection 1
+37 of NRS 391.685. If a postprobationary teacher receives evidence
+38 from the first two observation cycles during the school year
+39 indicating that, unless his or her performance improves, his or her
+40 overall performance may be rated as developing or ineffective on
+41 the evaluation, the postprobationary teacher may request that the
+42 third observation cycle be conducted by another administrator. If a
+43 postprobationary teacher requests that his or her third observation
+44 cycle be conducted by another administrator, that administrator must
+45 be:
+-
+*AB74*
+
+– 9 –
+1 (a) Employed by the school district or, if the school district has
+2 five or fewer administrators, employed by another school district in
+3 this State; and
+4 (b) Selected by the postprobationary teacher from a list of three
+5 candidates submitted by the superintendent.
+6 2. If a postprobationary teacher receives an evaluation
+7 designating his or her overall performance as effective [,] or highly
+8 effective, the postprobationary teacher must , except as otherwise
+9 provided in subsection 3 or 4, receive one abbreviated evaluation in
+10 the immediately succeeding school year. The abbreviated evaluation
+11 must be based in part upon at least one scheduled observation cycle,
+12 which must occur within 120 days after the first day of instruction
+13 of the school year [.] and, for the purposes of paragraphs (a) and
+14 (b) of subsection 1 of NRS 391.695, include an evaluation of the
+15 postprobationary teacher in:
+16 (a) If the postprobationary teacher received an evaluation
+17 designating his or her overall performance as highly effective:
+18 (1) One instructional practice standard or one professional
+19 responsibilities standard selected by the administrator who will
+20 conduct the evaluation, which must, as applicable, be the
+21 instructional practice standard or professional responsibilities
+22 standard for which the postprobationary teacher received a score
+23 of developing or ineffective for purposes of the evaluation
+24 described in this paragraph; and
+25 (2) At least one additional instructional practice standard
+26 or one additional professional responsibilities standard selected by
+27 the postprobationary teacher, which must, if applicable, include
+28 any additional instructional practice standard or professional
+29 responsibilities standard for which the postprobationary teacher
+30 received a score of developing or ineffective for purposes of the
+31 evaluation described in this paragraph.
+32 (b) If the postprobationary teacher received an evaluation
+33 designating his or her overall performance as effective:
+34 (1) One instructional practice standard and one
+35 professional responsibilities standard selected by the administrator
+36 who will conduct the evaluation, which must be, as applicable, the
+37 instructional practice standard and professional responsibilities
+38 standard for which the postprobationary teacher received a score
+39 of developing or ineffective for purposes of the evaluation
+40 described in this paragraph; and
+41 (2) At least one additional instructional practice standard
+42 and one additional professional responsibilities standard selected
+43 by the postprobationary teacher, which must, as applicable,
+44 include any additional instructional practice standard or
+45 professional responsibilities standard for which the
+-
+*AB74*
+
+– 10 –
+1 postprobationary teacher received a score of developing or
+2 ineffective for purposes of the evaluation described in this
+3 paragraph.
+4 3. If a postprobationary teacher receives [an evaluation] three
+5 consecutive evaluations, including, without limitation, an
+6 abbreviated evaluation conducted pursuant to subsection 2,
+7 designating his or her overall performance as highly effective [for 2
+8 consecutive school years,] , and did not receive a score of
+9 developing or ineffective for any standard in which he or she was
+10 evaluated on any of those three evaluations, the postprobationary
+11 teacher must:
+12 (a) Participate in one observation cycle , which must be focused
+13 on the performance of the postprobationary teacher in one
+14 instructional practice standard or professional responsibility
+15 standard selected by the postprobationary teacher, in each of the 2
+16 school [year] years immediately following the school year in which
+17 the postprobationary teacher [receives a second] :
+18 (1) Receives a third consecutive evaluation [designating his
+19 or her performance as highly effective;] described in this
+20 subsection; or
+21 (2) Is deemed to have received three consecutive
+22 evaluations described in this subsection pursuant to subparagraph
+23 (1) of paragraph (b); and
+24 (b) Receive one abbreviated evaluation in the manner set forth
+25 in paragraph (a) of subsection 2 in the school year immediately
+26 following the school year in which the postprobationary teacher
+27 participated in the second of the two observation [cycle] cycles
+28 required pursuant to paragraph (a). [The] If that evaluation [must be
+29 based in part upon at least one scheduled observation cycle, which
+30 must occur within 120 days after the first day of instruction of that
+31 school year.] designates the overall performance of the
+32 postprobationary teacher as:
+33 (1) Highly effective, and the postprobationary teacher does
+34 not receive a score of developing or ineffective for any standard in
+35 which the postprobationary teacher is evaluated, the
+36 postprobationary teacher shall be deemed to have received three
+37 consecutive evaluations designating his or her performance as
+38 highly effective as described in this subsection and must
+39 participate in the observation cycles described in this subsection
+40 during the 3 school years immediately succeeding the school year
+41 in which the postprobationary teacher received the evaluation
+42 described in this subparagraph.
+43 (2) Effective, and the postprobationary teacher does not
+44 receive a score of developing or ineffective for any standard in
+45 which the postprobationary teacher is evaluated, the
+-
+*AB74*
+
+– 11 –
+1 postprobationary teacher shall be deemed to have received three
+2 consecutive evaluations described in subsection 4 for the purposes
+3 of that subsection and must participate in the observation cycle
+4 described in that subsection during the school year immediately
+5 succeeding the school year in which the teacher received the
+6 evaluation described in this subparagraph.
+7 4. If a postprobationary teacher receives three consecutive
+8 evaluations, including, without limitation, an abbreviated
+9 evaluation conducted pursuant to subsection 2, designating his or
+10 her overall performance as effective, and did not receive a score of
+11 developing or ineffective for any standard in which he or she was
+12 evaluated on any of those three evaluations, the postprobationary
+13 teacher must:
+14 (a) Participate in one observation cycle, which must be focused
+15 on the performance of the postprobationary teacher in one
+16 instructional practice standard or professional responsibility
+17 standard selected by the postprobationary teacher and one
+18 instructional practice standard or professional responsibility
+19 standard selected by the administrator charged with overseeing the
+20 observation cycle, in the school year immediately following the
+21 school year in which the postprobationary teacher:
+22 (1) Receives a third consecutive evaluation described in this
+23 subsection; or
+24 (2) Is deemed to have received three consecutive
+25 evaluations described in this subsection pursuant to paragraph (b)
+26 or subparagraph (2) of paragraph (b) of subsection 3; and
+27 (b) Receive one abbreviated evaluation in the manner set forth
+28 in paragraph (b) of subsection 2 in the school year immediately
+29 following the school year in which the postprobationary teacher
+30 participated in the observation cycle required pursuant to
+31 paragraph (a). If that evaluation designates the overall
+32 performance of the postprobationary teacher as effective or highly
+33 effective, and the postprobationary teacher does not receive a
+34 score of developing or ineffective for any standard in which the
+35 postprobationary teacher is evaluated, the postprobationary
+36 teacher shall, except as otherwise provided in subsection 3, be
+37 deemed to have received three consecutive evaluations described
+38 in this subsection for the purposes of this subsection and must
+39 participate in the observation cycle described in this subsection in
+40 the school year immediately succeeding the school year in which
+41 he or she received such an evaluation.
+42 5. As used in this section:
+43 (a) “Abbreviated evaluation” means an evaluation of a
+44 postprobationary teacher that meets the requirements of NRS
+45 391.695 and contains a reduced number of instructional practice
+-
+*AB74*
+
+– 12 –
+1 standards and professional responsibilities standards on which a
+2 postprobationary teacher is evaluated.
+3 (b) “Instructional practice standard” means a standard
+4 prescribed by regulation of the State Board used to evaluate the
+5 instructional practice of a teacher in the classroom in accordance
+6 with paragraph (a) of subsection 1 of NRS 391.695.
+7 (c) “Professional responsibilities standard” means a standard
+8 prescribed by regulation of the State Board used to evaluate the
+9 professional responsibilities of the teacher to support learning and
+10 promote the effectiveness of the school community in accordance
+11 with paragraph (b) of subsection 1 of NRS 391.695.
+12 (d) “Standard” means any standard of performance prescribed
+13 by the State Board pursuant to subsection 2 of NRS 391.695 and
+14 used by a school district to evaluate the performance of a
+15 postprobationary teacher in a particular domain.
+16 Sec. 5. NRS 391.695 is hereby amended to read as follows:
+17 391.695 1. The evaluation of a probationary teacher or a
+18 postprobationary teacher pursuant to NRS 391.685 or 391.690 must
+19 comply with the regulations of the State Board adopted pursuant to
+20 NRS 391.465, which must include, without limitation:
+21 (a) An evaluation of the instructional practice of the teacher in
+22 the classroom;
+23 (b) An evaluation of the professional responsibilities of the
+24 teacher to support learning and promote the effectiveness of the
+25 school community;
+26 (c) Except as otherwise provided in subsection [2 or 3,] 3 or 4,
+27 an evaluation of the performance of pupils enrolled in the school;
+28 (d) An evaluation of whether the teacher employs practices and
+29 strategies to involve and engage the parents and families of pupils in
+30 the classroom;
+31 (e) Recommendations for improvements in the performance of
+32 the teacher;
+33 (f) A description of the action that will be taken to assist the
+34 teacher in the areas of instructional practice, professional
+35 responsibilities and the performance of pupils; and
+36 (g) A statement by the administrator who evaluated the teacher
+37 indicating the amount of time that the administrator personally
+38 observed the performance of the teacher in the classroom.
+39 2. The State Board shall prescribe and include in the
+40 regulations adopted pursuant to NRS 391.465 not less than five
+41 standards of performance that must be used by a school district to
+42 evaluate a teacher in each of the domains described in paragraphs
+43 (a) and (b) of subsection 1. The State Board may prescribe
+44 additional standards of performance that must be used to evaluate
+45 a teacher in any other domain in which a teacher is required to be
+-
+*AB74*
+
+– 13 –
+1 evaluated pursuant to this section. The regulations must require
+2 that the performance of a teacher on each standard of
+3 performance prescribed by the State Board pursuant to this
+4 subsection be evaluated using a scoring matrix that designates the
+5 performance of the teacher on each such standard as highly
+6 effective, effective, developing or ineffective, based on the
+7 expectations of a highly effective, effective, developing or
+8 ineffective teacher on the standard of performance in which the
+9 teacher is being evaluated.
+10 3. The evaluation of a probationary teacher in his or her initial
+11 year of employment as a probationary teacher must not include an
+12 evaluation of the performance of pupils enrolled in the school. This
+13 subsection does not apply to a postprobationary employee who is
+14 deemed to be a probationary employee pursuant to NRS 391.730.
+15 [3.] 4. The evaluation of a teacher at a school designated as a
+16 turnaround school pursuant to NRS 388G.400 must not include an
+17 evaluation of the performance of pupils enrolled in the school for
+18 the first and second years after the school has been designated as a
+19 turnaround school.
+20 [4.] 5. The teacher must receive a copy of each evaluation not
+21 later than 15 days after the evaluation. A copy of the evaluation and
+22 the teacher’s response must be permanently attached to the teacher’s
+23 personnel file. Upon the request of a teacher, a reasonable effort
+24 must be made to assist the teacher to improve his or her
+25 performance based upon the recommendations reported in the
+26 evaluation of the teacher.
+27 Sec. 6. 1. The regulations adopted by the State Board of
+28 Education prescribing the standards of performance for which a
+29 teacher is required to be evaluated in the domains described in
+30 paragraphs (a) and (b) of subsection 1 of NRS 391.695 which are
+31 codified as NAC 391.575 and 391.576, respectively, and which
+32 were in effect on October 1, 2026, shall be deemed to satisfy the
+33 requirements of subsection 2 of NRS 391.695, as amended by
+34 section 5 of this act.
+35 2. The scoring matrix prescribed by the Department of
+36 Education in accordance with the requirements of the regulations of
+37 the State Board of Education, which are codified as NAC 391.580,
+38 that school districts are required to use in conducting evaluations of
+39 postprobationary teachers in the domains described in paragraphs
+40 (a) and (b) of subsection 1 of NRS 391.695 during the 2026-2027
+41 school year shall be deemed to satisfy the requirements of
+42 subsection 2 of NRS 391.695, as amended by section 5 of this act.
+43 Sec. 7. 1. This section becomes effective upon passage and
+44 approval.
+45 2. Sections 1 to 6, inclusive, of this act become effective:
+-
+*AB74*
+
+– 14 –
+1 (a) Upon passage and approval for the purpose of adopting any
+2 regulations and performing any other preparatory administrative
+3 tasks that are necessary to carry out the provisions of this act; and
+4 (b) On July 1, 2027, for all other purposes.
+H
+-
+*AB74*

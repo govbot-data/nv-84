@@ -1,0 +1,144 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 16
+ASSEMBLY BILL NO. 16–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE DIVISION OF PAROLE AND PROBATION
+OF THE DEPARTMENT OF PUBLIC SAFETY)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to probation.
+(BDR 14-160)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to probation; requiring certain periods of
+probation or suspension of sentence to run concurrently;
+revising provisions governing deductions from periods of
+probation; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes a court to suspend a sentence, place a defendant on
+2 probation and extend or terminate a period of probation or suspension of sentence.
+3 (NRS 176A.100, 176A.500) Section 1 of this bill requires any period of probation
+4 or suspension of sentence ordered by a court to run concurrently, not consecutively,
+5 with any other period of probation or suspension of sentence ordered by the court.
+6 Existing law requires that a person who is sentenced to serve a period of
+7 probation for a felony or gross misdemeanor be allowed for the period of probation
+8 a deduction of a certain number of days from that period for each month served if
+9 the person complies with certain conditions. (NRS 176A.500) Section 1 clarifies
+10 that those deductions apply regardless of whether the period of probation is fixed or
+11 indeterminate.
+-
+*AB16*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 176A.500 is hereby amended to read as
+2 follows:
+3 176A.500 1. Except as otherwise provided in subsection 2,
+4 the period of probation or suspension of sentence may be
+5 indeterminate or may be fixed by the court and may at any time be
+6 extended or terminated by the court, but the period, including any
+7 extensions thereof, must run concurrently, not consecutively, with
+8 any other period of probation or suspension of sentence ordered
+9 by the court and must not be more than:
+10 (a) Twelve months for a:
+11 (1) Gross misdemeanor; or
+12 (2) Suspension of sentence pursuant to NRS 176A.240,
+13 176A.260, 176A.290 or 453.3363;
+14 (b) Eighteen months for a category E felony;
+15 (c) Twenty-four months for a category C or D felony;
+16 (d) Thirty-six months for a category B felony; or
+17 (e) Notwithstanding the provisions of paragraphs (a) to (d),
+18 inclusive, 60 months for a violent or sexual offense as defined in
+19 NRS 202.876, a violation of NRS 200.508 or a violation of NRS
+20 574.100 that is punishable pursuant to subsection 6 of that section.
+21 2. The court may extend the period of probation or suspension
+22 of sentence ordered pursuant to subsection 1 for a period of not
+23 more than 12 months if such an extension is necessary for the
+24 defendant to complete his or her participation in a specialty court
+25 program.
+26 3. At any time during probation or suspension of sentence, the
+27 court may issue a warrant for violating any of the conditions of
+28 probation or suspension of sentence and cause the defendant to be
+29 arrested. Except for the purpose of giving a dishonorable discharge
+30 from probation, and except as otherwise provided in this subsection,
+31 the time during which a warrant for violating any of the conditions
+32 of probation is in effect is not part of the period of probation. If the
+33 warrant is cancelled or probation is reinstated, the court may include
+34 any amount of that time as part of the period of probation.
+35 4. Any parole and probation officer or any peace officer with
+36 power to arrest may arrest a probationer without a warrant, or may
+37 deputize any other officer with power to arrest to do so by giving the
+38 probationer a written statement setting forth that the probationer has,
+39 in the judgment of the parole and probation officer, violated the
+40 conditions of probation. Except as otherwise provided in subsection
+41 5, the parole and probation officer or the peace officer, after making
+42 an arrest, shall present to the detaining authorities, if any, a
+-
+*AB16*
+
+– 3 –
+1 statement of the charges against the probationer. The parole and
+2 probation officer shall at once notify the court which granted
+3 probation of the arrest and detention or residential confinement of
+4 the probationer and shall submit a report in writing showing in
+5 what manner the probationer has violated the conditions of
+6 probation.
+7 5. A parole and probation officer or a peace officer may
+8 immediately release from custody without any further proceedings
+9 any person the officer arrests without a warrant for violating a
+10 condition of probation if the parole and probation officer or peace
+11 officer determines that there is no probable cause to believe that the
+12 person violated the condition of probation.
+13 6. A person who is sentenced to serve a period of probation for
+14 a felony or a gross misdemeanor must , regardless of whether the
+15 period of probation is fixed or indeterminate, be allowed for the
+16 period of the probation a deduction of:
+17 (a) Ten days from that period for each month the person serves
+18 and is current with any fee to defray the costs of his or her
+19 supervision charged by the Division of Parole and Probation of the
+20 Department of Public Safety pursuant to NRS 213.1076 and with
+21 any payment of restitution ordered by the court, including, without
+22 limitation, any payment of restitution required pursuant to NRS
+23 176A.430. A person shall be deemed to be current with any such fee
+24 and payment of restitution for any given month if, during that
+25 month, the person makes at least the minimum monthly payment
+26 established by the court or, if the court does not establish a
+27 minimum monthly payment, by the Division.
+28 (b) Except as otherwise provided in subsection 8, 10 days from
+29 that period for each month the person serves and is actively involved
+30 in employment or enrolled in a program of education, rehabilitation
+31 or any other program approved by the Division.
+32 7. A person must be allowed a deduction pursuant to paragraph
+33 (a) or (b) of subsection 6 regardless of whether the person has
+34 satisfied the requirements of the other paragraph and must be
+35 allowed a deduction pursuant to paragraphs (a) and (b) of subsection
+36 6 if the person has satisfied the requirements of both paragraphs of
+37 that subsection.
+38 8. A person who is sentenced to serve a period of probation for
+39 a felony or a gross misdemeanor and who is a participant in a
+40 specialty court program must be allowed a deduction from the
+41 period of probation for being actively involved in employment or
+42 enrolled in a program of education, rehabilitation or any other
+43 program approved by the Division only if the person successfully
+44 completes the specialty court program. Such a deduction must not
+-
+*AB16*
+
+– 4 –
+1 exceed the length of time remaining on the person’s period of
+2 probation.
+H
+-
+*AB16*

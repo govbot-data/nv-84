@@ -1,0 +1,330 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 77
+ASSEMBLY BILL NO. 77–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Creates the Nevada Kids Internet and Digital Safety
+Fund. (BDR 18-547)
+FISCAL NOTE: Effect on Local Government: Increases or Newly
+Provides for Term of Imprisonment in County or City
+Jail or Detention Facility.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to children; creating the Nevada Kids Internet and
+Digital Safety Fund; requiring the Attorney General to
+deposit proceeds of certain litigation into the Fund;
+authorizing the Attorney General, in consultation with the
+Bureau of Consumer Protection in the Office of the
+Attorney General, to use the money in the Fund to award
+grants to certain persons or agencies to address the
+impacts, risks and harms of social media platforms;
+prescribing certain procedures relating to the
+administration of the Fund and awarding of such grants;
+providing a penalty; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law: (1) creates the Fund for a Resilient Nevada to hold the proceeds
+2 of certain litigation by the State concerning the manufacture, distribution, sale and
+3 marketing of opioids; and (2) provides for the use of the money for statewide
+4 projects and distribution as grants to regional, local and tribal governments and
+5 private sector organizations for projects that address the impacts of opioid use
+6 disorder and other substance use disorders. (NRS 433.712-433.744) Sections 2-12
+7 of this bill similarly: (1) create the Nevada Kids Internet and Digital Safety Fund to
+8 hold the proceeds of certain litigation by the State concerning the harms, risks and
+9 impacts of digital technology, including social media platforms; and (2) provide for
+-
+*AB77*
+
+– 2 –
+10 the use of that money for allocation as grants for programs and services that address
+11 the harms, risks and impacts of digital technology. Sections 4-7 define certain
+12 terms related to the Fund. Section 8 creates the Fund and requires the Attorney
+13 General, in consultation with the Bureau of Consumer Protection in the Office of
+14 the Attorney General, to administer the Fund.
+15 Section 9 requires the Attorney General, in consultation with the Bureau of
+16 Consumer Protection, to establish policies, procedures and requirements relating to
+17 the administration and distribution of grants from the Fund. Section 9 also
+18 establishes certain eligibility requirements for a person or agency that operates
+19 certain programs and services. Further, section 9 authorizes the Attorney General
+20 and the Bureau of Consumer Protection to consult with any public body, private
+21 agency or person that possesses certain knowledge for the purpose of determining
+22 the allocation of grants.
+23 Section 10 requires a recipient of a grant to: (1) establish objectives for the
+24 program or service funded by the grant; (2) establish performance metrics for the
+25 program or service; (3) conduct evaluations of the outcomes of such program or
+26 service; and (4) report the results of such evaluations to the Attorney General and
+27 the Bureau of Consumer Protection. Section 10 prohibits a recipient of a grant
+28 from: (1) using more than 5 percent of a grant for administrative expenses; (2)
+29 violating any of the requirements of the grant; and (3) using the grant for
+30 marketing, lobbying or any other activity that primarily promotes the use of digital
+31 technology by children. Under section 10, committing one of these prohibited acts
+32 constitutes a deceptive trade practice.
+33 Section 11 requires the Attorney General, in consultation with the Bureau of
+34 Consumer Protection, to establish certain reporting requirements for recipients of a
+35 grant. Section 12: (1) requires the Attorney General, in consultation with the
+36 Bureau of Consumer Protection, to evaluate each program or service that is
+37 allocated a grant to determine the effectiveness of the program or service; and (2)
+38 authorizes the Attorney General to require the recipient to modify the program or
+39 service. Section 12 further authorizes the Attorney General to revoke or suspend a
+40 grant if the recipient fails to: (1) comply with the requirements of the grant; or (2)
+41 demonstrate reasonable progress toward the performance metrics of the program or
+42 service. Finally, section 12 authorizes the Attorney General to audit, examine or
+43 inspect the books and records of each recipient of a grant.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 228 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 12, inclusive, of this
+3 act.
+4 Sec. 2. The provisions set forth as sections 2 to 12, inclusive,
+5 of this act may be cited as the Nevada Kids Internet and Digital
+6 Safety Act Fund.
+7 Sec. 3. As used in sections 2 to 12, inclusive, of this act,
+8 unless the context otherwise requires, the words and terms defined
+9 in sections 4 to 7, inclusive, of this act have the meanings ascribed
+10 to them in those sections.
+11 Sec. 4. “Child” means a person who is less than 18 years of
+12 age.
+-
+*AB77*
+
+– 3 –
+1 Sec. 5. “Digital technology” means any electronic or
+2 Internet-enabled tool, system, device, platform or application that
+3 generates, stores, processes or transmits data, including, without
+4 limitation, a computer, a mobile device, software, an online
+5 platform, a social media platform and any other current or
+6 emerging digital environment in which a person can interact or
+7 access information.
+8 Sec. 6. “Fund” means the Nevada Kids Internet and Digital
+9 Safety Fund created by section 8 of this act.
+10 Sec. 7. “Social media platform” means any digital platform,
+11 application or service or any other current or emerging technology
+12 that facilitates the generation of content, social interaction or
+13 content sharing among users through text, images, video, audio,
+14 live streaming or any other form of communication through
+15 public or private means. The term includes, without limitation,
+16 social networking services, platforms that share content,
+17 messaging applications and virtual or interactive digital
+18 environments.
+19 Sec. 8. 1. The Nevada Kids Internet and Digital Safety
+20 Fund is hereby created in the State Treasury. Unless otherwise
+21 required by the applicable judgment or settlement, the Attorney
+22 General shall, after deducting any fees and costs imposed
+23 pursuant to an applicable contingent fee contract as described in
+24 NRS 228.1111 and any amendments thereto, deposit in the Fund
+25 all money received by this State pursuant to any judgment received
+26 or settlement entered into by the State of Nevada as a result of
+27 litigation concerning matters related to the harms, risks and
+28 impacts of social media platforms conducted in accordance with
+29 the declaration of findings issued by the Governor and the
+30 Attorney General pursuant to paragraph (a) of subsection 1 of
+31 NRS 228.1111 on August 15, 2023.
+32 2. The Attorney General, in consultation with the Bureau of
+33 Consumer Protection, shall administer the Fund.
+34 3. The interest and income earned on the money in the Fund
+35 must, after deducting any applicable charges, be credited to the
+36 Fund. All claims against the Fund must be paid as other claims
+37 against the State are paid.
+38 4. To the extent authorized by the terms of any judgment or
+39 settlement described in subsection 1, the Attorney General may
+40 allocate money from the Fund for administrative expenses. The
+41 annual allocation for administrative expenses from the Fund must
+42 not exceed 5 percent of the value of grants awarded each year
+43 from the Fund.
+44 5. The money in the Fund remains in the Fund and does not
+45 revert to the State General Fund at the end of any fiscal year.
+-
+*AB77*
+
+– 4 –
+1 6. The State Treasurer may, in consultation with the Attorney
+2 General, invest the money in the Fund that is not required for
+3 immediate expenditure as the money in other state funds is
+4 invested.
+5 7. Money expended from the Fund must not be used to
+6 supplant existing methods of funding that are available to state,
+7 regional, local or tribal agencies.
+8 8. The Attorney General may accept and deposit into the
+9 Fund gifts, grants, donations and appropriations to support the
+10 activities described in subsection 2 of section 9 of this act.
+11 Sec. 9. 1. The Attorney General, in consultation with the
+12 Bureau of Consumer Protection, shall:
+13 (a) Establish policies and procedures for the administration
+14 and distribution of grants from the Fund;
+15 (b) Develop, solicit and accept applications for those grants;
+16 (c) Allocate money in the Fund for the purposes described in
+17 subsection 2; and
+18 (d) Establish requirements governing the use of money
+19 allocated from the Fund.
+20 2. The Attorney General, in consultation with the Bureau of
+21 Consumer Protection, may allocate money from the Fund as
+22 grants to a person or agency that operates a program or services
+23 that does one or more of the following:
+24 (a) Promote digital literacy and digital citizenship for children
+25 and parents.
+26 (b) Train, educate and provide support tools for children and
+27 parents related to the safe and responsible use of digital
+28 technologies.
+29 (c) Provide education related to the impacts of digital
+30 technology on the mental health and well-being of children.
+31 (d) Promote public awareness and communication strategies to
+32 address the risks, impacts and harms of digital technology.
+33 (e) Encourage children to spend less time using digital
+34 technology by providing opportunities for children to engage in
+35 activities that are offline, including, without limitation,
+36 recreational, educational, social or community-based activities.
+37 (f) Promote physical, mental and social well-being of children
+38 and reduce or limit the use of digital technology.
+39 (g) Provide access for children to evidence-based or evidence-
+40 informed mental health services, including, without limitation,
+41 services for early intervention, treatment and recovery.
+42 (h) Operate juvenile probation programs that address and
+43 reduce the impact of digital technology on the mental health and
+44 well-being of children.
+-
+*AB77*
+
+– 5 –
+1 (i) Provide criminal and civil law enforcement with resources
+2 to address the exploitation and trafficking of children through
+3 digital technology.
+4 3. The activities described in subsection 2 may include,
+5 without limitation, projects to maximize expenditures through
+6 federal, local and private matching contributions.
+7 4. Except as otherwise provided in this subsection, a regional,
+8 local or tribal agency is not eligible to receive a grant or
+9 continuation of a grant if the regional, local or tribal agency
+10 recovers money in any litigation concerning a social media
+11 platform unless the regional, local or tribal agency demonstrates
+12 that the grant will be used in conjunction with such recovered
+13 money. A grant awarded to a regional, local or tribal agency that
+14 recovered money in any litigation concerning a social media
+15 platform must not exceed the amount that the regional, local or
+16 tribal agency contributes to the program or service that will be
+17 funded by the grant.
+18 5. In determining the allocation of grants pursuant to
+19 subsection 2, the Attorney General and the Bureau of Consumer
+20 Protection may consult with any public body, private agency or
+21 person that possesses knowledge of, skills in and experience with
+22 the mental health of children, including, without limitation,
+23 professional mental health care services, programs for children or
+24 programs that improve and safeguard the mental health of
+25 children. Any fees or expenses incurred by the Attorney General
+26 or the Bureau of Consumer Protection in connection with such
+27 consultation shall be paid from the money allocated in the Fund
+28 for administration expenses.
+29 6. The Attorney General, in consultation with the Bureau of
+30 Consumer Protection, shall adopt regulations to carry out the
+31 provisions of sections 2 to 12, inclusive, of this act.
+32 7. As used in this section:
+33 (a) “Digital citizenship” means the responsible, ethical and
+34 safe use of digital technology, including, without limitation,
+35 knowledge of the following topics:
+36 (1) The safe and secure use of digital technology;
+37 (2) Respectful behaviors and etiquette for engaging with
+38 other persons through digital technology;
+39 (3) Media literacy;
+40 (4) Digital rights and responsibilities; and
+41 (5) Digital health and wellness.
+42 (b) “Digital literacy” means the ability to safely access,
+43 analyze, evaluate, create and communicate information using
+44 digital technology, including, without limitation, the application of
+-
+*AB77*
+
+– 6 –
+1 critical thinking skills to assess the credibility, risk and impact of
+2 accessing information using digital technology.
+3 (c) “Parent” means a parent or legal guardian of a child.
+4 Sec. 10. 1. A recipient of a grant from the Fund shall:
+5 (a) Establish objectives of the program or service to be funded
+6 by the grant;
+7 (b) Establish performance metrics for the program or service;
+8 (c) Conduct evaluations of the outcomes of such program or
+9 service; and
+10 (d) Report the results of such evaluations to the Attorney
+11 General and the Bureau of Consumer Protection on a form
+12 prescribed by the Attorney General.
+13 2. To the extent authorized by the terms of any judgment or
+14 settlement described in subsection 1 of section 9 of this act, the
+15 recipient of a grant pursuant to paragraph (b) of subsection 2 of
+16 section 9 of this act may not use more than 5 percent of the grant
+17 for administrative expenses related to the grant or the projects and
+18 services supported by the grant.
+19 3. A recipient of a grant from the Fund shall not use the
+20 grant money:
+21 (a) In violation of any of the requirements for a grant
+22 established pursuant to sections 2 to 12, inclusive, of this act or
+23 any regulations adopted pursuant thereto; or
+24 (b) For marketing, lobbying or any other activity that primarily
+25 promotes the use of digital technology by children.
+26 4. A violation of subsection 2 or 3 constitutes a deceptive
+27 trade practice for the purposes of NRS 598.0903 to 598.0999,
+28 inclusive.
+29 Sec. 11. 1. In addition to the requirements of subsection 1
+30 of section 9 of this act, the Attorney General, in consultation with
+31 the Bureau of Consumer Protection, shall establish reporting
+32 requirements for a recipient of money from the Fund, including,
+33 without limitation, a period of time in which a report must be
+34 made which must not exceed 1 year.
+35 2. The requirements established by the Attorney General for
+36 reports pursuant to subsection 1 must require the report to
+37 include, without limitation:
+38 (a) The name and address of the recipient;
+39 (b) The nature of the recipient;
+40 (c) A description of how the allocated money was expended;
+41 (d) The type of activities that were funded by the grant, if not
+42 included in the description required pursuant to paragraph (c);
+43 (e) The number of people served by the expenditure of the
+44 allocated grant money and, to the extent available, information
+-
+*AB77*
+
+– 7 –
+1 concerning the income level, age, race or ethnicity of such
+2 persons;
+3 (f) Information concerning the geographic distribution by
+4 county of persons served;
+5 (g) The performance metrics of the program or service;
+6 (h) The evaluations of the outcomes of the program or service;
+7 (i) The results and impacts of the program or service;
+8 (j) A list of any partnerships of the program or service; and
+9 (k) Any other information required by the Attorney General.
+10 Sec. 12. 1. The Attorney General, in consultation with the
+11 Bureau of Consumer Protection, shall evaluate each program or
+12 service of a recipient that is allocated a grant pursuant to section 9
+13 of this act to determine the effectiveness of the program or service
+14 based on the report submitted pursuant to section 11 of this act. If
+15 the Attorney General determines that a program or service is not
+16 effective, the Attorney General may require the recipient to modify
+17 the program or service.
+18 2. The Attorney General may suspend or revoke a grant to a
+19 recipient that fails to:
+20 (a) Comply with the requirements of the grant established
+21 pursuant to sections 2 to 12, inclusive, of this act or any
+22 regulations adopted pursuant thereto; or
+23 (b) Demonstrate reasonable progress toward the performance
+24 metrics of the program or service.
+25 3. If the Attorney General suspends or revokes a grant
+26 pursuant to subsection 2, the Attorney General may recover any
+27 money allocated to the recipient from the Fund that has not been
+28 expended.
+29 4. The Attorney General is entitled to audit, examine or
+30 inspect the books and records of each recipient of a grant at any
+31 time regarding the use of money received from the Fund.
+32 Sec. 13. This act becomes effective on July 1, 2027.
+H
+-
+*AB77*

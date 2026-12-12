@@ -1,0 +1,813 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 32
+SENATE BILL NO. 32–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE NEVADA ASSOCIATION OF COUNTIES)
+PREFILED NOVEMBER 4, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to emergency
+management. (BDR 36-541)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: Contains Appropriation from the
+State General Fund not included in Executive Budget.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to emergency management; creating the Account
+for Emergency Management Infrastructure; requiring the
+Office of Emergency Management within the Office of
+the Governor to provide grants of money to certain
+counties and incorporated cities for certain purposes
+relating to emergency management; authorizing
+employees of a state or local organization for emergency
+management to request that certain personal information
+be kept in a confidential manner; authorizing such persons
+to request that the Department of Motor Vehicles display
+an alternate address on the person’s driver’s license,
+commercial driver’s license or identification card;
+authorizing the issuance of a permit to own and operate
+emergency vehicles to a state or local organization for
+emergency management; requiring the disbursement of
+certain funds in the Account; making appropriations; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires each county of this State, and authorizes each city of this
+2 State, to establish a local organization for emergency management. A local
+3 organization for emergency management is responsible for performing functions of
+4 emergency management within the territorial limits of the political subdivision
+5 within which it is organized and, if required, outside of those territorial limits.
+-
+*SB32*
+
+– 2 –
+6 (NRS 414.090) Section 4 of this bill requires the Office of Emergency
+7 Management within the Office of the Governor to provide grants of money in equal
+8 amounts to each county and each incorporated city in a county whose population is
+9 100,000 or more (currently Clark and Washoe Counties) that has a local
+10 organization for emergency management: (1) to support and enhance core
+11 emergency management functions; and (2) for emergency alert and warning
+12 systems. Section 4 also requires each county and incorporated city that receives a
+13 grant to: (1) conduct a risk assessment of certain threats and hazards identified by
+14 the county or incorporated city; and (2) determine the priorities of the county or
+15 incorporated city with respect to core emergency management functions based on
+16 the risk assessment.
+17 Section 3 of this bill creates the Account for Emergency Management
+18 Infrastructure which is administered by the Office. Section 3 requires the funds in
+19 the Account to be used: (1) by the Office for core emergency management
+20 functions; (2) to provide grants of money as required by section 4; or (3) for any
+21 other purpose authorized by the Legislature. Section 2 of this bill defines “core
+22 emergency management functions” for the purposes of sections 2-4.
+23 Section 10 of this bill appropriates $1,000,000 to the Account for the Office to
+24 provide grants of money for emergency alert and warning systems. Section 11 of
+25 this bill appropriates $6,000,000 to the Account for the Office to provide grants of
+26 money for the support or enhancement of core emergency management functions.
+27 Existing law authorizes certain persons to obtain a court order to require a
+28 county assessor, a county recorder, the Secretary of State or a city or county clerk
+29 to maintain the personal information of the person contained in the records of the
+30 county assessor, county recorder, Secretary of State or city or county clerk in a
+31 confidential manner. The person seeking the court order is required to submit to the
+32 court a sworn affidavit that, among other things, sets forth sufficient justification
+33 for the request for confidentiality. (NRS 247.530, 250.130, 293.906) The persons
+34 authorized to obtain such court orders include, among others, justices, judges,
+35 certain court personnel, peace officers or retired peace officers, county or city
+36 clerks or registrars of voters who perform tasks related to elections, public officers,
+37 prosecutors, public defenders, certain employees who perform tasks related to child
+38 welfare services or child protective services, county managers and certain
+39 employees who perform tasks related to code enforcement. Existing law also
+40 authorizes the spouse, domestic partner or minor child of any such person who was
+41 killed in the performance of his or her duties to obtain such court orders. (NRS
+42 247.540, 250.140, 293.908) Sections 5-7 of this bill additionally authorize
+43 employees of a state or local organization for emergency management to obtain
+44 such court orders.
+45 Existing law authorizes certain persons to request that the Department of Motor
+46 Vehicles display an alternate address on the person’s driver’s license, commercial
+47 driver’s license or identification card. (NRS 481.091) Section 8 of this bill
+48 additionally authorizes an employee of a state or local organization for emergency
+49 management to make such requests.
+50 Under existing law, certain state and local agencies are authorized to obtain
+51 permits from the Department of Public Safety to own and operate emergency
+52 vehicles in the performance of their duties. (NRS 484A.480) Section 9 of this bill
+53 authorizes the issuance of such a permit for a vehicle owned and operated by a state
+54 or local organization for emergency management.
+-
+*SB32*
+
+– 3 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 414 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2, 3 and 4 of this act.
+3 Sec. 2. As used in sections 2, 3 and 4 of this act, “core
+4 emergency management function” includes, without limitation:
+5 1. Planning for emergency management;
+6 2. Emergency management operations and coordination;
+7 3. The acquisition and maintenance of emergency
+8 management equipment;
+9 4. The training and professional development of persons who
+10 provide emergency management services;
+11 5. The performance of exercises and evaluations in
+12 preparation for an emergency or disaster;
+13 6. The development and distribution of information, alerts
+14 and warnings related to an emergency or disaster;
+15 7. The continuity of government and emergency management
+16 operations during an emergency or disaster;
+17 8. The mitigation and reduction of risks related to an
+18 emergency or disaster; and
+19 9. Response and recovery efforts in response to an emergency
+20 or disaster, including, without limitation, the implementation of
+21 protective measures, removal of debris and provision of recovery
+22 housing.
+23 Sec. 3. 1. The Account for Emergency Management
+24 Infrastructure is hereby created in the State General Fund. The
+25 Office shall administer the Account.
+26 2. The money in the Account must be invested as other state
+27 accounts are invested. All interest earned on the deposit or
+28 investment of money in the Account, after deducting any
+29 applicable charges, must be credited to the Account. Claims
+30 against the Account must be paid as other claims against the State
+31 are paid.
+32 3. The money in the Account must be used:
+33 (a) By the Office for core emergency management functions in
+34 this State;
+35 (b) To provide grants of money in accordance with the
+36 provisions of section 4 of this act; and
+37 (c) For any other purpose authorized by the Legislature.
+38 4. Any money remaining in the Account at the end of a fiscal
+39 year does not revert to the State General Fund, and the balance in
+40 the Account must be carried forward to the next fiscal year.
+41 Sec. 4. 1. Within the limits of legislative appropriations and
+42 other available money, the Office shall:
+-
+*SB32*
+
+– 4 –
+1 (a) Provide grants of money to each county and each
+2 incorporated city in a county whose population is 100,000 or more
+3 that has established a local organization for emergency
+4 management:
+5 (1) To support or enhance core emergency management
+6 functions in the county or incorporated city, as applicable; and
+7 (2) For emergency alert and warning systems.
+8 (b) Distribute the grants in equal amounts for each purpose
+9 specified in subparagraphs (1) and (2) of paragraph (a) to each
+10 county and incorporated city that the Office determines qualifies
+11 for a grant.
+12 2. A county or incorporated city that receives a grant of
+13 money from the Account for Emergency Management
+14 Infrastructure pursuant to subsection 1 shall:
+15 (a) Identify threats and hazards to the emergency management
+16 activities of the county or incorporated city, as applicable, and
+17 conduct a risk assessment based on such threats and hazards; and
+18 (b) Determine the priorities for core emergency management
+19 functions of the county or incorporated city, as applicable, based
+20 on the results of the risk assessment conducted pursuant to
+21 paragraph (a).
+22 3. As a condition of a grant provided pursuant to subsection
+23 1, the Office may require the county or incorporated city to submit
+24 a report to the Office detailing the expenditure of the grant of
+25 money by the county or incorporated city, as applicable.
+26 4. A county or incorporated city that does not expend the
+27 grant of money provided pursuant to subsection 1 may:
+28 (a) Request that the remaining money from the grant revert to
+29 the Account for Emergency Management Infrastructure; or
+30 (b) Transfer the remaining money from the grant to an
+31 interest-bearing account maintained by the county or incorporated
+32 city, as applicable, for the purpose of providing core emergency
+33 management functions.
+34 Sec. 5. NRS 247.540 is hereby amended to read as follows:
+35 247.540 1. The following persons may request that the
+36 personal information described in subsection 1, 2 or 3 of NRS
+37 247.520 that is contained in the records of a county recorder be kept
+38 confidential:
+39 (a) Any justice or judge in this State.
+40 (b) Any senior justice or senior judge in this State.
+41 (c) Any court-appointed master or judicial officer in this State.
+42 (d) Any judicial personnel of an Indian tribe.
+43 (e) Any clerk of a court, court administrator or court executive
+44 officer in this State.
+-
+*SB32*
+
+– 5 –
+1 (f) Any county or city clerk or registrar of voters charged with
+2 the powers and duties relating to elections and any deputy appointed
+3 by such county or city clerk or registrar of voters in the elections
+4 division of the county or city.
+5 (g) Any public officer.
+6 (h) Any peace officer or retired peace officer.
+7 (i) Any firefighter or retired firefighter.
+8 (j) Any prosecutor.
+9 (k) Any state or county public defender.
+10 (l) Any person employed by the Office of the Attorney General
+11 who prosecutes or defends actions on behalf of the State of Nevada
+12 or any agency in the Executive Department of the State
+13 Government.
+14 (m) Any person, including, without limitation, a social worker,
+15 employed by this State or a political subdivision of this State who as
+16 part of his or her normal job responsibilities:
+17 (1) Interacts with the public; and
+18 (2) Performs tasks related to child welfare services or child
+19 protective services or tasks that expose the person to comparable
+20 dangers.
+21 (n) Any county manager in this State.
+22 (o) Any inspector, officer or investigator employed by this State
+23 or a political subdivision of this State designated by his or her
+24 employer:
+25 (1) Who possesses specialized training in code enforcement;
+26 (2) Who, as part of his or her normal job responsibilities,
+27 interacts with the public; and
+28 (3) Whose primary duties are the performance of tasks
+29 related to code enforcement.
+30 (p) Any civilian employee who provides support services to a
+31 law enforcement agency.
+32 (q) Any employee of a state or local organization for
+33 emergency management.
+34 (r) Any provider of health care who practices in reproductive
+35 health.
+36 [(r)] (s) Any employee of or volunteer for a health care facility
+37 that provides services related to reproductive health.
+38 [(s)] (t) Any provider of gender-affirming care.
+39 [(t)] (u) The spouse, domestic partner or minor child of a
+40 person described in paragraphs (a) to [(s),] (t), inclusive.
+41 [(u)] (v) The surviving spouse, domestic partner or minor child
+42 of a person described in paragraphs (a) to [(s),] (t), inclusive, who
+43 was killed in the performance of his or her duties.
+44 [(v)] (w) Any person for whom a fictitious address has been
+45 issued pursuant to NRS 217.462 to 217.471, inclusive.
+-
+*SB32*
+
+– 6 –
+1 2. Any nonprofit entity in this State that maintains a
+2 confidential location for the purpose of providing shelter to victims
+3 of domestic violence may request that the personal information
+4 described in subsection 4 of NRS 247.520 that is contained in the
+5 records of a county recorder be kept confidential.
+6 3. As used in this section:
+7 (a) “Child protective services” has the meaning ascribed to it in
+8 NRS 432B.042.
+9 (b) “Child welfare services” has the meaning ascribed to it in
+10 NRS 432B.044.
+11 (c) “Code enforcement” means the enforcement of laws,
+12 ordinances or codes regulating public nuisances or the public health,
+13 safety and welfare.
+14 (d) “Firefighter” means a person who is an employee of a fire-
+15 fighting agency and whose principal duties are to control,
+16 extinguish, prevent and suppress fires.
+17 (e) “Fire-fighting agency” means a public fire department, fire
+18 protection district or other agency of this State or a political
+19 subdivision of this State, the primary functions of which are to
+20 control, extinguish, prevent and suppress fires.
+21 (f) “Gender-affirming care” has the meaning ascribed to it in
+22 NRS 603A.435.
+23 (g) “Health care facility” means any facility licensed pursuant to
+24 chapter 449 of NRS.
+25 (h) “Indian tribe” has the meaning ascribed to it in 25 U.S.C. §
+26 3602(3).
+27 (i) “Judicial personnel” has the meaning ascribed to it in 25
+28 U.S.C. § 3602(4).
+29 (j) “Law enforcement agency” has the meaning ascribed to it in
+30 NRS 289.010.
+31 (k) “Local organization for emergency management” has the
+32 meaning ascribed to it in NRS 414.036.
+33 (l) “Peace officer” means:
+34 (1) Any person upon whom some or all of the powers of a
+35 peace officer are conferred pursuant to NRS 289.150 to 289.360,
+36 inclusive; and
+37 (2) Any person:
+38 (I) Who resides in this State;
+39 (II) Whose primary duties are to enforce the law; and
+40 (III) Who is employed by a law enforcement agency of
+41 the Federal Government, including, without limitation, a ranger for
+42 the National Park Service and an agent employed by the Federal
+43 Bureau of Investigation, Secret Service, United States Department
+44 of Homeland Security or United States Department of the Treasury.
+-
+*SB32*
+
+– 7 –
+1 [(l)] (m) “Prosecutor” has the meaning ascribed to it in
+2 NRS 241A.030.
+3 [(m)] (n) “Provider of health care” means a person who is
+4 licensed, certified or otherwise authorized by the laws of this State
+5 to administer health care in the ordinary course of business or
+6 practice of a profession.
+7 [(n)] (o) “Public officer” means a person elected or appointed to
+8 a position which:
+9 (1) Is established by the Constitution or a statute of this
+10 State, or by a charter or ordinance of a political subdivision of this
+11 State; and
+12 (2) Involves the continuous exercise, as part of the regular
+13 and permanent administration of the government, of a public power,
+14 trust or duty.
+15 [(o)] (p) “Reproductive health” means all health care matters
+16 relating to pregnancy, including, without limitation, prenatal care,
+17 childbirth, postpartum care, birth control, vasectomy, tubal ligation,
+18 abortion, abortion care, management of a miscarriage and infertility
+19 care.
+20 [(p)] (q) “Social worker” means any person licensed under
+21 chapter 641B of NRS.
+22 Sec. 6. NRS 250.140 is hereby amended to read as follows:
+23 250.140 1. The following persons may request that personal
+24 information described in subsection 1, 2 or 3 of NRS 250.120 that is
+25 contained in the records of a county assessor be kept confidential:
+26 (a) Any justice or judge in this State.
+27 (b) Any senior justice or senior judge in this State.
+28 (c) Any court-appointed master or judicial officer in this State.
+29 (d) Any judicial personnel of an Indian tribe.
+30 (e) Any clerk of a court, court administrator or court executive
+31 officer in this State.
+32 (f) Any county or city clerk or registrar of voters charged with
+33 the powers and duties relating to elections and any deputy appointed
+34 by such county or city clerk or registrar of voters in the elections
+35 division of the county or city.
+36 (g) Any public officer.
+37 (h) Any peace officer or retired peace officer.
+38 (i) Any firefighter or retired firefighter.
+39 (j) Any prosecutor.
+40 (k) Any state or county public defender.
+41 (l) Any person employed by the Office of the Attorney General
+42 who prosecutes or defends actions on behalf of the State of Nevada
+43 or any agency in the Executive Department of the State
+44 Government.
+-
+*SB32*
+
+– 8 –
+1 (m) Any person, including, without limitation, a social worker,
+2 employed by this State or a political subdivision of this State who as
+3 part of his or her normal job responsibilities:
+4 (1) Interacts with the public; and
+5 (2) Performs tasks related to child welfare services or child
+6 protective services or tasks that expose the person to comparable
+7 dangers.
+8 (n) Any county manager in this State.
+9 (o) Any inspector, officer or investigator employed by this State
+10 or a political subdivision of this State designated by his or her
+11 employer:
+12 (1) Who possesses specialized training in code enforcement;
+13 (2) Who, as part of his or her normal job responsibilities,
+14 interacts with the public; and
+15 (3) Whose primary duties are the performance of tasks
+16 related to code enforcement.
+17 (p) Any civilian employee who provides support services to a
+18 law enforcement agency.
+19 (q) Any provider of health care who practices in reproductive
+20 health.
+21 (r) Any employee of or volunteer for a health care facility that
+22 provides services related to reproductive health.
+23 (s) Any employee of a state or local organization for
+24 emergency management.
+25 (t) Any provider of gender-affirming care.
+26 [(t)] (u) The spouse, domestic partner or minor child of a
+27 person described in paragraphs (a) to [(s),] (t), inclusive.
+28 [(u)] (v) The surviving spouse, domestic partner or minor child
+29 of a person described in paragraphs (a) to [(s),] (t), inclusive, who
+30 was killed in the performance of his or her duties.
+31 [(v)] (w) Any person for whom a fictitious address has been
+32 issued pursuant to NRS 217.462 to 217.471, inclusive.
+33 2. Any nonprofit entity in this State that maintains a
+34 confidential location for the purpose of providing shelter to victims
+35 of domestic violence may request that the personal information
+36 described in subsection 4 of NRS 250.120 that is contained in the
+37 records of a county assessor be kept confidential.
+38 3. As used in this section:
+39 (a) “Child protective services” has the meaning ascribed to it in
+40 NRS 432B.042.
+41 (b) “Child welfare services” has the meaning ascribed to it in
+42 NRS 432B.044.
+43 (c) “Code enforcement” means the enforcement of laws,
+44 ordinances or codes regulating public nuisances or the public health,
+45 safety and welfare.
+-
+*SB32*
+
+– 9 –
+1 (d) “Firefighter” means a person who is an employee of a fire-
+2 fighting agency and whose principal duties are to control,
+3 extinguish, prevent and suppress fires.
+4 (e) “Fire-fighting agency” means a public fire department, fire
+5 protection district or other agency of this State or a political
+6 subdivision of this State, the primary functions of which are to
+7 control, extinguish, prevent and suppress fires.
+8 (f) “Gender-affirming care” has the meaning ascribed to it in
+9 NRS 603A.435.
+10 (g) “Health care facility” means any facility licensed pursuant to
+11 chapter 449 of NRS.
+12 (h) “Indian tribe” has the meaning ascribed to it in 25 U.S.C. §
+13 3602(3).
+14 (i) “Judicial personnel” has the meaning ascribed to it in 25
+15 U.S.C. § 3602(4).
+16 (j) “Law enforcement agency” has the meaning ascribed to it in
+17 NRS 289.010.
+18 (k) “Local organization for emergency management” has the
+19 meaning ascribed to it in NRS 414.036.
+20 (l) “Peace officer” means:
+21 (1) Any person upon whom some or all of the powers of a
+22 peace officer are conferred pursuant to NRS 289.150 to 289.360,
+23 inclusive; and
+24 (2) Any person:
+25 (I) Who resides in this State;
+26 (II) Whose primary duties are to enforce the law; and
+27 (III) Who is employed by a law enforcement agency of
+28 the Federal Government, including, without limitation, a ranger for
+29 the National Park Service and an agent employed by the Federal
+30 Bureau of Investigation, Secret Service, United States Department
+31 of Homeland Security or United States Department of the Treasury.
+32 [(l)] (m) “Prosecutor” has the meaning ascribed to it in
+33 NRS 241A.030.
+34 [(m)] (n) “Provider of health care” means a person who is
+35 licensed, certified or otherwise authorized by the laws of this State
+36 to administer health care in the ordinary course of business or
+37 practice of a profession.
+38 [(n)] (o) “Public officer” means a person elected or appointed to
+39 a position which:
+40 (1) Is established by the Constitution or a statute of this
+41 State, or by a charter or ordinance of a political subdivision of this
+42 State; and
+43 (2) Involves the continuous exercise, as part of the regular
+44 and permanent administration of the government, of a public power,
+45 trust or duty.
+-
+*SB32*
+
+– 10 –
+1 [(o)] (p) “Reproductive health” means all health care matters
+2 relating to pregnancy, including, without limitation, prenatal care,
+3 childbirth, postpartum care, birth control, vasectomy, tubal ligation,
+4 abortion, abortion care, management of a miscarriage and infertility
+5 care.
+6 [(p)] (q) “Social worker” means any person licensed under
+7 chapter 641B of NRS.
+8 Sec. 7. NRS 293.908 is hereby amended to read as follows:
+9 293.908 1. The following persons may request that personal
+10 information contained in the records of the Secretary of State or a
+11 county or city clerk be kept confidential:
+12 (a) Any justice or judge in this State.
+13 (b) Any senior justice or senior judge in this State.
+14 (c) Any court-appointed master or judicial officer in this State.
+15 (d) Any judicial personnel of an Indian tribe.
+16 (e) Any clerk of a court, court administrator or court executive
+17 officer in this State.
+18 (f) Any county or city clerk or registrar of voters charged with
+19 the powers and duties relating to elections and any deputy appointed
+20 by such county or city clerk or registrar of voters in the elections
+21 division of the county or city.
+22 (g) Any public officer.
+23 (h) Any peace officer or retired peace officer.
+24 (i) Any firefighter or retired firefighter.
+25 (j) Any prosecutor.
+26 (k) Any state or county public defender.
+27 (l) Any person employed by the Office of the Attorney General
+28 who prosecutes or defends actions on behalf of the State of Nevada
+29 or any agency in the Executive Department of the State
+30 Government.
+31 (m) Any person, including, without limitation, a social worker,
+32 employed by this State or a political subdivision of this State who as
+33 part of his or her normal job responsibilities:
+34 (1) Interacts with the public; and
+35 (2) Performs tasks related to child welfare services or child
+36 protective services or tasks that expose the person to comparable
+37 dangers.
+38 (n) Any county manager in this State.
+39 (o) Any inspector, officer or investigator employed by this State
+40 or a political subdivision of this State designated by his or her
+41 employer:
+42 (1) Who possesses specialized training in code enforcement;
+43 (2) Who, as part of his or her normal job responsibilities,
+44 interacts with the public; and
+-
+*SB32*
+
+– 11 –
+1 (3) Whose primary duties are the performance of tasks
+2 related to code enforcement.
+3 (p) Any civilian employee who provides support services to a
+4 law enforcement agency.
+5 (q) Any employee of a state or local organization for
+6 emergency management.
+7 (r) Any provider of health care who practices in reproductive
+8 health.
+9 [(r)] (s) Any employee of or volunteer for a health care facility
+10 that provides services related to reproductive health.
+11 [(s)] (t) Any provider of gender-affirming care.
+12 [(t)] (u) The spouse, domestic partner or minor child of a
+13 person described in paragraphs (a) to [(s),] (t), inclusive.
+14 [(u)] (v) The surviving spouse, domestic partner or minor child
+15 of a person described in paragraphs (a) to [(s),] (t), inclusive, who
+16 was killed in the performance of his or her duties.
+17 2. As used in this section:
+18 (a) “Child protective services” has the meaning ascribed to it in
+19 NRS 432B.042.
+20 (b) “Child welfare services” has the meaning ascribed to it in
+21 NRS 432B.044.
+22 (c) “Code enforcement” means the enforcement of laws,
+23 ordinances or codes regulating public nuisances or the public health,
+24 safety and welfare.
+25 (d) “Firefighter” means a person who is an employee of a fire-
+26 fighting agency and whose principal duties are to control,
+27 extinguish, prevent and suppress fires.
+28 (e) “Fire-fighting agency” means a public fire department, fire
+29 protection district or other agency of this State or a political
+30 subdivision of this State, the primary functions of which are to
+31 control, extinguish, prevent and suppress fires.
+32 (f) “Gender-affirming care” has the meaning ascribed to it in
+33 NRS 603A.435.
+34 (g) “Health care facility” means any facility licensed pursuant to
+35 chapter 449 of NRS.
+36 (h) “Indian tribe” has the meaning ascribed to it in 25 U.S.C. §
+37 3602(3).
+38 (i) “Judicial personnel” has the meaning ascribed to it in 25
+39 U.S.C. § 3602(4).
+40 (j) “Law enforcement agency” has the meaning ascribed to it in
+41 NRS 289.010.
+42 (k) “Local organization for emergency management” has the
+43 meaning ascribed to it in NRS 414.036.
+44 (l) “Peace officer” means:
+-
+*SB32*
+
+– 12 –
+1 (1) Any person upon whom some or all of the powers of a
+2 peace officer are conferred pursuant to NRS 289.150 to 289.360,
+3 inclusive; and
+4 (2) Any person:
+5 (I) Who resides in this State;
+6 (II) Whose primary duties are to enforce the law; and
+7 (III) Who is employed by a law enforcement agency of
+8 the Federal Government, including, without limitation, a ranger for
+9 the National Park Service and an agent employed by the Federal
+10 Bureau of Investigation, Secret Service, United States Department
+11 of Homeland Security or United States Department of the Treasury.
+12 [(l)] (m) “Prosecutor” has the meaning ascribed to it in
+13 NRS 241A.030.
+14 [(m)] (n) “Provider of health care” means a person who is
+15 licensed, certified or otherwise authorized by the laws of this State
+16 to administer health care in the ordinary course of business or
+17 practice of a profession.
+18 [(n)] (o) “Public officer” means a person elected or appointed to
+19 a position which:
+20 (1) Is established by the Constitution or a statute of this
+21 State, or by a charter or ordinance of a political subdivision of this
+22 State; and
+23 (2) Involves the continuous exercise, as part of the regular
+24 and permanent administration of the government, of a public power,
+25 trust or duty.
+26 [(o)] (p) “Reproductive health” means all health care matters
+27 relating to pregnancy, including, without limitation, prenatal care,
+28 childbirth, postpartum care, birth control, vasectomy, tubal ligation,
+29 abortion, abortion care, management of a miscarriage and infertility
+30 care.
+31 [(p)] (q) “Social worker” means any person licensed under
+32 chapter 641B of NRS.
+33 Sec. 8. NRS 481.091 is hereby amended to read as follows:
+34 481.091 1. The following persons may request that the
+35 Department display an alternate address on the person’s driver’s
+36 license, commercial driver’s license or identification card:
+37 (a) Any justice or judge in this State.
+38 (b) Any senior justice or senior judge in this State.
+39 (c) Any court-appointed master or judicial officer in this State.
+40 (d) Any judicial personnel of an Indian tribe.
+41 (e) Any clerk of the court, court administrator or court executive
+42 officer in this State.
+43 (f) Any public officer.
+44 (g) Any firefighter or retired firefighter.
+-
+*SB32*
+
+– 13 –
+1 (h) Any prosecutor who as part of his or her normal job
+2 responsibilities prosecutes persons for:
+3 (1) Crimes that are punishable as category A felonies; or
+4 (2) Domestic violence.
+5 (i) Any state or county public defender who as part of his or her
+6 normal job responsibilities defends persons for:
+7 (1) Crimes that are punishable as category A felonies; or
+8 (2) Domestic violence.
+9 (j) Any person employed by the Office of the Attorney General
+10 who prosecutes or defends actions on behalf of the State of Nevada
+11 or any agency in the Executive Department of the State
+12 Government.
+13 (k) Any person, including, without limitation, a social worker,
+14 employed by this State or a political subdivision of this State who as
+15 part of his or her normal job responsibilities:
+16 (1) Interacts with the public; and
+17 (2) Performs tasks related to child welfare services or child
+18 protective services or tasks that expose the person to comparable
+19 dangers.
+20 (l) Any county manager in this State.
+21 (m) Any inspector, officer or investigator employed by this State
+22 or a political subdivision of this State designated by his or her
+23 employer:
+24 (1) Who possesses specialized training in code enforcement;
+25 (2) Who, as part of his or her normal job responsibilities,
+26 interacts with the public; and
+27 (3) Whose primary duties are the performance of tasks
+28 related to code enforcement.
+29 (n) Any county or city clerk or registrar of voters charged with
+30 the powers and duties relating to elections and any deputy appointed
+31 by the county or city clerk or registrar of voters in the elections
+32 division of the county or city.
+33 (o) Any civilian employee who provides support services to a
+34 law enforcement agency.
+35 (p) Any employee of a state or local organization for
+36 emergency management.
+37 (q) Any provider of health care who practices in reproductive
+38 health.
+39 [(q)] (r) Any employee of or volunteer for a health care facility
+40 that provides services related to reproductive health.
+41 [(r)] (s) Any provider of gender-affirming care.
+42 [(s)] (t) The spouse, domestic partner or minor child of a person
+43 described in paragraphs (a) to [(r),] (s), inclusive.
+-
+*SB32*
+
+– 14 –
+1 [(t)] (u) The surviving spouse, domestic partner or minor child
+2 of a person described in paragraphs (a) to [(r),] (s), inclusive, who
+3 was killed in the performance of his or her duties.
+4 [(u)] (v) Any person for whom a fictitious address has been
+5 issued pursuant to NRS 217.462 to 217.471, inclusive.
+6 2. A person who wishes to have an alternate address displayed
+7 on his or her driver’s license, commercial driver’s license or
+8 identification card pursuant to this section must submit to the
+9 Department satisfactory proof:
+10 (a) That he or she is a person described in subsection 1; and
+11 (b) Of the person’s address of principal residence and mailing
+12 address, if different from the address of principal residence.
+13 3. A person who obtains a driver’s license, commercial driver’s
+14 license or identification card that displays an alternate address
+15 pursuant to this section may subsequently submit a request to the
+16 Department to have his or her address of principal residence
+17 displayed on his or her driver’s license, commercial driver’s license
+18 or identification card instead of the alternate address.
+19 4. The Department may adopt regulations to carry out the
+20 provisions of this section.
+21 5. As used in this section:
+22 (a) “Child protective services” has the meaning ascribed to it in
+23 NRS 432B.042.
+24 (b) “Child welfare services” has the meaning ascribed to it in
+25 NRS 432B.044.
+26 (c) “Code enforcement” means the enforcement of laws,
+27 ordinances or codes regulating public nuisances or the public health,
+28 safety and welfare.
+29 (d) “Firefighter” means a person who is an employee of a fire-
+30 fighting agency and whose principal duties are to control,
+31 extinguish, prevent and suppress fires.
+32 (e) “Fire-fighting agency” means a public fire department, fire
+33 protection district or other agency of this State or a political
+34 subdivision of this State, the primary functions of which are to
+35 control, extinguish, prevent and suppress fires.
+36 (f) “Gender-affirming care” has the meaning ascribed to it in
+37 NRS 603A.435.
+38 (g) “Health care facility” means any facility licensed pursuant to
+39 chapter 449 of NRS.
+40 (h) “Indian tribe” has the meaning ascribed to it in 25 U.S.C. §
+41 3602(3).
+42 (i) “Judicial personnel” has the meaning ascribed to it in 25
+43 U.S.C. § 3602(4).
+44 (j) “Law enforcement agency” has the meaning ascribed to it in
+45 NRS 289.010.
+-
+*SB32*
+
+– 15 –
+1 (k) “Local organization for emergency management” has the
+2 meaning ascribed to it in NRS 414.036.
+3 (l) “Provider of health care” means a person who is licensed,
+4 certified or otherwise authorized by the laws of this State to
+5 administer health care in the ordinary course of business or practice
+6 of a profession.
+7 [(l)] (m) “Public officer” means a person elected or appointed to
+8 a position which:
+9 (1) Is established by the Constitution or a statute of this
+10 State, or by a charter or ordinance of a political subdivision of this
+11 State; and
+12 (2) Involves the continuous exercise, as part of the regular
+13 and permanent administration of the government, of a public power,
+14 trust or duty.
+15 [(m)] (n) “Reproductive health” means all health care matters
+16 relating to pregnancy, including, without limitation, prenatal care,
+17 childbirth, postpartum care, birth control, vasectomy, tubal ligation,
+18 abortion, abortion care, management of a miscarriage and infertility
+19 care.
+20 [(n)] (o) “Social worker” means any person licensed under
+21 chapter 641B of NRS.
+22 Sec. 9. NRS 484A.480 is hereby amended to read as follows:
+23 484A.480 1. Except as otherwise provided in NRS
+24 484A.490, authorized emergency vehicles are vehicles publicly
+25 owned and operated in the performance of the duty of:
+26 (a) A police or fire department.
+27 (b) A sheriff’s office.
+28 (c) The Department of Public Safety, for vehicles that are:
+29 (1) Operated in the performance of the duty of the Capitol
+30 Police Division, the Investigation Division, the Nevada Highway
+31 Patrol Division, the State Fire Marshal Division, the Training
+32 Division and the Office of the Director of the Department of Public
+33 Safety; or
+34 (2) Designated an authorized emergency vehicle by the
+35 Director of the Department of Public Safety.
+36 (d) The Office of the Attorney General.
+37 (e) The Division of Forestry of the State Department of
+38 Conservation and Natural Resources in responding to a fire.
+39 (f) The Section for the Control of Emissions From Vehicles and
+40 the Enforcement of Matters Related to the Use of Special Fuel in the
+41 Department of Motor Vehicles.
+42 (g) A public ambulance agency.
+43 (h) A public lifeguard or lifesaving agency.
+44 (i) The office of a coroner or medical examiner.
+45 (j) A state or local organization for emergency management.
+-
+*SB32*
+
+– 16 –
+1 2. A vehicle publicly maintained in whole or in part by the
+2 State, or by a city or county, and privately owned and operated by a
+3 regularly salaried member of a police department, sheriff’s office or
+4 traffic law enforcement department, is an authorized emergency
+5 vehicle if:
+6 (a) The vehicle has a permit, pursuant to NRS 484A.490, from
+7 the Department of Public Safety;
+8 (b) The person operates the vehicle in responding to emergency
+9 calls or fire alarms, or at the request of the Nevada Highway Patrol
+10 or in the pursuit of actual or suspected violators of the law; and
+11 (c) The State, county or city does not furnish a publicly owned
+12 vehicle for the purposes stated in paragraph (b).
+13 3. Every authorized emergency vehicle must be equipped with
+14 at least one flashing red warning lamp visible from the front and a
+15 siren for use as provided in chapters 484A to 484E, inclusive, of
+16 NRS, which lamp and siren must be in compliance with standards
+17 approved by the Department of Public Safety. In addition, an
+18 authorized emergency vehicle may display revolving, flashing or
+19 steady red or blue warning lights to the front, sides or rear of the
+20 vehicle.
+21 4. An authorized emergency vehicle may be equipped with a
+22 system or device that causes the upper-beam headlamps of the
+23 vehicle to continue to flash alternately while the system or device is
+24 activated. The driver of a vehicle that is so equipped may use the
+25 system or device when responding to an emergency call or fire
+26 alarm, while escorting a funeral procession, or when in pursuit of an
+27 actual or suspected violator of the law. As used in this subsection,
+28 “upper-beam headlamp” means a headlamp or that part of a
+29 headlamp which projects a distribution of light or composite beam
+30 meeting the requirements of subsection 1 of NRS 484D.210.
+31 5. Except as otherwise provided in subsection 4, a person shall
+32 not operate a motor vehicle with any system or device that causes
+33 the headlamps of the vehicle to continue to flash alternately or
+34 simultaneously while the system or device is activated. This
+35 subsection does not prohibit the operation of a motorcycle equipped
+36 with any system or device that modulates the intensity of light
+37 produced by the headlamp of the motorcycle, if the system or device
+38 is used only during daylight hours and conforms to the requirements
+39 of 49 C.F.R. § 571.108.
+40 6. A person shall not operate a vehicle with any lamp or device
+41 displaying a red light visible from directly in front of the center of
+42 the vehicle except an authorized emergency vehicle, a school bus,
+43 an official vehicle of a regulatory agency or a vehicle operated
+44 pursuant to NRS 408.437.
+-
+*SB32*
+
+– 17 –
+1 7. A person shall not operate a vehicle with any lamp or device
+2 displaying a blue light, except a motorcycle pursuant to NRS
+3 486.261, an authorized emergency vehicle or a vehicle operated
+4 pursuant to NRS 408.437.
+5 8. As used in this section, “local organization for emergency
+6 management” has the meaning ascribed to it in NRS 414.036.
+7 Sec. 10. There is hereby appropriated from the State General
+8 Fund to the Account for Emergency Management Infrastructure
+9 created by section 3 of this act for the Office of Emergency
+10 Management within the Office of the Governor to provide grants of
+11 money for emergency alert and warning systems in accordance with
+12 the requirements of section 4 of this act the following sums:
+13 For the Fiscal Year 2027-2028 .................................. $500,000
+14 For the Fiscal Year 2028-2029 .................................. $500,000
+15 Sec. 11. 1. There is hereby appropriated from the State
+16 General Fund to the Account for Emergency Management
+17 Infrastructure created by section 3 of this act for the Office of
+18 Emergency Management within the Office of the Governor to
+19 provide grants of money to support or enhance core emergency
+20 management functions in accordance with the requirements of
+21 section 4 of this act the following sums:
+22 For the Fiscal Year 2027-2028 ............................... $3,000,000
+23 For the Fiscal Year 2028-2029 ............................... $3,000,000
+24 2. The Office of Emergency Management shall use the money
+25 appropriated by section 1 to provide equal grants of money to each
+26 county and incorporated city that the Office of Emergency
+27 Management determines is eligible to receive a grant pursuant to
+28 section 4 of this act.
+29 3. As used in this section, “core emergency management
+30 functions” has the meaning ascribed to it in section 2 of this act.
+31 Sec. 12. This act becomes effective upon passage and
+32 approval.
+H
+-
+*SB32*

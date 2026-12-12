@@ -1,0 +1,3270 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 94
+SENATE BILL NO. 94–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE NEVADA HEALTH AUTHORITY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to the Public Employees’
+Benefits Program. (BDR 23-121)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the Public Employees’ Benefits Program;
+requiring the Director of the Nevada Health Authority to
+contract with one or more independent actuaries relating
+to the Program; establishing certain fiduciary
+requirements for members of the Board of the Program;
+establishing certain penalties for members of the Board
+under certain circumstances; setting forth certain
+requirements and prohibitions relating to establishing the
+premiums and contributions for and benefits offered by
+the Program; requiring the Board to maintain certain
+reserves; establishing certain requirements for such
+reserves; establishing provisions relating to a
+determination that the Program is insolvent; revising the
+membership of the Board; authorizing the Program to
+include certain health reimbursement arrangements; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law creates the Board of the Public Employees’ Benefits Program
+2 within the Nevada Health Authority and requires the Board to establish and carry
+3 out the Program, which must include a program relating to group life, accident or
+4 health insurance, or any combination thereof. (NRS 287.041, 287.043) Under
+5 existing law, the Board consists of 11 members. Existing law requires that a certain
+6 number of members must have a bachelor’s degree or a more advanced degree, or
+7 equivalent professional experience in certain areas, and a certain number of
+-
+*SB94*
+
+– 2 –
+8 members must have education or experience in certain areas relating to employees’
+9 benefits. (NRS 287.041) Section 16 of this bill revises the experiential and
+10 educational requirements for the members of the Board. Section 18 of this bill
+11 provides that to be eligible to be elected to serve as the Chair of the Board, a
+12 member must have substantial and demonstrated experience in certain areas.
+13 Section 55 of this bill provides: (1) for the incumbent members of the Board to
+14 continue to serve until the expiration of the member’s term of appointment or until
+15 the member vacates the office; and (2) the appointment of members with the
+16 revised experiential and educational qualifications on or after July 1, 2027. Section
+17 56 of this bill authorizes the incumbent Chair of the Board to serve until the
+18 election of the next Chair.
+19 Existing law provides that the Director of the Department of Administration or
+20 a designee of the Director approved by the Governor is a member of the Board.
+21 (NRS 287.041) Section 16 replaces this member with the Director of the Authority
+22 or his or her designee approved by the Governor, who serves as a nonvoting
+23 member.
+24 Section 5 of this bill requires the Director of the Authority to contract with one
+25 or more independent actuaries to provide independent review and oversight of the
+26 Program. Section 4 of this bill defines the term “independent actuary” to mean the
+27 independent actuary or actuaries with whom the Director contracts pursuant to
+28 section 5.
+29 Existing law requires the Board to ensure that the Program is funded on an
+30 actuarially sound basis and operated in accordance with sound insurance and
+31 business practices. (NRS 287.043) Section 20 of this bill defines the term
+32 “actuarially sound.” Section 6 of this bill requires each appointed member of the
+33 Board to act as a fiduciary, as defined in section 3 of this bill, and comply with
+34 certain fiduciary standards in managing and administering the Program. Section 6
+35 also requires each appointed member to: (1) file an annual written disclosure of any
+36 conflict of interest, including any financial interest, employment relationship or
+37 personal affiliation, of the member that could reasonably be expected to influence
+38 the member’s judgment as a fiduciary; (2) sign an affirmation relating to the
+39 fiduciary duties of the members of the Board; and (3) complete certain training
+40 relating to the duties of and fiduciary standards imposed on members of the Board.
+41 Section 6 additionally prohibits an appointed member who fails to sign the
+42 affirmation or complete the training program from voting on any matter before the
+43 Board until he or she complies with those requirements. Section 6 further
+44 prescribes requirements relating to conflicts of interest for all members. Section 7
+45 of this bill prescribes certain penalties for an appointed member of the Board who
+46 breaches his or her fiduciary duties, commits certain crimes or willfully neglects
+47 certain duties and provides certain indemnity to a member.
+48 Section 8 of this bill: (1) requires the Board to comply with certain
+49 requirements when considering and approving any change to the premiums or
+50 contributions for the Program; and (2) commencing with plan year of the Program
+51 beginning on July 1, 2027, prohibits the Board from cross-subsidizing the
+52 premiums or contributions charged for separate plans offered by the Program unless
+53 the proposal to cross-subsidize meets certain requirements. Section 57 of this bill
+54 requires the Board to develop a plan to phase out or mitigate the effects of any
+55 cross-subsidization of premiums or contributions charged for plans offered by the
+56 Program for a plan year beginning before July 1, 2027, in certain circumstances.
+57 Section 8 also provides that if the Board is unable to set premiums or contributions
+58 by a certain date each year, the Director of the Authority is required to set the
+59 premiums or contributions for the Program based on recommendations of an
+60 independent actuary.
+61 Section 9 of this bill: (1) authorizes the Board to only approve a change to the
+62 benefits offered to participants in the Program under certain circumstances;
+-
+*SB94*
+
+– 3 –
+63 (2) prohibits the Board from approving a change to the benefits or a combination of
+64 changes to the benefits offered to participants under certain circumstances; and (3)
+65 authorizes the Board to offset the cost for adjusting the benefits offered to
+66 participants in the Program under certain circumstances.
+67 Section 10 of this bill requires the Board to maintain an incurred claims
+68 reserve, a catastrophic reserve and a reserve to cover the costs of health
+69 reimbursement arrangements and establishes certain required minimum balances
+70 for those reserves. Sections 10 and 58 of this bill establish minimum balances for
+71 those reserves.
+72 Section 11 of this bill requires an independent actuary, not less than once each
+73 fiscal year, to: (1) certify that the balance of the reserves is equal to or greater than
+74 the minimum balance required by section 10; (2) prepare and submit a written
+75 report to the Director that includes certain information; and (3) present his or her
+76 report to the Board at a public meeting. Section 11 also requires the independent
+77 actuary to update the actuarially determined liability for the incurred claims reserve
+78 not less than twice each fiscal year. Section 11 further requires the Executive
+79 Officer of the Program to: (1) post the report on the Internet website of the Program
+80 and submit the report to the Director of the Legislative Counsel Bureau for
+81 transmittal to the Interim Finance Committee; and (2) not less than once each
+82 calendar quarter, compare the balance of each reserve with the most recent certified
+83 balance.
+84 Section 12 of this bill establishes procedures for the circumstances in which the
+85 balance of any reserve falls below the required minimum balance, including
+86 requiring: (1) the Executive Officer to notify the Board and the Director; and (2)
+87 the Board to develop and submit to the Director a corrective action plan that
+88 includes certain information relating to the reserve.
+89 Section 13 of this bill establishes procedures for the Director to determine
+90 whether the Program is insolvent under certain circumstances. If the Director
+91 determines that the Program is insolvent, section 13 requires the Director to assume
+92 control of the administration and oversight of the Program and deems the Board to
+93 be advisory in nature. If the Director assumes such control: (1) section 13 requires
+94 the Director to provide certain notice, a status report and a plan for mitigation and
+95 remediation to certain persons and entities and authorizes the Director to request an
+96 allocation from the Contingency Account in the State General Fund as a loan in
+97 certain circumstances; and (2) sections 14, 17, 19, 20, 23-26 and 28-54 of this bill
+98 transfer the powers and duties of the Board in existing law for administering and
+99 overseeing the Program to the Director. Section 61 of this bill removes the
+100 fiduciary requirements for members of the Board in sections 3, 6 and 7 when the
+101 Board becomes advisory.
+102 Section 15 of this bill applies the definitions in existing law and sections 2-4
+103 relating to the Program to the provisions of sections 2-13.
+104 Existing law requires the Director of the Department of Administration to
+105 appoint a Quality Control Officer for the Program. (NRS 287.0426) Section 21 of
+106 this bill transfers the duty to appoint the Quality Control Officer to the Director of
+107 the Authority. Section 59 authorizes any person who is serving as the Quality
+108 Control Officer on July 1, 2027, if otherwise qualified, to serve in that capacity
+109 until his or her successor is appointed.
+110 Existing law authorizes the Board to include in the Program a plan that offers
+111 flexibility in benefits or a program to reduce taxable compensation or other forms
+112 of compensation other than deferred compensation. (NRS 287.043) Section 22 of
+113 this bill also authorizes the Board to include in the Program an individual coverage
+114 health reimbursement arrangement that allows participants to purchase individual
+115 health insurance coverage through the Silver State Health Insurance Exchange and
+116 receive reimbursements that may be excluded from gross income under federal law
+117 for premiums or contributions and other medical expenses.
+-
+*SB94*
+
+– 4 –
+118 Existing law authorizes the Board to use actuarial services or other appropriate
+119 services and resources provided by the Authority or a contractor of the Authority to
+120 ensure that the Program is funded on an actuarially sound basis and operated in
+121 accordance with sound insurance and business practices. (NRS 287.043) Section 22
+122 requires the Director to: (1) approve the use of such services and resources; and (2)
+123 enter into and manage any contract for such actuarial services. Section 22 further
+124 authorizes the Board to use a provider network developed by, or third party
+125 administrator of, the Authority or contractor or vendor of the Authority to establish
+126 and carry out the Program. Section 22 also prohibits the Board from awarding a
+127 contract or entering into an agreement with an entity in which a member of the
+128 Board has a certain interest. Section 27 of this bill changes an incorrect reference to
+129 a participant in the Program.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 287 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 13, inclusive, of this
+3 act.
+4 Sec. 2. “Actuarially sound” means premiums or
+5 contributions that are developed in accordance with generally
+6 accepted actuarial principles and practices and the applicable
+7 Actuarial Standards of Practice adopted by the Actuarial
+8 Standards Board that are sufficient to cover all reasonable,
+9 appropriate and attainable costs, including, without limitation,
+10 benefits, administrative expenses and risk margins associated with
+11 the coverage of participants and that take into account all
+12 contributions by employers to health savings accounts and health
+13 reimbursement arrangements.
+14 Sec. 3. “Fiduciary” means a person who, in the person’s role
+15 as a voting member of the Board, is acting in a fiduciary capacity
+16 in managing and administering the Program and overseeing the
+17 assets of the Program.
+18 Sec. 4. “Independent actuary” means the independent
+19 actuary or independent actuaries under contract with the Director
+20 pursuant to section 5 of this act.
+21 Sec. 5. The Director shall contract with one or more
+22 independent actuaries to provide independent review and oversight
+23 of the Program. The independent actuary:
+24 1. Must be in good standing with the American Academy of
+25 Actuaries or its successor organization and have relevant expertise
+26 in health insurance plans; and
+27 2. Reports to the Director and operates independently of the
+28 Executive Officer and the Board.
+29 Sec. 6. 1. Each appointed member of the Board shall act as
+30 a fiduciary to administer the Program solely in the interest of the
+-
+*SB94*
+
+– 5 –
+1 participants in the Program and comply with the fiduciary
+2 standards set forth in this section.
+3 2. Each appointed member of the Board shall:
+4 (a) Act solely in the interest of the participants in the Program,
+5 their covered dependents and the taxpayers of this State for the
+6 exclusive purposes of providing benefits to participants and
+7 defraying the reasonable administrative expenses of the Program.
+8 No member may place his or her personal interest, political
+9 interest or the interests of any group, constituency or third party
+10 above the interests of the participants in the Program.
+11 (b) Discharge his or her duties with the care, skill, prudence
+12 and diligence that, under the circumstances existing at the time of
+13 the decision, a person of reasonable intelligence and familiarity
+14 with the administration of health care plans would use while
+15 acting in a similar capacity. A member with specialized
+16 professional experience shall be held to the standard of care
+17 applicable to that profession when acting in a professional
+18 capacity.
+19 (c) Act prudently when making any decision relating to the
+20 Program, which must include, without limitation, a consideration
+21 of:
+22 (1) The solvency and long-term financial sustainability of
+23 the Program;
+24 (2) The adequacy and quality of the benefits provided to
+25 participants in the Program;
+26 (3) The reasonableness of any costs relating to the
+27 administration of the Program, including, without limitation, costs
+28 for vendors; and
+29 (4) Any available actuarial, financial and clinical evidence
+30 that is relevant to the decision.
+31 (d) Take reasonable steps to ensure that the reserves and assets
+32 of the Program are managed prudently, protected from misuse and
+33 invested or held in a manner consistent with the obligations of the
+34 Program to pay claims and administrative costs.
+35 (e) Comply with the provisions of NRS 287.0402 to 287.049,
+36 inclusive, and sections 2 to 13, inclusive, of this act and any
+37 regulations adopted pursuant thereto and the plan documents of
+38 the Program, unless compliance with a plan document would
+39 violate the requirements of this section.
+40 (f) Maintain the confidentiality of the proprietary information
+41 of vendors and any other confidential information in accordance
+42 with any applicable state or federal law, including, without
+43 limitation, the Health Insurance Portability and Accountability
+44 Act of 1996, Public Law 104-191.
+-
+*SB94*
+
+– 6 –
+1 (g) Beginning with his or her appointment to the Board and on
+2 an annual basis thereafter, file with the Executive Officer, on a
+3 form prescribed by the Director, a written disclosure of any
+4 conflict of interest, including, without limitation, any financial
+5 interest, employment relationship or personal affiliation, that
+6 could be reasonably expected to influence his or her judgment as a
+7 fiduciary. The disclosure filed pursuant to this paragraph is a
+8 public record and must be made available for inspection by the
+9 public pursuant to the provisions of chapter 239 of NRS.
+10 3. No member of the Board may, during his or her service on
+11 the Board and for a period of 1 year after he or she has concluded
+12 his or her service on the Board, solicit or accept employment with
+13 a vendor of the Program.
+14 4. A member of the Board who has a direct or indirect
+15 financial interest in any matter before the Board shall:
+16 (a) Disclose the interest to the Board before the Board
+17 deliberates on the matter;
+18 (b) Abstain from deliberating and voting on the matter; and
+19 (c) Not attend any portion of a closed session of the Board at
+20 which the matter is discussed, if applicable.
+21 5. No member of the Board may:
+22 (a) Accept any form of compensation, gift, payment or other
+23 thing of value from a vendor of the Program or any other entity
+24 doing business with the Program, other than any compensation,
+25 per diem allowance or travel expense that is authorized to be paid
+26 by law; or
+27 (b) Use nonpublic information relating to the Program for
+28 personal financial gain or disclose such information to any person
+29 for any purpose unrelated to the administration of the Program.
+30 6. Each appointed member of the Board shall:
+31 (a) Before assuming a position on the Board, execute a signed,
+32 written agreement, on a form prescribed by the Director, affirming
+33 that the member:
+34 (1) Has read and understood the fiduciary duties imposed
+35 by this section;
+36 (2) Agrees to act in accordance with the fiduciary duties
+37 imposed by this section throughout his or her term on the Board;
+38 and
+39 (3) Will promptly disclose any actual or potential conflict of
+40 interest, including, without limitation, any financial interest,
+41 employment relationship or personal affiliation, that could
+42 reasonably be expected to influence his or her judgment as a
+43 fiduciary; and
+-
+*SB94*
+
+– 7 –
+1 (b) Not more than 90 days after being appointed to the Board,
+2 complete a training program approved by the Director which must
+3 include, without limitation, training on:
+4 (1) The legal duties and standards imposed by this section;
+5 (2) The fundamentals of overseeing a group health plan
+6 and designing benefits for the Program;
+7 (3) Financial oversight and actuarial literacy;
+8 (4) Identifying and managing conflicts of interest; and
+9 (5) Any applicable state and federal law governing public
+10 employee health plans.
+11 7. If an appointed member of the Board fails to comply with
+12 the requirements of subsection 6, the member:
+13 (a) May not vote on any matter before the Board until he or
+14 she complies with those requirements; and
+15 (b) Remains subject to all other requirements of this section
+16 and section 7 of this act.
+17 Sec. 7. 1. An appointed member of the Board who breaches
+18 a duty as a fiduciary imposed by section 6 of this act is personally
+19 liable to the Program for any losses resulting from the breach and
+20 any profits realized by the member as a result of the breach.
+21 2. The Attorney General may:
+22 (a) Investigate any alleged breach of a fiduciary duty imposed
+23 by section 6 of this act by an appointed member of the Board and
+24 bring a civil action on behalf of the Program to remedy any such
+25 breach and recover losses; and
+26 (b) Recommend the removal of the member from the Board.
+27 3. An appointed member of the Board may be removed from
+28 the Board by:
+29 (a) The Governor, upon the recommendation of the Attorney
+30 General;
+31 (b) The Board, upon a two-thirds vote of the voting members
+32 of the Board, excluding the member who is the subject of the vote,
+33 for:
+34 (1) A material breach of a fiduciary duty imposed by
+35 section 6 of this act;
+36 (2) A conviction of a felony or crime involving moral
+37 turpitude;
+38 (3) A failure to comply with the requirements of section 6 of
+39 this act relating to conflicts of interest and the disclosure thereof;
+40 (4) The willful neglect of the duties of the member; or
+41 (5) A final determination by the Commission on Ethics of a
+42 willful violation of a provision of chapter 281A of NRS by the
+43 member.
+44 4. In addition to any other penalty or remedy set forth in this
+45 section, an appointed member of the Board who is found by a
+-
+*SB94*
+
+– 8 –
+1 court to have committed a knowing or willful breach of a fiduciary
+2 duty imposed by section 6 of this act is subject to a civil penalty not
+3 to exceed $25,000 per violation, which must be paid to the
+4 Program.
+5 5. Notwithstanding any other provision of law, the State shall
+6 indemnify and hold harmless a member of the Board who acts in
+7 good faith and within the scope of his or her duties, subject to the
+8 limitations specified in NRS 41.0349. The State shall not
+9 indemnify a member for any liability or civil penalty arising from
+10 gross negligence, willful misconduct, fraud or criminal conduct.
+11 Sec. 8. 1. Any proposed change in the premiums or
+12 contributions charged for the Program for the upcoming plan year
+13 must, before it is considered or approved by the Board, be:
+14 (a) Developed in accordance with generally accepted actuarial
+15 principles and practices and the applicable Actuarial Standards of
+16 Practice adopted by the Actuarial Standards Board, as appropriate
+17 for the population and services covered; and
+18 (b) Certified as actuarially sound by the independent actuary.
+19 2. Commencing with the plan year of the Program beginning
+20 on July 1, 2027, the Board shall not cross-subsidize the premiums
+21 or contributions charged for separate plans offered by the
+22 Program unless:
+23 (a) An analysis conducted by the independent actuary to assess
+24 the risk to the financial stability of the Program of the cross-
+25 subsidization determines that there is a low risk to the financial
+26 stability of the Program due to migration and other factors; and
+27 (b) The Director approves the cross-subsidization of the
+28 premiums or contributions.
+29 3. If the Board is unable to set premiums or contributions for
+30 a plan year of the Program that comply with this section by
+31 March 20 immediately preceding the beginning of the plan year,
+32 the Director shall, not later than April 1 immediately preceding
+33 the beginning of the plan year, set premiums or contributions
+34 based on the recommendations of the independent actuary. In
+35 setting premiums or contributions, the Director shall give priority
+36 to ensuring:
+37 (a) The affordability of the premiums or contributions for
+38 participants;
+39 (b) The actuarial soundness of the premiums or contributions;
+40 and
+41 (c) The financial solvency of the Program.
+42 4. As used in this section, “cross-subsidization” or “cross-
+43 subsidize” means the practice of using the premiums or
+44 contributions charged for or revenue derived from one or more
+45 plans offered by the Program to subsidize the premiums or
+-
+*SB94*
+
+– 9 –
+1 contributions charged for another plan offered by the Program at
+2 an artificially lowered rate.
+3 Sec. 9. 1. Except as otherwise provided in subsection 2, the
+4 Board may approve a change to the benefits offered to participants
+5 in the Program under a plan provided by the Program after the
+6 Board has set the premiums or contributions for the upcoming
+7 plan year only if:
+8 (a) The independent actuary determines that the cost of the
+9 change will have a de minimis effect on the premiums or
+10 contributions paid for the plan for the upcoming plan year and the
+11 balance of each reserve established pursuant to section 10 of this
+12 act will remain at or above the minimum balance required by that
+13 section after the change;
+14 (b) The cost of the change is offset by a corresponding
+15 reduction in another benefit or overall benefits and is determined
+16 by the independent actuary to be cost-neutral or have a de minimis
+17 effect on the premiums or contributions paid for the plan for the
+18 upcoming plan year; or
+19 (c) The cost of the change is fully paid by an appropriation or
+20 money in the reserves of the Program in excess of the minimum
+21 balances required by section 10 of this act. If the change is
+22 approved pursuant to this paragraph, the Board shall:
+23 (1) Ensure that the change to the benefits terminates when
+24 the payment for the change terminates; and
+25 (2) Direct the Executive Officer to notify participants in the
+26 Program and the Interim Finance Committee of the temporary
+27 nature of the change.
+28 2. The Board shall not approve:
+29 (a) A change to the benefits offered to participants in the
+30 Program under a plan provided by the Program if the change will
+31 be paid with the projected savings obtained from a new benefit,
+32 service, program or vendor unless the Board has evidence
+33 demonstrating the measurable savings from such new benefit,
+34 service, program or vendor or there are financial guarantees
+35 ensuring that the change can be fully paid; or
+36 (b) A combination of changes to the benefits offered to
+37 participants in the Program under a plan provided by the
+38 Program, approved after the Board has set the premiums or
+39 contributions for the upcoming year, that will result in a
+40 cumulative increase to the total premiums or contributions for the
+41 plan for that plan year of 1 percent or more, which must be
+42 measured on an annualized basis, as determined by the
+43 independent actuary. The determination of the cumulative
+44 increase must not include a change approved pursuant to
+45 paragraph (b) or (c) of subsection 1.
+-
+*SB94*
+
+– 10 –
+1 3. The Board may offset the cost for adjusting the benefits
+2 offered to participants in the Program under a plan provided by
+3 the Program with excess reserves, as described in subsection 3 of
+4 section 10 of this act, but any such offset must be tracked by the
+5 Executive Officer in the budget of the Program as a one-time
+6 adjustment if the revenues used are temporary in nature.
+7 4. As used in this section, “de minimis” means that the cost of
+8 the change to a benefit offered participants in the Program under
+9 a plan provided by the Program would result in an increase of not
+10 more than 0.5 percent in the total premiums or contributions for
+11 the applicable plan for the plan year, measured on an annualized
+12 basis, as determined by the independent actuary, and includes,
+13 without limitation, the amounts paid by participating public
+14 agencies and participants.
+15 Sec. 10. 1. The Board shall establish and maintain:
+16 (a) An incurred claims reserve to cover all claims for medical,
+17 prescription drug and dental services incurred by the Program but
+18 not yet paid. The minimum balance in the incurred claims reserve
+19 must be equal to 100 percent of the actuarially determined liability
+20 for claims for medical, prescription drugs and dental services
+21 incurred by the Program but not yet paid, including, without
+22 limitation, the cost of administering such claims and a margin for
+23 adverse deviation recommended by the independent actuary of not
+24 less than 5 percent.
+25 (b) A catastrophic reserve to cover costs of extraordinary and
+26 unforeseen events that result in costs for claims that are higher
+27 than reasonably projected, including, without limitation, increases
+28 in utilization of the benefits offered by the Program. Commencing
+29 on July 1, 2029, the minimum balance in the catastrophic reserve
+30 must be equal to 45 days of the projected costs of claims and
+31 administrative costs for the current fiscal year for the plans of
+32 self-insurance offered by the Program, excluding premiums for
+33 plans that are fully insured. Not less than once each fiscal year,
+34 the independent actuary, in accordance with the provisions of this
+35 paragraph, shall recommend a target balance for the catastrophic
+36 reserve of not less than 45 days and not more than 60 days of such
+37 costs, using a risk-based method that must be designed to provide
+38 not less than a 95 percent probability that the Program will
+39 maintain solvency during the fiscal year.
+40 (c) A reserve to cover the costs of health reimbursement
+41 arrangements offered to participants in the Program. The
+42 minimum balance in this reserve must be equal to 100 percent of
+43 the actuarially determined liability, as determined by the
+44 independent actuary, for outstanding obligations under all health
+45 reimbursement arrangements offered by the Program. In
+-
+*SB94*
+
+– 11 –
+1 determining the liability, the independent actuary shall consider
+2 the experience of the Program, including, without limitation, the
+3 expected utilization of and forfeitures of money in health
+4 reimbursement arrangements.
+5 2. The minimum balance required for each reserve
+6 established pursuant to subsection 1 must be:
+7 (a) Calculated in accordance with generally accepted actuarial
+8 principles and practices and the applicable Actuarial Standards of
+9 Practice adopted by the Actuarial Standards Board; and
+10 (b) Maintained in compliance with the standards required by
+11 the Governmental Accounting Standards Board that are
+12 applicable to public employee benefits programs.
+13 3. Any balance in the catastrophic reserve established
+14 pursuant to paragraph (b) of subsection 1 that is in excess of 90
+15 days of the costs described in that paragraph is an excess reserve
+16 and may be used only to reduce premiums or contributions or for
+17 a one-time adjustment to benefits pursuant to subsection 3 of
+18 section 9 of this act.
+19 4. For the purposes of this section and sections 9, 11, 12 and
+20 13 of this act, the balance of a reserve includes only cash and
+21 investments held in the Program Fund that are available to pay
+22 claims and does not include money committed to another purpose
+23 or any money owed to the Program that has not been received,
+24 including, without limitation, rebates for prescription drugs,
+25 refunds or recoveries from providers or vendors, amounts owed by
+26 participating public agencies or participants or amounts due
+27 under a contract for reinsurance or stop-loss insurance.
+28 Sec. 11. 1. Not less than once each fiscal year, the
+29 independent actuary shall:
+30 (a) Certify that the balance of each reserve established
+31 pursuant to section 10 of this act is equal to or greater than the
+32 applicable minimum balance required by section 10 of this act;
+33 (b) Prepare and submit a written report to the Director which
+34 must include, without limitation:
+35 (1) A detailed history of claims submitted for the Program
+36 for the current plan year and the immediately preceding plan year;
+37 (2) A projection of liability for claims for the upcoming
+38 plan year; and
+39 (3) Recommendations for the budget and premiums or
+40 contributions for the Program for the upcoming plan year; and
+41 (c) Present his or her report prepared pursuant to paragraph
+42 (b) to the Board at a public meeting of the Board.
+43 2. Not less than twice each fiscal year, the independent
+44 actuary shall update the actuarially determined liability for the
+-
+*SB94*
+
+– 12 –
+1 incurred claims reserve established pursuant to paragraph (a) of
+2 subsection 1 of section 10 of this act.
+3 3. Not later than 15 days after the report is presented to the
+4 Board pursuant to paragraph (c) of subsection 1, the Executive
+5 Officer shall:
+6 (a) Post the report on the Internet website of the Program; and
+7 (b) Submit the report to the Director of the Legislative Counsel
+8 Bureau for transmittal to the Interim Finance Committee.
+9 4. Not less than once each calendar quarter, the Executive
+10 Officer shall compare the balance of each reserve established
+11 pursuant to section 10 of this act to the balance most recently
+12 certified by the independent actuary pursuant to paragraph (a) of
+13 subsection 1 and report the results of the comparison in writing to
+14 the Board and the Director.
+15 Sec. 12. 1. Except as otherwise provided in section 13 of
+16 this act, if the Executive Officer discovers that the balance of any
+17 reserve established pursuant to section 10 of this act is below the
+18 minimum balance required for that reserve:
+19 (a) Not later than 5 days after making such a discovery, the
+20 Executive Officer shall notify the Board and the Director in
+21 writing of the discovery; and
+22 (b) Not later than 45 days after receiving notification from the
+23 Executive Officer pursuant to paragraph (a), the Board shall
+24 develop and submit to the Director, in writing, a corrective action
+25 plan.
+26 2. The corrective action plan required pursuant to subsection
+27 1 must include, without limitation:
+28 (a) A description of the cause of the deficiency in the reserve;
+29 (b) Immediate measures that the Board proposes to take to
+30 return the reserve to the required minimum balance, which may
+31 include, without limitation, adjustments to premiums or
+32 contributions, modification of benefits or operational efficiencies;
+33 (c) A timeline for the implementation of each measure
+34 proposed pursuant to paragraph (b); and
+35 (d) The projected date by which the reserve is expected to
+36 return to the required minimum balance.
+37 3. Not later than 30 days after receiving the corrective action
+38 plan required pursuant to subsection 1, the Director shall approve,
+39 reject or require modifications to the plan.
+40 4. Upon approval of a corrective action plan for the incurred
+41 claims reserve established pursuant to paragraph (a) of subsection
+42 1 of section 10 of this act or the reserve to cover the costs of health
+43 reimbursement arrangements established pursuant to paragraph
+44 (c) of subsection 1 of section 10 of this act by the Director, the
+45 Executive Officer and Chair or Vice Chair of the Board shall
+-
+*SB94*
+
+– 13 –
+1 present the corrective action plan to the Interim Finance
+2 Committee at the next regularly scheduled meeting of the Interim
+3 Finance Committee.
+4 Sec. 13. 1. The Executive Officer shall notify the Board
+5 and the Director in writing not later than 5 days after determining
+6 the existence of any of the following conditions:
+7 (a) The balance of the incurred claims reserve established
+8 pursuant to paragraph (a) of subsection 1 of section 10 of this act
+9 is less than 75 percent of the minimum balance required by that
+10 paragraph;
+11 (b) The Program is unable or will be unable to pay claims or
+12 other obligations as such claims and obligations become due in
+13 the ordinary course of business; or
+14 (c) Notwithstanding that the balance of the incurred claims
+15 reserve is equal to or greater than 75 percent of the minimum
+16 balance required by paragraph (a) of subsection 1 of section 10 of
+17 this act, based on the most recent data relating to the finances and
+18 claims of the Program and the projected trends for such finances
+19 and claims, the Executive Officer or independent actuary projects
+20 that the incurred claims reserve will be completely depleted in not
+21 more than 12 months.
+22 2. Not later than 15 days after receiving notification from the
+23 Executive Officer pursuant to subsection 1 or discovering on his
+24 or her own that one of the conditions described in subsection 1
+25 exists, the Director shall, in consultation with the Commissioner
+26 of Insurance, make a written determination regarding whether the
+27 Program is insolvent.
+28 3. In making a determination pursuant to subsection 2, the
+29 Director shall consider, without limitation:
+30 (a) The current balance of the incurred claims reserve
+31 established pursuant to paragraph (a) of subsection 1 of section 10
+32 of this act, expressed as a percentage of the minimum balance
+33 required pursuant to that paragraph;
+34 (b) The current and projected ability of the Program to pay
+35 claims as the claims become due, including, without limitation,
+36 any missed or delayed payments for claims;
+37 (c) The projected liability for claims, the cash flow for claims
+38 and the trajectory of the balance of the reserves established
+39 pursuant to section 10 of this act over the next 12 months;
+40 (d) Any corrective action plan submitted by the Board
+41 pursuant to section 12 of this act and the compliance of the Board
+42 with the corrective action plan; and
+43 (e) Any other factor the Director determines is relevant to the
+44 capacity of the Program to pay claims as the claims become due
+45 and maintain benefits.
+-
+*SB94*
+
+– 14 –
+1 4. If the Director determines that the Program is insolvent
+2 pursuant to subsection 2, the Director shall:
+3 (a) Submit his or her written determination of insolvency to
+4 the Board, the Executive Officer and the Director of the
+5 Legislative Counsel Bureau for transmittal to the Interim Finance
+6 Committee.
+7 (b) Assume control of the administration and oversight of the
+8 Program, including, without limitation, performing all powers and
+9 duties of the Board set forth in NRS 287.0402 to 287.049,
+10 inclusive, and sections 2 to 13, inclusive, of this act. If the Director
+11 assumes control, the Board shall be deemed to be advisory in
+12 nature.
+13 (c) Not later than 5 days after assuming control of the
+14 Program pursuant to paragraph (b), notify the Governor, the
+15 Attorney General, the Interim Finance Committee and
+16 the Legislative Counsel. The notice must state the date on which
+17 the Director assumed control of the Program.
+18 (d) Not later than 30 days after assuming control of the
+19 Program pursuant to paragraph (b), submit to the Director of the
+20 Legislative Counsel Bureau for transmittal to the Interim Finance
+21 Committee:
+22 (1) A written summary of the status of the finances of the
+23 Program and the reserves established pursuant to section 10 of
+24 this act, which must include, without limitation, the current level
+25 of the reserves expressed as a percentage of the minimum balance
+26 required for each reserve and a projection of the financial
+27 trajectory of the Program without the plan for mitigation and
+28 remediation required pursuant to subparagraph (2); and
+29 (2) A plan for the mitigation and remediation of the
+30 financial condition of the Program.
+31 5. Except as otherwise provided in this subsection, the plan
+32 for mitigation and remediation submitted pursuant to subsection 4
+33 may include, without limitation, a request from the Director to the
+34 Interim Finance Committee for an allocation to the Program from
+35 the Contingency Account pursuant to NRS 353.266, 353.268 and
+36 353.269 as a loan to replenish the reserves of the Program to a
+37 level sufficient for the Program to avoid insolvency and pay claims
+38 that have been incurred. The request for an allocation pursuant to
+39 this subsection may only be made if the balance of the incurred
+40 claims reserve is less than 50 percent of the minimum balance
+41 required by paragraph (a) of subsection 1 of section 10 of this act.
+42 The allocation must be repaid by the Program in accordance with
+43 a schedule of repayment approved by the Interim Finance
+44 Committee. The schedule must be included in the plan for
+45 mitigation and remediation and must, without limitation:
+-
+*SB94*
+
+– 15 –
+1 (a) Provide for repayment of the allocation from future
+2 revenues of the Program, including, without limitation, premiums
+3 or contributions paid by participating public agencies and
+4 participants apportioned in a manner consistent with the share of
+5 the costs of the Program paid by participating public agencies and
+6 participants;
+7 (b) Provide for repayment of the allocation not later than 3
+8 years after the date on which the allocation was disbursed unless
+9 the Director makes a further determination that the Program is
+10 insolvent; and
+11 (c) Not require repayment of the allocation in a manner that
+12 would impair the ability of the Program to pay benefits or
+13 maintain the minimum balances required by section 10 of this act.
+14 6. If the Director determines that the Program is not
+15 insolvent, the Director may require the Board to submit a
+16 corrective action plan that complies with the requirements of
+17 subsection 2 of section 12 of this act, on such terms and timelines
+18 as the Director determines are necessary.
+19 Sec. 14. NRS 287.025 is hereby amended to read as follows:
+20 287.025 1. The governing body of any county, school
+21 district, municipal corporation, political subdivision, public
+22 corporation or other local governmental agency of the State of
+23 Nevada may, in addition to the other powers granted in NRS
+24 287.010, 287.015 and 287.020:
+25 (a) Negotiate and contract with the [Board] Director of the
+26 [Public Employees’ Benefits Program] Nevada Health Authority to
+27 secure exclusive group insurance for all of its officers and
+28 employees and their dependents, except as otherwise provided in
+29 sub-subparagraph (III) of subparagraph (2) of paragraph (h) of
+30 subsection 2 of NRS 287.043, by participation in the Public
+31 Employees’ Benefits Program.
+32 (b) Negotiate and contract with another county, school district,
+33 municipal corporation, political subdivision, public corporation or
+34 other local governmental agency of the State of Nevada to secure
+35 group insurance for its officers and employees and their dependents
+36 by participation in any group insurance plan established or to be
+37 established by the other local governmental agency.
+38 (c) To secure group health, life or workers’ compensation
+39 insurance for its officers and employees and their dependents,
+40 participate as a member of a nonprofit cooperative association or
+41 nonprofit corporation that has been established in this State to
+42 secure such insurance for its members from an insurer licensed
+43 pursuant to the provisions of title 57 of NRS.
+-
+*SB94*
+
+– 16 –
+1 (d) In addition to the provisions of paragraph (c), participate as a
+2 member of a nonprofit cooperative association or nonprofit
+3 corporation that has been established in this State to:
+4 (1) Facilitate contractual arrangements for the provision of
+5 medical services to its members’ officers and employees and their
+6 dependents and for related administrative services.
+7 (2) Procure health-related information and disseminate that
+8 information to its members’ officers and employees and their
+9 dependents.
+10 2. Each contract negotiated pursuant to paragraph (a) or (b) of
+11 subsection 1:
+12 (a) Must be submitted to the Commissioner of Insurance for
+13 approval not less than 30 days before the date on which the contract
+14 is to become effective.
+15 (b) Does not become effective unless approved by the
+16 Commissioner of Insurance.
+17 (c) Shall be deemed to be approved if not disapproved by the
+18 Commissioner within 30 days after its submission.
+19 Sec. 15. NRS 287.0402 is hereby amended to read as follows:
+20 287.0402 As used in NRS 287.0402 to 287.049, inclusive, and
+21 sections 2 to 13, inclusive, of this act, unless the context otherwise
+22 requires, the words and terms defined in NRS 287.0403 to
+23 287.04064, inclusive, and sections 2, 3 and 4 of this act have the
+24 meanings ascribed to them in those sections.
+25 Sec. 16. NRS 287.041 is hereby amended to read as follows:
+26 287.041 1. There is hereby created within the Authority the
+27 Board of the Public Employees’ Benefits Program. The Board
+28 consists of [11 members] :
+29 (a) Ten members who must be appointed as follows:
+30 [(a)] (1) Two members who are professional employees of the
+31 Nevada System of Higher Education, appointed by the Governor
+32 upon consideration of any recommendations of organizations that
+33 represent employees of the Nevada System of Higher Education. Of
+34 the 2 members appointed pursuant to this subparagraph:
+35 (I) One such member must reside in northern Nevada and
+36 the other member must reside in southern Nevada [.] ; and
+37 (II) At least 1 such member must have substantial and
+38 demonstrated experience in risk management, group insurance
+39 programs, health care administration, employee benefits
+40 programs, health economics or financing, actuarial science, state
+41 finances and budgeting, pharmacy benefit management or health
+42 law.
+43 [(b)] (2) Two members who are retired from public
+44 employment, appointed by the Governor upon consideration of any
+45 recommendations of organizations that represent retired public
+-
+*SB94*
+
+– 17 –
+1 employees. At least 1 member appointed pursuant to this
+2 subparagraph must have substantial and demonstrated experience
+3 in risk management, group insurance programs, health care
+4 administration, employee benefits programs, health economics or
+5 financing, actuarial science, state finances and budgeting,
+6 pharmacy benefit management or health law.
+7 [(c)] (3) Two members who are employees in the classified or
+8 unclassified service of the State, with 1 such member appointed by
+9 the Senate Majority Leader and the other appointed by the Speaker
+10 of the Assembly. At least 1 member appointed pursuant to this
+11 subparagraph must have substantial and demonstrated experience
+12 in risk management, group insurance programs, health care
+13 administration, employee benefits programs, health economics or
+14 financing, actuarial science, state finances and budgeting,
+15 pharmacy benefit management or health law.
+16 [(d)] (4) One member appointed by the Governor who is
+17 employed by this State in a managerial capacity and has substantial
+18 and demonstrated experience in risk management, group insurance
+19 programs, health care administration , [or] employee benefits
+20 programs [appointed by the Governor.] , health economics or
+21 financing, actuarial science, state finances and budgeting,
+22 pharmacy benefit management or health law.
+23 [(e)] (5) Two members appointed by the Governor who have
+24 substantial and demonstrated experience in risk management, group
+25 insurance programs, health care administration , [or] employee
+26 benefits programs [appointed by the Governor.] , health economics
+27 or financing, actuarial science, state finances and budgeting,
+28 pharmacy benefit management or health law. In addition to the
+29 professional experience required by this subparagraph, at least 1
+30 member appointed pursuant to this subparagraph must have a
+31 relevant graduate or professional degree.
+32 [(f)] (6) One member who is an employee in the classified
+33 service of the State, appointed by the Governor from a list of
+34 nominations of at least 3 classified state employees submitted by the
+35 labor organization representing the largest number of classified state
+36 employees participating in the Program.
+37 [(g)] (b) The Director of the [Department of Administration]
+38 Authority or a designee of the Director approved by the Governor
+39 [.] who shall serve as an ex officio nonvoting member.
+40 2. Of the [nine] :
+41 (a) Nine persons appointed to the Board pursuant to
+42 [paragraphs] subparagraphs (1) to (5), inclusive of paragraph (a)
+43 [to (e), inclusive,] of subsection 1, at least four members must have
+44 a bachelor’s degree or a more advanced degree, or equivalent
+45 professional experience, in business administration, economics,
+-
+*SB94*
+
+– 18 –
+1 medicine, accounting, actuarial science, insurance, risk management
+2 or health care administration, and at least two members must have
+3 education or proven experience in the management of employees’
+4 benefits, insurance, risk management, health care administration or
+5 business administration.
+6 (b) Appointed members of the Board, not more than 3
+7 members may be employed by or retired from the same
+8 participating public agency. The Governor may remove any such
+9 member of the Board if the Governor determines that the
+10 membership of the Board does not comply with the requirements
+11 of this paragraph.
+12 3. Each person appointed as a member of the Board must:
+13 (a) Except for a member appointed pursuant to subparagraph
+14 (5) of paragraph [(e)] (a) of subsection 1, have been a participant in
+15 the Program for at least 1 year before the person’s appointment;
+16 (b) Except for a member appointed pursuant to subparagraph
+17 (5) of paragraph [(e)] (a) of subsection 1, be a current employee of
+18 the State of Nevada or another public employer that participates in
+19 the Program or a retired public employee who is a participant in the
+20 Program;
+21 (c) Not be an elected officer of the State of Nevada or any of its
+22 political subdivisions; and
+23 (d) Not participate in any business enterprise or investment:
+24 (1) With any vendor or provider to the Program; or
+25 (2) In real or personal property if the Program owns or has a
+26 direct financial interest in that enterprise or property.
+27 4. In making appointments pursuant to subsection 1, the
+28 Governor, the Senate Majority Leader and the Speaker of the
+29 Assembly shall coordinate to ensure that the membership of
+30 the Board is diverse , [and,] to the extent practicable, proportionally
+31 and equitably represents the constituencies served by the Program
+32 [.] and complies with the requirements of subsection 2.
+33 5. Except as otherwise provided in this subsection, after the
+34 initial terms, the term of an appointed member of the Board is 4
+35 years and until the member’s successor is appointed and takes office
+36 unless the member no longer possesses the qualifications for
+37 appointment set forth in this section or is removed by the appointing
+38 authority. If a member loses the requisite qualifications within the
+39 last 12 months of the member’s term, the member may serve the
+40 remainder of the member’s term. If the labor organization that
+41 submitted the name of the member appointed pursuant to
+42 subparagraph (5) of paragraph [(f)] (a) of subsection 1 ceases to
+43 represent the largest number of classified state employees
+44 participating in the Program during the member’s term, the member
+45 continues to serve for the remainder of his or her unexpired term.
+-
+*SB94*
+
+– 19 –
+1 Members are eligible for reappointment. A vacancy occurring in the
+2 membership of the Board must be filled in the same manner as the
+3 original appointment.
+4 6. [The] Except as otherwise provided in subsection 3 of
+5 section 7 of this act, the appointed members of the Board serve at
+6 the pleasure of the appointing authority.
+7 Sec. 17. NRS 287.041 is hereby amended to read as follows:
+8 287.041 1. There is hereby created within the Authority the
+9 Board of the Public Employees’ Benefits Program. The Board
+10 consists of 11 members:
+11 (a) Ten members who must be appointed as follows:
+12 (1) Two members who are professional employees of the
+13 Nevada System of Higher Education, appointed by the Governor
+14 upon consideration of any recommendations of organizations that
+15 represent employees of the Nevada System of Higher Education. Of
+16 the 2 members appointed pursuant to this subparagraph:
+17 (I) One such member must reside in northern Nevada and
+18 the other member must reside in southern Nevada; and
+19 (II) At least 1 such member must have substantial and
+20 demonstrated experience in risk management, group insurance
+21 programs, health care administration, employee benefits programs,
+22 health economics or financing, actuarial science, state finances and
+23 budgeting, pharmacy benefit management or health law.
+24 (2) Two members who are retired from public employment,
+25 appointed by the Governor upon consideration of any
+26 recommendations of organizations that represent retired public
+27 employees. At least 1 member appointed pursuant to this
+28 subparagraph must have substantial and demonstrated experience in
+29 risk management, group insurance programs, health care
+30 administration, employee benefits programs, health economics or
+31 financing, actuarial science, state finances and budgeting, pharmacy
+32 benefit management or health law.
+33 (3) Two members who are employees in the classified or
+34 unclassified service of the State, with 1 such member appointed by
+35 the Senate Majority Leader and the other appointed by the Speaker
+36 of the Assembly. At least 1 member appointed pursuant to this
+37 subparagraph must have substantial and demonstrated experience in
+38 risk management, group insurance programs, health care
+39 administration, employee benefits programs, health economics or
+40 financing, actuarial science, state finances and budgeting, pharmacy
+41 benefit management or health law.
+42 (4) One member appointed by the Governor who is
+43 employed by this State in a managerial capacity and has substantial
+44 and demonstrated experience in risk management, group insurance
+45 programs, health care administration, employee benefits programs,
+-
+*SB94*
+
+– 20 –
+1 health economics or financing, actuarial science, state finances and
+2 budgeting, pharmacy benefit management or health law.
+3 (5) Two members appointed by the Governor who have
+4 substantial and demonstrated experience in risk management, group
+5 insurance programs, health care administration, employee benefits
+6 programs, health economics or financing, actuarial science, state
+7 finances and budgeting, pharmacy benefit management or health
+8 law. In addition to the professional experience required by this
+9 paragraph, at least 1 member appointed pursuant to this
+10 subparagraph must have a relevant graduate or professional degree.
+11 (6) One member who is an employee in the classified service
+12 of the State, appointed by the Governor from a list of nominations of
+13 at least 3 classified state employees submitted by the labor
+14 organization representing the largest number of classified state
+15 employees participating in the Program.
+16 (b) The Director of the Authority or a designee of the Director
+17 approved by the Governor who shall serve as an ex officio
+18 nonvoting member.
+19 2. Of the:
+20 (a) Nine persons appointed to the Board pursuant to
+21 subparagraphs (1) to (5), inclusive, of paragraph (a) of subsection 1,
+22 at least four members must have a bachelor’s degree or a more
+23 advanced degree, or equivalent professional experience, in business
+24 administration, economics, medicine, accounting, actuarial science,
+25 insurance, risk management or health care administration, and at
+26 least two members must have education or proven experience in the
+27 management of employees’ benefits, insurance, risk management,
+28 health care administration or business administration.
+29 (b) Appointed members of the Board, not more than 3 members
+30 may be employed by or retired from the same participating public
+31 agency. The Governor may remove any such member of the Board
+32 if the Governor determines that the membership of the Board does
+33 not comply with the requirements of this paragraph.
+34 3. Each person appointed as a member of the Board must:
+35 (a) Except for a member appointed pursuant to subparagraph (5)
+36 of paragraph (a) of subsection 1, have been a participant in the
+37 Program for at least 1 year before the person’s appointment;
+38 (b) Except for a member appointed pursuant to subparagraph (5)
+39 of paragraph (a) of subsection 1, be a current employee of the State
+40 of Nevada or another public employer that participates in the
+41 Program or a retired public employee who is a participant in the
+42 Program;
+43 (c) Not be an elected officer of the State of Nevada or any of its
+44 political subdivisions; and
+45 (d) Not participate in any business enterprise or investment:
+-
+*SB94*
+
+– 21 –
+1 (1) With any vendor or provider to the Program; or
+2 (2) In real or personal property if the Program owns or has a
+3 direct financial interest in that enterprise or property.
+4 4. In making appointments pursuant to subsection 1, the
+5 Governor, the Senate Majority Leader and the Speaker of the
+6 Assembly shall coordinate to ensure that the membership of
+7 the Board is diverse, to the extent practicable, proportionally and
+8 equitably represents the constituencies served by the Program and
+9 complies with the requirements of subsection 2.
+10 5. Except as otherwise provided in this subsection, after the
+11 initial terms, the term of an appointed member of the Board is 4
+12 years and until the member’s successor is appointed and takes office
+13 unless the member no longer possesses the qualifications for
+14 appointment set forth in this section or is removed by the appointing
+15 authority. If a member loses the requisite qualifications within the
+16 last 12 months of the member’s term, the member may serve the
+17 remainder of the member’s term. If the labor organization that
+18 submitted the name of the member appointed pursuant to
+19 subparagraph (6) of paragraph (a) of subsection 1 ceases to
+20 represent the largest number of classified state employees
+21 participating in the Program during the member’s term, the member
+22 continues to serve for the remainder of his or her unexpired term.
+23 Members are eligible for reappointment. A vacancy occurring in the
+24 membership of the Board must be filled in the same manner as the
+25 original appointment.
+26 [6. Except as otherwise provided in subsection 3 of section 7 of
+27 this act, the] The appointed members of the Board serve at the
+28 pleasure of the appointing authority.
+29 Sec. 18. NRS 287.0415 is hereby amended to read as follows:
+30 287.0415 1. A majority of the voting members of the Board
+31 constitutes a quorum for the transaction of business. A nonvoting
+32 member of the Board, including, without limitation, a member
+33 who may not vote pursuant to subsection 7 of section 6 of this act,
+34 must not be counted for purposes of determining a quorum.
+35 2. At the beginning of each calendar year, the Board shall elect
+36 one of its members to serve as the Chair. To be eligible to be elected
+37 to serve as the Chair, a member must have substantial and
+38 demonstrated experience in risk management, group insurance
+39 programs, health care administration, employee benefits
+40 programs, health economics or financing, actuarial science, state
+41 finances and budgeting, pharmacy benefit management or health
+42 law. The Governor shall designate one of the members of the Board
+43 to serve as the Vice Chair.
+44 3. The Board shall meet at least once every calendar quarter
+45 and at other times upon the call of the Chair.
+-
+*SB94*
+
+– 22 –
+1 4. The Board may meet in closed session:
+2 (a) To discuss matters relating to personnel;
+3 (b) With investment counsel to plan future investments or
+4 establish investment objectives and policies;
+5 (c) With legal counsel to receive advice upon claims or suits by
+6 or against the Program;
+7 (d) To prepare a request for a proposal or other solicitation for
+8 bids to be released by the Board for competitive bidding; or
+9 (e) As otherwise provided pursuant to chapter 241 of NRS.
+10 5. Except as otherwise provided in this subsection, if the Board
+11 causes a meeting to be transcribed by a court reporter who is
+12 certified pursuant to chapter 656 of NRS, the Board shall post a
+13 transcript of the meeting on its Internet website not later than 30
+14 days after the meeting. The Board shall post a transcript of a closed
+15 session of the Board on its Internet website when the Board
+16 determines that the matters discussed no longer require
+17 confidentiality and, if applicable, the person whose character,
+18 conduct, competence or health was discussed in the closed session
+19 has consented to the posting.
+20 6. The Board may appoint such advisory committees as it
+21 deems necessary to assist the Board in carrying out its duties
+22 pursuant to NRS 287.0402 to 287.049, inclusive.
+23 7. As used in this section, “request for a proposal” has the
+24 meaning ascribed to it in subsection 8 of NRS 333.020.
+25 Sec. 19. NRS 287.0415 is hereby amended to read as follows:
+26 287.0415 1. A majority of the voting members of the Board
+27 constitutes a quorum for the transaction of business. [A nonvoting
+28 member of the Board, including, without limitation, a member who
+29 may not vote pursuant to subsection 7 of section 6 of this act, must
+30 not be counted for purposes of determining a quorum.]
+31 2. At the beginning of each calendar year, the Board shall elect
+32 one of its members to serve as the Chair. To be eligible to be elected
+33 to serve as the Chair, a member must have substantial and
+34 demonstrated experience in risk management, group insurance
+35 programs, health care administration, employee benefits programs,
+36 health economics or financing, actuarial science, state finances and
+37 budgeting, pharmacy benefit management or health law. The
+38 Governor shall designate one of the members of the Board to serve
+39 as the Vice Chair.
+40 3. The Board shall meet at least once every calendar quarter
+41 and at other times upon the call of the Chair.
+42 4. [The Board may meet in closed session:
+43 (a) To discuss matters relating to personnel;
+44 (b) With investment counsel to plan future investments or
+45 establish investment objectives and policies;
+-
+*SB94*
+
+– 23 –
+1 (c) With legal counsel to receive advice upon claims or suits by
+2 or against the Program;
+3 (d) To prepare a request for a proposal or other solicitation for
+4 bids to be released by the Board for competitive bidding; or
+5 (e) As otherwise provided pursuant to chapter 241 of NRS.
+6 5. Except as otherwise provided in this subsection, if the Board
+7 causes a meeting to be transcribed by a court reporter who is
+8 certified pursuant to chapter 656 of NRS, the Board shall post a
+9 transcript of the meeting on its Internet website not later than 30
+10 days after the meeting.] The Board shall [post a transcript of a
+11 closed session of the Board on its Internet website when the Board
+12 determines that the matters discussed no longer require
+13 confidentiality and, if applicable, the person whose character,
+14 conduct, competence or health was discussed in the closed session
+15 has consented to the posting.
+16 6. The Board may appoint such advisory committees as it
+17 deems necessary to assist the Board] advise the Director in carrying
+18 out [its] his or her duties pursuant to NRS 287.0402 to 287.049,
+19 inclusive.
+20 [7. As used in this section, “request for a proposal” has the
+21 meaning ascribed to it in subsection 8 of NRS 333.020.]
+22 Sec. 20. NRS 287.0424 is hereby amended to read as follows:
+23 287.0424 1. The Director shall appoint an Executive Officer,
+24 subject to the approval of the Governor. The Board shall interview
+25 qualified candidates for the position of Executive Officer and make
+26 recommendations to the Director and the Governor concerning the
+27 appointment. The Executive Officer is in the unclassified service of
+28 the State and serves at the pleasure of the Governor. The [Board]
+29 Director may delegate to the Executive Officer the exercise or
+30 discharge of any power, duty or function vested in or imposed upon
+31 the [Board.] Director.
+32 2. The Executive Officer must:
+33 (a) Be a graduate of a 4-year college or university with a degree
+34 in business administration, health sciences or public administration
+35 or an equivalent degree, as determined by the Director; and
+36 (b) Possess at least 5 years’ experience in a high-level
+37 administrative or executive capacity in the field of health care
+38 administration, health insurance, management of employees’
+39 benefits or risk management, including, without limitation,
+40 responsibility for a variety of administrative functions such as
+41 overseeing contracts, the development of benefits under health
+42 insurance programs or the management and structuring of health
+43 insurance programs.
+44 3. Except as otherwise provided in NRS 284.143, the
+45 Executive Officer shall not pursue any other business or occupation
+-
+*SB94*
+
+– 24 –
+1 or perform the duties of any other office of profit during normal
+2 office hours unless on leave approved in advance. The Executive
+3 Officer shall not participate in any business enterprise or
+4 investment:
+5 (a) With any vendor or provider to the Program; or
+6 (b) In real or personal property if the Program owns or has a
+7 direct financial interest in that enterprise or property.
+8 4. The Executive Officer:
+9 (a) Serves under the supervision of the Director; and
+10 (b) Shall, as directed by the Director , [and the Board,] manage
+11 the operations of the Program and assist in developing innovative
+12 purchasing and contracting strategies for providing services under a
+13 program of insurance established pursuant to NRS 287.043.
+14 Sec. 21. NRS 287.0426 is hereby amended to read as follows:
+15 287.0426 1. The Executive Officer may, within the limits of
+16 legislative appropriations and other available money and subject to
+17 the approval of the Director, appoint such officers and employees as
+18 are necessary for the administration of the Program, who are in the
+19 unclassified service of the State and serve at the pleasure of the
+20 Executive Officer.
+21 2. The Director [of the Department of Administration] shall
+22 appoint a Quality Control Officer for the Program. The Director
+23 shall define the duties of the Quality Control Officer [with the
+24 concurrence of] in consultation with the Board. The Quality
+25 Control Officer is in the unclassified service of the State and serves
+26 at the pleasure of the Director.
+27 3. Each officer appointed pursuant to subsection 1 or 2 who is
+28 placed in charge of quality control, operations, finance or
+29 information technology must be a graduate of a 4-year college or
+30 university with a degree that is appropriate to their respective
+31 responsibilities or possess equivalent experience.
+32 4. The Executive Officer may employ such staff in the
+33 classified service of the State as are necessary for the performance
+34 of the Executive Officer’s duties, within limits of legislative
+35 appropriations or other available money.
+36 Sec. 22. NRS 287.043 is hereby amended to read as follows:
+37 287.043 1. The Board shall:
+38 (a) Establish and carry out a program to be known as the Public
+39 Employees’ Benefits Program which:
+40 (1) Must include a program relating to group life, accident or
+41 health insurance, or any combination of these; and
+42 (2) May include:
+43 (I) A plan that offers flexibility in benefits, and for which
+44 the rates must be based only on the experience of the participants in
+-
+*SB94*
+
+– 25 –
+1 the plan and not in combination with the experience of participants
+2 in any other plan offered under the Program; [or]
+3 (II) A program to reduce taxable compensation or other
+4 forms of compensation other than deferred compensation [,] ; or
+5 (III) An individual coverage health reimbursement
+6 arrangement paid by a participating public agency and established
+7 in accordance with 26 C.F.R. §§ 54.9802-4 et seq., that allows
+8 some or all participants to purchase individual health insurance
+9 coverage through the Silver State Health Insurance Exchange and
+10 receive reimbursements that may be excluded from gross income
+11 under federal law for premiums or contributions and other
+12 medical expenses,
+13  for the benefit of all state officers and employees and other
+14 persons who participate in the Program.
+15 (b) Ensure that the Program is funded on an actuarially sound
+16 basis and operated in accordance with sound insurance and business
+17 practices. To perform that duty, the Board may use actuarial
+18 services or other appropriate services and resources provided by the
+19 Authority or any contractor of the Authority [.] if such use is
+20 approved by the Director. Any contract for the provision of
+21 actuarial services to the Board must be entered into and managed
+22 by the Director.
+23 (c) Within the limits of available resources, maximize the
+24 benefits available to participants in the Program and the ability of
+25 such participants to access available benefits to promote the
+26 recruitment and retention of state employees, including, without
+27 limitation, by establishing programs to ensure the provision of high
+28 quality customer service to assist participants in navigating the
+29 benefits available under the Program.
+30 2. In establishing and carrying out the Program, the Board
+31 shall:
+32 (a) For the purpose of establishing actuarial data to determine
+33 rates and coverage for active and retired state officers and
+34 employees and their dependents, commingle the claims experience
+35 of such active and retired officers and employees and their
+36 dependents for whom the Program provides primary health
+37 insurance coverage into a single risk pool.
+38 (b) Except as otherwise provided in this paragraph, negotiate
+39 and contract pursuant to paragraph (a) of subsection 1 of NRS
+40 287.025 with the governing body of any county, school district,
+41 municipal corporation, political subdivision, public corporation or
+42 other local governmental agency of the State of Nevada that wishes
+43 to obtain exclusive group insurance for all of its active and retired
+44 officers and employees and their dependents, except as otherwise
+45 provided in sub-subparagraph (III) of subparagraph (2) of
+-
+*SB94*
+
+– 26 –
+1 paragraph (h), by participation in the Program. The Board shall
+2 establish separate rates and coverage for active and retired officers
+3 and employees of those local governmental agencies and their
+4 dependents based on actuarial reports that commingle the claims
+5 experience of such active and retired officers and employees and
+6 their dependents for whom the Program provides primary health
+7 insurance coverage into a single risk pool.
+8 (c) Except as otherwise provided in paragraph (d), provide
+9 public notice in writing of any proposed changes in rates or
+10 coverage to each participating public agency that may be affected by
+11 the changes. Notice must be provided at least 30 days before the
+12 effective date of the changes.
+13 (d) If a proposed change is a change in the premium or
+14 contribution charged for, or coverage of, health insurance, provide
+15 written notice of the proposed change to all participants in the
+16 Program. The notice must be provided at least 30 days before the
+17 date on which a participant in the Program is required to select or
+18 change the participant’s policy of health insurance.
+19 (e) Purchase policies of life, accident or health insurance, or any
+20 combination of these, or, if applicable, a program to reduce the
+21 amount of taxable compensation pursuant to 26 U.S.C. § 125, from
+22 any company qualified to do business in this State or provide similar
+23 coverage through a plan of self-insurance established pursuant to
+24 NRS 287.0433 for the benefit of all eligible participants in the
+25 Program.
+26 (f) Except as otherwise provided in this title, develop and
+27 establish other employee benefits as necessary.
+28 (g) Investigate and approve or disapprove any contract proposed
+29 pursuant to NRS 287.0479.
+30 (h) Adopt such regulations and perform such other duties as are
+31 necessary to carry out the provisions of NRS 287.010 to 287.245,
+32 inclusive, including, without limitation, the establishment of:
+33 (1) Fees for applications for participation in the Program and
+34 for the late payment of premiums or contributions;
+35 (2) Conditions for entry and reentry into and exit from the
+36 Program by local governmental agencies pursuant to paragraph (a)
+37 of subsection 1 of NRS 287.025, which:
+38 (I) Must include a minimum period of 4 years of
+39 participation for entry into the Program;
+40 (II) Must include a requirement that participation of any
+41 retired officers and employees of the local governmental agency
+42 whose last continuous period of enrollment with the Program began
+43 after November 30, 2008, terminates upon termination of the local
+44 governmental agency’s contract with the Program; and
+-
+*SB94*
+
+– 27 –
+1 (III) May allow for the exclusion of active and retired
+2 officers and employees of the local governmental agency who are
+3 eligible for health coverage from a health and welfare plan or trust
+4 that arose out of collective bargaining under chapter 288 of NRS or
+5 a trust established pursuant to 29 U.S.C. § 186;
+6 (3) Procedures by which a group of participants in the
+7 Program may leave the Program pursuant to NRS 287.0479 and
+8 conditions and procedures for reentry into the Program by those
+9 participants;
+10 (4) Specific procedures for the determination of contested
+11 claims;
+12 (5) Procedures for review and notification of the termination
+13 of coverage of persons pursuant to paragraph (b) of subsection 4 of
+14 NRS 287.023; and
+15 (6) Procedures for the payments that are required to be made
+16 pursuant to paragraph (b) of subsection 4 of NRS 287.023.
+17 3. [The] To establish and carry out the Program, the Board
+18 may use [any] :
+19 (a) Any services provided to state agencies [and may use the] ;
+20 (b) The services of the Authority for procurement in accordance
+21 with NRS 232.49925 [or the] ;
+22 (c) Any provider network developed by, or third party
+23 administrator of, the Authority;
+24 (d) A contractor or vendor of the Authority; or
+25 (e) The services of the Purchasing Division of the Department
+26 of Administration . [to establish and carry out the Program.]
+27 4. The Board may engage the services of an attorney who
+28 specializes in health plans and health care law as necessary to assist
+29 in carrying out the Program.
+30 5. The Board may not award a contract to or enter into any
+31 other agreement with an entity in which a member of the Board:
+32 (a) Holds an ownership interest, including, without limitation,
+33 a membership interest or shares of stock, of more than 5 percent;
+34 or
+35 (b) Serves in an executive capacity.
+36 6. The Board may make recommendations to the Legislature
+37 concerning legislation that it deems necessary and appropriate
+38 regarding the Program.
+39 [6.] 7. A participating public agency is not liable for any
+40 obligation of the Program other than indemnification of the Board
+41 and its employees against liability relating to the administration of
+42 the Program, subject to the limitations specified in NRS 41.0349.
+43 [7.] 8. As used in this section, “employee benefits” includes
+44 any form of compensation provided to a public employee except
+45 federal benefits, wages earned, legal holidays, deferred
+-
+*SB94*
+
+– 28 –
+1 compensation and benefits available pursuant to chapter 286 of
+2 NRS.
+3 Sec. 23. NRS 287.043 is hereby amended to read as follows:
+4 287.043 1. The [Board] Director shall:
+5 (a) Establish and carry out a program to be known as the Public
+6 Employees’ Benefits Program which:
+7 (1) Must include a program relating to group life, accident or
+8 health insurance, or any combination of these; and
+9 (2) May include:
+10 (I) A plan that offers flexibility in benefits, and for which
+11 the rates must be based only on the experience of the participants in
+12 the plan and not in combination with the experience of participants
+13 in any other plan offered under the Program;
+14 (II) A program to reduce taxable compensation or other
+15 forms of compensation other than deferred compensation; or
+16 (III) An individual coverage health reimbursement
+17 arrangement paid by a participating public agency and established in
+18 accordance with 26 C.F.R. §§ 54.9802-4 et seq., that allows some or
+19 all participants to purchase individual health insurance coverage
+20 through the Silver State Health Insurance Exchange and receive
+21 reimbursements that may be excluded from gross income under
+22 federal law for premiums or contributions and other medical
+23 expenses,
+24  for the benefit of all state officers and employees and other
+25 persons who participate in the Program.
+26 (b) Ensure that the Program is funded on an actuarially sound
+27 basis and operated in accordance with sound insurance and business
+28 practices. To perform that duty, the [Board] Director may use
+29 actuarial services or other appropriate services and resources
+30 provided by the Authority or any contractor of the Authority . [if
+31 such use is approved by the Director. Any contract for the provision
+32 of actuarial services to the Board must be entered into and managed
+33 by the Director.]
+34 (c) Within the limits of available resources, maximize the
+35 benefits available to participants in the Program and the ability of
+36 such participants to access available benefits to promote the
+37 recruitment and retention of state employees, including, without
+38 limitation, by establishing programs to ensure the provision of high
+39 quality customer service to assist participants in navigating the
+40 benefits available under the Program.
+41 2. In establishing and carrying out the Program, the [Board]
+42 Director shall:
+43 (a) For the purpose of establishing actuarial data to determine
+44 rates and coverage for active and retired state officers and
+45 employees and their dependents, commingle the claims experience
+-
+*SB94*
+
+– 29 –
+1 of such active and retired officers and employees and their
+2 dependents for whom the Program provides primary health
+3 insurance coverage into a single risk pool.
+4 (b) Except as otherwise provided in this paragraph, negotiate
+5 and contract pursuant to paragraph (a) of subsection 1 of NRS
+6 287.025 with the governing body of any county, school district,
+7 municipal corporation, political subdivision, public corporation or
+8 other local governmental agency of the State of Nevada that wishes
+9 to obtain exclusive group insurance for all of its active and retired
+10 officers and employees and their dependents, except as otherwise
+11 provided in sub-subparagraph (III) of subparagraph (2) of paragraph
+12 (h), by participation in the Program. The [Board] Director shall
+13 establish separate rates and coverage for active and retired officers
+14 and employees of those local governmental agencies and their
+15 dependents based on actuarial reports that commingle the claims
+16 experience of such active and retired officers and employees and
+17 their dependents for whom the Program provides primary health
+18 insurance coverage into a single risk pool.
+19 (c) Except as otherwise provided in paragraph (d), provide
+20 public notice in writing of any proposed changes in rates or
+21 coverage to each participating public agency that may be affected by
+22 the changes. Notice must be provided at least 30 days before the
+23 effective date of the changes.
+24 (d) If a proposed change is a change in the premium or
+25 contribution charged for, or coverage of, health insurance, provide
+26 written notice of the proposed change to all participants in the
+27 Program. The notice must be provided at least 30 days before the
+28 date on which a participant in the Program is required to select or
+29 change the participant’s policy of health insurance.
+30 (e) Purchase policies of life, accident or health insurance, or any
+31 combination of these, or, if applicable, a program to reduce the
+32 amount of taxable compensation pursuant to 26 U.S.C. § 125, from
+33 any company qualified to do business in this State or provide similar
+34 coverage through a plan of self-insurance established pursuant to
+35 NRS 287.0433 for the benefit of all eligible participants in the
+36 Program.
+37 (f) Except as otherwise provided in this title, develop and
+38 establish other employee benefits as necessary.
+39 (g) Investigate and approve or disapprove any contract proposed
+40 pursuant to NRS 287.0479.
+41 (h) Adopt such regulations and perform such other duties as are
+42 necessary to carry out the provisions of NRS 287.010 to 287.245,
+43 inclusive, including, without limitation, the establishment of:
+44 (1) Fees for applications for participation in the Program and
+45 for the late payment of premiums or contributions;
+-
+*SB94*
+
+– 30 –
+1 (2) Conditions for entry and reentry into and exit from the
+2 Program by local governmental agencies pursuant to paragraph (a)
+3 of subsection 1 of NRS 287.025, which:
+4 (I) Must include a minimum period of 4 years of
+5 participation for entry into the Program;
+6 (II) Must include a requirement that participation of any
+7 retired officers and employees of the local governmental agency
+8 whose last continuous period of enrollment with the Program began
+9 after November 30, 2008, terminates upon termination of the local
+10 governmental agency’s contract with the Program; and
+11 (III) May allow for the exclusion of active and retired
+12 officers and employees of the local governmental agency who are
+13 eligible for health coverage from a health and welfare plan or trust
+14 that arose out of collective bargaining under chapter 288 of NRS or
+15 a trust established pursuant to 29 U.S.C. § 186;
+16 (3) Procedures by which a group of participants in the
+17 Program may leave the Program pursuant to NRS 287.0479 and
+18 conditions and procedures for reentry into the Program by those
+19 participants;
+20 (4) Specific procedures for the determination of contested
+21 claims;
+22 (5) Procedures for review and notification of the termination
+23 of coverage of persons pursuant to paragraph (b) of subsection 4 of
+24 NRS 287.023; and
+25 (6) Procedures for the payments that are required to be made
+26 pursuant to paragraph (b) of subsection 4 of NRS 287.023.
+27 3. To establish and carry out the Program, the [Board] Director
+28 may use:
+29 (a) Any services provided to state agencies;
+30 (b) The services of the Authority for procurement in accordance
+31 with NRS 232.49925;
+32 (c) Any provider network developed by, or third party
+33 administrator of, the Authority;
+34 (d) A contractor or vendor of the Authority; or
+35 (e) The services of the Purchasing Division of the Department of
+36 Administration.
+37 4. The [Board] Director may engage the services of an attorney
+38 who specializes in health plans and health care law as necessary to
+39 assist in carrying out the Program.
+40 5. [The Board may not award a contract to or enter into any
+41 other agreement with an entity in which a member of the Board:
+42 (a) Holds an ownership interest, including, without limitation, a
+43 membership interest or shares of stock, of more than 5 percent; or
+44 (b) Serves in an executive capacity.
+-
+*SB94*
+
+– 31 –
+1 6.] The [Board] Director may make recommendations to the
+2 Legislature concerning legislation that [it] the Director deems
+3 necessary and appropriate regarding the Program.
+4 [7.] 6. A participating public agency is not liable for any
+5 obligation of the Program other than indemnification of the
+6 Director, the Board and its employees against liability relating to
+7 the administration of the Program, subject to the limitations
+8 specified in NRS 41.0349.
+9 [8.] 7. As used in this section, “employee benefits” includes
+10 any form of compensation provided to a public employee except
+11 federal benefits, wages earned, legal holidays, deferred
+12 compensation and benefits available pursuant to chapter 286 of
+13 NRS.
+14 Sec. 24. NRS 287.0433 is hereby amended to read as follows:
+15 287.0433 1. The [Board] Director may establish a plan of
+16 life, accident or health insurance and provide for the payment of
+17 contributions into the Program Fund, a schedule of benefits and the
+18 disbursement of benefits from the Program Fund. The [Board]
+19 Director may reinsure any risk or any part of such a risk.
+20 2. If the [Board] Director provides coverage of prescription
+21 drugs pursuant to this section, the [Board] Director or any entity
+22 with which the [Board] Director enters into a contract to provide
+23 such coverage may use the list of preferred prescription drugs
+24 developed by the Authority pursuant to subsection 1 of NRS
+25 422.4025 as its formulary and obtain prescription drugs through the
+26 purchasing agreements negotiated by the Authority pursuant to that
+27 section . [by notifying the Authority in the form prescribed by the
+28 Authority.]
+29 Sec. 25. NRS 287.04335 is hereby amended to read as
+30 follows:
+31 287.04335 If the [Board] Director provides health insurance
+32 through a plan of self-insurance, [it] the Director shall comply with
+33 the provisions of NRS 439.581 to 439.597, inclusive, 686A.297 to
+34 686A.2983, inclusive, 687B.351, 687B.352, 687B.409, 687B.692,
+35 687B.723, 687B.725, 687B.805, 689B.0353, 695C.1723, 695G.150
+36 to 695G.162, inclusive, 695G.1635, 695G.164, 695G.1645,
+37 695G.1665, 695G.167, 695G.1675, 695G.170 to 695G.1712,
+38 inclusive, 695G.1714 to 695G.174, inclusive, 695G.176,
+39 695G.1765, 695G.177, 695G.200, 695G.210, 695G.220, 695G.241
+40 to 695G.310, inclusive, 695G.405 and 695G.415, in the same
+41 manner as an insurer that is licensed pursuant to title 57 of NRS is
+42 required to comply with those provisions.
+-
+*SB94*
+
+– 32 –
+1 Sec. 26. NRS 287.04337 is hereby amended to read as
+2 follows:
+3 287.04337 1. If the [Board] Director provides health
+4 insurance through a plan of self-insurance, [it] the Director shall
+5 provide coverage for benefits payable for expenses incurred for a
+6 mammogram every 2 years, or annually if ordered by a provider of
+7 health care, for women 40 years of age or older.
+8 2. If the [Board] Director provides health insurance through a
+9 plan of self-insurance, [it] the Director must ensure that the benefits
+10 required by subsection 1 are made available to an insured through a
+11 provider of health care who participates in the network plan of the
+12 [Board.] Director.
+13 3. Except as otherwise provided in subsection 5, if the [Board]
+14 Director provides health insurance through a plan of self-insurance,
+15 [it] the Director shall not:
+16 (a) Except as otherwise provided in subsection 6, require an
+17 insured to pay a higher deductible, any copayment or coinsurance
+18 or require a longer waiting period or other condition to obtain
+19 any benefit provided in the plan of self-insurance pursuant to
+20 subsection 1;
+21 (b) Refuse to issue a plan of self-insurance or cancel a plan of
+22 self-insurance solely because the person applying for or covered by
+23 the plan uses or may use any such benefit;
+24 (c) Offer or pay any type of material inducement or financial
+25 incentive to an insured to discourage the insured from obtaining any
+26 such benefit;
+27 (d) Penalize a provider of health care who provides any such
+28 benefit to an insured, including, without limitation, reducing the
+29 reimbursement of the provider of health care;
+30 (e) Offer or pay any type of material inducement, bonus or other
+31 financial incentive to a provider of health care to deny, reduce,
+32 withhold, limit or delay access to any such benefit to an insured; or
+33 (f) Impose any other restrictions or delays on the access of an
+34 insured to any such benefit.
+35 4. A plan of self-insurance described in subsection 1 which is
+36 delivered, issued for delivery or renewed on or after January 1,
+37 2024, has the legal effect of including the coverage required by
+38 subsection 1, and any provision of the policy or the renewal which is
+39 in conflict with this section is void.
+40 5. Except as otherwise provided in this section and federal law,
+41 if the [Board] Director provides health insurance through a plan of
+42 self-insurance, the [Board] Director may use medical management
+43 techniques, including, without limitation, any available clinical
+44 evidence, to determine the frequency of or treatment relating to any
+-
+*SB94*
+
+– 33 –
+1 benefit required by this section or the type of provider of health care
+2 to use for such treatment.
+3 6. If the application of paragraph (a) of subsection 3 would
+4 result in the ineligibility of a health savings account of an insured
+5 pursuant to 26 U.S.C. § 223, the prohibitions of paragraph (a) of
+6 subsection 3 shall apply only for a qualified plan of self-insurance
+7 with respect to the deductible of such a plan of self-insurance after
+8 the insured has satisfied the minimum deductible pursuant to 26
+9 U.S.C. § 223, except with respect to items or services that constitute
+10 preventive care pursuant to 26 U.S.C. § 223(c)(2)(C), in which case
+11 the prohibitions of paragraph (a) of subsection 3 shall apply
+12 regardless of whether the minimum deductible under 26 U.S.C. §
+13 223 has been satisfied.
+14 7. As used in this section:
+15 (a) “Medical management technique” means a practice which is
+16 used to control the cost or utilization of health care services or
+17 prescription drug use. The term includes, without limitation, the use
+18 of step therapy, prior authorization or categorizing drugs and
+19 devices based on cost, type or method of administration.
+20 (b) “Network plan” means a plan of self-insurance provided by
+21 the [Board] Director under which the financing and delivery of
+22 medical care, including items and services paid for as medical care,
+23 are provided, in whole or in part, through a defined set of providers
+24 under contract with the [Board.] Director. The term does not include
+25 an arrangement for the financing of premiums.
+26 (c) “Provider of health care” has the meaning ascribed to it in
+27 NRS 629.031.
+28 (d) “Qualified plan of self-insurance” means a plan of self-
+29 insurance that has a high deductible and is in compliance with 26
+30 U.S.C. § 223 for the purposes of establishing a health savings
+31 account.
+32 Sec. 27. NRS 287.0434 is hereby amended to read as follows:
+33 287.0434 The Board may:
+34 1. Use its assets only to pay the expenses of health care for [its
+35 members] participants in the Program and covered dependents, to
+36 pay its employees’ salaries and to pay administrative and other
+37 expenses.
+38 2. Enter into contracts relating to the administration of the
+39 Program, including, without limitation, contracts with licensed
+40 administrators and qualified actuaries. Each such contract with a
+41 licensed administrator:
+42 (a) Must be submitted to the Commissioner of Insurance not less
+43 than 30 days before the date on which the contract is to become
+44 effective for approval as to the licensing and fiscal status of the
+45 licensed administrator and status of any legal or administrative
+-
+*SB94*
+
+– 34 –
+1 actions in this State against the licensed administrator that may
+2 impair his or her ability to provide the services in the contract.
+3 (b) Does not become effective unless approved by the
+4 Commissioner.
+5 (c) Shall be deemed to be approved if not disapproved by the
+6 Commissioner within 30 days after its submission.
+7 3. Enter into contracts with physicians, surgeons, hospitals,
+8 health maintenance organizations and rehabilitative facilities for
+9 medical, surgical and rehabilitative care and the evaluation,
+10 treatment and nursing care of members and covered dependents.
+11 The Board shall not enter into a contract pursuant to this subsection
+12 unless:
+13 (a) Provision is made by the Board to offer all the services
+14 specified in the request for proposals, either by a health maintenance
+15 organization or through separate action of the Board.
+16 (b) The rates set forth in the contract are based on:
+17 (1) For active and retired state officers and employees and
+18 their dependents, the commingled claims experience of such active
+19 and retired officers and employees and their dependents for whom
+20 the Program provides primary health insurance coverage in a single
+21 risk pool; and
+22 (2) For active and retired officers and employees of public
+23 agencies enumerated in NRS 287.010 that contract with the Program
+24 to obtain group insurance by participation in the Program and their
+25 dependents, the commingled claims experience of such active and
+26 retired officers and employees and their dependents for whom the
+27 Program provides primary health insurance coverage in a single risk
+28 pool.
+29 (c) For a contract with a physician, surgeon, hospital or
+30 rehabilitative facility, the physician, surgeon, hospital or
+31 rehabilitative facility has also complied with the requirements of
+32 NRS 695K.230.
+33 4. Enter into contracts for the services of other experts and
+34 specialists as required by the Program.
+35 5. Charge and collect from an insurer, health maintenance
+36 organization, organization for dental care or nonprofit medical
+37 service corporation, a fee for the actual expenses incurred by the
+38 Board or a participating public agency in administering a plan of
+39 insurance offered by that insurer, organization or corporation.
+40 6. Charge and collect the amount due from local governments
+41 pursuant to paragraph (b) of subsection 4 of NRS 287.023. If the
+42 payment of a local government pursuant to that provision is
+43 delinquent by more than 90 days, the Board shall notify the
+44 Executive Director of the Department of Taxation pursuant to
+45 NRS 354.671.
+-
+*SB94*
+
+– 35 –
+1 Sec. 28. NRS 287.0434 is hereby amended to read as follows:
+2 287.0434 The [Board] Director may:
+3 1. Use [its] the assets of the Program only to pay the expenses
+4 of health care for participants in the Program and covered
+5 dependents, to pay [its employees’] salaries of the employees of the
+6 Program and to pay administrative and other expenses [.] of the
+7 Program.
+8 2. Enter into contracts relating to the administration of the
+9 Program, including, without limitation, contracts with licensed
+10 administrators and qualified actuaries. Each such contract with a
+11 licensed administrator:
+12 (a) Must be submitted to the Commissioner of Insurance not less
+13 than 30 days before the date on which the contract is to become
+14 effective for approval as to the licensing and fiscal status of the
+15 licensed administrator and status of any legal or administrative
+16 actions in this State against the licensed administrator that may
+17 impair his or her ability to provide the services in the contract.
+18 (b) Does not become effective unless approved by the
+19 Commissioner.
+20 (c) Shall be deemed to be approved if not disapproved by the
+21 Commissioner within 30 days after its submission.
+22 3. Enter into contracts with physicians, surgeons, hospitals,
+23 health maintenance organizations and rehabilitative facilities for
+24 medical, surgical and rehabilitative care and the evaluation,
+25 treatment and nursing care of members and covered dependents.
+26 The [Board] Director shall not enter into a contract pursuant to this
+27 subsection unless:
+28 (a) Provision is made by the [Board] Director to offer all the
+29 services specified in the request for proposals, either by a health
+30 maintenance organization or through separate action of the [Board.]
+31 Director.
+32 (b) The rates set forth in the contract are based on:
+33 (1) For active and retired state officers and employees and
+34 their dependents, the commingled claims experience of such active
+35 and retired officers and employees and their dependents for whom
+36 the Program provides primary health insurance coverage in a single
+37 risk pool; and
+38 (2) For active and retired officers and employees of public
+39 agencies enumerated in NRS 287.010 that contract with the Program
+40 to obtain group insurance by participation in the Program and their
+41 dependents, the commingled claims experience of such active and
+42 retired officers and employees and their dependents for whom the
+43 Program provides primary health insurance coverage in a single risk
+44 pool.
+-
+*SB94*
+
+– 36 –
+1 (c) For a contract with a physician, surgeon, hospital or
+2 rehabilitative facility, the physician, surgeon, hospital or
+3 rehabilitative facility has also complied with the requirements of
+4 NRS 695K.230.
+5 4. Enter into contracts for the services of other experts and
+6 specialists as required by the Program.
+7 5. Charge and collect from an insurer, health maintenance
+8 organization, organization for dental care or nonprofit medical
+9 service corporation, a fee for the actual expenses incurred by the
+10 [Board] Director or a participating public agency in administering a
+11 plan of insurance offered by that insurer, organization or
+12 corporation.
+13 6. Charge and collect the amount due from local governments
+14 pursuant to paragraph (b) of subsection 4 of NRS 287.023. If the
+15 payment of a local government pursuant to that provision is
+16 delinquent by more than 90 days, the [Board] Director shall notify
+17 the Executive Director of the Department of Taxation pursuant to
+18 NRS 354.671.
+19 Sec. 29. NRS 287.04345 is hereby amended to read as
+20 follows:
+21 287.04345 1. Except when using the procurement services of
+22 the Authority pursuant to subsection 3 of NRS 287.043 or
+23 conducting procurement under the provisions of NRS 232.49925,
+24 the Program is subject to the provisions of chapter 333 of NRS.
+25 2. The [Board] Director shall act as the chief of the using
+26 agency for the purposes of NRS 333.335 and may conduct
+27 procurement under the provisions of NRS 232.49925. The [Board]
+28 Director may delegate to the Executive Officer any or all of the
+29 duties of a purchasing officer, as defined in NRS 333.020, or any
+30 similar duties under NRS 232.49925 and the regulations adopted
+31 pursuant thereto. Such delegable duties may include, without
+32 limitation, assisting a committee to evaluate proposals for a contract
+33 for the Program established pursuant to NRS 232.49925 or 333.335,
+34 as applicable, in evaluating proposals.
+35 3. If a committee to evaluate proposals for a contract for the
+36 Program is established pursuant to NRS 232.49925 or 333.335, at
+37 least one member of the Board may be appointed to the evaluation
+38 committee. If one or more members of the Board are appointed to an
+39 evaluation committee:
+40 (a) No action or deliberation regarding any business of the
+41 Board other than the confidential review of the proposals pursuant
+42 to NRS 232.49925 or 333.335, as applicable, may be taken or
+43 conducted by the evaluation committee.
+44 (b) Except as otherwise provided in paragraph (a), a meeting of
+45 the evaluation committee is not subject to chapter 241 of NRS.
+-
+*SB94*
+
+– 37 –
+1 [4. The Board shall review the results of any evaluation of
+2 proposals for a contract for the Program pursuant to NRS 232.49925
+3 or 333.335, as applicable, in a closed meeting.
+4 5. The Board shall take the following actions only in an open
+5 meeting:
+6 (a) Award the contract pursuant to NRS 232.49925 or 333.335,
+7 as applicable;
+8 (b) Cancel the request for proposals; or
+9 (c) Modify and reissue the request for proposals.]
+10 Sec. 30. NRS 287.04347 is hereby amended to read as
+11 follows:
+12 287.04347 1. To the extent that money and resources are
+13 available for this purpose, on or before August 31 of each even-
+14 numbered year, the [Board] Director shall:
+15 (a) Compile a report concerning the cost for a retired state
+16 employee to obtain coverage through the Program under Medicare
+17 that is actuarially comparable to the coverage provided through the
+18 Program but not under Medicare; and
+19 (b) Submit the report to the Director of the Legislative Counsel
+20 Bureau for transmittal to the Interim Finance Committee.
+21 2. The report compiled pursuant to subsection 1 must consider,
+22 without limitation:
+23 (a) The cost of the lowest premium charged in this State for
+24 coverage pursuant to Medicare Part B, 42 U.S.C. §§ 1395j et seq.;
+25 (b) The average cost in this State to obtain a Medicare
+26 supplemental policy that provides comparable benefits to those
+27 provided under the applicable plan of health insurance offered under
+28 the Program;
+29 (c) The average cost in this State to obtain coverage of
+30 prescription drugs under Medicare Part D, 42 U.S.C. §§ 1395w-101
+31 et seq.; and
+32 (d) The average cost in this State to obtain dental and vision
+33 coverage, other than limited coverage, through a Medicare
+34 Advantage Plan under Medicare Part C, 42 U.S.C. §§ 1395w-21 et
+35 seq.
+36 3. The [Board] Director may utilize the resources of the
+37 Authority, including, without limitation, the Office of Data
+38 Analytics of the Authority and persons and entities with which the
+39 Authority has contracted, to prepare the report required by this
+40 section.
+41 Sec. 31. NRS 287.0435 is hereby amended to read as follows:
+42 287.0435 1. Except as otherwise provided in subsection 4 of
+43 NRS 287.04362 and subsection 7 of NRS 287.044, all money
+44 received for the Program, including, without limitation, money
+45 transferred from the Active Employee Group Insurance Subsidy
+-
+*SB94*
+
+– 38 –
+1 Account established in NRS 287.044, must be deposited in the State
+2 Treasury for credit to the Fund for the Public Employees’ Benefits
+3 Program which is hereby created as a trust fund. The Program Fund
+4 must be accounted for as an internal service fund. Payments into and
+5 disbursements from the Program Fund must be so arranged as to
+6 keep the Program Fund solvent at all times.
+7 2. The money in the Program Fund must be invested as other
+8 money of the State is invested and any income from investments
+9 paid into the Program Fund for the benefit of the Program Fund.
+10 3. Disbursements from the Program Fund must be made as any
+11 other claims against the State are paid and may only be made for the
+12 benefit of the participants in the Program.
+13 4. The State Treasurer may charge a reasonable fee for the
+14 State Treasurer’s services in administering the Program Fund, but
+15 the State, the State General Fund and the State Treasurer are not
+16 liable to the Program Fund for any loss sustained by the Program
+17 Fund as a result of any investment made on behalf of the Program
+18 Fund or any loss sustained in the operation of the Program.
+19 5. The [Board] Director shall deposit any disbursement
+20 received from the Program Fund into an interest-bearing checking
+21 account in a bank or credit union qualified to receive deposits of
+22 public money. Claims that have been submitted to the Program and
+23 approved must be paid from the account, and any refund of such a
+24 claim must be deposited into the account.
+25 Sec. 32. NRS 287.04362 is hereby amended to read as
+26 follows:
+27 287.04362 1. The money in the Retirees’ Fund must not be
+28 used or appropriated for any purpose incompatible with the policies
+29 of the Program, as expressed in NRS 287.0402 to 287.049,
+30 inclusive.
+31 2. The Retirees’ Fund must be invested and administered to
+32 ensure the highest return consistent with safety in accordance with
+33 accepted investment practices and the laws of this State which may
+34 include, without limitation, investment in the Retirement Benefits
+35 Investment Fund established pursuant to NRS 355.220.
+36 3. The [Board] Director has the exclusive control of the
+37 administration and investment of the Retirees’ Fund.
+38 4. The following money must be deposited in the Retirees’
+39 Fund:
+40 (a) All money appropriated by the Legislature to the Retirees’
+41 Fund;
+42 (b) All money provided for the purpose of offsetting the portion
+43 of the costs of the health and welfare benefits for current and future
+44 state retirees pursuant to NRS 287.046;
+-
+*SB94*
+
+– 39 –
+1 (c) All money accruing to the Retirees’ Fund from all other
+2 sources; and
+3 (d) Any other money provided to the Program for the payment
+4 of other health and welfare benefits for current and future state
+5 retirees pursuant to NRS 287.046.
+6 5. The interest and income earned on the money in the
+7 Retirees’ Fund, after deducting any applicable charges, must be
+8 credited to the Retirees’ Fund.
+9 6. Any money remaining in the Retirees’ Fund at the end of a
+10 fiscal year does not revert to the State General Fund, and the balance
+11 in the Retirees’ Fund must be carried forward.
+12 Sec. 33. NRS 287.04364 is hereby amended to read as
+13 follows:
+14 287.04364 1. The money in the Retirees’ Fund must be
+15 expended by the [Board] Director for the purpose of:
+16 (a) Offsetting a portion of the costs of the health and welfare
+17 benefits for current and future state retirees pursuant to NRS
+18 287.046; and
+19 (b) Paying such other expenses as by law may be paid from the
+20 Retirees’ Fund.
+21 2. Money designated for the purposes set forth in subsection 1
+22 must be withdrawn from the Retirees’ Fund and deposited in the
+23 Program Fund as necessary.
+24 3. The money in the Retirees’ Fund belongs to the officers,
+25 employees and retirees of this State in aggregate and is to be held in
+26 trust by the [Board.] Director. Neither the State nor the governing
+27 body of any county, school district, municipal corporation, political
+28 subdivision, public corporation or other local governmental agency
+29 of the State, nor any single officer, employee or retiree of any such
+30 entity has any right to the money in the Retirees’ Fund.
+31 Sec. 34. NRS 287.0439 is hereby amended to read as follows:
+32 287.0439 1. A participating public agency shall furnish to the
+33 [Board:] Program:
+34 (a) Written notice regarding a change in the status of an
+35 employee of the participating public agency or a dependent of such
+36 an employee that affects the eligibility of the employee or dependent
+37 to participate in the Program. Such notice must be provided to the
+38 Program, on a form prescribed by the Program, within 15 calendar
+39 days after the participating public agency is notified or otherwise
+40 becomes aware of the change in status.
+41 (b) Upon request, any other information necessary to carry out
+42 the provisions of this chapter.
+43 2. [Members of the Board] The Director and [its] the
+44 employees or agents of the Program may examine under oath any
+-
+*SB94*
+
+– 40 –
+1 officer, agent or employee of a participating public agency
+2 concerning the information required pursuant to this section.
+3 3. The books, records and payrolls of a participating public
+4 agency must be available for inspection by [members of the Board]
+5 the Director and [its] the employees and agents of the Program to
+6 obtain any information necessary for the administration of the
+7 Program, including, without limitation, the accuracy of the payroll
+8 and identity of employees.
+9 4. A participating public agency shall reimburse the Program
+10 for any premium or contribution that was not paid to the Program as
+11 a result of the failure of the participating public agency to furnish
+12 the notice required pursuant to paragraph (a) of subsection 1. The
+13 participating public agency shall not require any employee or the
+14 employee’s dependent to reimburse the participating public agency
+15 for the amount of any premium or contribution for which the
+16 participating public agency is liable to the Program pursuant to this
+17 subsection.
+18 Sec. 35. NRS 287.044 is hereby amended to read as follows:
+19 287.044 1. Except as otherwise provided in subsection 2,
+20 each participating state agency shall pay to the Program an amount
+21 specified by law for every state officer or employee who is
+22 employed by a participating public agency on a permanent and full-
+23 time basis and elects to participate in the Program.
+24 2. A member of the Senate or Assembly who elects to
+25 participate in the Program shall pay the entire premium or
+26 contribution for the member’s insurance.
+27 3. State officers and employees who elect to participate in the
+28 Program must authorize deductions from their compensation for the
+29 payment of premiums or contributions for the Program. Any
+30 deduction from the compensation of a state officer or employee for
+31 the payment of such a premium or contribution must be based on the
+32 actual amount of the premium or contribution after deducting any
+33 amount allocated by the [Board] Director pursuant to subsection 6.
+34 4. If a state officer or employee chooses to cover any
+35 dependents, whenever this option is made available by the [Board,]
+36 Director, except as otherwise provided in NRS 287.021 and
+37 287.0477, the state officer or employee must pay the difference
+38 between the amount of the premium or contribution for the coverage
+39 for the state officer or employee and such dependents and any
+40 amount allocated by the [Board] Director pursuant to subsection 6.
+41 5. A participating state agency shall not pay any part of those
+42 premiums or contributions if the group life insurance or group
+43 accident or health insurance is not approved by the [Board.]
+44 Director.
+-
+*SB94*
+
+– 41 –
+1 6. The [Board] Director may allocate the money paid to the
+2 Program pursuant to subsection 1 between the cost of premiums and
+3 contributions for group insurance for each state officer or employee,
+4 except a member of the Senate or Assembly, and the dependents of
+5 each state officer or employee.
+6 7. Any amounts paid to the Program pursuant to subsection 1
+7 must be deposited in the Active Employee Group Insurance Subsidy
+8 Account, which is hereby established within the Agency Fund for
+9 the Payroll of the State created by NRS 227.130. Money in the
+10 Account must be used solely for the purposes of subsections 1 and
+11 6. The interest and income earned on the money in the Account,
+12 after deducting any applicable charges, must be credited to the
+13 Account.
+14 Sec. 36. NRS 287.045 is hereby amended to read as follows:
+15 287.045 1. Except as otherwise provided in this section,
+16 every state officer or employee who is employed in a full-time
+17 position is eligible to participate in the Program on:
+18 (a) The first day of full-time employment of the state officer or
+19 employee, if that date is the first day of the month; or
+20 (b) The first day of the month immediately following the first
+21 day of full-time employment of the state officer or employee.
+22 2. Professional employees of the Nevada System of Higher
+23 Education who have annual employment contracts are eligible to
+24 participate in the Program on:
+25 (a) The effective dates of their respective employment contracts,
+26 if those dates are on the first day of a month; or
+27 (b) The first day of the month immediately following the
+28 effective dates of their respective employment contracts, if those
+29 dates are not on the first day of a month.
+30 3. Every officer or employee who is employed by a
+31 participating local governmental agency on a permanent and full-
+32 time basis on the date on which the participating local governmental
+33 agency enters into an agreement to participate in the Program
+34 pursuant to paragraph (a) of subsection 1 of NRS 287.025, and
+35 every officer or employee who commences employment with that
+36 participating local governmental agency after that date, is eligible to
+37 participate in the Program on:
+38 (a) The first day of full-time employment of the officer or
+39 employee, if that date is the first day of the month; or
+40 (b) The first day of the month immediately following the first
+41 day of full-time employment of the officer or employee,
+42  unless that officer or employee is excluded pursuant to sub-
+43 subparagraph (III) of subparagraph (2) of paragraph (h) of
+44 subsection 2 of NRS 287.043.
+-
+*SB94*
+
+– 42 –
+1 4. Every member of the Senate and Assembly is eligible to
+2 participate in the Program on:
+3 (a) The first day of the initial term of office of the member, if
+4 that date is the first day of the month; or
+5 (b) The first day of the month immediately following the first
+6 day of the initial term of office of the member.
+7 5. For each eligible person identified in subsections 1 to 4,
+8 inclusive, the Program must receive the notice required pursuant to
+9 NRS 287.0439 before the date on which the person is eligible to
+10 enroll in the Program. If the Program does not receive the notice
+11 required pursuant to NRS 287.0439 before the date on which the
+12 person is eligible to enroll in the Program, the person will not be
+13 eligible to enroll in the Program until the first day of the month
+14 immediately after the Program received the notice required pursuant
+15 to NRS 287.0439 for that person.
+16 6. Each person identified in subsections 1, 2 and 3 must enroll
+17 or decline coverage in the Program before the end of the first month
+18 in which he or she is eligible to enroll in the Program. If the person
+19 fails to enroll or decline coverage in the Program before the end of
+20 the first month in which he or she is eligible to enroll in the
+21 Program, he or she will be automatically enrolled on an individual
+22 basis, without coverage for dependents, in the base plan offered by
+23 the Program. Such a person must be allowed to:
+24 (a) Change the plan in which the person is enrolled during the
+25 next period of open enrollment; and
+26 (b) Add eligible dependents during the next period of open
+27 enrollment or after meeting the applicable terms and conditions of
+28 the Program.
+29 7. Notwithstanding the provisions of subsections 1, 3 and 4, if
+30 the [Board] Director does not, pursuant to NRS 689B.580, elect to
+31 exclude the Program from compliance with NRS 689B.340 to
+32 689B.580, inclusive, and if the coverage under the Program is
+33 provided by a health maintenance organization authorized to
+34 transact insurance in this State pursuant to chapter 695C of NRS,
+35 any affiliation period imposed by the Program may not exceed the
+36 statutory limit for an affiliation period set forth in NRS 689B.500.
+37 8. As used in this section, “base plan” means the plan
+38 designated by the [Board] Director as the default plan for the year
+39 as described in the Program documents.
+40 Sec. 37. NRS 287.046 is hereby amended to read as follows:
+41 287.046 1. The Office of Finance shall establish an
+42 assessment that is to be used to pay for a portion of the cost of
+43 premiums or contributions for the Program for persons who were
+44 initially hired before January 1, 2012, and have retired with state
+45 service.
+-
+*SB94*
+
+– 43 –
+1 2. The money assessed pursuant to subsection 1 must be
+2 deposited into the Retirees’ Fund and must be based upon a base
+3 amount approved by the Legislature each session to pay for a
+4 portion of the current and future health and welfare benefits for
+5 persons who retired before January 1, 1994, or for persons who
+6 retire on or after January 1, 1994, as adjusted by subsection 5.
+7 3. Except as otherwise provided in subsections 7 and 9, the
+8 portion to be paid to the Program from the Retirees’ Fund on behalf
+9 of such persons must be equal to a portion of the cost for each
+10 retiree and the retiree’s dependents who are enrolled in the plan, as
+11 defined for each year of the plan by the Program.
+12 4. Except as otherwise provided in subsection 6, the portion of
+13 the amount approved by the Legislature as described in subsection 2
+14 to be paid to the Program from the Retirees’ Fund for persons who
+15 retired before January 1, 1994, with state service is the base funding
+16 level defined for each year of the plan by the Program.
+17 5. Except as otherwise provided in subsection 6, adjustments to
+18 the portion of the amount approved by the Legislature as described
+19 in subsection 2 to be paid by the Retirees’ Fund for persons who
+20 retire on or after January 1, 1994, with state service must be as
+21 follows:
+22 (a) For each year of service less than 15 years, excluding service
+23 purchased pursuant to NRS 1A.310 or 286.300, the portion paid by
+24 the Retirees’ Fund must be reduced by an amount equal to 7.5
+25 percent of the base funding level defined by the Legislature. In no
+26 event may the adjustment exceed 75 percent of the base funding
+27 level defined by the Legislature.
+28 (b) For each year of service greater than 15 years, excluding
+29 service purchased pursuant to NRS 1A.310 or 286.300, the portion
+30 paid by the Retirees’ Fund must be increased by an amount equal to
+31 7.5 percent of the base funding level defined by the Legislature. In
+32 no event may the adjustment exceed 37.5 percent of the base
+33 funding level defined by the Legislature.
+34 6. The portion to be paid to the Program from the Retirees’
+35 Fund on behalf of a retired person whose coverage is provided
+36 through the TRICARE program, as established pursuant to 32
+37 C.F.R. § 199.17, or provided through the Program by an individual
+38 medical plan offered pursuant to the Health Insurance for the Aged
+39 Act, 42 U.S.C. §§ 1395 et seq., must be:
+40 (a) For persons who retired before January 1, 1994, the base
+41 funding level defined by the Legislature multiplied by 15.
+42 (b) For persons who retired on or after January 1, 1994, the base
+43 funding level defined by the Legislature multiplied by the number of
+44 years of service of the person, excluding service purchased pursuant
+45 to NRS 1A.310 or 286.300, up to a maximum of 20 years of service.
+-
+*SB94*
+
+– 44 –
+1  The [Board] Director may approve the payment of an additional
+2 amount to retired persons described in this subsection that is in
+3 excess of the amount paid pursuant to paragraph (a) or (b), or both,
+4 for those persons from any money that is available for that purpose.
+5 7. Except as otherwise provided in subsection 8, no money
+6 may be paid by the Retirees’ Fund on behalf of a retired person who
+7 is initially hired by the State:
+8 (a) On or after January 1, 2010, but before January 1, 2012, and
+9 who:
+10 (1) Has not participated in the Program on a continuous basis
+11 since retirement from such employment; or
+12 (2) Does not have at least 15 years of service, which must
+13 include state service and may include local governmental service,
+14 unless the retired person does not have at least 15 years of service as
+15 a result of a disability for which disability benefits are received
+16 under the Public Employees’ Retirement System or a retirement
+17 program for professional employees offered by or through the
+18 Nevada System of Higher Education, and has participated in the
+19 Program on a continuous basis since retirement from such
+20 employment.
+21 (b) On or after January 1, 2012. The provisions of this paragraph
+22 must not be construed to prohibit a retired person who was hired on
+23 or after January 1, 2012, from participating in the Program until the
+24 retired person is eligible for coverage under an individual medical
+25 plan offered pursuant to the Health Insurance for the Aged Act, 42
+26 U.S.C. §§ 1395 et seq. The retired person shall pay the entire
+27 premium or contribution for his or her participation in the Program.
+28 8. The provisions of subsection 7 do not apply to a person who
+29 was employed by the State on or before January 1, 2012, who has a
+30 break in service and returns to work for the State at the same or
+31 another participating state agency after that date, regardless of the
+32 length of the break in service, so long as the person did not
+33 withdraw from and was eligible to participate in the Public
+34 Employees’ Retirement System before or during the break in
+35 service.
+36 9. If the amount calculated pursuant to subsection 5 or 6
+37 exceeds the actual premium or contribution for the plan of the
+38 Program that the retired participant selects, the balance must be
+39 credited to the Program Fund.
+40 10. For the purposes of this section:
+41 (a) Credit for service must be calculated in the manner provided
+42 by chapter 286 of NRS.
+43 (b) No proration may be made for a partial year of service.
+44 11. The Office of Finance shall agree through the [Board]
+45 Director with the insurer for billing of remaining premiums or
+-
+*SB94*
+
+– 45 –
+1 contributions for the retired participant and the retired participant’s
+2 dependents to the retired participant and to the retired participant’s
+3 dependents who elect to continue coverage under the Program after
+4 the retired participant’s death.
+5 Sec. 38. NRS 287.0465 is hereby amended to read as follows:
+6 287.0465 1. If a member incurs an illness or injury for which
+7 medical services are payable under the plan for self-insurance
+8 established by the [Board] Director and the illness or injury is
+9 incurred under circumstances creating a legal liability in some
+10 person, other than the member, to pay all or part of the cost of those
+11 services, the [Board] Director is subrogated to the right of the
+12 member to the extent of all such costs, and may join or intervene in
+13 any action by the member or any successor in interest, to enforce
+14 that legal liability.
+15 2. If a member or any successor in interest fails or refuses to
+16 commence an action to enforce that legal liability, the [Board]
+17 Director may commence an independent action, after notice to the
+18 member or any successor in interest, to recover all costs to which
+19 [it] the Director is entitled. In any such action by the [Board,]
+20 Director, the member may be joined as a third party defendant.
+21 3. If the [Board] Director is subrogated to the rights of the
+22 member or any successor in interest as provided in subsection 1, the
+23 [Board] Director has a lien upon the total proceeds of any recovery
+24 from the persons liable, whether the proceeds of the recovery are by
+25 way of a judgment or settlement or otherwise. Within 15 days after
+26 recovery by receipt of the proceeds of the judgment, settlement or
+27 other recovery, the member or any successors in interest shall notify
+28 the [Board] Director of the recovery and pay the [Board] Director
+29 the amount due to [it] the Director pursuant to this section. The
+30 member or any successors in interest are not entitled to double
+31 recovery for the same injury.
+32 4. The member or any successors in interest shall notify the
+33 [Board] Director in writing before entering any settlement or
+34 agreement or commencing any action to enforce the legal liability
+35 referred to in subsection 1.
+36 5. As used in this section, “member” means:
+37 (a) An active or retired officer or employee of the State or a
+38 dependent of such an officer or employee who is covered under the
+39 Program; and
+40 (b) An active or retired officer or employee of a local
+41 governmental agency or a dependent of such an officer or employee
+42 who is covered under the Program.
+43 Sec. 39. NRS 287.0477 is hereby amended to read as follows:
+44 287.0477 1. Except as otherwise provided in subsection 4,
+45 the surviving spouse and any surviving child of a police officer or
+-
+*SB94*
+
+– 46 –
+1 firefighter who was employed by a participating public agency and
+2 who was killed in the line of duty may join or continue coverage
+3 under the Program or another insurer or employee benefit plan
+4 approved by the [Board] Director pursuant to NRS 287.0479 if the
+5 police officer or firefighter was a participant or would have been
+6 eligible to participate on the date of the death of the police officer or
+7 firefighter. If the surviving spouse or child elects to join or
+8 discontinue coverage under the Program pursuant to this subsection,
+9 the spouse, child or legal guardian of the child must notify in writing
+10 the participating public agency that employed the police officer or
+11 firefighter within 60 days after the date of death of the police officer
+12 or firefighter.
+13 2. Except as otherwise provided in subsection 4, the surviving
+14 spouse and any surviving child of a volunteer firefighter who was
+15 killed in the line of duty and who was officially a member of a
+16 volunteer fire department in this State is eligible to join the
+17 Program. If such a spouse or child elects to join the Program, the
+18 spouse, child or legal guardian of the child must notify in writing
+19 the [Board] Director within 60 days after the date of death of the
+20 volunteer firefighter.
+21 3. The participating public agency that employed the police
+22 officer or firefighter shall pay the entire cost of the premiums or
+23 contributions for the Program or another insurer or employee benefit
+24 plan approved by the [Board] Director pursuant to NRS 287.0479
+25 for the surviving spouse or child who meets the requirements set
+26 forth in subsection 1. The State of Nevada shall pay the entire cost
+27 of the premiums or contributions for the Program for the surviving
+28 spouse or child who elects to join the Program pursuant to
+29 subsection 2.
+30 4. A surviving spouse is eligible to receive coverage pursuant
+31 to this section for the duration of the life of the surviving spouse. A
+32 surviving child is eligible to receive coverage pursuant to this
+33 section until the child reaches the age at which the child would not
+34 otherwise be eligible to receive coverage under the Program.
+35 5. As used in this section “police officer” has the meaning
+36 ascribed to it in NRS 617.135.
+37 Sec. 40. NRS 287.0479 is hereby amended to read as follows:
+38 287.0479 1. If approved by the [Board] Director pursuant to
+39 this section, a group of not less than 300 active state officers or
+40 employees and retired state officers or employees that participate in
+41 the Program may leave the Program and secure life, accident or
+42 health insurance, or any combination thereof, for the group from an:
+43 (a) Insurer that is authorized by the Commissioner of Insurance
+44 to provide such insurance; or
+-
+*SB94*
+
+– 47 –
+1 (b) Employee benefit plan, as defined in 29 U.S.C. § 1002(3),
+2 that has been approved by the [Board.] Director. The [Board]
+3 Director may approve an employee benefit plan unless the [Board]
+4 Director finds that the plan is not operated pursuant to such sound
+5 accounting and financial management practices as to ensure that the
+6 group will continue to receive adequate benefits.
+7 2. Before entering into a contract with the insurer or approved
+8 employee benefit plan, the group shall submit the proposed contract
+9 to the [Board] Director for approval. The [Board] Director may
+10 approve the contract unless the departure of the group from the
+11 Program would cause an increase of more than 5 percent in the costs
+12 of premiums or contributions for the remaining participants in the
+13 Program. In determining whether to approve a proposed contract,
+14 the [Board] Director shall follow the criteria set forth in the
+15 regulations adopted by the [Board] Director pursuant to subsection
+16 5 and may consider the cumulative impact of groups that have left
+17 or are proposing to leave the Program. Except as otherwise provided
+18 in this section, the [Board] Director has discretion in determining
+19 whether to approve a contract. If the [Board] Director approves a
+20 proposed contract pursuant to this subsection, the group that
+21 submitted the proposed contract is not authorized to leave the
+22 Program until 120 days after the date on which the [Board] Director
+23 approves the proposed contract.
+24 3. The [Board] Director shall not approve a proposed contract
+25 between an insurer or approved employee benefit plan and a group
+26 pursuant to subsection 2 unless:
+27 (a) The group is organized for reasons other than acquiring
+28 insurance;
+29 (b) The members of the group share job definitions,
+30 classifications or employers, or are otherwise members of a job-
+31 related group formed for reasons other than acquiring insurance;
+32 (c) The group has legal authority to enter into contracts and bind
+33 its members, meets the requirements of state and federal law
+34 concerning nondiscrimination, and has the ability to purchase
+35 insurance; and
+36 (d) The group includes all active state officers and employees
+37 who satisfy the requirements of paragraph (b) for inclusion in the
+38 group and all retired state officers and employees who satisfied
+39 those requirements at the time of their retirement.
+40 4. The [Board] Director shall disburse periodically to the
+41 insurer or employee benefit plan with which a group contracts
+42 pursuant to this section the total amount set forth in the contract for
+43 premiums or contributions for the members of the group for that
+44 period but not to exceed the amount appropriated to or authorized
+45 for the participating state agency that employs the members of the
+-
+*SB94*
+
+– 48 –
+1 group for premiums or contributions for the members of the group
+2 for that period, after deducting any administrative costs related to
+3 the group.
+4 5. The [Board] Director shall adopt regulations establishing the
+5 criteria pursuant to which the [Board] Director will approve
+6 proposed contracts pursuant to subsection 2.
+7 Sec. 41. NRS 287.245 is hereby amended to read as follows:
+8 287.245 1. The State may agree with any of its employees,
+9 and the Board of Regents of the University of Nevada may agree
+10 with any of its employees, to reduce the amount of taxable
+11 compensation due to an employee in accordance with a program
+12 established pursuant to 26 U.S.C. § 125 by the [Board of the Public
+13 Employees’ Benefits Program.] Director of the Nevada Health
+14 Authority.
+15 2. Political subdivisions of this State may agree with any of
+16 their employees to reduce the amount of taxable compensation due
+17 to an employee in accordance with a program established pursuant
+18 to 26 U.S.C. § 125.
+19 3. The employer shall deduct an amount from the taxable
+20 compensation of an employee pursuant to the agreement between
+21 the employer and the employee.
+22 4. An employer shall not make any reduction in the taxable
+23 compensation of an employee pursuant to this section until the
+24 program established meets the requirements of 26 U.S.C. § 125 for
+25 eligibility.
+26 5. The [Board] Director of the [Public Employees’ Benefits
+27 Program] Nevada Health Authority may establish and administer a
+28 program pursuant to 26 U.S.C. § 125. The [Board] Director may:
+29 (a) Create an appropriate fund for administration of money and
+30 other assets resulting from the money deducted pursuant to the
+31 program.
+32 (b) Delegate to one or more state agencies or institutions of the
+33 Nevada System of Higher Education the responsibility for
+34 administering the program for their respective employees, including,
+35 without limitation:
+36 (1) Collection of money deducted;
+37 (2) Transmittal of money collected to depositories within the
+38 State designated by the [Board;] Director; and
+39 (3) Payment for eligible uses.
+40 (c) Contract with a natural person, corporation, institution or
+41 other entity, directly or through a state agency or institution of the
+42 Nevada System of Higher Education, for services necessary to the
+43 administration of the plan, including, without limitation:
+44 (1) Consolidated billing;
+-
+*SB94*
+
+– 49 –
+1 (2) The keeping of records for each participating employee
+2 and the program;
+3 (3) The control and safeguarding of assets;
+4 (4) Programs for communication with employees; and
+5 (5) The administration and coordination of the program.
+6 6. Each employee who participates in a program established by
+7 the [Board] Director of the [Public Employees’ Benefits Program]
+8 Nevada Health Authority pursuant to this section shall pay a
+9 proportionate share of the cost to administer the program as
+10 determined by the [Board.] Director.
+11 7. The provisions of this section do not supersede, make
+12 inoperative or reduce the benefits provided by the Public
+13 Employees’ Retirement System or by any other retirement, pension
+14 or benefit program established by law.
+15 Sec. 42. NRS 218E.420 is hereby amended to read as follows:
+16 218E.420 1. There is hereby created an Interim Retirement
+17 and Benefits Committee of the Legislature to:
+18 (a) Review the operation of the Public Employees’ Retirement
+19 System, the Judicial Retirement System established pursuant to
+20 chapter 1A of NRS, the Legislators’ Retirement System established
+21 pursuant to chapter 218C of NRS and the Public Employees’
+22 Benefits Program; and
+23 (b) Make recommendations to the Public Employees’
+24 Retirement Board and the [Board] Director of the Nevada Health
+25 Authority with respect to the Public Employees’ Benefits Program,
+26 the Legislative Commission and the Legislature.
+27 2. The Interim Retirement and Benefits Committee consists of
+28 six members appointed as follows:
+29 (a) Three members of the Senate, one of whom is the Chair of
+30 the Committee on Finance during the preceding regular session and
+31 two of whom are appointed by the Majority Leader of the Senate.
+32 (b) Three members of the Assembly, one of whom is the Chair
+33 of the Committee on Ways and Means during the preceding regular
+34 session and two of whom are appointed by the Speaker of the
+35 Assembly.
+36 3. If any regular member of the Interim Retirement and
+37 Benefits Committee informs the Secretary that the member will be
+38 unable to attend a particular meeting, the Secretary shall notify the
+39 Speaker of the Assembly or the Majority Leader of the Senate, as
+40 the case may be, to appoint an alternate for that meeting from the
+41 same House and political party as the absent member.
+42 4. Except as otherwise provided in this subsection, the term of
+43 a member of the Interim Retirement and Benefits Committee expires
+44 upon the convening of the next regular legislative session, unless the
+45 member is replaced by the appointing authority. The membership of
+-
+*SB94*
+
+– 50 –
+1 any member of the Interim Retirement and Benefits Committee who
+2 is not a candidate for reelection or who is defeated for reelection
+3 terminates on the day next after the general election.
+4 5. Vacancies on the Interim Retirement and Benefits
+5 Committee must be filled in the same manner as original
+6 appointments.
+7 6. The Legislative Commission shall review and approve the
+8 budget and work program for the Interim Retirement and Benefits
+9 Committee and any changes to the budget or work program.
+10 7. The immediate past Chair of the Senate Standing Committee
+11 on Finance is the Chair of the Interim Retirement and Benefits
+12 Committee for the period ending with the convening of each odd-
+13 numbered regular session. The immediate past Chair of the
+14 Assembly Standing Committee on Ways and Means is the Chair of
+15 the Interim Retirement and Benefits Committee during the next
+16 legislative interim, and the position of Chair alternates between the
+17 Houses according to this pattern.
+18 8. The Interim Retirement and Benefits Committee may
+19 exercise the powers conferred on it by law only when the
+20 Legislature is not in a regular or special session and shall meet at the
+21 call of the Chair.
+22 9. The Interim Retirement and Benefits Committee may
+23 conduct investigations and hold hearings in connection with its
+24 functions and duties and exercise any of the investigative powers set
+25 forth in NRS 218E.105 to 218E.140, inclusive.
+26 10. The Director shall provide a Secretary for the Interim
+27 Retirement and Benefits Committee.
+28 11. For each day or portion of a day during which members of
+29 the Interim Retirement and Benefits Committee and appointed
+30 alternates attend a meeting of the Interim Retirement and Benefits
+31 Committee or are otherwise engaged in the business of the Interim
+32 Retirement and Benefits Committee, the members or appointed
+33 alternates are entitled to receive:
+34 (a) The compensation provided for a majority of the Legislators
+35 during the first 60 days of the preceding regular session;
+36 (b) The per diem allowance provided for state officers and
+37 employees generally; and
+38 (c) The travel expenses provided pursuant to NRS 218A.655.
+39 12. All such compensation, per diem allowances and travel
+40 expenses must be paid from the Legislative Fund.
+41 Sec. 43. NRS 232.49935 is hereby amended to read as
+42 follows:
+43 232.49935 1. The Director shall:
+44 (a) Enter into a contract with one or more qualified experts to
+45 develop and implement a plan to allow persons who are eligible for
+-
+*SB94*
+
+– 51 –
+1 coverage under the Public Employees’ Benefits Program, Medicaid,
+2 the Children’s Health Insurance Program, the Silver State Health
+3 Insurance Exchange and the Public Option to select and, where
+4 applicable, purchase such coverage in a manner that improves
+5 access to affordable, quality health care and minimizes the cost of
+6 health care to the State. The plan must include, without limitation,
+7 strategies for:
+8 (1) Purchasing coverage for the programs described in this
+9 subsection; and
+10 (2) Strengthening networks of providers established for the
+11 programs described in this section.
+12 (b) Periodically present the plan described in paragraph (a) to
+13 the Board of the Public Employees’ Benefits Program, solicit input
+14 from the Board and make such adjustments as the Director deems
+15 appropriate in response to such input.
+16 (c) Within the limits of available resources, utilize the experts
+17 contracted pursuant to paragraph (a) to:
+18 (1) Assess and monitor the value, quality and accessibility of
+19 services provided by the Public Employees’ Benefits Program to
+20 participants;
+21 (2) Review national best practices applicable to insurance for
+22 current and retired public employees and dependents thereof; and
+23 (3) [Make recommendations to the Board of the Public
+24 Employees’ Benefits Program concerning] Determine ways to
+25 improve the value, quality and accessibility of services provided to
+26 participants, including, without limitation:
+27 (I) Ways to provide additional support to participants in
+28 accessing and utilizing benefits; and
+29 (II) Measures to improve the health literacy of
+30 participants, including, without limitation, participants who have
+31 retired and have coverage through Medicare . [; and
+32 (4) Provide such additional assessments and
+33 recommendations as requested by the Board of the Public
+34 Employees’ Benefits Program.]
+35 (d) On or before February 1 of each odd-numbered year:
+36 (1) Compile a report concerning the development and
+37 implementation of the plan described in paragraph (a), which must
+38 include, without limitation, a summary of:
+39 (I) The input received from the Board of the Public
+40 Employees’ Benefits Program pursuant to paragraph (b); and
+41 (II) Any actions taken by the Director in response to such
+42 input; and
+43 (2) Submit the report to the Governor and the Director of the
+44 Legislative Counsel Bureau for transmittal to the next regular
+45 session of the Legislature.
+-
+*SB94*
+
+– 52 –
+1 (e) Develop and implement a plan to facilitate real-time final
+2 determinations of eligibility for and enrollment in applicable state
+3 health subsidy programs through the Silver State Health Insurance
+4 Exchange in a manner that includes the ability to make the
+5 comparisons described in paragraph (a) of subsection 8 of NRS
+6 422.273, where applicable.
+7 2. The Authority shall:
+8 (a) Apply to the Secretary of Health and Human Services for
+9 any waiver of federal law or apply for any amendment to the State
+10 Plan for Medicaid or other federal authority that is necessary for the
+11 Authority to carry out the provisions of paragraph (e) of
+12 subsection 1.
+13 (b) Fully cooperate in good faith with the Federal Government
+14 during the application process to satisfy the requirements of the
+15 Federal Government for obtaining a waiver, amendment or other
+16 federal authority pursuant to paragraph (a).
+17 3. As used in this section:
+18 (a) “Applicable state health subsidy program” has the meaning
+19 ascribed to it in 42 U.S.C. § 18083(e).
+20 (b) “Network” means a defined set of providers of health care
+21 who are under contract with the Authority to provide health care
+22 services pursuant to the Public Employees’ Benefits Program,
+23 Medicaid, the Children’s Health Insurance Program, the Silver State
+24 Health Insurance Exchange or the Public Option.
+25 Sec. 44. NRS 233B.039 is hereby amended to read as follows:
+26 233B.039 1. The following agencies are entirely exempted
+27 from the requirements of this chapter:
+28 (a) The Governor.
+29 (b) Except as otherwise provided in subsection 7 and NRS
+30 209.221 and 209.2473, the Department of Corrections.
+31 (c) The Nevada System of Higher Education.
+32 (d) The Office of the Military.
+33 (e) The Nevada Gaming Control Board.
+34 (f) Except as otherwise provided in NRS 368A.140 and 463.765,
+35 the Nevada Gaming Commission.
+36 (g) Except as otherwise provided in NRS 425.620, the Division
+37 of Social Services of the Department of Human Services.
+38 (h) Except as otherwise provided in NRS 533.365, the Office of
+39 the State Engineer.
+40 (i) The Division of Industrial Relations of the Department of
+41 Business and Industry acting to enforce the provisions of
+42 NRS 618.375.
+43 (j) The Administrator of the Division of Industrial Relations of
+44 the Department of Business and Industry in establishing and
+-
+*SB94*
+
+– 53 –
+1 adjusting the schedule of fees and charges for accident benefits
+2 pursuant to subsection 2 of NRS 616C.260.
+3 (k) The Board to Review Claims in adopting resolutions to carry
+4 out its duties pursuant to NRS 445C.310.
+5 (l) The Silver State Health Insurance Exchange.
+6 (m) The Administrator of the Housing Division of the
+7 Department of Business and Industry in adopting the allocation plan
+8 pursuant to NRS 319.745.
+9 2. Except as otherwise provided in subsection 5 and NRS
+10 391.323, the Department of Education, the [Board] Director of the
+11 Nevada Health Authority with respect to the Public Employees’
+12 Benefits Program and the Commission on Professional Standards in
+13 Education are subject to the provisions of this chapter for the
+14 purpose of adopting regulations but not with respect to any
+15 contested case.
+16 3. The special provisions of:
+17 (a) Chapter 612 of NRS for the adoption of an emergency
+18 regulation or the distribution of regulations by and the judicial
+19 review of decisions of the Employment Security Division of the
+20 Department of Employment, Training and Rehabilitation;
+21 (b) Chapters 616A to 617, inclusive, of NRS for the
+22 determination of contested claims;
+23 (c) Chapter 91 of NRS for the judicial review of decisions of the
+24 Administrator of the Securities Division of the Office of the
+25 Secretary of State; and
+26 (d) NRS 90.800 for the use of summary orders in contested
+27 cases,
+28  prevail over the general provisions of this chapter.
+29 4. The provisions of NRS 233B.122, 233B.124, 233B.125 and
+30 233B.126 do not apply to the Nevada Health Authority in the
+31 adjudication of contested cases involving the issuance of letters of
+32 approval for health facilities and agencies.
+33 5. The provisions of this chapter do not apply to:
+34 (a) Any order for immediate action, including, but not limited
+35 to, quarantine and the treatment or cleansing of infected or infested
+36 animals, objects or premises, made under the authority of the State
+37 Board of Agriculture, the State Board of Health, or any other agency
+38 of this State in the discharge of a responsibility for the preservation
+39 of human or animal health or for insect or pest control;
+40 (b) An extraordinary regulation of the State Board of Pharmacy
+41 adopted pursuant to NRS 453.2184;
+42 (c) A regulation adopted by the State Board of Education
+43 pursuant to NRS 388.255 or 394.1694;
+44 (d) The judicial review of decisions of the Public Utilities
+45 Commission of Nevada;
+-
+*SB94*
+
+– 54 –
+1 (e) The adoption, amendment or repeal of policies by the
+2 Rehabilitation Division of the Department of Employment, Training
+3 and Rehabilitation pursuant to NRS 426.561 or 615.178;
+4 (f) The adoption or amendment of a rule or regulation to be
+5 included in the State Plan for Services for Victims of Crime by the
+6 Department of Human Services pursuant to NRS 217.130;
+7 (g) The adoption, amendment or repeal of rules governing the
+8 conduct of contests and exhibitions of unarmed combat by the
+9 Nevada Athletic Commission pursuant to NRS 467.075;
+10 (h) The adoption, amendment or repeal of the statewide plan to
+11 allocate money from the Fund for a Resilient Nevada created by
+12 NRS 433.732 established by the Department of Human Services
+13 pursuant to paragraph (b) of subsection 1 of NRS 433.734;
+14 (i) The adoption or amendment of a data request by the
+15 Commissioner of Insurance pursuant to NRS 687B.404;
+16 (j) The adoption, amendment or repeal of any rule or policy
+17 governing the Public Option established pursuant to chapter 695K of
+18 NRS;
+19 (k) An order issued by the Commissioner of Financial
+20 Institutions pursuant to subsection 3 of NRS 672.250; or
+21 (l) Except as otherwise provided in NRS 422.390, the adoption
+22 of any regulation by the Nevada Health Authority or the Director or
+23 Medicaid Division thereof pursuant to chapter 422 of NRS.
+24 6. The State Board of Parole Commissioners is subject to the
+25 provisions of this chapter for the purpose of adopting regulations but
+26 not with respect to any contested case.
+27 7. The Department of Corrections is subject to the provisions
+28 of this chapter for the purpose of adopting regulations relating to
+29 fiscal policy, correspondence with inmates and visitation with
+30 inmates of the Department of Corrections.
+31 Sec. 45. NRS 277.067 is hereby amended to read as follows:
+32 277.067 1. Except as otherwise provided in subsection 2, any
+33 two or more political subdivisions of this State, agencies of the State
+34 or the Nevada System of Higher Education may enter into a
+35 cooperative agreement for the purchase of insurance or the
+36 establishment of a self-insurance reserve or fund for coverage under
+37 a plan of:
+38 (a) Casualty insurance, as that term is defined in
+39 NRS 681A.020;
+40 (b) Marine and transportation insurance, as that term is defined
+41 in NRS 681A.050;
+42 (c) Property insurance, as that term is defined in NRS 681A.060;
+43 (d) Surety insurance, as that term is defined in NRS 681A.070;
+44 (e) Health insurance, as that term is defined in NRS 681A.030;
+45 or
+-
+*SB94*
+
+– 55 –
+1 (f) Insurance for any combination of these kinds of protection.
+2 2. Any political subdivision of the State, any agency of the
+3 State or the Nevada System of Higher Education which participates
+4 in the Public Employees’ Benefits Program shall obtain the approval
+5 of the [Board] Director of the [Public Employees’ Benefits
+6 Program] Nevada Health Authority before it enters into a
+7 cooperative agreement for the purchase of health insurance pursuant
+8 to paragraph (e) of subsection 1.
+9 3. Any such agreement may obligate the respective parties to
+10 pledge revenues or contribute money to secure the obligations or
+11 pay the expenses of the cooperative undertaking and may provide
+12 for the establishment of a separate entity to administer the
+13 undertaking.
+14 Sec. 46. NRS 354.671 is hereby amended to read as follows:
+15 354.671 1. Upon receipt of notification by:
+16 (a) The Public Employees’ Retirement System pursuant to
+17 subsection 4 of NRS 286.462 that a local government is delinquent
+18 by more than 90 days on an amount due to the Public Employees’
+19 Retirement System pursuant to subsection 3 of NRS 286.460; or
+20 (b) The [Board] Director of the [Public Employees’ Benefits
+21 Program] Nevada Health Authority pursuant to NRS 287.0434 that
+22 a local government is delinquent by more than 90 days on an
+23 amount due to the Public Employees’ Benefits Program pursuant to
+24 paragraph (b) of subsection 4 of NRS 287.023,
+25  the Executive Director shall notify the governing body that the
+26 presence of a representative of the governing body is required at
+27 the next practicable scheduled meeting of the Committee to explain
+28 the reason that the payment has not been made. The notice must be
+29 transmitted to the governing body at least 5 days before the date on
+30 which the meeting will be held.
+31 2. If an explanation satisfactory to the Committee is not
+32 provided at the meeting as requested in the notice and an
+33 arrangement is not made for the submission of the payment, the
+34 Committee may instruct the Executive Director to request that the
+35 State Treasurer withhold from the local government an amount
+36 equal to the amount of the delinquent payment from the next
+37 distribution from the Local Government Tax Distribution Account,
+38 if the local government is otherwise entitled to receive such a
+39 distribution, the local school support tax if the local government is a
+40 school district or any other property taxes, taxes on the net proceeds
+41 of minerals or grants to which the local government may otherwise
+42 be entitled as a distribution from the State. Upon receipt of such a
+43 request, the State Treasurer shall withhold that amount from the
+44 payment or any future payment as necessary until the State
+45 Treasurer is notified by the Executive Director that the delinquent
+-
+*SB94*
+
+– 56 –
+1 payment has been received by the Department, except that the State
+2 Treasurer shall not withhold any payment necessary for the local
+3 government to make a timely payment that is due and owing to a
+4 holder. The Department shall transmit the delinquent payment to the
+5 Public Employees’ Retirement System or the Public Employees’
+6 Benefits Program, as applicable, upon receipt.
+7 Sec. 47. NRS 355.220 is hereby amended to read as follows:
+8 355.220 1. The Retirement Benefits Investment Board is
+9 hereby created. The membership of the Board consists of the
+10 members of the Public Employees’ Retirement Board, who shall
+11 serve in that capacity ex officio and without any additional
+12 compensation.
+13 2. The Board shall establish and administer a fund to be known
+14 as the Retirement Benefits Investment Fund for the investment of
+15 money deposited with the Board pursuant to subsection 6 or NRS
+16 287.017. Any money received by the Board pursuant to subsection 6
+17 or NRS 287.017 shall be deemed to be held for investment purposes
+18 only and not in any fiduciary capacity. Any money in the Fund must
+19 be invested in the same manner as money in the Public Employees’
+20 Retirement Fund is invested. The interest and income earned on the
+21 money in the Fund, after deducting any applicable charges, must be
+22 credited to the Fund.
+23 3. Money in the Fund may be transferred to the State Retirees’
+24 Health and Welfare Benefits Fund created by NRS 287.0436 to be
+25 used for the purposes specified in NRS 287.0436.
+26 4. The Board may assess reasonable charges against the Fund
+27 for the payment of its expenses in administering the Fund. Except as
+28 otherwise provided in subsection 3, no other money may be
+29 withdrawn from the Fund except as directed by the Board
+30 responsible for that money pursuant to subsection 6 or NRS
+31 287.017, as applicable.
+32 5. Except as otherwise provided in this section, the Board has
+33 the same powers and duties in carrying out the provisions of this
+34 section as those pertaining to the administration of the Public
+35 Employees’ Retirement Fund by the Public Employees’ Retirement
+36 Board. The Retirement Benefits Investment Board may employ such
+37 staff and contract for the provision of such management, investment
+38 and other services, including, without limitation, the services of
+39 accountants, actuaries, attorneys and investment managers, as are
+40 necessary for the administration of the Fund and to carry out the
+41 provisions of this section.
+42 6. Notwithstanding any other provision of law, the [Board of
+43 the Public Employees’ Benefits Program] Director of the Nevada
+44 Health Authority may deposit any of the assets of the Public
+45 Employees’ Benefits Program in the Fund for purposes of
+-
+*SB94*
+
+– 57 –
+1 investment if [it] the Director obtains an opinion from [its] legal
+2 counsel that the investment of those assets in accordance with this
+3 section will not violate any of the provisions of Sections 9 and 10 of
+4 Article 8 of the Nevada Constitution.
+5 7. As used in this section, unless the context otherwise
+6 requires:
+7 (a) “Board” means the Retirement Benefits Investment Board
+8 created pursuant to this section.
+9 (b) “Fund” means the Retirement Benefits Investment Fund
+10 created pursuant to this section.
+11 Sec. 48. Section 8 of this act is hereby amended to read as
+12 follows:
+13 Sec. 8. 1. Any proposed change in the premiums or
+14 contributions charged for the Program for the upcoming plan
+15 year must, before it is considered or approved by the [Board,]
+16 Director, be:
+17 (a) Developed in accordance with generally accepted
+18 actuarial principles and practices and the applicable Actuarial
+19 Standards of Practice adopted by the Actuarial Standards
+20 Board, as appropriate for the population and services covered;
+21 and
+22 (b) Certified as actuarially sound by the independent
+23 actuary.
+24 2. Commencing with the plan year of the Program
+25 beginning on July 1, 2027, the [Board] Director shall not
+26 cross-subsidize the premiums or contributions charged for
+27 separate plans offered by the Program unless [:
+28 (a) An] an analysis conducted by the independent actuary
+29 to assess the risk to the financial stability of the Program of
+30 the cross-subsidization determines that there is a low risk to
+31 the financial stability of the Program due to migration and
+32 other factors . [; and
+33 (b) The Director approves the cross-subsidization of the
+34 premiums or contributions.]
+35 3. [If the Board is unable to set premiums or
+36 contributions for a plan year of the Program that comply with
+37 this section by March 20 immediately preceding the
+38 beginning of the plan year, the Director shall, not later than
+39 April 1 immediately preceding the beginning of the plan year,
+40 set premiums or contributions based on the recommendations
+41 of the independent actuary. In setting premiums or
+42 contributions, the Director shall give priority to ensuring:
+43 (a) The affordability of the premiums or contributions for
+44 participants;
+-
+*SB94*
+
+– 58 –
+1 (b) The actuarial soundness of the premiums or
+2 contributions; and
+3 (c) The financial solvency of the Program.
+4 4.] As used in this section, “cross-subsidization” or
+5 “cross-subsidize” means the practice of using the premiums
+6 or contributions charged for or revenue derived from one or
+7 more plans offered by the Program to subsidize the premiums
+8 or contributions charged for another plan offered by the
+9 Program at an artificially lowered rate.
+10 Sec. 49. Section 9 of this act is hereby amended to read as
+11 follows:
+12 Sec. 9. 1. Except as otherwise provided in subsection
+13 2, the [Board] Director may approve a change to the benefits
+14 offered to participants in the Program under a plan provided
+15 by the Program after the [Board] Director has set the
+16 premiums or contributions for the upcoming plan year only if:
+17 (a) The independent actuary determines that the cost of
+18 the change will have a de minimis effect on the premiums or
+19 contributions paid for the plan for the upcoming plan year and
+20 the balance of each reserve established pursuant to section 10
+21 of this act will remain at or above the minimum balance
+22 required by that section after the change;
+23 (b) The cost of the change is offset by a corresponding
+24 reduction in another benefit or overall benefits and is
+25 determined by the independent actuary to be cost-neutral or
+26 have a de minimis effect on the premiums or contributions
+27 paid for the plan for the upcoming plan year; or
+28 (c) The cost of the change is fully paid by an
+29 appropriation or money in the reserves of the Program in
+30 excess of the minimum balances required by section 10 of
+31 this act. If the change is approved pursuant to this paragraph,
+32 the [Board] Director shall:
+33 (1) Ensure that the change to the benefits terminates
+34 when the payment for the change terminates; and
+35 (2) Direct the Executive Officer to notify participants
+36 in the Program and the Interim Finance Committee of the
+37 temporary nature of the change.
+38 2. The [Board] Director shall not approve:
+39 (a) A change to the benefits offered to participants in the
+40 Program under a plan provided by the Program if the change
+41 will be paid with the projected savings obtained from a new
+42 benefit, service, program or vendor unless the [Board]
+43 Director has evidence demonstrating the measurable savings
+44 from such new benefit, service, program or vendor or there
+-
+*SB94*
+
+– 59 –
+1 are financial guarantees ensuring that the change can be fully
+2 paid; or
+3 (b) A combination of changes to the benefits offered to
+4 participants in the Program under a plan provided by the
+5 Program, approved after the [Board] Director has set the
+6 premiums or contributions for the upcoming year, that will
+7 result in a cumulative increase to the total premiums or
+8 contributions for the plan for that plan year of 1 percent or
+9 more, which must be measured on an annualized basis, as
+10 determined by the independent actuary. The determination of
+11 the cumulative increase must not include a change approved
+12 pursuant to paragraph (b) or (c) of subsection 1.
+13 3. The [Board] Director may offset the cost for adjusting
+14 the benefits offered to participants in the Program under a
+15 plan provided by the Program with excess reserves, as
+16 described in subsection 3 of section 10 of this act, but any
+17 such offset must be tracked by the Executive Officer in the
+18 budget of the Program as a one-time adjustment if the
+19 revenues used are temporary in nature.
+20 4. As used in this section, “de minimis” means that the
+21 cost of the change to a benefit offered participants in the
+22 Program under a plan provided by the Program would result
+23 in an increase of not more than 0.5 percent in the total
+24 premiums or contributions for the applicable plan for the plan
+25 year, which is measured on an annualized basis, as
+26 determined by the independent actuary, and includes, without
+27 limitation, the amounts paid by participating public agencies
+28 and participants.
+29 Sec. 50. Section 10 of this act is hereby amended to read as
+30 follows:
+31 Sec. 10. 1. The [Board] Director shall establish and
+32 maintain:
+33 (a) An incurred claims reserve to cover all claims for
+34 medical, prescription drug and dental services incurred by the
+35 Program but not yet paid. The minimum balance in the
+36 incurred claims reserve must be equal to 100 percent of
+37 the actuarially determined liability for claims for medical,
+38 prescription drugs and dental services incurred by the
+39 Program but not yet paid, including, without limitation, the
+40 cost of administering such claims and a margin for adverse
+41 deviation recommended by the independent actuary of not
+42 less than 5 percent.
+43 (b) A catastrophic reserve to cover costs of extraordinary
+44 and unforeseen events that result in costs for claims that are
+45 higher than reasonably projected, including, without
+-
+*SB94*
+
+– 60 –
+1 limitation, increases in utilization of the benefits offered by
+2 the Program. Commencing on July 1, 2029, the minimum
+3 balance in the catastrophic reserve must be equal to 45 days
+4 of the projected costs of claims and administrative costs for
+5 the current fiscal year for the plans of self-insurance offered
+6 by the Program, excluding premiums for plans that are fully
+7 insured. Not less than once each fiscal year, the independent
+8 actuary, in accordance with the provisions of this paragraph,
+9 shall recommend a target balance for the catastrophic reserve
+10 of not less than 45 days and not more than 60 days of such
+11 costs, using a risk-based method that must be designed to
+12 provide not less than a 95 percent probability that the
+13 Program will maintain solvency during the fiscal year.
+14 (c) A reserve to cover the costs of health reimbursement
+15 arrangements offered to participants in the Program. The
+16 minimum balance in this reserve must be equal to 100 percent
+17 of the actuarially determined liability, as determined by the
+18 independent actuary, for outstanding obligations under all
+19 health reimbursement arrangements offered by the Program.
+20 In determining the liability, the independent actuary shall
+21 consider the experience of the Program, including, without
+22 limitation, the expected utilization of and forfeitures of
+23 money in health reimbursement arrangements.
+24 2. The minimum balance required for each reserve
+25 established pursuant to subsection 1 must be:
+26 (a) Calculated in accordance with generally accepted
+27 actuarial principles and practices and the applicable Actuarial
+28 Standards of Practice adopted by the Actuarial Standards
+29 Board; and
+30 (b) Maintained in compliance with the standards required
+31 by the Governmental Accounting Standards Board that are
+32 applicable to public employee benefits programs.
+33 3. Any balance in the catastrophic reserve established
+34 pursuant to paragraph (b) of subsection 1 that is in excess of
+35 90 days of the costs described in that paragraph is an excess
+36 reserve and may be used only to reduce premiums or
+37 contributions or for a one-time adjustment to benefits
+38 pursuant to subsection 3 of section 9 of this act.
+39 4. For the purposes of this section and sections 9, 11, 12
+40 and 13 of this act, the balance of a reserve includes only cash
+41 and investments held in the Program Fund that are available
+42 to pay claims and does not include money committed to
+43 another purpose or any money owed to the Program that has
+44 not been received, including, without limitation, rebates for
+45 prescription drugs, refunds or recoveries from providers or
+-
+*SB94*
+
+– 61 –
+1 vendors, amounts owed by participating public agencies or
+2 participants or amounts due under a contract for reinsurance
+3 or stop-loss insurance.
+4 Sec. 51. Section 11 of this act is hereby amended to read as
+5 follows:
+6 Sec. 11. 1. Not less than once each fiscal year, the
+7 independent actuary shall:
+8 (a) Certify that the balance of each reserve established
+9 pursuant to section 10 of this act is equal to or greater than
+10 the applicable minimum balance required by section 10 of
+11 this act; and
+12 (b) Prepare and submit a written report to the Director
+13 which must include, without limitation:
+14 (1) A detailed history of claims submitted for the
+15 Program for the current plan year and the immediately
+16 preceding plan year;
+17 (2) A projection of liability for claims for the
+18 upcoming plan year; and
+19 (3) Recommendations for the budget and premiums or
+20 contributions for the Program for the upcoming plan year . [;
+21 and
+22 (c) Present his or her report prepared pursuant to
+23 paragraph (b) to the Board at a public meeting of the Board.]
+24 2. Not less than twice each fiscal year, the independent
+25 actuary shall update the actuarially determined liability for
+26 the incurred claims reserve established pursuant to paragraph
+27 (a) of subsection 1 of section 10 of this act.
+28 3. Not later than 15 days after the report is [presented]
+29 submitted to the [Board] Director pursuant to paragraph [(c)]
+30 (b) of subsection 1, the Executive Officer shall:
+31 (a) Post the report on the Internet website of the Program;
+32 and
+33 (b) Submit the report to the Director of the Legislative
+34 Counsel Bureau for transmittal to the Interim Finance
+35 Committee.
+36 4. Not less than once each calendar quarter, the
+37 Executive Officer shall compare the balance of each reserve
+38 established pursuant to section 10 of this act to the balance
+39 most recently certified by the independent actuary pursuant to
+40 paragraph (a) of subsection 1 and report the results of the
+41 comparison in writing to the [Board and the] Director.
+42 Sec. 52. Section 12 of this act is hereby amended to read as
+43 follows:
+44 Sec. 12. 1. Except as otherwise provided in section 13
+45 of this act, if the Executive Officer discovers that the balance
+-
+*SB94*
+
+– 62 –
+1 of any reserve established pursuant to section 10 of this act is
+2 below the minimum balance required for that reserve:
+3 (a) Not later than 5 days after making such a discovery,
+4 the Executive Officer shall notify the Board and the Director
+5 in writing of the discovery; and
+6 (b) Not later than 45 days after receiving notification
+7 from the Executive Officer pursuant to paragraph (a), the
+8 [Board] Director shall [develop and submit to the Director, in
+9 writing,] prepare a written corrective action plan.
+10 2. The corrective action plan required pursuant to
+11 subsection 1 must include, without limitation:
+12 (a) A description of the cause of the deficiency in the
+13 reserve;
+14 (b) Immediate measures that the [Board] Director
+15 proposes to take to return the reserve to the required
+16 minimum balance, which may include, without limitation,
+17 adjustments to premiums or contributions, modification of
+18 benefits or operational efficiencies;
+19 (c) A timeline for the implementation of each measure
+20 proposed pursuant to paragraph (b); and
+21 (d) The projected date by which the reserve is expected to
+22 return to the required minimum balance.
+23 3. [Not later than 30 days after receiving the corrective
+24 action plan required pursuant to subsection 1, the Director
+25 shall approve, reject or require modifications to the plan.
+26 4.] Upon [approval] receipt of [a] the corrective action
+27 plan for the incurred claims reserve established pursuant to
+28 paragraph (a) of subsection 1 of section 10 of this act or the
+29 reserve to cover the costs of health reimbursement
+30 arrangements established pursuant to paragraph (c) of
+31 subsection 1 of section 10 of this act prepared by the Director
+32 [,] pursuant to subsection 1, the Executive Officer [and Chair
+33 or Vice Chair of the Board] shall present the corrective action
+34 plan to the Interim Finance Committee at the next regularly
+35 scheduled meeting of the Interim Finance Committee.
+36 Sec. 53. Section 13 of this act is hereby amended to read as
+37 follows:
+38 Sec. 13. 1. The Executive Officer shall notify the
+39 [Board and the] Director in writing not later than 5 days after
+40 determining the existence of any of the following conditions:
+41 (a) The balance of the incurred claims reserve established
+42 pursuant to paragraph (a) of subsection 1 of section 10 of this
+43 act is less than 75 percent of the minimum balance required
+44 by that paragraph;
+-
+*SB94*
+
+– 63 –
+1 (b) The Program is unable or will be unable to pay claims
+2 or other obligations as such claims and obligations become
+3 due in the ordinary course of business; or
+4 (c) Notwithstanding that the balance of the incurred
+5 claims reserve is equal to or greater than 75 percent of the
+6 minimum balance required by paragraph (a) of subsection 1
+7 of section 10 of this act, based on the most recent data
+8 relating to the finances and claims of the Program and the
+9 projected trends for such finances and claims, the Executive
+10 Officer or independent actuary projects that the incurred
+11 claims reserve will be completely depleted in not more than
+12 12 months.
+13 2. Not later than 15 days after receiving notification
+14 from the Executive Officer pursuant to subsection 1 or
+15 discovering on his or her own that one of the conditions
+16 described in subsection 1 exists, the Director shall, in
+17 consultation with the Commissioner of Insurance, make a
+18 written determination regarding whether the Program is
+19 insolvent.
+20 3. In making a determination pursuant to subsection 2,
+21 the Director shall consider, without limitation:
+22 (a) The current balance of the incurred claims reserve
+23 established pursuant to paragraph (a) of subsection 1 of
+24 section 10 of this act, expressed as a percentage of the
+25 minimum balance required pursuant to that paragraph;
+26 (b) The current and projected ability of the Program to
+27 pay claims as the claims become due, including, without
+28 limitation, any missed or delayed payments for claims;
+29 (c) The projected liability for claims, the cash flow for
+30 claims and the trajectory of the balance of the reserves
+31 established pursuant to section 10 of this act over the next 12
+32 months;
+33 (d) Any corrective action plan [submitted] prepared by
+34 the [Board] Director pursuant to section 12 of this act ; [and
+35 the compliance of the Board with the corrective action plan;]
+36 and
+37 (e) Any other factor the Director determines is relevant to
+38 the capacity of the Program to pay claims as the claims
+39 become due and maintain benefits.
+40 4. If the Director determines that the Program is
+41 insolvent pursuant to subsection 2, the Director shall [:
+42 (a) Submit] submit his or her written determination of
+43 insolvency to the [Board, the] Executive Officer , the
+44 Governor and the Director of the Legislative Counsel Bureau
+45 for transmittal to the Interim Finance Committee.
+-
+*SB94*
+
+– 64 –
+1 [(b) Assume control of the administration and oversight
+2 of the Program, including, without limitation, performing all
+3 powers and duties of the Board set forth in NRS 287.0402 to
+4 287.049, inclusive, and sections 2 to 13, inclusive, of this act.
+5 If the Director assumes control, the Board shall be deemed to
+6 be advisory in nature.
+7 (c) Not later than 5 days after assuming control of the
+8 Program pursuant to paragraph (b), notify the Governor, the
+9 Attorney General, the Interim Finance Committee and
+10 the Legislative Counsel. The notice must state the date on
+11 which the Director assumed control of the Program.
+12 (d) Not later than 30 days after assuming control of the
+13 Program pursuant to paragraph (b), submit to the Director of
+14 the Legislative Counsel Bureau for transmittal to the Interim
+15 Finance Committee:
+16 (1) A written summary of the status of the finances of
+17 the Program and the reserves established pursuant to section
+18 10 of this act, which must include, without limitation, the
+19 current level of the reserves expressed as a percentage of the
+20 minimum balance required for each reserve and a projection
+21 of the financial trajectory of the Program without the plan for
+22 mitigation and remediation required pursuant to subparagraph
+23 (2); and
+24 (2) A plan for the mitigation and remediation of the
+25 financial condition of the Program.
+26 5. Except as otherwise provided in this subsection, the
+27 plan for mitigation and remediation submitted pursuant to
+28 subsection 4 may include, without limitation, a request from
+29 the Director to the Interim Finance Committee for an
+30 allocation to the Program from the Contingency Account
+31 pursuant to NRS 353.266, 353.268 and 353.269 as a loan to
+32 replenish the reserves of the Program to a level sufficient for
+33 the Program to avoid insolvency and pay claims that have
+34 been incurred. The request for an allocation pursuant to this
+35 subsection may only be made if the balance of the incurred
+36 claims reserve is less than 50 percent of the minimum balance
+37 required by paragraph (a) of subsection 1 of section 10 of this
+38 act. The allocation must be repaid by the Program in
+39 accordance with a schedule of repayment approved by the
+40 Interim Finance Committee. The schedule must be included
+41 in the plan for mitigation and remediation and must, without
+42 limitation:
+43 (a) Provide for repayment of the allocation from future
+44 revenues of the Program, including, without limitation,
+45 premiums or contributions paid by participating public
+-
+*SB94*
+
+– 65 –
+1 agencies and participants apportioned in a manner consistent
+2 with the share of the costs of the Program paid by
+3 participating public agencies and participants;
+4 (b) Provide for repayment of the allocation not later than
+5 3 years after the date on which the allocation was disbursed
+6 unless the Director makes a further determination that the
+7 Program is insolvent; and
+8 (c) Not require repayment of the allocation in a manner
+9 that would impair the ability of the Program to pay benefits or
+10 maintain the minimum balances required by section 10 of this
+11 act.
+12 6. If the Director determines that the Program is not
+13 insolvent, the Director may require the Board to submit a
+14 corrective action plan that complies with the requirements of
+15 subsection 2 of section 12 of this act, on such terms and
+16 timelines as the Director determines are necessary.]
+17 Sec. 54. 1. Any administrative regulations adopted by an
+18 officer or an agency whose name has been changed or whose
+19 responsibilities have been transferred pursuant to the provisions of
+20 this act to another officer or agency remain in force until amended
+21 by the officer or agency to which the responsibility for the adoption
+22 of the regulations has been transferred.
+23 2. Any contracts or other agreements entered into by an officer
+24 or agency whose name has been changed or whose responsibilities
+25 have been transferred pursuant to the provisions of this act to
+26 another officer or agency are binding upon the officer or agency to
+27 which the responsibility for the administration of the provisions of
+28 the contract or other agreement has been transferred. Such contracts
+29 and other agreements may be enforced by the officer or agency to
+30 which the responsibility for the enforcement of the provisions of the
+31 contract or other agreement has been transferred.
+32 3. Any action taken by an officer or agency whose name has
+33 been changed or whose responsibilities have been transferred
+34 pursuant to the provisions of this act to another officer or agency
+35 remains in effect as if taken by the officer or agency to which the
+36 responsibility for the enforcement of such actions has been
+37 transferred.
+38 Sec. 55. 1. The provisions of NRS 287.041, as amended by
+39 section 16 of this act, do not affect the current term of appointment
+40 of any person who, before July 1, 2027, is serving as a member of
+41 the Board of the Public Employees’ Benefits Program created by
+42 NRS 287.041, as that section existed on June 30, 2027, and each
+43 such member may continue to serve until the expiration of his or her
+44 term of appointment or until the member vacates his or her office,
+45 whichever occurs first. On and after July 1, 2027, the Governor,
+-
+*SB94*
+
+– 66 –
+1 Senate Majority Leader and Speaker of the Assembly shall make
+2 appointments to the Board of the Public Employees’ Benefits
+3 Program in accordance with NRS 287.041, as amended by section
+4 16 of this act.
+5 2. The Governor shall not remove a member of the Board
+6 pursuant to paragraph (b) of subsection 2 of NRS 287.041, as
+7 amended by section 16 of this act, solely because the membership of
+8 the Board on July 1, 2027, does not comply with the requirements of
+9 that paragraph.
+10 Sec. 56. Notwithstanding the provisions of NRS 287.0415, as
+11 amended by section 18 of this act, any person who is serving as the
+12 Chair of the Board of the Public Employees’ Benefits Program in
+13 accordance with NRS 287.0415, as that section existed on June 30,
+14 2027, may continue to serve as the Chair until the next election of
+15 the Chair.
+16 Sec. 57. 1. If the Board of the Public Employees’ Benefits
+17 Program approved the use of cross-subsidization of the premiums or
+18 contributions charged for separate plans offered by the Program for
+19 a plan year of the Program beginning before July 1, 2027, and the
+20 cross-subsidization has created financial instability in the Program,
+21 the Board shall consult with the independent actuary to develop a
+22 plan to phase out or mitigate the effects of the cross-subsidization on
+23 the premiums and contributions charged for the plans offered by the
+24 Program. The plan developed by the Board must be submitted to the
+25 Director of the Nevada Health Authority and the Interim Finance
+26 Committee by not later than January 1, 2028.
+27 2. As used in this section:
+28 (a) “Cross-subsidization” means the practice of using the
+29 premiums or contributions charged for or revenue derived from one
+30 or more plans offered by the Program to subsidize the premiums or
+31 contributions charged for another plan offered by the Program at an
+32 artificially lowered rate.
+33 (b) “Independent actuary” has the meaning ascribed to it in
+34 section 4 of this act.
+35 Sec. 58. 1. The minimum balance of the catastrophic reserve
+36 established pursuant to paragraph (b) of subsection 1 of section 10
+37 of this act for the plan year of the Public Employees’ Benefits
+38 Program beginning on:
+39 (a) July 1, 2027, must be equal to 15 days of the projected costs
+40 of claims and administrative costs for the current fiscal year for the
+41 plans of self-insurance offered by the Program, excluding the
+42 premiums for plans that are fully insured; and
+43 (b) July 1, 2028, must be equal to 30 days of the projected costs
+44 of claims and administrative costs for the current fiscal year for the
+-
+*SB94*
+
+– 67 –
+1 plans of self-insurance offered by the Program, excluding the
+2 premiums for plans that are fully insured.
+3 2. For the fiscal years beginning on July 1, 2027, and July 1,
+4 2028:
+5 (a) The independent actuary shall certify that the minimum
+6 balance of the catastrophic reserve is equal to or greater than the
+7 minimum balance set forth in subsection 1 for that fiscal year and
+8 comply with all other requirements of section 11 of this act.
+9 (b) The Executive Officer of the Program shall use the minimum
+10 balance set forth in subsection 1 for the applicable fiscal year for the
+11 purpose of complying with any requirements of sections 11 and 12
+12 of this act.
+13 (c) Not later than 90 days after the beginning of the plan year,
+14 the Board of the Public Employees’ Benefits Program shall submit
+15 to the Director of the Nevada Health Authority a written plan for
+16 funding the catastrophic reserve established pursuant to paragraph
+17 (b) of subsection 1 of section 10 of this act to meet the minimum
+18 balance required by that paragraph by July 1, 2029.
+19 Sec. 59. Notwithstanding the provisions of NRS 287.0426, as
+20 amended by section 21 of this act, any person who, on July 1, 2027,
+21 is serving as the Quality Control Officer and is otherwise qualified
+22 to serve as the Quality Control Officer may continue to serve in that
+23 capacity until his or her successor is appointed by the Director of the
+24 Nevada Health Authority.
+25 Sec. 60. The provisions of NRS 218D.380 do not apply to any
+26 provision of this act which adds or revises a requirement to submit a
+27 report to the Legislature.
+28 Sec. 61. 1. This section and sections 1 to 13, inclusive, 15,
+29 16, 18, 21, 22, 27 and 55 to 60, inclusive, of this act become
+30 effective on July 1, 2027.
+31 2. Sections 3, 6 and 7 of this act expire by limitation on the
+32 date on which the Director of the Nevada Health Authority assumes
+33 control of the administration and oversight of the Public Employees’
+34 Benefits Program pursuant to section 13 of this act.
+35 3. Sections 14, 17, 19, 20, 23 to 26, inclusive, and 28 to 54,
+36 inclusive, of this act become effective on the date on which the
+37 Director of the Nevada Health Authority assumes control of the
+38 administration and oversight of the Public Employees’ Benefits
+39 Program pursuant to section 13 of this act.
+H
+-
+*SB94*

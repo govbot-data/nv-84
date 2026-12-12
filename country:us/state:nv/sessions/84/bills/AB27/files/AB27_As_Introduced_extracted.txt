@@ -1,0 +1,151 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 27
+ASSEMBLY BILL NO. 27–COMMITTEE
+ON COMMERCE AND LABOR
+(ON BEHALF OF THE ATTORNEY GENERAL)
+PREFILED NOVEMBER 2, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to insurance fraud.
+(BDR 57-521)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to insurance fraud; revising provisions relating to
+insurance fraud involving certain motor vehicle crashes;
+providing penalties; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law defines certain acts as insurance fraud and makes a person who
+2 commits insurance fraud guilty of a category D felony. (NRS 686A.2815,
+3 686A.291) Section 1 of this bill revises the definition of “insurance fraud” to
+4 specifically include participating in, soliciting or orchestrating a motor vehicle
+5 crash for the purpose of presenting or causing to be presented a false or fraudulent
+6 insurance claim.
+7 Section 2 of this bill increases the penalty for insurance fraud involving such a
+8 motor vehicle crash under certain circumstances. Section 2 also provides that a
+9 person who commits such insurance fraud is guilty of a category B felony
+10 punishable by imprisonment in the state prison for a minimum term of not less than
+11 2 years and a maximum term of not more than 15 years and a possible fine of not
+12 more than $50,000 if: (1) the value of the insurance benefits sought or obtained is
+13 $10,000 or more; or (2) the insurance fraud results in bodily injury to a person other
+14 than the perpetrator. If the insurance fraud results in substantial bodily harm to or
+15 the death of any person, section 2 increases the term of imprisonment to a
+16 minimum term of not less than 5 years and a maximum term of not more than 20
+17 years, increases the possible fine to not more than $100,000 and requires the
+18 suspension or revocation of the driver’s license of the person for not less than 2
+19 years.
+-
+*AB27*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 686A.2815 is hereby amended to read as
+2 follows:
+3 686A.2815 1. “Insurance fraud” means knowingly and
+4 willfully:
+5 (a) Presenting or causing to be presented any statement to an
+6 insurer, a reinsurer, a producer, a broker or any agent thereof, if the
+7 person who presents or causes the presentation of the statement
+8 knows that the statement conceals or omits facts, or contains false or
+9 misleading information concerning any fact material to an
+10 application for the issuance of a policy of insurance.
+11 (b) Presenting or causing to be presented any statement as a part
+12 of, or in support of, a claim for payment or other benefits under a
+13 policy of insurance, if the person who presents or causes the
+14 presentation of the statement knows that the statement conceals or
+15 omits facts, or contains false or misleading information concerning
+16 any fact material to that claim.
+17 (c) Assisting, abetting, soliciting or conspiring with another
+18 person to present or cause to be presented any statement to an
+19 insurer, a reinsurer, a producer, a broker or any agent thereof, if the
+20 person who assists, abets, solicits or conspires knows that the
+21 statement conceals or omits facts, or contains false or misleading
+22 information concerning any fact material to an application for the
+23 issuance of a policy of insurance or a claim for payment or other
+24 benefits under such a policy.
+25 (d) Acting or failing to act with the intent of defrauding or
+26 deceiving an insurer, a reinsurer, a producer, a broker or any agent
+27 thereof, to obtain a policy of insurance or any proceeds or other
+28 benefits under such a policy.
+29 (e) As a practitioner, an insurer or any agent thereof, acting to
+30 assist, conspire with or urge another person to commit any act or
+31 omission specified in this section through deceit, misrepresentation
+32 or other fraudulent means.
+33 (f) Accepting any proceeds or other benefits under a policy of
+34 insurance, if the person who accepts the proceeds or other benefits
+35 knows that the proceeds or other benefits are derived from any act
+36 or omission specified in this section.
+37 (g) Employing a person to procure clients, patients or other
+38 persons who obtain services or benefits under a policy of insurance
+39 for the purpose of engaging in any act or omission specified in this
+40 section, except that such insurance fraud does not include contact or
+41 communication by an insurer or an agent or representative of the
+42 insurer with a client, patient or other person if the contact or
+-
+*AB27*
+
+– 3 –
+1 communication is made for a lawful purpose, including, without
+2 limitation, communication by an insurer with a holder of a policy of
+3 insurance issued by the insurer or with a claimant concerning the
+4 settlement of any claims against the policy.
+5 (h) Participating in, soliciting or orchestrating a motor vehicle
+6 crash for the purpose of presenting or causing to be presented a
+7 false or fraudulent claim.
+8 (i) Participating in, aiding, abetting, conspiring to commit,
+9 soliciting another person to commit, or permitting an employee or
+10 agent to commit any act or omission specified in this section.
+11 2. As used in this section, “policy of insurance” means:
+12 (a) Any policy issued in this State by an authorized insurer; and
+13 (b) Any policy issued outside this State by an authorized insurer
+14 which relates to property that:
+15 (1) Is located in this State when any act or omission specified
+16 in this section occurs; or
+17 (2) Was located in this State when the incident that gave rise
+18 to the act or omission specified in this section occurred.
+19 Sec. 2. NRS 686A.291 is hereby amended to read as follows:
+20 686A.291 [A]
+21 1. Except as otherwise provided in subsections 2 and 3, a
+22 person who commits insurance fraud is guilty of a category D felony
+23 and shall be punished as provided in NRS 193.130.
+24 2. Except as otherwise provided in subsection 3, a person who
+25 commits insurance fraud in connection with a motor vehicle crash
+26 as described in paragraph (h) of subsection 1 of NRS 686A.2815 is
+27 guilty of a category B felony and shall be punished by
+28 imprisonment in the state prison for a minimum term of not less
+29 than 2 years and a maximum term of not more than 15 years and
+30 may be further punished by a fine of not more than $50,000 if:
+31 (a) The value of the insurance benefits sought or obtained is
+32 $10,000 or more; or
+33 (b) The commission of the insurance fraud results in bodily
+34 injury to any person other than the perpetrator.
+35 3. A person who commits insurance fraud in connection with
+36 a motor vehicle crash described in paragraph (h) of subsection 1
+37 of NRS 686A.2815 is guilty of a category B felony and shall be
+38 punished by imprisonment in the state prison for a minimum term
+39 of not less than 5 years and a maximum term of not more than 20
+40 years and may be further punished by a fine of not more than
+41 $100,000 if the commission of the insurance fraud results in
+42 substantial bodily harm to or death of any person. In addition to
+43 any other penalty imposed pursuant to this subsection, the court
+44 shall order the suspension or revocation of the driver’s license of
+45 the person for a period of not less than 2 years.
+-
+*AB27*
+
+– 4 –
+1 Sec. 3. This act becomes effective upon passage and approval.
+H
+-
+*AB27*

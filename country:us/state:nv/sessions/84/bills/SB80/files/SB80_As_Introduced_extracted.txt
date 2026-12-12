@@ -1,0 +1,191 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 80
+SENATE BILL NO. 80–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE TRIBAL HEALTH AUTHORITY COUNCIL)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Establishes provisions for the reinvestment of certain
+money under Medicaid. (BDR 38-338)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to Medicaid; establishing a program to reinvest a
+portion of money received through certain enhanced
+federal payments into programs, services and projects
+relating to the health of Native Americans; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Nevada Health Authority to administer Medicaid.
+2 (NRS 422.270) Existing law also creates the Tribal Health Authority Council,
+3 which performs certain duties relating to the health of American Indians. (NRS
+4 233A.410, 233A.440) Existing federal law provides for increased federal payments
+5 to states for services provided to recipients of Medicaid through certain facilities
+6 operated by the Indian Health Service of the United States Department of Health
+7 and Human Services or an Indian tribe. (42 U.S.C. § 1396d(b)) This bill establishes
+8 a program to reinvest money received by this State through such enhanced federal
+9 payments into programs, services and projects relating to the health of Native
+10 Americans. Specifically, section 1 of this bill requires the Authority, in
+11 consultation with the Council, to establish: (1) procedures for the identification and
+12 processing of claims eligible for increased federal payments; (2) a mechanism to
+13 allocate a portion of the money received through such enhanced federal payments
+14 to programs, services and projects relating to the health of Native Americans; and
+15 (3) requirements to ensure the accountability of programs, services and projects that
+16 receive such allocations of money. Section 1 requires the Council to determine the
+17 manner in which the Authority will allocate a portion of the money received
+18 through increased federal payments. Section 1 requires the Authority to coordinate
+19 with the Council, Native American tribes in this State and certain health care
+-
+*SB80*
+
+– 2 –
+20 facilities operated by such tribes or the Federal Government to implement the
+21 program of reinvestment. Section 2 of this bill requires the Authority to administer
+22 section 1 in the same manner as other provisions governing Medicaid. Section 3 of
+23 this bill requires: (1) the Administrator of the Medicaid Division of the Authority
+24 and the Chair of the Council to notify the Director of the Authority on the date on
+25 which those entities are prepared to carry out the program of reinvestment
+26 established by section 1; and (2) the Director of the Authority to notify the Director
+27 of the Legislative Counsel Bureau as soon as practicable after the date on which the
+28 Director of the Authority has received such notice from both the Administrator and
+29 the Chair. Section 4 of this bill provides that the program of reinvestment
+30 established by section 1 becomes operative on the date on which the Director of the
+31 Legislative Counsel Bureau receives such notice.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 422 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. If the enhanced federal match is available to this State:
+4 (a) The Authority, in consultation with the Tribal Health
+5 Authority Council, shall establish:
+6 (1) A process to identify eligible claims for items or services
+7 that:
+8 (I) Are furnished by nontribal providers of health care
+9 that participate in Medicaid; and
+10 (II) Qualify for the enhanced federal match under rules
+11 or guidance issued by the Centers for Medicare and Medicaid
+12 Services of the United States Department of Health and Human
+13 Services;
+14 (2) Procedures for verifying and reimbursing the eligible
+15 claims identified pursuant to subparagraph (1);
+16 (3) Any documentation or other information necessary to
+17 verify the eligible claims identified pursuant to subparagraph (1);
+18 (4) A mechanism to allocate a portion of the enhanced
+19 federal match to programs, services and projects relating to the
+20 health of Native Americans in accordance with the determinations
+21 made by the Tribal Health Authority Council pursuant to
+22 paragraph (b);
+23 (5) Requirements to ensure the accountability of programs,
+24 services and projects that receive allocations of money pursuant to
+25 subparagraph (4), including, without limitation, reporting
+26 requirements, as are deemed necessary for that purpose through
+27 coordination pursuant to subsection 2; and
+28 (6) Any other administrative standards or requirements as
+29 are necessary to carry out the provisions of this section.
+-
+*SB80*
+
+– 3 –
+1 (b) The Tribal Health Authority Council shall, based on the
+2 assessments conducted pursuant to NRS 233A.440, determine the:
+3 (1) Programs, services and projects relating to the health of
+4 Native Americans that will receive allocations of money pursuant
+5 to subparagraph (4) of paragraph (a); and
+6 (2) Amount of such money that will be allocated to each
+7 program, service or project.
+8 2. The Authority shall coordinate with the Tribal Health
+9 Authority Council, Native American tribes in this State and Indian
+10 Health Service facilities in this State to implement the provisions
+11 of this section.
+12 3. The Authority shall:
+13 (a) Apply to the Secretary of Health and Human Services for
+14 any waiver of federal law or apply for any amendment of the State
+15 Plan for Medicaid that is necessary for the Authority to implement
+16 the provisions of this section.
+17 (b) Fully cooperate in good faith with the Federal Government
+18 during the application process to satisfy the requirements of the
+19 Federal Government for obtaining a waiver or amendment
+20 pursuant to paragraph (a).
+21 4. As used in this section:
+22 (a) “Eligible claim” means a claim for reimbursement of the
+23 cost of an item or service that is:
+24 (1) Covered by Medicaid; and
+25 (2) Within the scope of a written care coordination
+26 agreement between an Indian Health Service facility and a
+27 nontribal provider of health care.
+28 (b) “Enhanced federal match” means 100 percent federal
+29 matching funds under 42 U.S.C. § 1396d(b).
+30 (c) “Indian Health Service facility” means an Indian Health
+31 Service facility, as referenced in 42 U.S.C. § 1396d(b).
+32 (d) “Provider of health care” means:
+33 (1) A physician or other health care practitioner who is
+34 licensed or otherwise authorized in this State to furnish any health
+35 care service; and
+36 (2) An institution providing health care services or other
+37 setting in which health care services are provided.
+38 (e) “Tribal Health Authority Council” means the Tribal
+39 Health Authority Council created by NRS 233A.410.
+40 Sec. 2. NRS 232.4993 is hereby amended to read as follows:
+41 232.4993 1. The Authority shall administer:
+42 (a) The provisions of chapters 449, 449A, 634B, 640D, 640E,
+43 652, 695I and 695K of NRS and NRS 232.4996 to 232.49969,
+44 inclusive, 287.0402 to 287.049, inclusive, and 422.001 to 422.410,
+45 inclusive, and section 1 of this act and 422.580, 439.258, 439.271
+-
+*SB80*
+
+– 4 –
+1 to 439.2794, inclusive, 439.581 to 439.597, inclusive, 439.800 to
+2 439.918, inclusive, 439A.200 to 439A.290, inclusive, 439A.350 to
+3 439A.398, inclusive, 439B.600 to 439B.695, inclusive, 439B.800
+4 to 439B.875, inclusive, and 444.003 to 444.430, inclusive, and all
+5 other provisions of law relating to the functions of the divisions of
+6 the Authority; and
+7 (b) Any state program for persons with developmental
+8 disabilities established pursuant to the Developmental Disabilities
+9 Assistance and Bill of Rights Act of 2000, 42 U.S.C. §§ 15001 et
+10 seq.
+11 2. The Governor may delegate functions to the Authority other
+12 than those described in NRS 232.49903 to 232.49945, inclusive.
+13 Sec. 3. 1. The Administrator of the Medicaid Division and
+14 the Chair of the Tribal Health Authority Council shall notify the
+15 Director of the Authority on the date on which the Medicaid
+16 Division or Tribal Health Authority Council, as applicable, is
+17 prepared to implement the provisions of section 1 of this act.
+18 2. As soon as practicable after the later of the date on which the
+19 Director of the Authority receives notice pursuant to subsection 1
+20 from the Medicaid Division or the date on which the Director of the
+21 Authority receives such notice from the Tribal Health Authority
+22 Council, the Director of the Authority shall notify the Director of
+23 the Legislative Counsel Bureau that the Authority and the Tribal
+24 Health Authority Council are prepared to implement the provisions
+25 of section 1 of this act.
+26 3. As used in this section:
+27 (a) “Authority” means the Nevada Health Authority.
+28 (b) “Medicaid Division” means the Medicaid Division of the
+29 Authority.
+30 (c) “Tribal Health Authority Council” means the Tribal Health
+31 Authority Council created by NRS 233A.410.
+32 Sec. 4. 1. This section and section 3 of this act become
+33 effective upon passage and approval.
+34 2. Sections 1 and 2 of this act become effective:
+35 (a) Upon passage and approval for the purpose of performing
+36 any preparatory administrative tasks that are necessary to carry out
+37 the provisions of this act; and
+38 (b) On the date on which the Director of the Legislative Counsel
+39 Bureau receives from the Director of the Nevada Health Authority
+40 the notice described in subsection 2 of section 3 of this act, for all
+41 other purposes.
+H
+-
+*SB80*

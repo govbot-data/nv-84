@@ -1,0 +1,822 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 67
+ASSEMBLY BILL NO. 67–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE NEVADA GAMING CONTROL BOARD)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to gaming.
+(BDR 41-114)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to gaming; establishing provisions relating to the
+administrative approval of certain applications for a
+restricted license; prohibiting a licensee from using a
+device, software or hardware for certain purposes relating
+to tracking cards; revising certain definitions relating to
+gaming; establishing provisions relating to the
+administrative approval of an order of registration of a
+publicly traded corporation and certain other business
+organizations owned or controlled by a publicly traded
+corporation; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law defines a “restricted license” as a state gaming license to operate
+2 not more than 15 slot machines at an establishment in which the operation of slot
+3 machines is incidental to the primary business of the establishment. Existing law
+4 also provides that, in a county whose population is 100,000 or more (currently
+5 Clark and Washoe Counties), a restricted license may only be granted at certain
+6 establishments if the establishment contains: (1) a minimum of 2,500 square feet of
+7 indoor space available for patrons; (2) a permanent, physical bar; and (3) a
+8 restaurant which meets certain requirements. (NRS 463.0189, 463.161) Section 3
+9 of this bill authorizes the Chair of the Nevada Gaming Control Board, subject to
+10 regulations adopted by the Nevada Gaming Commission, to administratively
+11 approve an application for a restricted license if the establishment is wholly owned
+12 by one or more persons who wholly own five or more establishments for which a
+13 restricted license has been issued and such persons have already been licensed or
+-
+*AB67*
+
+– 2 –
+14 found suitable by the Commission. Section 3 additionally authorizes the regulations
+15 to establish certain duties, powers and restrictions applicable to the Board and
+16 Commission relating to the process for administratively approving an application
+17 for a restricted license. Sections 10-16 of this bill make conforming changes
+18 relating to the process of administratively approving an application for a restricted
+19 license.
+20 Existing law defines “communications technology” for purposes of mobile
+21 gaming in a different manner than the definition of “communications technology”
+22 for purposes of interactive gaming. (NRS 463.0155, 463.016425, 463.016427)
+23 Sections 7-9 of this bill remove these inconsistent definitions of “communications
+24 technology” and establish a standard definition in section 2 of this bill that is
+25 applicable to both mobile gaming and interactive gaming.
+26 Existing law provides, in relevant part, that it is unlawful for a person to use,
+27 possess with the intent to use or assist another person in using or possessing with
+28 the intent to use at a licensed gaming establishment or in any game that is offered
+29 by the licensee or its affiliate a device that tracks cards played in a game or
+30 prepared for play in a game unless the tracking is part of an approved game or is
+31 otherwise authorized by the Commission. (NRS 465.075) Section 4 of this bill
+32 additionally prohibits a licensee from using a device, software or hardware that
+33 tracks cards played in a game or prepared for play in a game unless: (1) the tracking
+34 is part of an approved game or is otherwise authorized by the Commission; or (2)
+35 the licensee uses the tracking for historical or statistical purposes and such
+36 information is only available to the licensee after specified periods. Section 18 of
+37 this bill makes a conforming change to provide that the general prohibition on using
+38 devices to track cards is inapplicable to licensees who use such devices in the
+39 manner prescribed by section 4.
+40 Existing law defines “associated equipment” as any equipment or mechanical
+41 or electronic contrivance, component or machine used remotely or directly in
+42 connection with gaming, any game, race book or sports pool that would not
+43 otherwise qualify as a gaming device. (NRS 463.0136) Section 6 of this bill
+44 provides that associated equipment also includes software used remotely or directly
+45 in connection with gaming, any game, race book or sports pool that would not
+46 otherwise qualify as a gaming device.
+47 Existing law also establishes an exclusive list of things that qualify as
+48 associated equipment in the definition of “associated equipment.” (NRS 463.0136)
+49 Section 6 provides that the list is non-exclusive.
+50 Existing law defines “gaming device” as any object used remotely or directly in
+51 connection with gaming or any game which affects the results of a wager by
+52 determining win or loss. (NRS 463.0155) Section 7 provides that a gaming device:
+53 (1) includes software used remotely or directly in connection with gaming or any
+54 game which affects the results of a wager by determining win or loss; and (2) does
+55 not include a personal communication device used in mobile gaming or interactive
+56 gaming.
+57 Existing law provides that the definition of “gaming device” excludes
+58 associated equipment and conversely the definition of “associated equipment”
+59 excludes gaming devices. (NRS 463.0136, 463.0155) Section 7 removes the
+60 exclusion relating to associated equipment from the definition of “gaming device,”
+61 thereby eliminating the circular exclusions between the definitions.
+62 Existing law provides that if certain business organizations applying for or
+63 holding a state gaming license are or become owned or controlled by a publicly
+64 traded corporation, or if a publicly traded corporation applies for or holds a gaming
+65 license, the publicly traded corporation is required, in relevant part, to apply for an
+66 order of registration from the Commission which describes the affiliated companies
+67 and intermediary companies of the publicly traded corporation and the licenses or
+68 approvals obtained by those entities. (NRS 463.635) Section 17 of this bill
+-
+*AB67*
+
+– 3 –
+69 authorizes an order of registration to include exemptions, waivers, restrictions,
+70 conditions, limitations and other requirements or prohibitions authorized by law.
+71 Existing law additionally requires such a publicly traded corporation to apply to
+72 the Commission for an amended or revised order of registration if the information
+73 set forth in the order of registration changes. (NRS 463.635) Section 17 authorizes
+74 the Chair of the Board to administratively approve an amendment to or revision of
+75 an order of registration.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 463 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2, 3 and 4 of this act.
+3 Sec. 2. “Communications technology” means a method used
+4 and the components employed by an establishment to facilitate the
+5 transmission of information, including, without limitation,
+6 transmission and reception by systems based on wireless network,
+7 wireless fidelity, wire, cable, radio, microwave, light, optics or
+8 computer data networks, including, without limitation, the
+9 Internet and intranets.
+10 Sec. 3. 1. The Chair of the Board may administratively
+11 approve an application for a restricted license pursuant to the
+12 regulations adopted by the Commission if the establishment for
+13 which the restricted license will be issued is wholly owned by one
+14 or more persons who wholly own five or more establishments for
+15 which a restricted license has been issued and such persons have
+16 already been licensed or found suitable by the Commission.
+17 2. The regulations adopted pursuant to subsection 1 may:
+18 (a) Require an applicant described in subsection 1 to meet the
+19 qualifications for licensure prescribed by NRS 463.170 and any
+20 other qualifications established pursuant to the provisions of this
+21 chapter and any regulations adopted pursuant thereto;
+22 (b) Require the licensee to comply with any provisions of this
+23 chapter and the regulations adopted pursuant thereto that are
+24 applicable to a restricted license;
+25 (c) Authorize the Chair of the Board to refer an application
+26 described in subsection 1 to the Board and the Commission for
+27 consideration, in lieu of granting administrative approval
+28 pursuant to this section;
+29 (d) Prohibit the Chair of the Board from denying an
+30 application described in subsection 1 and instead require the
+31 Chair of the Board to refer the application to the Board and the
+32 Commission for consideration;
+-
+*AB67*
+
+– 4 –
+1 (e) Authorize the Chair of the Commission, or a Commissioner
+2 designated by the Chair, to require that an application described
+3 in subsection 1 be considered by the Board and the Commission;
+4 (f) Authorize an applicant described in subsection 1 to request
+5 that the Board and the Commission consider the application;
+6 (g) Authorize the Chair of the Board to condition, limit or
+7 restrict a restricted license that is administratively approved by the
+8 Chair pursuant to this section;
+9 (h) Require a restricted license that is administratively
+10 approved pursuant to this section to be activated within a specified
+11 period from the date of approval;
+12 (i) Require the Board to post a notice on its Internet website
+13 containing a list of each application for a restricted license that
+14 was administratively approved pursuant to this section;
+15 (j) Authorize the Chair of the Board to administratively
+16 approve a license or registration described in NRS 463.530,
+17 463.569, 463.5735, 463.585 or 463.595 in connection with an
+18 application described in subsection 1; and
+19 (k) Include any other provisions deemed necessary to carry out
+20 the provisions of this section.
+21 Sec. 4. 1. Except as otherwise provided in subsection 2, a
+22 licensee shall not, between the time when cards are shuffled for a
+23 game and the time when cards are reshuffled or otherwise
+24 removed from play in the game, use a device, software or
+25 hardware, or any combination thereof, to track cards played or
+26 cards prepared for play in a game.
+27 2. A licensee may use a device, software or hardware, or any
+28 combination thereof, to track cards played or prepared for play in
+29 a game if the device, software or hardware is:
+30 (a) Made available as part of an approved game or is otherwise
+31 authorized by the Commission; or
+32 (b) Used to collect historical or statistical information and the
+33 licensee does not have access to that information between the time
+34 when the cards are shuffled for the game until the earlier of:
+35 (1) The time when the cards are reshuffled or otherwise
+36 removed from play in the game; or
+37 (2) Ten minutes after the conclusion of the play involving
+38 the cards.
+39 Sec. 5. NRS 463.013 is hereby amended to read as follows:
+40 463.013 As used in this chapter, unless the context otherwise
+41 requires, the words and terms defined in NRS 463.0133 to
+42 463.01967, inclusive, and section 2 of this act have the meanings
+43 ascribed to them in those sections.
+-
+*AB67*
+
+– 5 –
+1 Sec. 6. NRS 463.0136 is hereby amended to read as follows:
+2 463.0136 1. “Associated equipment” means any equipment ,
+3 software or mechanical or electronic contrivance, component or
+4 machine used remotely or directly in connection with gaming, any
+5 game, race book or sports pool that would not otherwise be
+6 classified as a gaming device . [, including, dice, playing]
+7 2. The term includes, without limitation:
+8 (a) Dice;
+9 (b) Playing cards [, links] ;
+10 (c) Links which connect to progressive slot machines [, inter-
+11 casino] ;
+12 (d) Inter-casino linked systems [, equipment] ;
+13 (e) Equipment which affects the proper reporting of gross
+14 revenue [, computerized] ;
+15 (f) Computerized systems of betting at a race book or sports
+16 pool [, computerized] ;
+17 (g) Computerized systems for monitoring slot machines [and
+18 devices] ; and
+19 (h) Devices for weighing or counting money.
+20 Sec. 7. NRS 463.0155 is hereby amended to read as follows:
+21 463.0155 1. “Gaming device” means any object or software
+22 that affects the results of a wager by determining win or loss and
+23 is used remotely or directly in connection with gaming , including
+24 mobile gaming or interactive gaming, or any game . [which affects
+25 the result of a wager by determining win or loss and which does not
+26 otherwise constitute associated equipment.]
+27 2. The term includes, without limitation:
+28 [1.] (a) A slot machine.
+29 [2. Mobile gaming.
+30 3.] (b) A roulette wheel, money wheel, Big 6 wheel or similar
+31 device.
+32 (c) A collection of two or more of the following components:
+33 [(a)] (1) An assembled electronic circuit which cannot be
+34 reasonably demonstrated to have any use other than in a slot
+35 machine;
+36 [(b)] (2) A cabinet with electrical wiring and provisions for
+37 mounting a coin, token or currency acceptor and provisions for
+38 mounting a dispenser of coins, tokens or anything of value;
+39 [(c)] (3) An assembled mechanical or electromechanical display
+40 unit intended for use in gambling; or
+41 [(d)] (4) An assembled mechanical unit which cannot be
+42 demonstrated to have any use other than in a slot machine.
+43 [4.] (d) Any object which may be connected to or used with a
+44 slot machine to alter the normal criteria of random selection or
+45 affect the outcome of a game.
+-
+*AB67*
+
+– 6 –
+1 [5.] (e) A system for the accounting or management of any
+2 game in which the result of the wager is determined electronically
+3 by using any combination of hardware or software for computers.
+4 [6.] (f) A control program.
+5 [7.] (g) Any combination of one of the components set forth in
+6 [paragraphs (a)] subparagraphs (1) to [(d),] (4), inclusive, of
+7 [subsection 3] paragraph (c) and any other component which the
+8 Commission determines by regulation to be a machine that:
+9 (1) Affects the results of a wager by determining win or
+10 loss; and
+11 (2) Is used directly or remotely in connection with gaming ,
+12 including mobile gaming or interactive gaming, or any game .
+13 [which affects the results of a wager by determining a win or loss.
+14 8.] (h) Any object that has been determined to be a gaming
+15 device pursuant to regulations adopted by the Commission.
+16 [9.] 3. The term does not include a personal communication
+17 device used in connection with mobile gaming or interactive
+18 gaming.
+19 4. As used in this section:
+20 (a) “Control program” means any software, source language or
+21 executable code which affects the result of a wager by determining
+22 win or loss as determined pursuant to regulations adopted by the
+23 Commission.
+24 (b) “Mobile gaming” means the conduct of gambling games
+25 through communications devices operated solely in an establishment
+26 which holds a nonrestricted gaming license and which operates at
+27 least 100 slot machines and at least one other game by the use of
+28 communications technology that [allows] :
+29 (1) Allows a person to transmit information to a computer to
+30 assist in the placing of a bet or wager and corresponding information
+31 related to the display of the game, game outcomes or other similar
+32 information [. For the purposes of this paragraph, “communications
+33 technology” means any method used and the components employed
+34 by an establishment to facilitate the transmission of information,
+35 including, without limitation, transmission and reception by systems
+36 based on wireless network, wireless fidelity, wire, cable, radio,
+37 microwave, light, optics or computer data networks. The term does
+38 not include the Internet.] ;
+39 (2) Ensures that the player is located on the premises of the
+40 establishment; and
+41 (3) Is connected to the communications device through the
+42 intranet.
+43 (c) “Personal communication device” means a mobile phone,
+44 electronic tablet, computer or other device that is commercially
+-
+*AB67*
+
+– 7 –
+1 available and has not been manufactured specifically for use in
+2 connection with mobile gaming or interactive gaming.
+3 Sec. 8. NRS 463.016425 is hereby amended to read as
+4 follows:
+5 463.016425 1. “Interactive gaming” means the conduct of
+6 gambling games through the use of communications technology that
+7 allows a person, utilizing money, checks, electronic checks,
+8 electronic transfers of money, credit cards, debit cards or any other
+9 instrumentality, to transmit to a computer information to assist in
+10 the placing of a bet or wager and corresponding information related
+11 to the display of the game, game outcomes or other similar
+12 information.
+13 2. The term [:
+14 (a) Includes,] includes, without limitation, Internet poker.
+15 [(b) Does]
+16 3. The term does not include the operation of a race book or
+17 sports pool that uses communications technology approved by the
+18 Board pursuant to regulations adopted by the Commission to accept
+19 wagers originating within this [state] State for races, or sporting
+20 events or other events.
+21 [2. As used in this section, “communications technology”
+22 means any method used and the components employed by an
+23 establishment to facilitate the transmission of information,
+24 including, without limitation, transmission and reception by systems
+25 based on wire, cable, radio, microwave, light, optics or computer
+26 data networks, including, without limitation, the Internet and
+27 intranets.]
+28 Sec. 9. NRS 463.016427 is hereby amended to read as
+29 follows:
+30 463.016427 [1.] “Interactive gaming facility” means any
+31 Internet website, or similar communications facility in which
+32 transmissions may cross any state’s boundaries, through which any
+33 person operates interactive gaming through the use of
+34 communications technology.
+35 [2. As used in this section, “communications technology” has
+36 the meaning ascribed to it in NRS 463.016425.]
+37 Sec. 10. NRS 463.170 is hereby amended to read as follows:
+38 463.170 1. [Any] Except as otherwise provided in section 3
+39 of this act, a person who the Commission determines is qualified to
+40 receive a license, to be found suitable or to receive any approval
+41 required under the provisions of this chapter, or to be found suitable
+42 regarding the operation of a charitable lottery under the provisions
+43 of chapter 462 of NRS, having due consideration for the proper
+44 protection of the health, safety, morals, good order and general
+45 welfare of the inhabitants of the State of Nevada and the declared
+-
+*AB67*
+
+– 8 –
+1 policy of this State, may be issued a state gaming license, be found
+2 suitable or receive any approval required by this chapter, as
+3 appropriate. The burden of proving [an applicant’s] the qualification
+4 of an applicant to receive any license, be found suitable or receive
+5 any approval required by this chapter is on the applicant.
+6 2. [An] Except as otherwise provided in section 3 of this act,
+7 an application to receive a license or be found suitable must not be
+8 granted unless the Commission is satisfied that the applicant is:
+9 (a) A person of good character, honesty and integrity;
+10 (b) A person whose prior activities, criminal record, if any,
+11 reputation, habits and associations do not pose a threat to the public
+12 interest of this State or to the effective regulation and control of
+13 gaming or charitable lotteries, or create or enhance the dangers of
+14 unsuitable, unfair or illegal practices, methods and activities in the
+15 conduct of gaming or charitable lotteries or in the carrying on of the
+16 business and financial arrangements incidental thereto; and
+17 (c) In all other respects qualified to be licensed or found suitable
+18 consistently with the declared policy of the State.
+19 3. [A] Except as otherwise provided in section 3 of this act, a
+20 license to operate a gaming establishment must not be granted
+21 unless the applicant has satisfied the Commission that:
+22 (a) The applicant has adequate business probity, competence and
+23 experience, in gaming or generally; and
+24 (b) The proposed financing of the entire operation is:
+25 (1) Adequate for the nature of the proposed operation; and
+26 (2) From a suitable source.
+27  Any lender or other source of money or credit which the
+28 Commission finds does not meet the standards set forth in
+29 subsection 2 may be deemed unsuitable.
+30 4. An application to receive a license or be found suitable
+31 constitutes a request for a determination of the [applicant’s] general
+32 character, integrity, and ability of an applicant to participate or
+33 engage in, or be associated with gaming or the operation of a
+34 charitable lottery, as appropriate. Any written or oral statement
+35 made in the course of an official proceeding of the Board or
+36 Commission by any member thereof or any witness testifying under
+37 oath which is relevant to the purpose of the proceeding is absolutely
+38 privileged and does not impose liability for defamation or constitute
+39 a ground for recovery in any civil action.
+40 5. [The] Except as otherwise provided in section 3 of this act,
+41 the Commission may in its discretion grant a license to:
+42 (a) A publicly traded corporation which has complied with the
+43 provisions of NRS 463.625 to 463.643, inclusive;
+44 (b) Any other corporation which has complied with the
+45 provisions of NRS 463.490 to 463.530, inclusive;
+-
+*AB67*
+
+– 9 –
+1 (c) A limited partnership which has complied with the
+2 provisions of NRS 463.564 to 463.571, inclusive; and
+3 (d) A limited-liability company which has complied with the
+4 provisions of NRS 463.5731 to 463.5737, inclusive.
+5 6. No limited partnership, except one whose sole limited
+6 partner is a publicly traded corporation which has registered with
+7 the Commission, or a limited-liability company, or business trust or
+8 organization or other association of a quasi-corporate character is
+9 eligible to receive or hold any license under this chapter unless all
+10 persons having any direct or indirect interest therein of any nature
+11 whatever, whether financial, administrative, policymaking or
+12 supervisory, are individually qualified to be licensed under the
+13 provisions of this chapter.
+14 7. The Commission may, by regulation:
+15 (a) Limit the number of persons who may be financially
+16 interested and the nature of their interest in any corporation, other
+17 than a publicly traded corporation, limited partnership, limited-
+18 liability company or other organization or association licensed under
+19 this chapter; and
+20 (b) Establish such other qualifications for licenses as it may, in
+21 its discretion, deem to be in the public interest and consistent with
+22 the declared policy of the State.
+23 8. Any person granted a license or found suitable by the
+24 Commission or administratively approved for a license pursuant to
+25 section 3 of this act shall continue to meet the applicable standards
+26 and qualifications set forth in this section and any other
+27 qualifications established by the Commission by regulation. The
+28 failure to continue to meet such standards and qualifications
+29 constitutes grounds for disciplinary action.
+30 Sec. 11. NRS 463.482 is hereby amended to read as follows:
+31 463.482 As used in NRS 463.160 to 463.170, inclusive, and
+32 section 3 of this act, NRS 463.368, 463.386, 463.482 to 463.645,
+33 inclusive, and 463.750, unless the context otherwise requires, the
+34 words and terms defined in NRS 463.4825 to 463.488, inclusive,
+35 have the meanings ascribed to them in those sections.
+36 Sec. 12. NRS 463.540 is hereby amended to read as follows:
+37 463.540 After licensing pursuant to NRS 463.170 [,] or section
+38 3 of this act, a corporation, other than a publicly traded corporation:
+39 1. Before it may issue or transfer any security to any person,
+40 shall file a report of its proposed action with the Board and
+41 Commission, which report must request the approval of the
+42 Commission. The Commission shall have 90 days within which to
+43 approve or deny the request. If the Commission denies the request,
+44 the corporation shall not issue or transfer any such security.
+-
+*AB67*
+
+– 10 –
+1 2. Shall file a report of each change of the corporate officers
+2 and the members of its board of directors with the Board and
+3 Commission within 30 days after the change becomes effective. The
+4 Commission has 90 days within which to approve or disapprove the
+5 change. During the 90-day period and thereafter if the Commission
+6 does not disapprove the change, the officer or member of the board
+7 of directors is entitled to exercise all powers of the office to which
+8 the officer or member was so elected or appointed.
+9 Sec. 13. NRS 463.569 is hereby amended to read as follows:
+10 463.569 1. Every general partner of, and every limited
+11 partner with more than a 5 percent ownership interest in, a limited
+12 partnership which holds a state gaming license must be licensed
+13 individually, according to the provisions of this chapter, and if, in
+14 the judgment of the Commission, the public interest will be served
+15 by requiring any other limited partners or any or all of the [limited
+16 partnership’s] lenders, holders of evidence of indebtedness,
+17 underwriters, key executives, agents or employees of the limited
+18 partnership to be licensed, the limited partnership shall require
+19 those persons to apply for a license in accordance with the laws and
+20 requirements in effect at the time the Commission requires the
+21 licensing. [Publicly]
+22 2. A publicly traded [corporations] corporation which [are] is a
+23 limited [partners] partner of a limited [partnerships are] partnership
+24 is not required to be licensed [,] pursuant to this section, but shall
+25 comply with NRS 463.635 to 463.645, inclusive.
+26 3. A person who is required to be licensed by this section as a
+27 general or limited partner shall not receive that position until the
+28 person secures the required approval [of the Commission.] pursuant
+29 to this section or section 3 of this act.
+30 4. A person who is required to be licensed pursuant to a
+31 decision of the Commission shall apply for a license within 30 days
+32 after the Commission requests the person to do so.
+33 [2.] 5. All limited partners seeking to hold a 5 percent or less
+34 ownership interest in a limited partnership, other than a publicly
+35 traded limited partnership, which hold or apply for a state gaming
+36 license, must register in that capacity with the Board and submit to
+37 the [Board’s] jurisdiction [. Such] of the Board.
+38 6. A registration described in subsection 5 must be made on
+39 forms prescribed by the Chair of the Board.
+40 7. The Chair of the Board may require a registrant described in
+41 subsection 5 to apply for licensure at any time in the [Chair’s]
+42 discretion [.
+43 3.] of the Chair.
+-
+*AB67*
+
+– 11 –
+1 8. The Commission may, with the advice and assistance of the
+2 Board, adopt such regulations as it deems necessary to carry out the
+3 provisions of [subsection 2.] subsections 5, 6 and 7.
+4 Sec. 14. NRS 463.5735 is hereby amended to read as follows:
+5 463.5735 1. Every member and transferee of [a member’s]
+6 the interest of a member with more than a 5 percent ownership
+7 interest in a limited-liability company, and every director and
+8 manager of a limited-liability company which holds or applies for a
+9 state gaming license, must be licensed individually according to the
+10 provisions of this chapter.
+11 2. All members seeking to hold a 5 percent or less ownership
+12 interest in a limited-liability company, other than a publicly traded
+13 limited-liability company, which hold or apply for a state gaming
+14 license, must register in that capacity with the Board and submit to
+15 the [Board’s] jurisdiction [. Such] of the Board.
+16 3. A registration described in subsection 2 must be made on
+17 forms prescribed by the Chair of the Board.
+18 4. The Chair of the Board may require a registrant described in
+19 subsection 2 to apply for licensure at any time in the [Chair’s]
+20 discretion [.
+21 3.] of the Chair.
+22 5. If, in the judgment of the Commission, the public interest
+23 will be served by requiring any members with a 5 percent or less
+24 ownership interest in a limited-liability company, or any of the
+25 [limited-liability company’s] lenders, holders of evidence of
+26 indebtedness, underwriters, key executives, agents or employees of
+27 the limited-liability company to be licensed:
+28 (a) The limited-liability company shall require those persons to
+29 apply for a license in accordance with the laws and requirements in
+30 effect at the time the Commission requires the licensing; and
+31 (b) Those persons shall apply for a license within 30 days after
+32 being requested to do so by the Commission.
+33 [4.] 6. A publicly traded corporation which is a member of a
+34 limited-liability company is not required to be licensed, but shall
+35 comply with NRS 463.635 to 463.645, inclusive.
+36 [5. No]
+37 7. A person may not become a member or a transferee of [a
+38 member’s] any interest of a member in a limited-liability company
+39 which holds a license until the person secures the required approval
+40 [of the Commission.
+41 6.] pursuant to this section or section 3 of this act.
+42 8. A director or manager of a limited-liability company shall
+43 apply for a license within 30 days after assuming office.
+-
+*AB67*
+
+– 12 –
+1 [7.] 9. The Commission may, with the advice and assistance of
+2 the Board, adopt such regulations as it deems necessary to carry out
+3 the provisions of [subsection] subsections 2 [.] , 3 and 4.
+4 Sec. 15. NRS 463.585 is hereby amended to read as follows:
+5 463.585 1. [If] Except as otherwise provided in section 3 of
+6 this act, if a corporation, partnership, limited partnership, limited-
+7 liability company or other business organization applying for or
+8 holding a license is or becomes a subsidiary, each holding company
+9 and each intermediary company with respect thereto must:
+10 (a) Qualify to do business in [the] this State . [of Nevada.]
+11 (b) If it is a corporation, register with the Commission and
+12 furnish the Board:
+13 (1) A complete list of all stockholders when it first registers,
+14 and annually thereafter, within 30 days after the annual meeting of
+15 the stockholders of the corporation, showing the number of shares
+16 held by each.
+17 (2) The names of all corporate officers within 30 days of
+18 their appointment.
+19 (3) The names of all members of the [Board] board of
+20 [Directors] directors within 30 days of their election.
+21 (c) If it is a firm, partnership, trust or other form of business
+22 organization, it must register with the Commission and furnish the
+23 Board such analogous information as the Commission may
+24 prescribe.
+25 2. The Board or the Commission may in its discretion make
+26 such investigations concerning the officers, directors, underwriters,
+27 security holders, partners, principals, trustees or direct or beneficial
+28 owners of any interest in any holding company or intermediary
+29 company as it deems necessary, either at the time of initial
+30 registration or at any time thereafter.
+31 3. If at any time the Commission finds that any person owning,
+32 controlling or holding with power to vote any part of any class of
+33 security of, or any interest in, any holding company or intermediary
+34 company is unsuitable to be connected with a licensed gaming
+35 enterprise, [it] the Commission shall so notify the unsuitable person,
+36 the holding company or intermediary company, or both.
+37 4. Upon receipt of a notice of a determination of unsuitability
+38 pursuant to subsection 3:
+39 (a) The unsuitable person shall immediately offer the security to
+40 the issuing corporation, or the interest to the firm, partnership, trust
+41 or other business organization, for purchase [.] ; and
+42 (b) The corporation shall purchase the security so offered, or the
+43 firm, partnership, trust or other business organization shall purchase
+44 the interest so offered, for cash at fair market value within 10 days
+45 after the date of the offer.
+-
+*AB67*
+
+– 13 –
+1 [4.] 5. Beginning upon the date when the Commission serves
+2 notice of a determination of unsuitability pursuant to subsection 3, it
+3 is unlawful for the unsuitable person:
+4 (a) To receive any dividend or interest upon any such securities,
+5 or any dividend, payment or distribution of any kind from any
+6 holding company or intermediary company;
+7 (b) To exercise, directly or indirectly or through any proxy,
+8 trustee or nominee, any voting right conferred by such securities or
+9 interest; or
+10 (c) To receive any remuneration in any form from the
+11 corporation, partnership, limited partnership, limited-liability
+12 company or other business organization holding a license or from
+13 any holding company or intermediary company with respect thereto,
+14 for services rendered or otherwise.
+15 [5.] 6. Every security issued by a holding company or
+16 intermediary company which directly or indirectly:
+17 (a) Owns;
+18 (b) Has the power or right to control; or
+19 (c) Holds with power to vote,
+20  any part of the outstanding equity securities of a corporation
+21 holding a gaming license or the interests in a partnership, limited
+22 partnership, limited-liability company or other business organization
+23 holding a gaming license shall bear a statement, on both sides of the
+24 certificate evidencing such security, of the restrictions imposed by
+25 this section.
+26 [6.] 7. A holding company or intermediary company subject to
+27 subsection 1 shall not make any public offering of any of its
+28 securities unless such public offering has been approved by the
+29 Commission.
+30 [7.] 8. The Commission may, at any time and from time to
+31 time, by general regulation or selectively, impose on any holding
+32 company or intermediary company any requirement not inconsistent
+33 with law which it may deem necessary in the public interest.
+34 Without limiting the generality of the preceding sentence, any such
+35 requirement may deal with the same subject matter as, but be more
+36 stringent than, the requirements imposed by NRS 463.482 to
+37 463.645, inclusive.
+38 Sec. 16. NRS 463.595 is hereby amended to read as follows:
+39 463.595 1. Each officer, employee, director, partner,
+40 principal, manager, member, trustee or direct or beneficial owner of
+41 any interest in any holding company or intermediary company, who
+42 the Commission determines is or is to become engaged in the
+43 administration or supervision of, or any other significant
+44 involvement with, the activities of a licensee, must be found suitable
+45 therefor and may be required to be licensed by the Commission [.]
+-
+*AB67*
+
+– 14 –
+1 or administratively approved for a license pursuant to section 3 of
+2 this act.
+3 2. If any officer, employee, director, partner, principal,
+4 manager, member, trustee or direct or beneficial owner required to
+5 be found suitable pursuant to subsection 1 fails to apply for a
+6 finding of suitability or a gaming license within 30 days after being
+7 requested so to do by the Commission, is not found suitable or is
+8 denied a license by the Commission, or if his or her license or the
+9 finding of his or her suitability is revoked after appropriate findings
+10 by the Commission, the holding company or intermediary company,
+11 or both, shall immediately remove that person from any position in
+12 the administration or supervision of, or any other significant
+13 involvement with, the activities of a licensee. If the Commission
+14 suspends the suitability or license of any officer, employee, director,
+15 partner, principal, manager, member, trustee or owner, the holding
+16 company or intermediary company, or both, shall, immediately and
+17 for the duration of the suspension, suspend the person from
+18 performing any duties in administration or supervision of the
+19 activities of the licensee and from any other significant involvement
+20 therewith.
+21 Sec. 17. NRS 463.635 is hereby amended to read as follows:
+22 463.635 1. If a corporation, partnership, limited partnership,
+23 limited-liability company or other business organization applying
+24 for or holding a state gaming license is or becomes owned in whole
+25 or in part or controlled by a publicly traded corporation, or if a
+26 publicly traded corporation applies for or holds a state gaming
+27 license, the publicly traded corporation shall:
+28 (a) Maintain a ledger in the principal office of its subsidiary
+29 which is licensed to conduct gaming in this [state,] State, which
+30 must:
+31 (1) Reflect the ownership of record of each outstanding share
+32 of any class of equity security issued by the publicly traded
+33 corporation. The ledger may initially consist of a copy of its latest
+34 list of equity security holders and thereafter be maintained by
+35 adding a copy of such material as it regularly receives from the
+36 transfer agent for its equity securities of any class which are
+37 outstanding.
+38 (2) Be available for inspection by the Board and the
+39 Commission and their authorized agents at all reasonable times
+40 without notice.
+41 (b) Register with the Commission and provide the following
+42 information to the Board:
+43 (1) The organization, financial structure and nature of the
+44 business of the publicly traded corporation, including the names of
+45 all officers, directors and any employees actively and directly
+-
+*AB67*
+
+– 15 –
+1 engaged in the administration or supervision of the activities of the
+2 gaming licensee, and the names, addresses and number of shares
+3 held of record by holders of its equity securities.
+4 (2) The rights and privileges accorded the holders of
+5 different classes of its authorized equity securities.
+6 (3) The terms on which its equity securities are to be, and
+7 during the preceding 3 years have been, offered by the corporation
+8 to the public or otherwise initially issued by it.
+9 (4) The terms and conditions of all its outstanding loans,
+10 mortgages, trust deeds, pledges or any other indebtedness or security
+11 device, directly relating to the gaming activities of the gaming
+12 licensee.
+13 (5) The extent of the equity security holdings of record in the
+14 publicly traded corporation of all officers, directors, underwriters
+15 and persons owning of record equity securities of any class of the
+16 publicly traded corporation, and any payment received by any such
+17 person from the publicly traded corporation for each of its 3
+18 preceding fiscal years for any reason whatever.
+19 (6) Remuneration exceeding $40,000 per annum to persons
+20 other than directors and officers who are actively and directly
+21 engaged in the administration or supervision of the gaming activities
+22 of the gaming licensee.
+23 (7) Bonus and profit-sharing arrangements of the publicly
+24 traded corporation directly or indirectly relating to the gaming
+25 activities of the gaming licensee.
+26 (8) Management and service contracts of the publicly traded
+27 corporation directly or indirectly relating to the gaming activities of
+28 the gaming licensee.
+29 (9) Options existing or from time to time created in respect
+30 of its equity securities.
+31 (10) Balance sheets, certified by independent public
+32 accountants, for at least the 3 preceding fiscal years, or if the
+33 publicly traded corporation has not been incorporated for a period of
+34 3 years, balance sheets from the time of its incorporation. These
+35 balance sheets may be those filed by it with or furnished by it to the
+36 Securities and Exchange Commission.
+37 (11) Profit and loss statements, certified by independent
+38 certified public accountants, for at least the 3 preceding fiscal years,
+39 or, if the publicly traded corporation has not been incorporated for a
+40 period of 3 years, profit and loss statements from the time of its
+41 incorporation. These profit and loss statements may be those filed
+42 by it with or furnished by it to the Securities and Exchange
+43 Commission.
+44 (12) Any further information within the knowledge or
+45 control of the publicly traded corporation which either the Board or
+-
+*AB67*
+
+– 16 –
+1 the Commission may deem necessary or appropriate for the
+2 protection of this [state,] State, or licensed gambling, or both. The
+3 Board or the Commission may make such investigation of the
+4 publicly traded corporation or any of its officers, directors, security
+5 holders or other persons associated therewith as it deems necessary.
+6 (c) Apply for an order of registration from the Commission
+7 which must set forth a description of the [publicly traded
+8 corporation’s] affiliated companies and intermediary companies [,]
+9 of the publicly traded corporation and the various gaming licenses
+10 and approvals obtained by those entities. The Commission may
+11 issue an order of registration upon receipt of a proper application.
+12 [If] An order for registration may include, without limitation, any
+13 exemption, waiver, restriction, condition, limitation or other
+14 requirement or prohibition prescribed by this chapter. Except as
+15 otherwise provided in this paragraph, if the information set forth in
+16 an order of registration changes, the publicly traded corporation
+17 [shall] must apply for and the Commission may issue amendments
+18 to and revisions of the order of registration to reflect the changes.
+19 The Chair of the Board may administratively approve an
+20 amendment to or revision of an order of registration if the
+21 amendment or revision is necessary because of a transaction
+22 approved pursuant to this chapter.
+23 (d) If the publicly traded corporation is a foreign corporation,
+24 qualify to do business in this [state.] State.
+25 2. If the Board determines that a publicly traded corporation
+26 registered with the Commission, or any of its affiliates or
+27 intermediary companies, have ceased engaging in gaming activities
+28 in [Nevada,] this State, the Board may, upon its own motion,
+29 recommend that the Commission deregister the publicly traded
+30 corporation. Before making such a recommendation for
+31 deregistration, the Board shall provide at least 30 days’ notice to the
+32 publicly traded corporation that [it] the Board intends to move for
+33 deregistration. If the Board is unable to confirm that notice has been
+34 received by the publicly traded corporation, the Board shall provide
+35 notice to the last known address of the registered agent of the
+36 publicly traded corporation. If the Commission issues an order
+37 deregistering the publicly traded corporation, a copy of the order
+38 must be provided to the publicly traded corporation together with a
+39 notice that the publicly traded corporation must apply, within 3
+40 years after the date of the order of deregistration, to the Commission
+41 for a refund of any money of the publicly traded corporation held by
+42 the Board. If the Commission is unable to confirm that the publicly
+43 traded corporation has received the order, the Commission shall
+44 provide the order to the last known address of the registered agent of
+45 the publicly traded corporation. The publicly traded corporation
+-
+*AB67*
+
+– 17 –
+1 must apply to the Board for a refund of any investigative or other
+2 money of the publicly traded corporation held by the Board within 3
+3 years after the date of deregistration. The money of the publicly
+4 traded corporation for which a refund is not requested within 3 years
+5 after the date of deregistration is presumed abandoned and is subject
+6 to the provisions of chapter 120A of NRS.
+7 3. The Commission may adopt regulations that generally or
+8 selectively impose on any publicly traded corporation any
+9 requirement not inconsistent with law which it may deem necessary
+10 in the public interest. Without limiting the generality of the
+11 preceding sentence, any such requirement may deal with the same
+12 subject matter as, but be more stringent than, the requirements
+13 imposed by NRS 463.482 to 463.645, inclusive.
+14 Sec. 18. NRS 465.075 is hereby amended to read as follows:
+15 465.075 [It]
+16 1. Except as otherwise provided in subsection 2 and section 4
+17 of this act, it is unlawful for any person to use, possess with the
+18 intent to use or assist another person in using or possessing with the
+19 intent to use any computerized, electronic, electrical or mechanical
+20 device, or any software or hardware, or any combination thereof,
+21 which is designed, constructed, altered or programmed to obtain an
+22 advantage at playing any game in a licensed gaming establishment
+23 or any game that is offered by a licensee or affiliate, including,
+24 without limitation, a device that:
+25 [1.] (a) Projects the outcome of the game;
+26 [2.] (b) Keeps track of cards played or cards prepared for play
+27 in the game;
+28 [3.] (c) Analyzes the probability of the occurrence of an event
+29 relating to the game; or
+30 [4.] (d) Analyzes the strategy for playing or betting to be used
+31 in the game . [,
+32  except as]
+33 2. A person may [be] possess with the intent to use or assist
+34 another person in using or possessing with the intent to use a
+35 device made available as part of an approved game or as otherwise
+36 [permitted] authorized by the Commission.
+H
+-
+*AB67*

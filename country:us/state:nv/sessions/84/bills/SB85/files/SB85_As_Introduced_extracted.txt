@@ -1,0 +1,771 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 85
+SENATE BILL NO. 85–COMMITTEE ON EDUCATION
+(ON BEHALF OF THE STATE PUBLIC
+CHARTER SCHOOL AUTHORITY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Education
+SUMMARY—Revises provisions relating to charter schools.
+(BDR 34-291)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to charter schools; prohibiting an applicant to
+form a charter school from submitting the application to
+more than one proposed sponsor during each application
+cycle; revising provisions governing the consideration by
+a proposed sponsor of an application to form a charter
+school; prohibiting the governing body of a charter school
+with whom a proposed sponsor negotiates, develops or
+executes a charter contract from being identical to the
+governing body of an existing charter school; revising
+provisions governing a charter school whose charter
+contract is terminated or not renewed or that is voluntarily
+ceasing operations; revising provisions governing a
+request to operate an additional campus of a charter
+school in certain circumstances; revising provisions
+governing the process of closing a charter school;
+establishing liability for certain actions after a charter
+school has been determined to be insolvent, experiencing
+financial difficulties or reasonably likely of becoming
+insolvent; revising provisions governing the submission
+of budgetary reports by charter schools; and providing
+other matters properly relating thereto.
+-
+*SB85*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 Under existing law, to form a charter school, a committee to form a charter
+2 school or a charter management organization is required to submit an application to
+3 the proposed sponsor of the charter school, which may be the State Public Charter
+4 School Authority, a school district, a college or university within the Nevada
+5 System of Higher Education or a city or county. (NRS 388A.220, 388A.249)
+6 Section 1 of this bill limits a committee to form a charter or a charter management
+7 organization to submitting an application to form a charter school to one proposed
+8 sponsor during each application cycle. Section 2 of this bill: (1) increases from 60
+9 days to 120 days the period of time in which a proposed sponsor that is a school
+10 district, college or university or city or county must consider an application to form
+11 a charter school; (2) requires a proposed sponsor that is a school district, college or
+12 university or city or county to notify the applicant of the approval or denial of the
+13 application within 30 days of the public meeting at which the application is
+14 considered; and (3) removes the authority of an applicant whose application and
+15 resubmitted application is denied to request the State Public Charter School
+16 Authority to sponsor the charter school. Section 3 of this bill makes a conforming
+17 change to update a reference to a provision removed by section 2.
+18 Existing law requires a proposed sponsor of a charter school that approves an
+19 application to form a charter school to negotiate, develop and execute a charter
+20 contract with the governing body of the charter school not less than 60 days before
+21 the charter school commences operation. In general, the charter contract establishes
+22 the performance framework for the charter school, describes the administrative
+23 relationship between the sponsor of the charter school and the governing body of
+24 the charter school and any conditions on opening the charter school to ensure that
+25 the charter school meets all building, health, safety, insurance and other legal
+26 requirements. (NRS 388A.270) Section 4 of this bill prohibits the governing body
+27 of the charter school with whom the proposed sponsor negotiates, develops and
+28 executes such a contract to be identical to the governing body of another charter
+29 school, thereby requiring a unique governing body for each charter school that
+30 enters into a charter contract with a proposed sponsor. Section 4 further requires
+31 the charter contract to be overseen by that unique governing body or a charter
+32 management organization. Section 9 provides that certain amendments relating to
+33 charter contracts made by section 4 do not affect charter contracts in effect before
+34 the effective date of this bill, but apply to the renewal of such a charter contract.
+35 Section 5 of this bill makes a conforming change to update a reference to a
+36 provision of law renumbered by section 4.
+37 Existing law authorizes the sponsor of a charter school, upon terminating the
+38 charter contract of the charter school, to: (1) petition the district court to appoint a
+39 receiver to oversee and manage the charter school until arrangements are made for
+40 pupils who attend the school; and (2) issue a request for proposals inviting the
+41 governing body of another charter school to negotiate for the operation of an
+42 additional campus of that charter school at the facilities of the charter school whose
+43 charter contract is terminated. (NRS 388A.303) Section 6 of this bill additionally
+44 authorizes such actions if a proposed sponsor refuses to renew the charter contract
+45 or if the charter school voluntarily surrenders its charter contract. Section 6 also
+46 revises the requirements for obtaining approval and beginning operation of an
+47 additional campus of another charter school at the facilities of a charter school
+48 whose charter contract is terminated, not renewed or voluntarily surrendered.
+49 Under circumstances where a charter school is closing because of the non-
+50 renewal or termination of a charter contract or the voluntary ceasing of operations,
+51 the governing body of the charter school is required to appoint an administrator or
+52 another qualified person to act as trustee during the process of closure and for 1
+53 year after the date of closure. (NRS 388A.306) Section 7 of this bill requires such a
+54 trustee to act as a fiduciary for the charter school in winding up the affairs of and
+-
+*SB85*
+
+– 3 –
+55 closing the charter school and specifies the actions that may be taken by the trustee.
+56 Section 7 additionally requires that if the sponsor of the charter school determines
+57 that a charter school is insolvent, financially distressed or reasonably likely to
+58 become insolvent, the sponsor must notify the governing body of the charter school
+59 or the charter management organization that holds the charter to operate the charter
+60 school. Section 7 prohibits certain actions relating to expenditures, payments and
+61 transfers of assets after such a notice and establishes liability for those actions.
+62 Section 8 of this bill revise requirements for the annual budgetary report of a
+63 charter school. Specifically, section 8 removes the requirement for the governing
+64 body of each charter school to submit its annual budgetary report to the
+65 Superintendent of Public Instruction and the Director of the Legislative Counsel
+66 Bureau for transmission to the Majority Leader of the Senate and the Speaker of the
+67 Assembly, thereby requiring the annual budgetary report to be submitted only to the
+68 sponsor of the charter school. Under section 8, the sponsor of the charter school is
+69 then required to transmit a copy of each annual budgetary report to the
+70 Superintendent of Public Instruction. Finally, section 8 revises the deadlines for the
+71 Superintendent of Public Instruction to submit a compilation of the annual
+72 budgetary reports to the Office of Finance within the Office of the Governor and
+73 the Fiscal Analysis Division of the Legislative Counsel Bureau. (NRS 388A.345)
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 388A.249 is hereby amended to read as
+2 follows:
+3 388A.249 1. [A] Except as otherwise provided in this
+4 subsection, a committee to form a charter school or a charter
+5 management organization may submit the application to the
+6 proposed sponsor of the charter school. If an application proposes to
+7 convert an existing public school, homeschool or other program of
+8 home study into a charter school, the proposed sponsor shall deny
+9 the application. A committee to form a charter school or a charter
+10 management organization may not submit an application to form
+11 a charter school to more than one proposed sponsor of a charter
+12 school during each application cycle.
+13 2. The proposed sponsor of a charter school shall, in reviewing
+14 an application to form a charter school:
+15 (a) Assemble a team of reviewers, which may include, without
+16 limitation, natural persons from different geographic areas of the
+17 United States who possess the appropriate knowledge and expertise
+18 with regard to the academic, financial and organizational experience
+19 of charter schools, to review and evaluate the application;
+20 (b) Conduct a thorough evaluation of the application, which
+21 includes an in-person interview with the applicant designed to elicit
+22 any necessary clarifications or additional information about the
+23 proposed charter school and determine the ability of the applicants
+24 to establish a high-quality charter school;
+-
+*SB85*
+
+– 4 –
+1 (c) Consider the degree to which the proposed charter school
+2 will address the needs identified in the evaluation prepared by the
+3 proposed sponsor pursuant to subsection 7 or 8 of NRS 388A.220,
+4 as applicable;
+5 (d) If the proposed sponsor is not the board of trustees of a
+6 school district, solicit input from the board of trustees of the school
+7 district in which the proposed charter school will be located;
+8 (e) Base its determination on documented evidence collected
+9 through the process of reviewing the application;
+10 (f) Adhere to the policies and practices developed by the
+11 proposed sponsor pursuant to subsection 2 of NRS 388A.223; and
+12 (g) Consider the academic, financial and organizational
+13 performance of any charter schools that currently hold a contract
+14 with the proposed operators, including, without limitation, a charter
+15 management organization or educational management organization,
+16 of the proposed charter school.
+17 3. The proposed sponsor of a charter school may approve an
+18 application to form a charter school only if the proposed sponsor
+19 determines that:
+20 (a) The application:
+21 (1) Complies with this chapter and the regulations applicable
+22 to charter schools; and
+23 (2) Is complete in accordance with the regulations of the
+24 Department and the policies and practices of the sponsor;
+25 (b) The applicant has demonstrated competence in accordance
+26 with the criteria for approval prescribed by the sponsor pursuant to
+27 subsection 2 of NRS 388A.223 that will likely result in a successful
+28 opening and operation of the charter school;
+29 (c) Based on the most recent evaluation prepared by the
+30 proposed sponsor pursuant to subsection 7 or 8 of NRS 388A.220,
+31 as applicable, the proposed charter school will address one or more
+32 of the needs identified in the evaluation; and
+33 (d) It has received sufficient input from the public, including,
+34 without limitation, input received at the meeting held pursuant to
+35 subsection 1 of NRS 388A.252 or subsection 1 of NRS 388A.255,
+36 as applicable.
+37 4. The identity of each member of the team of reviewers
+38 assembled by a proposed sponsor of a charter school is confidential
+39 for 5 years after the review of an application to form a charter
+40 school is complete and must not be disclosed unless ordered by a
+41 district court in an action brought pursuant to subsection 3 of
+42 NRS 388A.255.
+43 5. On or before January 1 of each odd-numbered year, the
+44 Superintendent of Public Instruction shall submit a written report to
+-
+*SB85*
+
+– 5 –
+1 the Director of the Legislative Counsel Bureau for transmission to
+2 the next regular session of the Legislature. The report must include:
+3 (a) A list of each application to form a charter school that was
+4 submitted to the board of trustees of a school district, the State
+5 Public Charter School Authority, a college or a university or a city
+6 or county during the immediately preceding biennium;
+7 (b) The educational focus of each charter school for which an
+8 application was submitted;
+9 (c) The current status of the application; and
+10 (d) If the application was denied, the reasons for the denial.
+11 Sec. 2. NRS 388A.252 is hereby amended to read as follows:
+12 388A.252 1. If the board of trustees of a school district, a
+13 college or a university within the Nevada System of Higher
+14 Education or a city or county receives an application to form a
+15 charter school, the board of trustees, the institution or the city or
+16 county, as applicable, shall consider the application at a meeting that
+17 must be held not later than [60] 120 days after the receipt of the
+18 application, or a later period mutually agreed upon by the committee
+19 to form the charter school and the board of trustees of the school
+20 district, the institution or the city or county, as applicable, and
+21 ensure that notice of the meeting has been provided pursuant to
+22 chapter 241 of NRS. The board of trustees, the college or university
+23 or the city or county, as applicable, shall review an application in
+24 accordance with the requirements for review set forth in subsections
+25 2 and 3 of NRS 388A.249.
+26 2. The board of trustees, the college or university or the city or
+27 county, as applicable, may approve an application if the
+28 requirements of subsection 3 of NRS 388A.249 are satisfied.
+29 3. The board of trustees, the college or university or the city or
+30 county, as applicable, shall provide written notice to the applicant of
+31 its approval or denial of the application [.] within 30 days after the
+32 meeting held pursuant to subsection 1. If the board of trustees, the
+33 college or university or the city or county, as applicable, denies an
+34 application, it shall include in the written notice the reasons for the
+35 denial and the deficiencies. The applicant must be granted 30 days
+36 after receipt of the written notice to correct any deficiencies
+37 identified in the written notice and resubmit the application.
+38 [4. If the board of trustees, the college or university or the city
+39 or county, as applicable, denies an application after it has been
+40 resubmitted pursuant to subsection 3, the applicant may submit a
+41 written request for sponsorship by the State Public Charter School
+42 Authority not more than 30 days after receipt of the written notice of
+43 denial. Any request that is submitted pursuant to this subsection
+44 must be accompanied by the application to form the charter school.]
+-
+*SB85*
+
+– 6 –
+1 Sec. 3. NRS 388A.255 is hereby amended to read as follows:
+2 388A.255 1. If the State Public Charter School Authority
+3 receives an application pursuant to subsection 1 of NRS 388A.249 ,
+4 [or subsection 4 of NRS 388A.252,] it shall consider the application
+5 at a public meeting which must be held not later than 120 days after
+6 receipt of the application or a later period mutually agreed upon by
+7 the committee to form the charter school and the State Public
+8 Charter School Authority. If the application states that the charter
+9 school will be located in a county whose population is 100,000 or
+10 more, the meeting must be held in that county. Notice of the
+11 meeting must be posted in accordance with chapter 241 of NRS.
+12 The State Public Charter School Authority shall review the
+13 application in accordance with the requirements for review set forth
+14 in subsections 2 and 3 of NRS 388A.249. The State Public Charter
+15 School Authority may approve an application only if the
+16 requirements of subsection 3 of NRS 388A.249 are satisfied. Except
+17 as otherwise provided in NRS 388A.256, not more than 30 days
+18 after the meeting, the State Public Charter School Authority shall
+19 provide written notice of its determination to the applicant.
+20 2. If the State Public Charter School Authority denies or fails
+21 to act upon an application, the denial or failure to act must be based
+22 upon a finding that the requirements of subsection 3 of NRS
+23 388A.249 have not been satisfied. The State Public Charter School
+24 Authority shall include in the written notice the reasons for the
+25 denial or the failure to act and the deficiencies. The staff designated
+26 by the State Public Charter School Authority shall meet with the
+27 applicant to confer on the method to correct the identified
+28 deficiencies. The applicant must be granted 30 days after receipt of
+29 the written notice to correct any deficiencies identified in the written
+30 notice and resubmit the application.
+31 3. If the State Public Charter School Authority denies an
+32 application after it has been resubmitted pursuant to subsection 2,
+33 the applicant may, not more than 30 days after the receipt of the
+34 written notice from the State Public Charter School Authority,
+35 appeal the final determination to the district court of the county in
+36 which the proposed charter school will be located.
+37 Sec. 4. NRS 388A.270 is hereby amended to read as follows:
+38 388A.270 1. If the proposed sponsor of a charter school
+39 approves an application to form a charter school, it shall negotiate,
+40 develop and execute a charter contract with the governing body of
+41 the charter school. The governing body of the charter school with
+42 whom the proposed sponsor negotiates, develops and executes the
+43 charter contract must not, at the time the charter contract is
+44 negotiated, developed and executed, be the governing body of any
+45 other charter school. A charter contract must be [executed] :
+-
+*SB85*
+
+– 7 –
+1 (a) Executed not later than 60 days before the charter school
+2 commences operation [. The charter contract must be in] ;
+3 (b) Overseen by the governing body of the charter school or a
+4 charter management organization; and
+5 (c) In writing and incorporate, without limitation:
+6 [(a)] (1) The performance framework for the charter school;
+7 [(b)] (2) A description of the administrative relationship
+8 between the sponsor of the charter school and the governing body of
+9 the charter school, including, without limitation, the rights and
+10 duties of the sponsor and the governing body; and
+11 [(c)] (3) Any pre-opening conditions which the sponsor has
+12 determined are necessary for the charter school to satisfy before the
+13 commencement of operation to ensure that the charter school meets
+14 all building, health, safety, insurance and other legal requirements.
+15 2. The charter contract must be signed by a member of the
+16 governing body of the charter school and:
+17 (a) If the board of trustees of a school district is the sponsor of
+18 the charter school, the superintendent of schools of the school
+19 district;
+20 (b) If the State Public Charter School Authority is the sponsor of
+21 the charter school, the Chair of the State Public Charter School
+22 Authority;
+23 (c) If a college or university within the Nevada System of
+24 Higher Education is the sponsor of the charter school, the president
+25 of the college or university; or
+26 (d) If a city or county is the sponsor of the charter school, the
+27 mayor of the city or the chair of the board of county commissioners,
+28 as applicable.
+29 3. Before the charter contract is executed, the sponsor of the
+30 charter school must approve the charter contract at a meeting of the
+31 sponsor held in accordance with chapter 241 of NRS.
+32 4. The sponsor of the charter school shall, not later than 10
+33 days after the execution of the charter contract, provide to the
+34 Department:
+35 (a) Written notice of the charter contract and the date of
+36 execution; and
+37 (b) A copy of the charter contract and any other documentation
+38 relevant to the charter contract.
+39 5. If the board of trustees approves the application, the board of
+40 trustees shall be deemed the sponsor of the charter school.
+41 6. If the State Public Charter School Authority approves the
+42 application:
+43 (a) The State Public Charter School Authority shall be deemed
+44 the sponsor of the charter school.
+-
+*SB85*
+
+– 8 –
+1 (b) Neither the State of Nevada, the State Board, the State
+2 Public Charter School Authority nor the Department is an employer
+3 of the members of the governing body of the charter school or any
+4 of the employees of the charter school.
+5 7. If a college or university within the Nevada System of
+6 Higher Education approves the application:
+7 (a) That institution shall be deemed the sponsor of the charter
+8 school.
+9 (b) Neither the State of Nevada, the State Board nor the
+10 Department is an employer of the members of the governing body of
+11 the charter school or any of the employees of the charter school.
+12 8. If a city or county approves the application:
+13 (a) The city or county shall be deemed the sponsor of the charter
+14 school.
+15 (b) Neither the State of Nevada, the State Board nor the
+16 Department is an employer of the members of the governing body of
+17 the charter school or any of the employees of the charter school.
+18 9. Except as otherwise provided in NRS 388A.285, a charter
+19 contract must be for a term of 6 years. The term of the charter
+20 contract begins on the first day of operation of the charter school
+21 after the charter contract has been executed. The sponsor of the
+22 charter school may require, or the governing body of the charter
+23 school may request that the sponsor authorize, the charter school to
+24 delay commencement of operation for 1 school year.
+25 Sec. 5. NRS 388A.273 is hereby amended to read as follows:
+26 388A.273 1. Each sponsor of a charter school shall adopt a
+27 performance framework and incorporate the performance
+28 framework into the charter contract pursuant to subparagraph (1) of
+29 paragraph [(a)] (c) of subsection 1 of NRS 388A.270. The
+30 performance framework must include, without limitation,
+31 performance indicators, measures and metrics for the categories of
+32 academics, finances and organization as follows:
+33 (a) The category of academics addresses:
+34 (1) The academic achievement and proficiency of pupils
+35 enrolled in the charter school, including, without limitation, the
+36 progress of pupils from year-to-year based upon the model to
+37 measure the achievement of pupils adopted by the Department
+38 pursuant to NRS 390.125;
+39 (2) Disparities in the academic achievement and proficiency
+40 of pupils enrolled in the charter school; and
+41 (3) If the charter school enrolls pupils at the high school
+42 grade level, the rate of graduation of those pupils and the
+43 preparation of those pupils for success in postsecondary educational
+44 institutions and in career and workforce readiness.
+-
+*SB85*
+
+– 9 –
+1 (b) The category of finances addresses the financial condition
+2 and sustainability of the charter school.
+3 (c) The category of organization addresses:
+4 (1) The percentage of pupils who reenroll in the charter
+5 school from year-to-year;
+6 (2) The rate of attendance of pupils enrolled in the charter
+7 school; and
+8 (3) The performance of the governing body of the charter
+9 school, including, without limitation, compliance with the terms and
+10 conditions of the charter contract and the applicable statutes and
+11 regulations.
+12 2. In addition to the requirements for the performance
+13 framework set forth in subsection 1, the sponsor of the charter
+14 school may, upon request of the governing body of the charter
+15 school, include additional rigorous, valid and reliable performance
+16 indicators, measures and metrics in the performance framework that
+17 are specific to the mission of the charter school and that are
+18 consistent with this chapter.
+19 3. The governing body of a charter school shall, in consultation
+20 with the sponsor of the charter school, establish annual performance
+21 goals to ensure that the charter school is meeting the
+22 performance indicators, measures and metrics set forth in the
+23 performance framework in the charter contract.
+24 4. If an application for renewal of a charter contract is
+25 approved, the sponsor of the charter school may review and, if
+26 necessary, revise the performance framework. Such a revised
+27 performance framework must be incorporated into the renewed
+28 charter contract.
+29 Sec. 6. NRS 388A.303 is hereby amended to read as follows:
+30 388A.303 1. If the sponsor of a charter school terminates a
+31 charter contract pursuant to NRS 388A.300 or 388A.330 [,] or
+32 denies an application for renewal of a charter contract submitted
+33 pursuant to NRS 388A.285, or if the charter school voluntarily
+34 surrenders the charter contract to its sponsor with the intent to
+35 voluntarily terminate the charter contract, the sponsor may:
+36 (a) Petition the district court to appoint a receiver, to be paid
+37 from the funds of the charter school, to oversee and manage the
+38 charter school until other arrangements are made for pupils who
+39 attend the school.
+40 (b) Issue a request for proposals inviting the governing body of
+41 another charter school or another charter management
+42 organization with a proven record of successfully operating
+43 charter schools to negotiate with the owner, mortgagor or
+44 lienholder of the facilities in which the charter school operated for
+45 the purpose of operating an additional campus of the other charter
+-
+*SB85*
+
+– 10 –
+1 school . [under the sponsorship of either the sponsor of the charter
+2 school for which the charter contract has been terminated or the
+3 sponsor of the charter school that intends to operate an] Before the
+4 additional campus [. If] of the other charter school begins
+5 operating, the governing body [proposes] proposing to operate [an]
+6 that additional campus of the other charter school [under the
+7 sponsorship of:
+8 (1) The sponsor of the charter school for which the charter
+9 contract has been terminated and the sponsor is not the sponsor of
+10 the charter school currently operated by the governing body, the
+11 governing body must, before the additional campus begins
+12 operating, also submit to the sponsor of the charter school for which
+13 the charter contract has been terminated and receive approval for an
+14 application to form a charter school pursuant to NRS 388A.243 and
+15 388A.246.
+16 (2) The sponsor of the charter school currently operated by
+17 the governing body, the governing body] must [, before the
+18 additional campus begins operating, also submit a request for and]
+19 receive from the sponsor of its existing charter school approval of
+20 an amendment to [its] the charter contract [to consolidate charter
+21 schools] pursuant to subsection 2 and NRS [388A.270,] 388A.276
+22 and 388A.279 . [and 388A.282.]
+23 2. Before [selecting a governing body to operate another
+24 campus of an existing charter school to replace a charter school
+25 whose charter contract has been terminated] an amendment
+26 pursuant to paragraph (b) of subsection 1, the sponsor must
+27 consider:
+28 (a) The performance record of the charter school in this State
+29 and other states;
+30 (b) The plan of the governing body for improving pupil
+31 achievement and school performance;
+32 (c) The suitability of the proposed academic program for pupils
+33 who were enrolled in the charter school before the termination of the
+34 charter contract; and
+35 (d) Input from members of the community in which the charter
+36 school is located and parents of pupils who were enrolled in the
+37 charter school before the termination of the charter contract,
+38 including, without limitation, the input described in subsection 1 of
+39 NRS 388A.336.
+40 Sec. 7. NRS 388A.306 is hereby amended to read as follows:
+41 388A.306 1. If a charter school ceases to operate voluntarily,
+42 if a charter contract is not renewed or if a charter contract is
+43 terminated and the sponsor does not recruit a governing body of
+44 another charter school or another charter management
+45 organization to operate another campus of the other charter school
+-
+*SB85*
+
+– 11 –
+1 to replace the charter school whose charter contract is terminated
+2 pursuant to NRS 388A.303, as applicable, the governing body of the
+3 charter school shall:
+4 (a) Give written notice of the closure to:
+5 (1) The sponsor of the charter school, unless the closure
+6 results from the non-renewal or termination of a charter contract;
+7 (2) The Director of the Department of Business and Industry;
+8 (3) The board of trustees of the school district in which the
+9 charter school is located, unless the board of trustees is the sponsor
+10 of the charter school and the closure results from the non-renewal or
+11 termination of a charter contract;
+12 (4) The Department;
+13 (5) The parents or legal guardians of the pupils enrolled in
+14 the charter school; and
+15 (6) The creditors of the charter school;
+16 (b) Except as otherwise provided in subsections 4 and 5, appoint
+17 an administrator of the charter school, subject to the approval of the
+18 sponsor of the charter school, to act as a trustee during the process
+19 of the closure of the charter school and for 1 year after the date of
+20 closure;
+21 (c) As soon as practicable, develop and present to the sponsor of
+22 the charter school a written plan for the closure of the charter
+23 school;
+24 (d) Maintain an office at the charter school or elsewhere, with
+25 regular hours of operation and voice messaging stating the hours of
+26 operation;
+27 (e) Maintain existing insurance coverage in force for the period
+28 required by the sponsor of the charter school;
+29 (f) Conduct a financial audit and an inventory of all the assets of
+30 the charter school and cause a written report of the audit and
+31 inventory to be prepared for the sponsor of the charter school and
+32 the Department;
+33 (g) Prepare a written list of the creditors of the charter school,
+34 identifying secured creditors and the assets in which those creditors
+35 have a security interest;
+36 (h) Supply any information or documents required by the
+37 sponsor of the charter school; and
+38 (i) Protect all the assets of the charter school from theft,
+39 misappropriation, deterioration or other loss.
+40 2. The notice of the closure required by subsection 1 must
+41 include:
+42 (a) The date of closure;
+43 (b) A statement of the plan of the charter school to assist pupils
+44 to identify and transfer to another school; and
+-
+*SB85*
+
+– 12 –
+1 (c) The telephone number, mailing address and physical address
+2 of the office required by subsection 1.
+3 3. The administrator appointed pursuant to subsection 1 shall
+4 carry out the duties prescribed for the governing body of the charter
+5 school by paragraphs (c) to (i), inclusive, of subsection 1 if the
+6 governing body ceases to exist or is otherwise unable to perform
+7 those duties and shall assume the responsibility for the records of
+8 the:
+9 (a) Charter school;
+10 (b) Employees of the charter school; and
+11 (c) Pupils enrolled in the charter school.
+12 4. If an administrator for the charter school is no longer
+13 available to carry out the duties set forth in subsection 3, the
+14 governing body of the charter school shall appoint a qualified
+15 person to assume those duties.
+16 5. If the governing body of the charter school ceases to exist or
+17 is otherwise unable to appoint an administrator pursuant to
+18 subsection 1 or a qualified person pursuant to subsection 4, the
+19 sponsor of the charter school shall appoint an administrator or a
+20 qualified person to carry out the duties set forth in subsection 3.
+21 6. In addition to performing the duties set forth in subsection 3,
+22 the administrator appointed by the governing body of the charter
+23 school or the sponsor, or the qualified person appointed to carry out
+24 the duties of the administrator, shall [:] act as a fiduciary for the
+25 charter school for the purpose of completing the closure of
+26 the charter school and, subject to the approval of the sponsor of
+27 the charter school, may take such actions as are necessary to
+28 complete the closure of the charter school, including, without
+29 limitation, winding up the affairs of the charter school, protecting
+30 the interests of the pupils who attend the charter school,
+31 preserving the public records of the charter school or preventing
+32 the loss, misuse or improper expenditure of any public money or
+33 the loss, misuse or improper disposition of public assets. In
+34 carrying out such actions the administrator may, without
+35 limitation:
+36 (a) [Cause to be paid and discharged all] Assume control of the
+37 finances, records, contracts and assets of the charter school;
+38 (b) Manage, preserve and dispose of the assets of the charter
+39 school as necessary to complete the closure of the charter school;
+40 (c) Cause the liabilities and obligations of the charter school to
+41 be paid and discharged to the extent of the charter school’s assets;
+42 [(b)] (d) Terminate , renegotiate or otherwise manage any
+43 lease, service agreement or any other contract of the charter school
+44 [that is not] as necessary to complete the closure of the charter
+45 school;
+-
+*SB85*
+
+– 13 –
+1 [(c)] (e) Supply any information or documents required by the
+2 sponsor of the charter school; [and
+3 (d)] (f) Preserve and transfer pupil records, employee records
+4 and any other records of the charter school; and
+5 (g) After the financial affairs of the charter school have been
+6 wound up and the closure of the charter school has otherwise been
+7 completed, cause a final financial audit to be prepared by an
+8 independent entity and [cause] a written report of the audit to be
+9 prepared for the sponsor of the charter school and the Department.
+10 If the charter school does not have sufficient funds or assets to pay
+11 the costs associated with such an audit, the sponsor of the charter
+12 school may pay such costs.
+13 7. The governing body of the charter school or the sponsor of
+14 the charter school may, to the extent practicable, provide financial
+15 compensation to the administrator or person appointed to carry out
+16 the provisions of this section. If the sponsor of the charter school
+17 provides such financial compensation, the sponsor is entitled to
+18 receive reimbursement from the charter school for the costs incurred
+19 by the sponsor in providing the financial compensation. Such
+20 reimbursement must not exceed costs incurred for a period longer
+21 than 6 months.
+22 8. If the sponsor of a charter school determines, based upon
+23 the evaluation of the financial performance of the charter school
+24 included in the report prepared pursuant to NRS 388A.351, that
+25 the charter school is insolvent, financially distressed or reasonably
+26 likely to become insolvent:
+27 (a) The sponsor shall notify the governing body of the charter
+28 school or the charter management organization that holds the
+29 charter to operate the charter school of that determination;
+30 (b) Upon the receipt of notice given pursuant to paragraph (a),
+31 the governing body or the charter management organization
+32 receiving such notice, or any other person or entity that manages
+33 or controls the finances, operations or assets of the charter school,
+34 shall not authorize, approve or make any expenditure, payment or
+35 transfer of assets that exceeds the amount authorized in the most
+36 recent budget adopted by the charter school unless the
+37 expenditure, payment or transfer is approved by the sponsor of the
+38 charter school at a public meeting; and
+39 (c) The sponsor shall not approve, and the governing body of
+40 the charter school or the charter management organization that
+41 receives notice pursuant to paragraph (a) or any other person or
+42 entity that manages or controls the finances, operations or assets
+43 of the charter school shall not authorize, approve or make, any
+44 expenditure, payment or transfer of assets that:
+-
+*SB85*
+
+– 14 –
+1 (1) Pays or transfers assets to a creditor that is affiliated
+2 with the charter school in preference to a creditor that is not
+3 affiliated with the charter school;
+4 (2) Transfers funds or assets to an officer, employee,
+5 contractor or other person or entity that is affiliated with the
+6 charter school and is not providing goods or services necessary to
+7 continue the operation of the charter school, protect the interests
+8 of the pupils who attend the charter school, preserve the public
+9 records of the charter school, prevent the loss, misuse or improper
+10 expenditure of any public money or the loss, misuse or improper
+11 disposition of public assets, or complete the closure of the school;
+12 or
+13 (3) Is not made in the ordinary course of business; or
+14 (d) Is not reasonably necessary to operate the charter school,
+15 protect the interests of the pupils who attend the charter school,
+16 preserve the public records of the charter school or prevent the
+17 loss, misuse or improper expenditure of any public money or the
+18 loss, misuse or improper disposition of public assets, or complete
+19 the closure of the school.
+20 9. A member of the governing body of a charter school, an
+21 officer or employee of a charter school, an officer, employee,
+22 agent or representative of a charter management organization or
+23 educational management organization, or any other person or
+24 entity that is affiliated with or contracts with a charter school, and
+25 who knowingly authorizes, directs, makes or receives an
+26 expenditure, payment or transfer of assets in violation of
+27 subsection 8 is jointly and severally liable for the amount of the
+28 expenditure, payment or transfer.
+29 10. An administrator or other qualified person appointed
+30 pursuant to this section or a receiver appointed pursuant to NRS
+31 388A.303 may bring a civil action against a member of the
+32 governing body of a charter school, an officer or employee of a
+33 charter school, an officer, employee, agent or representative of a
+34 charter management organization or educational management
+35 organization, or any other person or entity that is affiliated with or
+36 contracts with a charter school and who authorizes, directs, makes
+37 or receives an expenditure, payment or transfer of assets in
+38 violation of subsection 8. In addition to any other remedies
+39 provided by law, in such an action, the court may:
+40 (a) Order the disgorgement of any profits, gain, gross receipts
+41 or other benefit from the violation of subsection 8;
+42 (b) Award recovery of damages in the amount of the
+43 expenditure, payment or transfer of assets authorized, directed,
+44 made or received in violation of subsection 8;
+45 (c) Award reasonable attorney’s fees and costs;
+-
+*SB85*
+
+– 15 –
+1 (d) Award prejudgment and postjudgment interest; and
+2 (e) If the court finds that the person or entity acted knowingly,
+3 willfully, fraudulently or with reckless disregard for the financial
+4 condition of the charter school, impose additional civil damages in
+5 an amount not to exceed twice the amount of the expenditure,
+6 payment or transfer of assets authorized, directed, made or
+7 received in violation of subsection 8.
+8 Sec. 8. NRS 388A.345 is hereby amended to read as follows:
+9 388A.345 1. Each year, on or before the Friday of the first
+10 week in January that contains 5 business days, the governing body
+11 of each charter school shall submit to the sponsor of the charter
+12 school [, the Superintendent of Public Instruction and the Director of
+13 the Legislative Counsel Bureau for transmission to the Majority
+14 Leader of the Senate and the Speaker of the Assembly] a report that
+15 includes:
+16 (a) A written description of the progress of the charter school in
+17 achieving the mission and goals of the charter school set forth in its
+18 application.
+19 (b) For each fund maintained by the charter school, including,
+20 without limitation, the general fund of the charter school and any
+21 special revenue fund which receives state money, the total number
+22 and salaries of licensed and nonlicensed persons whose salaries are
+23 paid from the fund and who are employed by the governing body in
+24 full-time positions or in part-time positions added together to
+25 represent full-time positions. Information must be provided for the
+26 current school year based upon the final budget of the charter
+27 school, including any amendments and augmentations thereto, and
+28 for the preceding school year. An employee must be categorized as
+29 filling an instructional, administrative, instructional support or other
+30 position.
+31 (c) The actual expenditures of the charter school in the fiscal
+32 year immediately preceding the report.
+33 (d) The proposed expenditures of the charter school for the
+34 current fiscal year.
+35 (e) The salary schedule for licensed employees and nonlicensed
+36 teachers in the current school year and a statement of whether salary
+37 negotiations for the current school year have been completed. If
+38 salary negotiations have not been completed at the time the salary
+39 schedule is submitted, the governing body shall submit a
+40 supplemental report to the [Superintendent of Public Instruction]
+41 sponsor of the charter school upon completion of negotiations.
+42 (f) The number of employees eligible for health insurance within
+43 the charter school for the current and preceding fiscal years and the
+44 amount paid for health insurance for each such employee during
+45 those years.
+-
+*SB85*
+
+– 16 –
+1 (g) The rates for fringe benefits, excluding health insurance,
+2 paid by the charter school for its licensed employees in the
+3 preceding and current fiscal years.
+4 (h) The amount paid for extra duties, supervision of
+5 extracurricular activities and supplemental pay and the number of
+6 employees receiving that pay in the preceding and current fiscal
+7 years.
+8 (i) The number of employees who received a stipend pursuant to
+9 NRS 391.202 in the preceding and current fiscal years.
+10 2. Not later than 14 days after the Friday of the first week in
+11 January that contains 5 business days, each sponsor of a charter
+12 school shall submit to the Superintendent of Public Instruction a
+13 copy of each report submitted to the sponsor pursuant to
+14 subsection 1.
+15 3. On or before the [last] second Friday in [January] February
+16 of each year, the Superintendent of Public Instruction shall submit to
+17 the Office of Finance and the Fiscal Analysis Division of the
+18 Legislative Counsel Bureau, in a format approved by the Director of
+19 the Office of Finance, a compilation of the reports [made] submitted
+20 by each [governing body] sponsor of a charter school pursuant to
+21 subsection [1.] 2.
+22 [3.] 4. The Superintendent of Public Instruction shall, in the
+23 compilation required by subsection [2,] 3, reconcile the revenues
+24 and expenditures of the charter schools with the apportionment
+25 received by those schools from the State Education Fund for the
+26 preceding year.
+27 Sec. 9. The amendatory provisions of subsection 1 of NRS
+28 388A.270, as amended by section 4 of this act, do not apply to a
+29 charter contract executed on or before July 1, 2027, but apply to any
+30 renewal of such a charter contract.
+31 Sec. 10. This act becomes effective on July 1, 2027.
+H
+-
+*SB85*

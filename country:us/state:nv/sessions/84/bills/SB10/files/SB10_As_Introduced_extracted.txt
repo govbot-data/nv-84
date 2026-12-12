@@ -1,0 +1,499 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 10
+SENATE BILL NO. 10–COMMITTEE ON
+LEGISLATIVE OPERATIONS AND ELECTIONS
+(ON BEHALF OF THE DIVISION OF HUMAN
+RESOURCE MANAGEMENT OF THE
+DEPARTMENT OF ADMINISTRATION)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Legislative Operations and Elections
+SUMMARY—Revises provisions relating to the classified service
+of the State. (BDR 23-131)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to state employment; replacing the terms “class”
+and “class title” with the term “job title” for purposes of
+certain provisions relating to employees in the classified
+service of this State; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Administrator of the Division of Human Resource
+2 Management of the Department of Administration to prepare, maintain and revise
+3 as necessary a master classification plan for all positions in the classified service,
+4 based upon similarity of duties and responsibilities, so that the same qualifications
+5 may reasonably be required for, and the same schedule of pay may be equitably
+6 applied to, all positions in the same class. (NRS 284.160) Existing law additionally
+7 requires the Administrator to establish and maintain a roster of all employees in the
+8 public service which must set forth, as to each employee, certain information,
+9 including the class title of the position held by the employee and any change in
+10 class title, pay or status. (NRS 284.105) Sections 1-14 of this bill replace, for
+11 purposes of certain provisions relating to employees in the classified service of this
+12 State, the terms “class” and “class title” with the term “job title” when used to refer
+13 to the positions that the Administrator classifies as sufficiently similar for purposes
+14 of the master classification plan. Section 15 of this bill directs the Legislative
+15 Counsel, in preparing supplements to the Nevada Administrative Code, to
+16 substitute appropriately the term “job title” for the terms “class” and “class title” to
+-
+*SB10*
+
+– 2 –
+17 reflect the changes made in sections 1-14 and provides that such revisions are to be
+18 construed as nonsubstantive.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 284.105 is hereby amended to read as follows:
+2 284.105 1. The Administrator shall direct and supervise all
+3 administrative and technical activities of the Division.
+4 2. In addition to the duties imposed upon the Administrator
+5 elsewhere in this chapter, the Administrator shall:
+6 (a) Apply and carry out the provisions of this chapter and the
+7 regulations adopted pursuant to it.
+8 (b) Establish objectives for the Division in terms which are
+9 specific, measurable and conducive to reliable evaluation, and
+10 develop a plan for accomplishing those objectives.
+11 (c) Establish a system of appropriate policies for each function
+12 within the Division.
+13 (d) Attend all meetings of the Commission.
+14 (e) Advise the Commission with respect to the preparation and
+15 adoption of regulations to carry out the provisions of this chapter.
+16 (f) Report to the Governor and the Commission upon all matters
+17 concerning the administration of the Administrator’s office and
+18 request the advice of the Commission on matters concerning the
+19 policies of the Division, but the Administrator is responsible for the
+20 conduct of the Division and its administrative functions unless
+21 otherwise provided by law.
+22 (g) Annually:
+23 (1) Evaluate the effectiveness of any policy of the Division
+24 intended to encourage equity in the workforce for persons of color
+25 and other persons of marginalized identities, taking into
+26 consideration any complaints included in a report submitted
+27 pursuant to NRS 284.123;
+28 (2) Prepare a report concerning the results of the evaluation
+29 conducted pursuant to subparagraph (1); and
+30 (3) Submit the report prepared pursuant to subparagraph (2)
+31 to the Governor and the Director of the Legislative Counsel Bureau
+32 for transmittal to the Legislature.
+33 (h) Establish and maintain a roster of all employees in the public
+34 service. The roster must set forth, as to each employee:
+35 (1) The [class] job title of the position held.
+36 (2) The salary or pay.
+37 (3) Any change in [class] job title, pay or status.
+38 (4) Other pertinent data.
+-
+*SB10*
+
+– 3 –
+1 (i) Submit to the Director of the Department of Veterans
+2 Services and make available to the public a monthly report which
+3 lists the names of all veterans and, to the extent the information is
+4 available, widows and widowers of persons killed in the line of duty
+5 while on active duty in the Armed Forces of the United States, who
+6 are employed in the classified or unclassified service of the State.
+7 The report must state whether each veteran listed is a resident of this
+8 State.
+9 (j) Submit to the Governor and the Director of the Legislative
+10 Counsel Bureau for distribution to the Legislature a report for each
+11 calendar quarter on the total combined number of veterans and, to
+12 the extent the information is available, widows and widowers of
+13 persons killed in the line of duty while on active duty in the Armed
+14 Forces of the United States, who were hired in the classified or
+15 unclassified service of the State during the quarter.
+16 (k) Ensure, to the extent practicable, that the combined total
+17 percentage of officers and employees in public service who are
+18 veterans and, to the extent the information is available, widows and
+19 widowers of persons killed in the line of duty while on active duty
+20 in the Armed Forces of the United States, is proportional to the
+21 combined total percentage of veterans and, to the extent the
+22 information is available, such widows and widowers, who reside in
+23 this State and are in the labor force.
+24 (l) In cooperation with appointing authorities and others, foster
+25 and develop programs for improving the effectiveness and morale of
+26 employees, including training and procedures for hearing and
+27 adjusting grievances.
+28 (m) Encourage and exercise leadership in the development of
+29 effective human resources administration within the several
+30 departments in the public service, and make available the facilities
+31 and services of the Division and its employees to this end.
+32 (n) Make to the Commission and to the Governor such special
+33 reports as the Administrator may consider desirable.
+34 (o) Maintain a continuous program of recruiting for the
+35 classified service.
+36 (p) Perform any other lawful acts which the Administrator may
+37 consider necessary or desirable to carry out the purposes and
+38 provisions of this chapter.
+39 Sec. 2. NRS 284.155 is hereby amended to read as follows:
+40 284.155 1. The Commission shall adopt a code of regulations
+41 for the classified service.
+42 2. The code must include regulations concerning certifications
+43 and appointments for:
+-
+*SB10*
+
+– 4 –
+1 (a) Positions in [classes] job titles having a maximum salary of
+2 $12,500 or less as of December 31, 1980, where the regular
+3 procedures for evaluation and certification are impracticable; and
+4 (b) [Classes] Job titles where applicants for promotion are not
+5 normally available.
+6  These regulations may be different from the regulations
+7 concerning certifications and appointments for other positions in the
+8 classified service.
+9 Sec. 3. NRS 284.160 is hereby amended to read as follows:
+10 284.160 1. The Administrator shall prepare, maintain and
+11 revise as necessary a master classification plan for all positions in
+12 the classified service, based upon similarity of duties and
+13 responsibilities, so that the same qualifications may reasonably be
+14 required for, and the same schedule of pay may be equitably applied
+15 to, all positions in the same [class.] job title.
+16 2. In determining the qualifications that may be reasonably
+17 required for all positions in the same [class] job title pursuant to
+18 subsection 1, the Administrator shall allow a person to substitute
+19 equivalent employment experience obtained in the Federal
+20 Government for any employment experience required to be obtained
+21 in the government of this State.
+22 3. The Administrator shall review annually the classification
+23 plan of each appointing authority using the audit function developed
+24 and implemented pursuant to NRS 284.107.
+25 4. Subject to the provisions of subsection 5, with the approval
+26 of the Administrator, an appointing authority may make changes in
+27 the classification of positions within its agency whenever the
+28 appointing authority deems it necessary for the efficiency of the
+29 public service.
+30 5. The classification plan and changes therein are subject to
+31 approval by the Commission, except that the Administrator, at the
+32 request of an appointing authority, may make a change in the
+33 classification plan without the prior approval of the Commission if:
+34 (a) The Administrator deems it necessary for the efficiency of
+35 the public service;
+36 (b) The change is not proposed in conjunction with an
+37 occupational study; and
+38 (c) The Administrator, at least 20 working days before acting
+39 upon the proposed change:
+40 (1) Provides written notice of the proposal to each member
+41 of the Commission, to all departments and to any head of an
+42 employees’ organization who requests notice of such proposals; and
+43 (2) Posts a written notice of the proposal in each of the
+44 principal offices of the Division.
+-
+*SB10*
+
+– 5 –
+1  Any occupational study conducted by the Division in connection
+2 with the preparation, maintenance or revision of the classification
+3 plan must be approved by the Commission.
+4 6. If no written objection to the proposed change to the
+5 classification plan is received by the Administrator before the date it
+6 is scheduled to be acted upon, the Administrator may effect the
+7 change. The Administrator shall report to the Commission any
+8 change in the classification plan made without its approval at the
+9 Commission’s next succeeding regular meeting.
+10 7. If a written objection is received before the date the
+11 proposed change is scheduled to be acted upon, the Administrator
+12 shall place the matter on the agenda of the Commission for
+13 consideration at its next succeeding regular meeting.
+14 Sec. 4. NRS 284.165 is hereby amended to read as follows:
+15 284.165 1. As soon as practicable and after consultation with
+16 the Administrator and principal supervisory officials, an appointing
+17 authority shall allocate the position of every employee in the
+18 classified service within its agency to one of the positions in the
+19 master classification plan.
+20 2. Any employee affected by the allocation of a position to a
+21 grade or [class] job title or by a change in classification, after filing
+22 with the appointing authority a written request for reconsideration
+23 thereof, must be given a reasonable opportunity to be heard thereon
+24 by the appointing authority.
+25 3. Any employee who is aggrieved by the appointing
+26 authority’s decision concerning an allocation or change in
+27 classification is entitled to have the decision reviewed by the
+28 Commission if the employee submits a written request to the
+29 Commission for such a review not later than 30 days after
+30 the appointing authority’s decision.
+31 Sec. 5. NRS 284.170 is hereby amended to read as follows:
+32 284.170 1. [Titles] The Administrator shall:
+33 (a) Establish titles and grades [shall be established] for each
+34 [class of employment] job title for use in evaluating and certifying
+35 the names of persons for appointment under this chapter; [and]
+36 (b) Draw up a description of the duties and responsibilities
+37 exercised by the persons appointed to each of them ; [shall be drawn
+38 up;] and
+39 (c) Specify the minimum qualifications [shall be specified] for
+40 satisfactory performance of the duties of each grade and [class.] job
+41 title.
+42 2. The titles and grades in the several classifications as defined
+43 by the specifications of duties and qualifications shall be used for
+44 original appointments, promotions, payrolls and all other records
+45 affecting the status of personnel.
+-
+*SB10*
+
+– 6 –
+1 Sec. 6. NRS 284.175 is hereby amended to read as follows:
+2 284.175 1. After consultation with appointing authorities and
+3 state fiscal officers, the Administrator shall prepare a pay plan for
+4 all employees in the classified service.
+5 2. The pay plan and its amendments become effective only
+6 after approval by the Governor.
+7 3. The pay plan must include, without limitation, ranges for
+8 each [class,] job title, grade or group of positions in the classified
+9 service. Each employee in the classified service must be paid at one
+10 of the rates set forth in the pay plan for the [class of position] job
+11 title in which the employee is employed and at such time as
+12 necessary money is made available for the payment.
+13 4. The Commission shall adopt regulations to carry out the pay
+14 plan.
+15 5. The Administrator may make recommendations to the
+16 Legislature during regular legislative sessions concerning salaries
+17 for the classified service of the State. In making such
+18 recommendations, the Administrator shall consider factors such as:
+19 (a) Surveys of salaries of comparable jobs in government and
+20 private industry within the State of Nevada and western states,
+21 where appropriate;
+22 (b) Changes in the cost of living;
+23 (c) The rate of turnover and difficulty of recruitment for
+24 particular positions; and
+25 (d) Maintaining an equitable relationship among classifications.
+26 Sec. 7. NRS 284.290 is hereby amended to read as follows:
+27 284.290 1. All original competitive appointments to and
+28 promotions within the classified service must be for a fixed
+29 probationary period of 6 months, except that a longer period not
+30 exceeding 1 year may be established for [classes of positions] job
+31 titles in which the nature of the work requires a longer period for
+32 proper evaluation of performance.
+33 2. Dismissals or demotions may be made at any time during the
+34 probationary period in accordance with regulations adopted by the
+35 Commission.
+36 3. Before the end of the probationary period and in accordance
+37 with regulations adopted by the Commission, the appointing
+38 authority shall notify the Administrator in writing whether or not the
+39 probationer is a satisfactory employee and should receive the status
+40 of a permanent appointee.
+41 Sec. 8. NRS 284.295 is hereby amended to read as follows:
+42 284.295 1. Vacancies in positions must be filled, so far as
+43 practicable, by promotion within a department or agency from
+44 among persons holding positions in the classified service.
+45 Promotions must be based upon merit and fitness, to be ascertained
+-
+*SB10*
+
+– 7 –
+1 in accordance with regulations adopted by the Commission. In such
+2 regulations, the employee’s efficiency, character, conduct and
+3 length of service must all constitute factors. For the purposes of this
+4 subsection, a person employed by the Legislative Branch of
+5 Government pursuant to subsection 7 of NRS 284.3775 shall be
+6 deemed to hold the position the person held before the legislative
+7 session.
+8 2. Eligibility for promotion must be determined on
+9 recommendation and evaluation by the appointing authority that the
+10 employee meets the minimum requirements and demonstrates the
+11 employee’s qualifications in accordance with regulations adopted by
+12 the Commission.
+13 3. The Administrator may provide, in specific cases, for
+14 competitive promotional evaluations among employees of
+15 departments other than that in which a particular vacancy in a higher
+16 classification may exist.
+17 4. An advancement in rank or grade or an increase in salary
+18 beyond the maximum fixed for the [class] job title constitutes a
+19 promotion.
+20 Sec. 9. NRS 284.300 is hereby amended to read as follows:
+21 284.300 1. The Commission shall adopt regulations requiring
+22 that a promotional appointee who fails to attain permanent status in
+23 the position to which the appointee was promoted, or who is
+24 dismissed for cause other than misconduct or delinquency on the
+25 appointee’s part from the position to which the appointee was
+26 promoted, either during the probationary period or at the conclusion
+27 thereof by reason of the failure of the appointing authority to file a
+28 request for the appointee’s continuance in the position, must be:
+29 (a) Restored to the position from which the appointee was
+30 promoted, if there is only one such position within the appointing
+31 authority, unless the position has been filled by an employee with
+32 greater seniority;
+33 (b) Placed in a position other than the position from which the
+34 appointee was promoted and for which a vacancy exists in the
+35 [class] job title held immediately before the promotion, if there is
+36 more than one such position within the appointing authority; or
+37 (c) If no position described in paragraph (a) or (b) exists:
+38 (1) Appointed to a position for which a vacancy exists in a
+39 [class] job title equal to or lower than the [class] job title held
+40 immediately before the promotion; or
+41 (2) Placed in an appropriate reemployment pool.
+42 2. Nothing contained in this section shall be construed to
+43 prevent any employee of the classified service from seeking
+44 eligibility for original appointments.
+-
+*SB10*
+
+– 8 –
+1 Sec. 10. NRS 284.330 is hereby amended to read as follows:
+2 284.330 Any person who has held a position by permanent
+3 appointment in the classified service under the law and rules, and
+4 who has been separated from the service without prejudice, may be
+5 eligible for reinstatement to a position in the same or similar grade
+6 or [class] job title in the classified service, subject to the rules and
+7 regulations established in accordance with the provisions of this
+8 chapter.
+9 Sec. 11. NRS 284.335 is hereby amended to read as follows:
+10 284.335 1. The appointing authorities and other supervising
+11 officers of the various state departments, agencies and institutions,
+12 after consultation with the Administrator, shall establish standards
+13 of work performance for each [class of positions.] job title. Each
+14 appointing authority shall provide each of its employees with a copy
+15 of the standards for the employee’s position.
+16 2. The Administrator shall maintain service records of
+17 performance efficiency, character and conduct by a system of
+18 service ratings based upon those standards.
+19 3. The Commission shall adopt regulations with respect to
+20 service ratings, and prescribe the extent to which service ratings
+21 must be considered in determining the advisability of transfers, the
+22 promotion of an employee to a higher [class,] job title, the question
+23 of demotion or dismissal of any employee, increases and decreases
+24 in salary of an employee within the salary range established under
+25 this chapter, and in all other decisions relating to the status of
+26 employees.
+27 4. The Commission may, by regulation, further prescribe the
+28 extent to which the service ratings, and the reports upon which they
+29 are based, are open to inspection.
+30 Sec. 12. NRS 284.345 is hereby amended to read as follows:
+31 284.345 1. Except as otherwise provided in subsection 2, the
+32 Commission shall adopt regulations for attendance and leave with or
+33 without pay or reduced pay in the various [classes of positions] job
+34 titles in the public service.
+35 2. The Board of Regents of the University of Nevada shall
+36 adopt regulations for attendance and for leave with or without pay or
+37 with reduced pay, sabbatical leave, sick leave, emergency leave,
+38 annual leave, terminal leave, military leave and such other leave as
+39 the Board of Regents determines to be necessary or desirable for
+40 officers and members of the faculty of the Nevada System of Higher
+41 Education. Sabbatical leave with pay may not be granted to more
+42 than 2 percent of the teaching personnel of a branch or facility of the
+43 System with the rank of instructor or higher in any 1 year. No
+44 sabbatical leave with pay may be granted unless the person
+45 requesting the leave agrees in writing with the branch or facility to
+-
+*SB10*
+
+– 9 –
+1 return to the branch or facility after the leave for a period not less
+2 than that required by the person’s most recent contract of
+3 employment if the Nevada System of Higher Education desires the
+4 person’s continued service.
+5 Sec. 13. NRS 284.359 is hereby amended to read as follows:
+6 284.359 A permanent or probationary employee who performs
+7 active military service under the provisions of any national military
+8 service or training act, or who voluntarily serves in the Armed
+9 Forces of the United States in time of war, or in such types of
+10 service as the Commission by regulation may prescribe, is, upon
+11 application, entitled to leave of absence without pay for the period
+12 of such service plus a period not to exceed 90 days. If within that
+13 period the employee applies for reinstatement, the employee must
+14 be reinstated to the employee’s former [class of position,] job title,
+15 or to a [class of position] job title having like seniority, status and
+16 pay, or, if those positions have been abolished, to the nearest
+17 approximation thereof consistent with the circumstances.
+18 Sec. 14. NRS 284.3775 is hereby amended to read as follows:
+19 284.3775 1. Except as otherwise provided in this section,
+20 employees of the Supreme Court, employees of the Court of
+21 Appeals or employees in the unclassified service of the Executive
+22 Branch of the Government of the State of Nevada who have served
+23 for 4 consecutive months or more are entitled to transfer to a
+24 position having similar duties and compensation in the classified
+25 service of the State on the same basis as employees may transfer
+26 within the classified service from a position under one appointing
+27 authority to a position under another appointing authority.
+28 2. An employee of the Legislative Branch of the Government
+29 of the State of Nevada who has served for 4 consecutive months or
+30 more is entitled to transfer to:
+31 (a) Any position in the classified service of the State having
+32 similar duties and compensation; or
+33 (b) Any other position in the classified service of the State for
+34 which the employee is qualified, without regard to the duties and
+35 compensation of the position.
+36  Except as otherwise provided in this subsection and subsection 6,
+37 such an employee is entitled to transfer to such a position on the
+38 same basis as employees may transfer within the classified service
+39 from a position under one appointing authority to a position under
+40 another appointing authority.
+41 3. The benefit conferred by subsections 1 and 2 includes any
+42 retention of credits for annual and sick leave, longevity and priority
+43 in the pools of eligible persons to the extent that such privileges are
+44 accorded to employees transferring within the classified service.
+-
+*SB10*
+
+– 10 –
+1 4. Except as otherwise provided in subsection 6, the benefits
+2 conferred by subsection 1 do not apply to an employee in the
+3 unclassified service who is the chief officer of a department or
+4 division.
+5 5. Except as otherwise provided in this subsection and
+6 subsection 6, a person may not transfer pursuant to subsection 1 to a
+7 [class] job title composed of:
+8 (a) Professionally qualified persons; or
+9 (b) Officers and administrators who set broad policies and
+10 exercise responsibility for the execution of those policies.
+11  A person may transfer to a [class] job title described in paragraph
+12 (a) or (b) if that [class] job title is provided for pursuant to
+13 subsection 2 of NRS 284.155.
+14 6. The restrictions provided in subsections 4 and 5 do not apply
+15 to:
+16 (a) An employee of the Legislative Branch of Government; or
+17 (b) An employee of the Supreme Court, an employee of the
+18 Court of Appeals or an employee in the unclassified service of the
+19 Executive Branch of Government whose appointment to that
+20 position was immediately preceded by an appointment in the
+21 classified service, except that an employee described in this
+22 paragraph may only transfer to a position in the classified service
+23 that has duties and compensation that are similar either to the
+24 employee’s current position or to a position the employee previously
+25 held in the classified service.
+26 7. An employee in the classified service of the State who is
+27 granted leave without pay to accept a position in the Legislative
+28 Branch of Government during a regular or special session:
+29 (a) Is entitled to be restored to the employee’s previous position
+30 in the classified service upon the completion of the legislative
+31 session without loss of seniority or benefits. Seniority must be
+32 calculated as if the employee had not taken the leave.
+33 (b) Is eligible to fill vacancies in positions within the classified
+34 service to the extent that the employee would be eligible if the
+35 employee was not on leave from the employee’s position in the
+36 classified service.
+37 8. An employee of the Legislative Branch of the Government
+38 of the State of Nevada who is employed at the conclusion of a
+39 regular session of the Legislature and is eligible at that time
+40 pursuant to subsection 2 to transfer to a position in the classified
+41 service of the State may transfer to such a position on or before
+42 November 1 following session notwithstanding the termination of
+43 the employee’s employment with the Legislative Branch of
+44 Government before that date.
+-
+*SB10*
+
+– 11 –
+1 9. For the purposes of this section, the weekly compensation of
+2 an employee of the Legislative Branch of Government who is paid a
+3 daily salary during a legislative session is seven times the daily
+4 salary.
+5 Sec. 15. 1. The Legislative Counsel shall, in preparing
+6 supplements to the Nevada Administrative Code, substitute
+7 appropriately the term “job title” for the terms “class” and “class
+8 title.”
+9 2. To the extent that revisions are made to the Nevada
+10 Administrative Code pursuant to subsection 1, the revisions shall be
+11 construed as nonsubstantive and it is not the intent of the Nevada
+12 Legislature to modify any existing interpretations of any regulation
+13 which is so revised.
+14 Sec. 16. This act becomes effective on July 1, 2027.
+H
+-
+*SB10*

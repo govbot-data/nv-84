@@ -1,0 +1,1228 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 83
+ASSEMBLY BILL NO. 83–COMMITTEE ON
+HEALTH AND HUMAN SERVICES
+(ON BEHALF OF THE NEVADA HEALTH AUTHORITY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Health and Human Services
+SUMMARY—Revises provisions relating to Medicaid.
+(BDR 38-153)
+FISCAL NOTE: Effect on Local Government: Increases or Newly
+Provides for Term of Imprisonment in County or City
+Jail or Detention Facility.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to Medicaid; revising the powers and duties of the
+Office of the Medicaid Inspector General within
+the Nevada Health Authority; providing for the
+confidentiality of certain information obtained by the
+Office; requiring a provider of services under Medicaid to
+maintain certain records and make certain reports;
+authorizing and requiring the Authority, a Medicaid
+managed care organization and a provider of services
+under Medicaid to take various actions concerning the
+identification and recovery of overpayments; requiring
+certain provisions to be included in a contract between the
+Authority and a Medicaid managed care organization;
+imposing certain requirements upon a managing
+employee of and a person with an ownership or control
+interest in a provider of services under Medicaid;
+requiring certain persons to take certain actions on behalf
+of the Authority; establishing and revising the penalties
+for certain violations relating to Medicaid; revising the
+statute of limitations to bring certain actions relating to
+Medicaid; authorizing the Authority to inquire into and
+inspect certain sealed records under certain
+-
+*AB83*
+
+– 2 –
+circumstances; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing federal and state law requires the Nevada Health Authority to develop
+2 and administer a State Plan for Medicaid. (42 U.S.C. § 1396a; NRS 422.063,
+3 422.270)
+4 Existing law creates the Office of the Medicaid Inspector General within the
+5 Authority and imposes certain duties on the Office, including, without limitation,
+6 the duty to review, audit and investigate providers of services under Medicaid: (1)
+7 to ensure compliance with applicable state and federal requirements; and (2) upon
+8 an allegation of fraud, waste or abuse against a provider. (NRS 422.101) Section 7
+9 of this bill authorizes the Office to issue subpoenas in connection with
+10 investigations of credible allegations of fraud, waste or abuse with respect to
+11 Medicaid. Section 8 of this bill: (1) requires the Office to have access to certain
+12 records and other materials of providers, state agencies and contractors that receive
+13 money from the State Plan for Medicaid; and (2) requires such a provider, state
+14 agency or contractor to cooperate with and provide requested information to the
+15 Office in support of an audit or investigation relating to the integrity of the
+16 Medicaid program. Sections 9 and 37 of this bill provide for the confidentiality of
+17 certain documents, records and other information concerning investigations
+18 conducted by the Office.
+19 Section 10 of this bill requires the Office to annually publish on a publicly
+20 accessible Internet website a report concerning certain actions taken by the Office
+21 and the Attorney General against fraud, waste and abuse in Medicaid.
+22 Section 19 of this bill requires a provider of services under Medicaid to
+23 maintain such documents as are required by regulation of the Administrator of the
+24 Medicaid Division of the Authority for the verification of claims and to provide
+25 those documents to the Authority upon request. Section 19 also authorizes the
+26 Authority to audit any provided documents and, if the Authority is unable to verify
+27 a claim using the provided documents, deny the claim or recover the amount of the
+28 payment made to the provider.
+29 Section 20 of this bill requires a provider of services under Medicaid, not later
+30 than 60 days after the date on which an overpayment to the provider is identified,
+31 to: (1) report the overpayment to the Administrator of the Medicaid Division of the
+32 Authority; and (2) to the extent required by federal law, return the overpayment to
+33 the Authority. Section 34 of this bill provides that a person who knowingly violates
+34 section 20 commits either a misdemeanor or a category D felony, depending on the
+35 amount of the overpayment. Under section 20, a violation of the provisions of
+36 section 20 may also result in termination of enrollment for the provider, which
+37 section 17 of this bill defines to mean, in general, certain actions taken by the
+38 Authority to revoke the enrollment and billing privileges of a provider of services
+39 under Medicaid.
+40 Section 21 of this bill: (1) authorizes the Authority to perform a review of
+41 certain claims of a provider of services under Medicaid under certain circumstances
+42 to evaluate the appropriateness and propriety of the services for which payment is
+43 claimed; and (2) establishes certain procedures for the conduct of such a review.
+44 Section 21 also sets forth certain actions which the Authority may take after such a
+45 review. Section 22 of this bill authorizes the Authority to order a Medicaid
+46 managed care organization to perform a similar review concerning claims of a
+47 provider of services under Medicaid who is in the network of the organization.
+48 Section 23 of this bill: (1) requires a Medicaid managed care organization that
+49 discovers a potential overpayment due to fraud, waste or abuse to notify the
+50 Administrator of the Medicaid Division of the Authority and the Office in writing;
+-
+*AB83*
+
+– 3 –
+51 and (2) sets forth certain information which must be included in such a notification.
+52 Section 23 authorizes the Authority to seek and recover the amount of such an
+53 overpayment in accordance with certain procedures and requirements set forth in
+54 section 23. Finally, section 23 provides that a Medicaid managed care organization
+55 which fails to comply with the requirements for notification and repayment is
+56 subject to administrative fines, contractual sanctions and other actions authorized
+57 by law to be imposed by the Director of the Authority.
+58 Existing law provides for the establishment of a managed care program to
+59 provide health care services to recipients of Medicaid. (NRS 422.273) Section 24
+60 of this bill sets forth various requirements concerning the identification and
+61 recovery of improper payments that must be included in any contract between the
+62 Authority and a Medicaid managed care organization entered into under the
+63 program.
+64 Section 25 of this bill authorizes the Authority, the Office or a Medicaid
+65 managed care organization, as part of an audit or review of a provider of services
+66 under Medicaid, to determine the amount of an overpayment involving claims that
+67 have already been paid using certain methods of sampling and extrapolation.
+68 Section 26 of this bill authorizes the Authority to take certain actions to collect
+69 an overpayment under certain circumstances. Section 27 of this bill makes each
+70 managing employee of and person with an ownership or control interest in a
+71 provider that is an entity jointly and severally liable for the payment of the amount
+72 of an overpayment that has not been repaid under certain circumstances. Section 27
+73 also authorizes the Authority to deny the enrollment of an entity as a provider of
+74 services under Medicaid or impose a termination of enrollment for a provider if a
+75 managing employee of or person with an ownership or control interest in a provider
+76 meets certain criteria.
+77 Section 28 of this bill sets forth certain requirements for the Authority and a
+78 Medicaid managed care organization concerning the suspension of payments to a
+79 provider of services under Medicaid.
+80 Section 29 of this bill requires a Medicaid managed care organization to notify
+81 in writing the Authority and the Office if the organization terminates the
+82 participation of a provider of services under Medicaid in the network of the
+83 organization for cause. Section 29 authorizes the Authority to take certain actions
+84 after receipt of such notice.
+85 Section 30 of this bill provides that certain actions for which the power to take
+86 is given or the duty to take is imposed upon the Authority under the provisions of
+87 this bill must be taken by the Director of the Authority, the Administrator of the
+88 Medicaid Division or another person who has been approved by the Administrator.
+89 Section 31 of this bill authorizes the Administrator to delegate to the
+90 Administrator of the Health Care Purchasing and Compliance Division of the
+91 Authority any of his or her powers or duties concerning the enrollment and
+92 screening of providers of services under Medicaid.
+93 Section 32 of this bill makes a conforming change to provisions of existing law
+94 which require the Administrator of the Medicaid Division to exclude a provider of
+95 health care that fails to comply with the requirements of state law to account for the
+96 provisions of this bill and existing law that allow for the imposition of a penalty
+97 other than exclusion.
+98 Existing law requires the Director of the Authority or his or her delegate to
+99 suspend or exclude a provider of goods or services under the State Plan for
+100 Medicaid who the Director or his or her delegate determines has committed certain
+101 offenses from participation as a provider or employee of a provider for a minimum
+102 of 3 years. (NRS 422.2374) Section 33 of this bill: (1) extends the minimum period
+103 of suspension or exclusion from 3 years to 5 years; (2) requires the suspension or
+104 exclusion of a contractor of a provider for the commission of the same offenses;
+-
+*AB83*
+
+– 4 –
+105 and (3) provides certain exceptions from the minimum periods of suspension or
+106 exclusion.
+107 Existing law establishes certain prohibited acts relating to Medicaid and
+108 provides for the imposition of civil and criminal penalties for engaging in such acts.
+109 (NRS 422.540-422.580) Under existing law, an action brought pursuant to such
+110 provisions must be commenced within 4 years. (NRS 422.590) Section 35 of this
+111 bill revises that limitation to instead require that such an action be commenced
+112 within the later of: (1) three years after the date on which the Attorney General or
+113 the Authority discovers, or reasonably should have discovered, the material facts
+114 constituting a violation, but in no event more than 10 years after the date on which
+115 the violation was committed; or (2) six years after the date on which the violation
+116 was committed.
+117 Existing law authorizes a court, upon a petition, to order the sealing of records
+118 of certain convictions if the person who was convicted: (1) has not been convicted
+119 of any additional offense, except for minor traffic violations, for a specified period;
+120 and (2) does not have charges pending for any offense, except for minor traffic
+121 violations. (NRS 179.245) Existing law also authorizes a court, upon a petition, to
+122 order the sealing of records of an arrest where the charges were dismissed, the
+123 prosecutor declined to prosecute or the person who was arrested was acquitted.
+124 (NRS 179.255) Section 36 of this bill authorizes the Authority, the Office of the
+125 Medicaid Inspector General and the Health Care Purchasing and Compliance
+126 Division of the Authority, and the employees, agents and representatives of the
+127 Authority to inquire into and inspect certain sealed records for the purpose of
+128 determining the suitability of the person to whom the records pertain to serve as a
+129 provider of services under Medicaid or to own or serve as an officer, managing
+130 employee or managing agent of such a provider of services.
+131 Sections 3-6 and 12-18 of this bill define words and terms for the purposes of
+132 the provisions of this bill, and sections 2 and 11 of this bill establish the
+133 applicability of those definitions.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 422 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 31, inclusive, of this
+3 act.
+4 Sec. 2. As used in NRS 422.101 and sections 2 to 10,
+5 inclusive, of this act, unless the context otherwise requires, the
+6 words and terms defined in sections 3 to 6, inclusive, of this act
+7 have the meanings ascribed to them in those sections.
+8 Sec. 3. “Abuse” has the meaning ascribed to it in section 12
+9 of this act.
+10 Sec. 4. “Fraud” has the meaning ascribed to it in section 13
+11 of this act.
+12 Sec. 5. “Office” means the Office of the Medicaid Inspector
+13 General created by NRS 422.101.
+14 Sec. 6. “Waste” has the meaning ascribed to it in section 18
+15 of this act.
+-
+*AB83*
+
+– 5 –
+1 Sec. 7. 1. The Office may, after consultation with the
+2 Attorney General and with the approval of the Director, issue
+3 subpoenas to compel the attendance of witnesses and the
+4 production of any evidence, including, without limitation, books,
+5 records, information relating to bank accounts and electronic
+6 data, that relates to any matter under investigation concerning a
+7 credible allegation of fraud, waste or abuse with respect to
+8 Medicaid. The subpoena must be signed by the Deputy
+9 Administrator of Fraud and Waste Prevention appointed pursuant
+10 to NRS 232.49923 or a person designated by him or her for this
+11 purpose.
+12 2. If a person fails or refuses to comply with a subpoena
+13 issued pursuant to this section, the Office may petition the district
+14 court in the county in which the person resides or has his or her
+15 principal place of business. Upon the filing of such a petition, the
+16 court shall set a time for a hearing on the petition and provide
+17 notice of the petition and hearing to the parties.
+18 3. Except as otherwise provided in subsection 4, the court
+19 shall enter an order compelling compliance with the subpoena if,
+20 at the hearing, the court finds that:
+21 (a) The subpoena was properly issued;
+22 (b) There is reasonable cause to believe that fraud, waste or
+23 abuse has occurred with respect to Medicaid; and
+24 (c) The evidence at issue is relevant to the investigation of the
+25 Office.
+26 4. The court may, on motion by the person upon whom the
+27 subpoena was served and upon a showing of good cause, modify
+28 the order entered pursuant to subsection 3 or issue any further
+29 order that justice may require to protect the person from
+30 unreasonable annoyance, embarrassment, oppression, burden or
+31 expense.
+32 5. A subpoena issued pursuant to this section must include a
+33 copy of the provisions of subsections 1 to 4, inclusive.
+34 Sec. 8. If necessary to investigate a credible allegation of
+35 fraud, waste or abuse with respect to Medicaid, the Office shall
+36 have full and unrestricted access to all records, documents and
+37 other materials, including, without limitation, medical records,
+38 bank records, reports, audits and reviews, that relate to the State
+39 Plan for Medicaid that are maintained by or available to any
+40 provider of services under Medicaid, state agency or contractor
+41 that receives money from the Plan. Such a provider, state agency
+42 or contractor shall fully cooperate with and provide any requested
+43 information without unreasonable delay to the Office in support of
+44 any audit or investigation related to the integrity of the Medicaid
+45 program.
+-
+*AB83*
+
+– 6 –
+1 Sec. 9. 1. Except as otherwise provided in this section and
+2 NRS 239.0115, all documents, records and other information
+3 obtained by the Office pursuant to section 7 or 8 of this act and all
+4 other documents, records and other information resulting from
+5 any investigation conducted by the Office are confidential.
+6 2. The Office may disclose any documents, records and other
+7 information described in subsection 1 to any of the following
+8 governmental entities or as otherwise required by applicable law:
+9 (a) The Medicaid Fraud Control Unit established within the
+10 Office of the Attorney General pursuant to NRS 228.410;
+11 (b) A state or federal law enforcement agency;
+12 (c) A professional licensing board;
+13 (d) The Centers for Medicare and Medicaid Services of the
+14 United States Department of Health and Human Services;
+15 (e) The Office of Inspector General of the United States
+16 Department of Health and Human Services; or
+17 (f) Any other governmental entity that the Office determines is
+18 necessary to carry out the duties of the Office.
+19 Sec. 10. 1. On or before October 1 of each year, the Office
+20 shall publish on an Internet website which is publicly accessible a
+21 report that contains:
+22 (a) The following information concerning the actions taken by
+23 the Office against fraud, waste or abuse in Medicaid in the
+24 immediately preceding fiscal year:
+25 (1) A summary of incidents with the number of credible
+26 allegations of fraud, waste and abuse, segregated by type of
+27 provider;
+28 (2) The number of preliminary investigations initiated by
+29 the Office;
+30 (3) The number of full investigations completed;
+31 (4) The outcomes of the investigations described by
+32 subparagraphs (2) and (3);
+33 (5) The total amount of money eligible for recovery and the
+34 amount of money fully recovered by the Office;
+35 (6) The number of cases referred to the Medicaid Fraud
+36 Control Unit established pursuant to NRS 228.410 or a law
+37 enforcement agency;
+38 (7) The percentage of cases referred to the Medicaid Fraud
+39 Control Unit pursuant to subparagraph (6) that are accepted by
+40 the Unit for investigation or potential criminal prosecution;
+41 (8) The total amount of monetary recoveries with subtotals
+42 for recoveries from civil judgments, fines, settlements,
+43 recoupments of overpayments and repayment agreements; and
+44 (9) Nonmonetary outcomes, including, without limitation,
+45 suspensions of payments, terminations of enrollment, corrective
+-
+*AB83*
+
+– 7 –
+1 action plans and exclusion of providers from participation in
+2 Medicaid; and
+3 (b) The following information provided by the Attorney
+4 General to the Office pursuant to subsection 2 concerning
+5 settlements entered into by the Attorney General, including,
+6 without limitation, by the Medicaid Fraud Unit, relating to fraud,
+7 waste or abuse in Medicaid in the immediately preceding fiscal
+8 year:
+9 (1) The total amount of monetary recoveries provided for in
+10 all such settlements; and
+11 (2) The total amount of monetary recovery provided for in
+12 each such settlement.
+13 2. After the conclusion of each fiscal year, the Office shall
+14 submit to the Attorney General a request that the Attorney General
+15 provide to the Office the information described in paragraph (b) of
+16 subsection 1. The Attorney General shall provide the information
+17 to the Office as soon as practicable after the receipt of the request.
+18 Sec. 11. As used in sections 11 to 30, inclusive, of this act,
+19 unless the context otherwise requires, the words and terms defined
+20 in sections 12 to 18, inclusive, of this act have the meanings
+21 ascribed to them in those sections.
+22 Sec. 12. “Abuse” means practices of a provider of services
+23 under Medicaid that are inconsistent with sound fiscal, business
+24 or medical practices and result in:
+25 1. An unnecessary cost to Medicaid; or
+26 2. Reimbursement for services that are not medically
+27 necessary or that fail to meet professionally recognized standards
+28 for health care.
+29 Sec. 13. “Fraud” has the meaning ascribed to it in 42 C.F.R.
+30 § 455.2 and includes, without limitation, any act that violates NRS
+31 422.540 to 422.570, inclusive.
+32 Sec. 14. “Medicaid managed care organization” means a
+33 health maintenance organization with which the Authority enters
+34 into a contract pursuant to NRS 422.273 to provide health care
+35 services through managed care to recipients of Medicaid.
+36 Sec. 15. “Office” means the Office of the Medicaid Inspector
+37 General created by NRS 422.101.
+38 Sec. 16. “Overpayment” means any money paid under
+39 Medicaid to which the recipient of that payment is not entitled,
+40 regardless of:
+41 1. Whether paid by the Authority or a Medicaid managed
+42 care organization.
+43 2. The cause of the payment.
+44 3. The intent of the recipient.
+-
+*AB83*
+
+– 8 –
+1 Sec. 17. “Termination of enrollment” means any action by
+2 the Authority described in the definition of the term “termination”
+3 in 42 C.F.R. 455.101 and the applicable provisions of 42 C.F.R. §
+4 455.416 to:
+5 1. Revoke the enrollment and billing privileges of a provider
+6 of services under Medicaid; and
+7 2. Require the provider to reenroll before submitting a claim
+8 for payment under Medicaid.
+9 Sec. 18. “Waste” means the overutilization, underutilization
+10 or misuse of resources, regardless of whether those actions are
+11 committed intentionally or constitute a crime.
+12 Sec. 19. 1. A provider of services under Medicaid shall:
+13 (a) Maintain such documents, including, without limitation,
+14 medical records, as are required by regulation of the
+15 Administrator for the verification of claims for the period specified
+16 in those regulations; and
+17 (b) Provide the documents maintained pursuant to paragraph
+18 (a) to the Authority upon the request of the Authority.
+19 2. The Authority may audit any documents provided pursuant
+20 to paragraph (b) of subsection 1. If the Authority is unable to
+21 verify a claim using the documents maintained pursuant to
+22 subsection 1, the Authority may deny the claim or, if the Authority
+23 has already paid the claim, recover the amount of the payment
+24 from the provider.
+25 Sec. 20. 1. Not later than 60 days after the date on which
+26 an overpayment to a provider of services under Medicaid is
+27 identified, the provider of services shall:
+28 (a) Report the overpayment to the Administrator and the
+29 Office; and
+30 (b) To the extent required by federal law, return the amount of
+31 the overpayment to the Authority.
+32 2. A report submitted pursuant to paragraph (a) of subsection
+33 1 must include:
+34 (a) The identity of the provider who reported the overpayment;
+35 (b) The amount of the overpayment;
+36 (c) The date on which the overpayment was identified;
+37 (d) An explanation of the cause of the overpayment; and
+38 (e) Any documentation which is relevant to the overpayment.
+39 3. In addition to the penalties imposed for committing an
+40 offense pursuant to subsection 2 of NRS 422.540, if applicable, a
+41 provider of services under Medicaid who violates this section may
+42 be subject to a termination of enrollment.
+43 4. The failure of a provider of services under Medicaid to
+44 comply with this section may result in:
+-
+*AB83*
+
+– 9 –
+1 (a) If the failure constitutes an offense pursuant to subsection
+2 2 of NRS 422.540, any penalties imposed for the commission of
+3 such an offense; or
+4 (b) Termination of enrollment for the provider.
+5 Sec. 21. 1. If the Authority makes a written determination
+6 that a provider of services under Medicaid, based on criteria
+7 established by the Authority by regulation, may be prescribing or
+8 providing services in a manner that exceeds the needs of recipients
+9 of Medicaid, is unnecessary or otherwise conflicts with applicable
+10 professional standards or the requirements of the Medicaid
+11 program, the Authority may perform a review of the relevant
+12 claims, including, without limitation, particular claims or
+13 particular categories of claims that have been or will be submitted
+14 for payment, to evaluate the appropriateness and propriety of the
+15 services for which payment is claimed. If the Authority has not
+16 paid the claims, the review must occur before the Authority pays
+17 the claims.
+18 2. Upon deciding to conduct a review pursuant to subsection
+19 1, the Authority shall:
+20 (a) Provide written notice of the review to the provider of
+21 services under Medicaid subject to the review. The notice must
+22 include, without limitation:
+23 (1) The reason for the review;
+24 (2) The particular claims or particular category of claims
+25 subject to the review;
+26 (3) The documentation required to be submitted to the
+27 Authority to substantiate the claims;
+28 (4) The date by which the documentation must be
+29 submitted;
+30 (5) The consequences of failing to submit the
+31 documentation; and
+32 (6) The right of the provider to request a hearing pursuant
+33 to NRS 422.306 to contest the denial of a claim or the taking of
+34 any other action pursuant to subsection 6; and
+35 (b) Require the provider to submit to the Authority any
+36 documentation necessary to substantiate the claims subject to
+37 review:
+38 (1) For the review of any claim which has been submitted
+39 for payment before the provision of the notice required by
+40 paragraph (a), within a period specified by the Authority, which
+41 must be not less than 30 days after the receipt of the notice
+42 required by paragraph (a) unless the Authority grants an
+43 extension for good cause shown.
+44 (2) For the review of any claim which has not been
+45 submitted for payment at the time the notice required by
+-
+*AB83*
+
+– 10 –
+1 paragraph (a), at the time the claim is submitted for payment or
+2 within a time thereafter specified by the Authority.
+3 3. Unless the Authority grants an extension for good cause
+4 shown, if a provider of services under Medicaid fails to submit the
+5 documentation required by paragraph (b) of subsection 2 within
+6 the time required by paragraph (b) of subsection 2, the Authority
+7 may:
+8 (a) For a claim that has not already been paid, deny the claim
+9 without the opportunity for a hearing pursuant to NRS 422.306.
+10 The provider may request a hearing pursuant to NRS 422.306 to
+11 contest the denial.
+12 (b) For a claim that has already been paid, take any action
+13 described in subsection 6 after the opportunity for a hearing
+14 pursuant to NRS 422.306.
+15 4. Except as otherwise provided subsection 5, the Authority,
+16 within 60 days after receiving the documentation required by
+17 paragraph (b) of subsection 2 concerning a claim, shall complete
+18 a review of the claim conducted pursuant to this section and:
+19 (a) Pay the claim or, if the Authority has already paid the
+20 claim, notify the provider of services under Medicaid who made
+21 the claim that the claim has been upheld; or
+22 (b) Take any action described in paragraph (a) of subsection 6
+23 with respect to the claim.
+24 5. The Authority may extend, by not more than 30 days, the
+25 period for taking the actions required by subsection 4 one time if
+26 the Authority, within 60 days after receiving the documentation
+27 required by paragraph (b) of subsection 2 concerning the claim,
+28 provides written notice to the provider of services under Medicaid
+29 of the extension that includes, without limitation, the reasons for
+30 the extension.
+31 6. If the Authority determines after conducting a review
+32 pursuant to this section that a provider of services under Medicaid
+33 has prescribed or provided services in a manner that exceeds the
+34 needs of recipients of Medicaid is unnecessary or otherwise
+35 conflicts with applicable professional standards or the
+36 requirements of the Medicaid program, the Authority may, after
+37 the opportunity for a hearing pursuant to NRS 422.306:
+38 (a) Deny the affected claim or, if the Authority has already
+39 paid the affected claim, recover the amount of the payment from
+40 the provider of services;
+41 (b) Require the provider to request and receive authorization
+42 for the delivery of services to recipients of Medicaid before
+43 delivering the services; or
+44 (c) Take any other action authorized by this chapter and the
+45 regulations adopted pursuant thereto.
+-
+*AB83*
+
+– 11 –
+1 7. If the notice required by paragraph (a) of subsection 2
+2 specifies that the review concerns a particular category of claims
+3 that will be submitted for payment after the provision of the notice,
+4 the requirements of subparagraph (2) of paragraph (b) of
+5 subsection 2 and subsections 3 to 6, inclusive, apply to each claim
+6 in that category until the provider of services under Medicaid is
+7 released from review in accordance with this subsection. The
+8 Authority shall, at least once every 90 days while such a review is
+9 ongoing, evaluate whether the provider satisfies the criteria for a
+10 provider to be released from the review established by regulation
+11 pursuant to subsection 8 and provide to the provider written notice
+12 of the determination of the Authority. If the provider satisfies such
+13 criteria, the Authority shall release the provider from review
+14 effective on the date the written notice is received by the provider.
+15 8. The Administrator shall adopt regulations prescribing the
+16 criteria for:
+17 (a) Making the determination required pursuant to subsection
+18 1 to initiate a review.
+19 (b) A provider of services under Medicaid to be released from
+20 a review pursuant to subsection 7. Such criteria may include,
+21 without limitation, a minimum rate of claims substantiated by the
+22 provider over a specified number of consecutive months.
+23 9. Nothing in this section shall be construed to limit the
+24 power of the Authority to suspend any payment pursuant to 42
+25 C.F.R. § 455.23.
+26 Sec. 22. 1. If the Authority makes a written determination
+27 pursuant to subsection 1 of section 21 of this act concerning a
+28 provider of services under Medicaid who is in the network of a
+29 Medicaid managed care organization, the Authority may order the
+30 Medicaid managed care organization to perform a review of the
+31 relevant claims. The review must be performed in the same
+32 manner and subject to the same requirements and restrictions as
+33 the Authority in performing a review pursuant to section 21 of this
+34 act, except that, for any matter for which a provider is authorized
+35 pursuant to that section to request a hearing pursuant to NRS
+36 422.306, the provider must:
+37 (a) Exhaust all available remedies provided for under the
+38 contract of the provider with the Medicaid managed care
+39 organization to resolve the matter;
+40 (b) If the provider wishes to appeal the matter after exhausting
+41 the remedies pursuant to paragraph (a), appeal to the Director for
+42 a review of the matter within 30 days after exhausting such
+43 remedies; and
+-
+*AB83*
+
+– 12 –
+1 (c) If the provider wishes to appeal the determination of the
+2 Director pursuant to paragraph (b), request a hearing on the
+3 determination of the Director pursuant to NRS 422.306.
+4 2. The Authority may adopt regulations modifying or setting
+5 forth additional procedures and requirements for the conduct of a
+6 review by a Medicaid managed care organization pursuant to this
+7 section.
+8 Sec. 23. 1. A Medicaid managed care organization that
+9 discovers a potential overpayment made to the Medicaid managed
+10 care organization or a provider of services under Medicaid in the
+11 network of the Medicaid managed care organization due to fraud,
+12 waste or abuse shall notify the Administrator and the Office in
+13 writing not later than 10 business days after the discovery. A
+14 notification made pursuant to this subsection must include,
+15 without limitation, information relating to:
+16 (a) The amount of the overpayment;
+17 (b) The circumstances surrounding the overpayment,
+18 including, without limitation, the nature of the fraud, waste or
+19 abuse;
+20 (c) The identity of any providers of services in the network of
+21 the Medicaid managed care organization which were involved in
+22 the overpayment; and
+23 (d) A remediation plan.
+24 2. To the extent authorized by federal law, the Authority may
+25 seek and recover from a Medicaid managed care organization the
+26 amount of any overpayment made to the Medicaid managed care
+27 organization or a provider of services in the network of the
+28 Medicaid managed care organization due to fraud, waste or abuse
+29 in accordance with the provisions of this section.
+30 3. Upon identifying or receiving notice of an overpayment
+31 made to a Medicaid managed care organization or a provider of
+32 services in the network of the Medicaid managed care
+33 organization due to fraud, waste or abuse, the Authority may:
+34 (a) Adjust future capitation payments in an amount necessary
+35 to recover the amount of the overpayment; or
+36 (b) Require the Medicaid managed care organization to
+37 reimburse the Authority the amount of the overpayment not later
+38 than 30 days after the Authority notifies the Medicaid managed
+39 care organization of the overpayment.
+40 4. Except as otherwise provided by federal law, any money
+41 recovered from an overpayment pursuant to this section must be
+42 deposited in the State General Fund for credit to the appropriate
+43 account for the State Plan for Medicaid and used for the purposes
+44 of the Plan, including, without limitation, activities for the
+-
+*AB83*
+
+– 13 –
+1 integrity of the Plan and enhanced training of providers of
+2 services under Medicaid.
+3 5. A Medicaid managed care organization may appeal a
+4 determination of the Authority concerning an overpayment in
+5 accordance with the provisions of chapter 233B of NRS that apply
+6 to a contested case. Pending the resolution of the appeal, the
+7 Authority may withhold disputed amounts from future payments to
+8 the Medicaid managed care organization.
+9 6. The Director may impose upon a Medicaid managed care
+10 organization that fails to comply with the requirements for
+11 notification and repayment pursuant to this section an
+12 administrative fine of not more than $10,000 for each violation.
+13 The Director shall afford to any Medicaid managed care
+14 organization so fined an opportunity for a hearing pursuant to the
+15 provisions of NRS 233B.121. For the purpose of this subsection,
+16 each failure to provide a notification required by subsection 1 and
+17 each failure to reimburse the Authority the amount of an
+18 overpayment pursuant to paragraph (b) of subsection 3 constitutes
+19 a separate violation.
+20 7. In addition to an administrative fine imposed pursuant to
+21 subsection 6, a Medicaid managed care organization that fails to
+22 comply with the requirements for notification and repayment
+23 pursuant to this section is subject to contractual sanctions and any
+24 other action authorized by law to be imposed by the Director.
+25 Sec. 24. 1. Any contract between the Authority and a
+26 Medicaid managed care organization to provide health care
+27 services to recipients of Medicaid entered into pursuant to NRS
+28 422.273 must include provisions that:
+29 (a) Authorize the Director to recover from the Medicaid
+30 managed care organization the amount of any improper payment
+31 that is:
+32 (1) Made to the Medicaid managed care organization or by
+33 the Medicaid managed care organization to a provider of services
+34 in the network of the organization; and
+35 (2) Identified by an audit, review or investigation conducted
+36 by or on behalf of a department or agency of the Federal or State
+37 Government, including, without limitation, the Centers for
+38 Medicare and Medicaid Services of the United States Department
+39 of Health and Human Services, the Office of Inspector General of
+40 the United States Department of Health and Human Services, the
+41 Legislative Auditor, the Authority and the Office;
+42 (b) Authorize the Director to recover the amounts described in
+43 paragraph (a) in the manner set forth in subsection 3 of section 23
+44 of this act;
+-
+*AB83*
+
+– 14 –
+1 (c) Provide that the authority of the Director to recover the
+2 amounts described in paragraph (a) survives the expiration or
+3 termination of the contract for as long as the contract is subject to
+4 audit under federal law;
+5 (d) Require the Medicaid managed care organization to
+6 maintain a performance bond or other financial security
+7 acceptable to the Director to satisfy any recovery after the contract
+8 expires or is terminated;
+9 (e) Require the Medicaid managed care organization to
+10 include in each contract the organization enters into with a
+11 provider of services in the network of the organization provisions
+12 that authorize the Medicaid managed care organization to recover
+13 from a provider of services any amount recovered by the Director
+14 pursuant to this section that is attributable to the provider;
+15 (f) Provide that the Director may commence the recovery of
+16 any amount of an improper payment authorized by this section
+17 beginning on the date on which the Director receives the final
+18 report of an audit, review or investigation that identifies the
+19 improper payment;
+20 (g) Provide that any amount of an improper payment
+21 recovered by the Director pursuant to this section must be reduced
+22 by any portion of the improper payment that has already been
+23 recovered by the Authority, repaid by the Medicaid managed care
+24 organization or accounted for in the development of capitation
+25 rates; and
+26 (h) Authorize:
+27 (1) A Medicaid managed care organization to appeal any
+28 determination of the Director concerning the recovery of the
+29 amount of any improper payment in accordance with the
+30 provisions of chapter 233B of NRS that apply to a contested case;
+31 and
+32 (2) The Director to withhold disputed amounts from future
+33 payments to the Medicaid managed care organization pending the
+34 resolution of an appeal.
+35 2. As used in this section, “improper payment” means any
+36 payment that should not have been made or that was made in an
+37 incorrect amount, including, without limitation, an overpayment
+38 and any other payment that should not have been made or that
+39 was made in an incorrect amount pursuant to any statutory,
+40 contractual, administrative or any other applicable legal
+41 requirement.
+42 Sec. 25. 1. As part of an audit or review of a provider of
+43 services under Medicaid, the Authority, Office or a Medicaid
+44 managed care organization acting on the order of the Authority
+45 may determine the amount of an overpayment involving claims
+-
+*AB83*
+
+– 15 –
+1 that have already been paid by reviewing a random sample of
+2 applicable claims that is statistically valid and extrapolating the
+3 results to the universe of claims from which the sample was
+4 drawn.
+5 2. Upon request, the Authority, Office or Medicaid managed
+6 care organization shall provide to the provider of services under
+7 Medicaid who is subject to the audit or review an explanation of
+8 the sampling methodology, the sample of applicable claims and
+9 the universe of claims at issue.
+10 3. A provider of services under Medicaid may contest the
+11 sampling methodology and the amount of an overpayment
+12 determined pursuant to subsection 1 at a hearing conducted
+13 pursuant to NRS 422.306. The amount of an overpayment
+14 determined pursuant to subsection 1 is presumed to be accurate
+15 unless the provider demonstrates by a preponderance of the
+16 evidence that the sampling methodology used was not statistically
+17 valid or was not properly applied.
+18 4. The Administrator shall adopt regulations establishing
+19 standards for sampling and extrapolation conducted pursuant to
+20 this section. Such standards may be consistent with the standards
+21 used by the Centers for Medicare and Medicaid Services of the
+22 United States Department of Health and Human Services.
+23 Sec. 26. 1. If a provider of services under Medicaid has not
+24 paid to the Authority or a Medicaid managed care organization
+25 the total amount of an overpayment that the provider is required to
+26 pay pursuant to sections 11 to 30, inclusive, of this act, within 30
+27 days after the overpayment becomes final, the Authority may:
+28 (a) Withhold the amount of the overpayment from any
+29 payment the Authority makes to the provider; and
+30 (b) Order any Medicaid managed care organization to
+31 withhold the amount of the overpayment from any payment the
+32 organization makes to the provider and remit that amount to the
+33 Authority or the Medicaid managed care organization to which
+34 the amount is required to be paid.
+35 2. A Medicaid managed care organization that receives an
+36 order pursuant to paragraph (b) of subsection 1 shall begin
+37 complying with the order not later than 30 days after receipt of the
+38 order.
+39 3. For the purpose of this section, an overpayment becomes
+40 final on the date on which all contractual, administrative and
+41 judicial remedies concerning the overpayment have been
+42 exhausted.
+43 Sec. 27. 1. If a provider of services under Medicaid is an
+44 entity and the provider has not paid the total amount of an
+45 overpayment that the provider is required to pay pursuant to
+-
+*AB83*
+
+– 16 –
+1 sections 11 to 30, inclusive, of this act, within 90 days after the
+2 overpayment becomes final, each person with an ownership or
+3 control interest in the provider at the time the overpayment was
+4 received by the provider is jointly and severally liable with the
+5 provider for the payment of the amount of the overpayment.
+6 2. The Authority may deny the enrollment of an entity as a
+7 provider of services under Medicaid or impose a termination of
+8 enrollment on a provider if the provider, or a person who is a
+9 managing employee of or a person with an ownership or control
+10 interest in the provider:
+11 (a) Is a managing employee of or a person with an ownership
+12 or control interest in another provider that has failed to pay to the
+13 Authority the total amount of any overpayment which has become
+14 final and for which the provider has not entered into an
+15 agreement for the repayment of the overpayment;
+16 (b) Was a managing employee of or a person with an
+17 ownership or control interest in a provider described in paragraph
+18 (a) on or after the date on which the overpayment became final; or
+19 (c) Is, or within the immediately preceding 5 years was, a
+20 managing employee of or a person with an ownership or control
+21 interest in an entity that has, within the immediately preceding 5
+22 years, been excluded or suspended from participation as a
+23 provider of services under Medicaid or that has been subject to a
+24 termination of enrollment.
+25 3. For the purpose of this section, an overpayment becomes
+26 final on the date on which all contractual, administrative and
+27 judicial remedies concerning the overpayment have been
+28 exhausted.
+29 4. As used in this section:
+30 (a) “Managing employee” has the meaning ascribed to it in 42
+31 C.F.R. § 455.101.
+32 (b) “Person with an ownership or control interest” has the
+33 meaning ascribed to it in 42 C.F.R. § 455.101.
+34 Sec. 28. 1. If the Authority suspends payments to a
+35 provider of services under Medicaid pursuant to 42 C.F.R. §
+36 455.23, the Authority shall notify each Medicaid managed care
+37 organization. Not later than 5 business after receipt of the notice,
+38 each Medicaid managed care organization shall suspend
+39 payments to the provider to the same extent as the Authority.
+40 2. A Medicaid managed care organization shall hold each
+41 payment suspended pursuant to subsection 1 until the Authority
+42 notifies the Medicaid managed care organization that the
+43 suspension has ended. Upon receipt of the notice, the Medicaid
+44 managed care organization shall release or remit the payments as
+45 required by the Authority.
+-
+*AB83*
+
+– 17 –
+1 3. The Director may impose upon a Medicaid managed care
+2 organization that fails to comply with the requirements of this
+3 section an administrative fine of not more than $10,000 for each
+4 violation. The Director shall afford to any Medicaid managed care
+5 organization so fined an opportunity for a hearing pursuant to the
+6 provisions of NRS 233B.121.
+7 4. In addition to an administrative fine imposed pursuant to
+8 subsection 3, a Medicaid managed care organization that fails to
+9 comply with the requirements for notification and repayment
+10 pursuant to this section is subject to contractual sanctions and any
+11 other action authorized by law to be imposed by the Director.
+12 Sec. 29. 1. A Medicaid managed care organization that
+13 terminates the participation of a provider of services under
+14 Medicaid in the network of the organization for cause, including,
+15 without limitation, for fraud, waste or abuse, or for matters
+16 relating to the integrity of the provider or the quality of care
+17 provided, shall notify the Administrator and the Office in writing
+18 not later than 10 business days after the termination. The notice
+19 must include, without limitation, the reasons for the termination
+20 and any supporting documentation.
+21 2. Upon receipt of a notice provided pursuant to subsection 1,
+22 the Authority may, after providing the provider of services under
+23 Medicaid notice and the opportunity for a hearing pursuant to
+24 NRS 422.306:
+25 (a) Impose a termination of enrollment on the provider; and
+26 (b) Order each other Medicaid managed care organization to
+27 terminate the participation of the provider in the network of the
+28 organization.
+29 3. Except as otherwise provided in this section, a Medicaid
+30 managed care organization that receives an order issued pursuant
+31 to paragraph (b) of subsection 2 shall comply with the order not
+32 later than 30 days after receipt of the order. The Authority may
+33 extend the time with which to comply with the order if necessary
+34 for the transition of care of recipients of Medicaid.
+35 Sec. 30. 1. Any action described in section 22, 23, 24, 26,
+36 28 or 29 of this act for which the power to take is given or the duty
+37 to take is imposed upon the Authority must be taken by the
+38 Director, Administrator or another person who has been approved
+39 by the Administrator.
+40 2. The Office may conduct investigations and make
+41 recommendations concerning the actions described in subsection
+42 1 but may not take any such action without the approval of the
+43 Administrator required by subsection 1.
+44 Sec. 31. The Administrator may delegate to the
+45 Administrator of the Health Care Purchasing and Compliance
+-
+*AB83*
+
+– 18 –
+1 Division of the Authority any of his or her powers or duties
+2 concerning the enrollment and screening of providers of services
+3 under Medicaid.
+4 Sec. 32. NRS 422.2372 is hereby amended to read as follows:
+5 422.2372 The Administrator shall:
+6 1. Supply the Director with material on which to base proposed
+7 legislation.
+8 2. Cooperate with the Federal Government and state
+9 governments for the more effective attainment of the purposes of
+10 this chapter.
+11 3. Coordinate the activities of the Division with other agencies,
+12 both public and private, with related or similar activities.
+13 4. Keep a complete and accurate record of all proceedings,
+14 record and file all bonds and contracts, and assume responsibility for
+15 the custody and preservation of all papers and documents pertaining
+16 to the Division.
+17 5. Inform the public in regard to the activities and operation of
+18 the Division, and provide other information which will acquaint the
+19 public with the financing of Medicaid programs.
+20 6. Conduct studies into the causes of the social problems with
+21 which the Division is concerned.
+22 7. Invoke any legal, equitable or special procedures for the
+23 enforcement of orders issued by the Director or the enforcement of
+24 the provisions of this chapter.
+25 8. [Exclude] Except as otherwise provided in this chapter,
+26 exclude from participation in Medicaid any provider of health care
+27 that fails to comply with the requirements of state law, including,
+28 without limitation, NRS 695K.230.
+29 9. Exercise any other powers that are necessary and proper for
+30 the standardization of state work, to expedite business and to
+31 promote the efficiency of the service provided by the Division.
+32 Sec. 33. NRS 422.2374 is hereby amended to read as follows:
+33 422.2374 1. The Director or his or her delegate shall:
+34 (a) Promptly comply with a request from the Unit for access to
+35 and free copies of any records or other information in the possession
+36 of the Division regarding a provider;
+37 (b) Refer to the Unit all cases in which the Director or his or her
+38 delegate suspects that a provider has committed an offense pursuant
+39 to NRS 422.540 to 422.570, inclusive; and
+40 (c) Suspend or exclude a provider who the Director or his or her
+41 delegate determines has committed an offense pursuant to NRS
+42 422.540 to 422.570, inclusive, from participation as a provider or an
+43 employee or contractor of a provider, for a minimum of [3] 5 years.
+44 The Director may suspend or exclude the provider for a shorter
+45 period if the terms of the settlement agreement so provide or if the
+-
+*AB83*
+
+– 19 –
+1 Director or his or her delegate determines that mitigating
+2 circumstances warrant the shorter period. A criminal action need
+3 not be brought against the provider before suspension or exclusion
+4 pursuant to this subsection.
+5 2. As used in this section:
+6 (a) “Provider” means a person who has applied to participate or
+7 who participates in the State Plan for Medicaid as the provider of
+8 goods or services.
+9 (b) “Unit” means the Medicaid Fraud Control Unit established
+10 in the Office of the Attorney General pursuant to NRS 228.410.
+11 Sec. 34. NRS 422.540 is hereby amended to read as follows:
+12 422.540 1. A person, with the intent to defraud, commits an
+13 offense if with respect to the Plan the person:
+14 (a) Makes a claim or causes it to be made, knowing the claim to
+15 be false, in whole or in part, by commission or omission;
+16 (b) Makes or causes to be made a statement or representation for
+17 use in obtaining or seeking to obtain authorization to provide
+18 specific goods or services, knowing the statement or representation
+19 to be false, in whole or in part, by commission or omission;
+20 (c) Makes or causes to be made a statement or representation for
+21 use by another in obtaining goods or services pursuant to the Plan,
+22 knowing the statement or representation to be false, in whole or in
+23 part, by commission or omission; or
+24 (d) Makes or causes to be made a statement or representation for
+25 use in qualifying as a provider, knowing the statement or
+26 representation to be false, in whole or in part, by commission or
+27 omission.
+28 2. A person who knowingly violates section 20 of this act
+29 commits an offense pursuant to this section.
+30 3. A person who commits an offense described in subsection 1
+31 or 2 shall be punished for a:
+32 (a) Category D felony, as provided in NRS 193.130, if the
+33 amount of the overpayment, claim or the value of the goods or
+34 services obtained or sought to be obtained was greater than or equal
+35 to $650.
+36 (b) Misdemeanor if the amount of the overpayment, claim or the
+37 value of the goods or services obtained or sought to be obtained was
+38 less than $650.
+39  Amounts involved in separate violations of this section
+40 committed pursuant to a scheme or continuing course of conduct
+41 may be aggregated in determining the punishment.
+42 [3.] 4. In addition to any other penalty for a violation of the
+43 commission of an offense described in subsection 1, the court shall
+44 order the person to pay restitution.
+-
+*AB83*
+
+– 20 –
+1 Sec. 35. NRS 422.590 is hereby amended to read as follows:
+2 422.590 An action brought pursuant to NRS 422.540 to
+3 422.580, inclusive, must be commenced within [4] :
+4 1. Three years [, but the cause of action in such a case shall be
+5 deemed to accrue upon the discovery by the aggrieved party of]
+6 after the date on which the Attorney General or the Authority
+7 discovers, or reasonably should have discovered, the material facts
+8 constituting a violation of NRS 422.540 to 422.580, inclusive [.] ,
+9 but in no event more than 10 years after the date on which the
+10 violation was committed; or
+11 2. Six years after the date on which the violation was
+12 committed,
+13  whichever occurs later.
+14 Sec. 36. NRS 179.301 is hereby amended to read as follows:
+15 179.301 1. The Nevada Gaming Control Board and the
+16 Nevada Gaming Commission and their employees, agents and
+17 representatives may inquire into and inspect any records sealed
+18 pursuant to NRS 179.245 or 179.255, if the event or conviction was
+19 related to gaming, to determine the suitability or qualifications of
+20 any person to hold a state gaming license, manufacturer’s, seller’s or
+21 distributor’s license or registration as a gaming employee pursuant
+22 to chapter 463 of NRS. Events and convictions, if any, which are the
+23 subject of an order sealing records:
+24 (a) May form the basis for recommendation, denial or
+25 revocation of those licenses.
+26 (b) Must not form the basis for denial or rejection of a gaming
+27 work permit unless the event or conviction relates to the applicant’s
+28 suitability or qualifications to hold the work permit.
+29 2. The Division of Insurance of the Department of Business
+30 and Industry and its employees may inquire into and inspect any
+31 records sealed pursuant to NRS 179.245 or 179.255, if the event or
+32 conviction was related to insurance, to determine the suitability or
+33 qualifications of any person to hold a license, certification
+34 or authorization issued in accordance with title 57 of NRS. Events
+35 and convictions, if any, which are the subject of an order sealing
+36 records may form the basis for recommendation, denial or
+37 revocation of those licenses, certifications and authorizations.
+38 3. A prosecuting attorney may inquire into and inspect any
+39 records sealed pursuant to NRS 179.245 or 179.255 if:
+40 (a) The records relate to a violation or alleged violation of NRS
+41 202.485; and
+42 (b) The person who is the subject of the records has been
+43 arrested or issued a citation for violating NRS 202.485.
+44 4. The Central Repository for Nevada Records of Criminal
+45 History and its employees may inquire into and inspect any records
+-
+*AB83*
+
+– 21 –
+1 sealed pursuant to NRS 179.245 or 179.255 that constitute
+2 information relating to sexual offenses, and may notify employers of
+3 the information in accordance with federal laws and regulations.
+4 5. Records which have been sealed pursuant to NRS 179.245
+5 or 179.255 and which are retained in the statewide registry
+6 established pursuant to NRS 179B.200 may be inspected pursuant to
+7 chapter 179B of NRS by an officer or employee of the Central
+8 Repository for Nevada Records of Criminal History or a law
+9 enforcement officer in the regular course of his or her duties.
+10 6. The State Board of Pardons Commissioners and its agents
+11 and representatives may inquire into and inspect any records sealed
+12 pursuant to NRS 179.245 or 179.255 if the person who is the subject
+13 of the records has applied for a pardon from the Board.
+14 7. The Nevada Health Authority, including, without
+15 limitation, the Medicaid Division of the Authority, the Office of
+16 the Medicaid Inspector General and the Health Care Purchasing
+17 and Compliance Division of the Authority, and their employees,
+18 agents and representatives may inquire into and inspect any
+19 records sealed pursuant to NRS 179.245 or 179.255 if the event or
+20 conviction was related to Medicare or Medicaid or the provision of
+21 professional services for which a license or certification is
+22 required. Such inquiry or inspection must be for the purpose of
+23 determining the suitability of the person to render professional
+24 services as a provider of services under Medicaid or to own or
+25 serve as an officer, managing employee or managing agent of a
+26 business seeking to enter into a contract with the Authority or a
+27 health maintenance organization with which the Authority has
+28 entered into a contract pursuant to NRS 422.273 for the provision
+29 of services under Medicaid. Events and convictions, if any, which
+30 are the subject of an order sealing records may form the basis of a
+31 decision by the Authority to refuse to enter into or terminate such
+32 a contract.
+33 8. As used in this section:
+34 (a) “Information relating to sexual offenses” means information
+35 contained in or concerning a record relating in any way to a sexual
+36 offense.
+37 (b) “Sexual offense” has the meaning ascribed to it in
+38 NRS 179A.073.
+39 Sec. 37. NRS 239.010 is hereby amended to read as follows:
+40 239.010 1. Except as otherwise provided in this section and
+41 NRS 1.4683, 1.4687, 1A.110, 3.2203, 41.0397, 41.071, 49.095,
+42 49.293, 62D.420, 62D.440, 62E.516, 62E.620, 62H.025, 62H.030,
+43 62H.170, 62H.220, 62H.320, 75A.100, 75A.150, 76.160, 78.152,
+44 80.113, 81.850, 82.183, 86.246, 86.54615, 87.515, 87.5413,
+45 87A.200, 87A.580, 87A.640, 88.3355, 88.5927, 88.6067, 88A.345,
+-
+*AB83*
+
+– 22 –
+1 88A.7345, 89.045, 89.251, 90.703, 90.730, 91.160, 116.757,
+2 116A.270, 116B.880, 118B.026, 119.260, 119.265, 119.267,
+3 119.280, 119A.280, 119A.653, 119A.677, 119B.370, 119B.382,
+4 120A.640, 120A.690, 125.130, 125B.140, 126.141, 126.161,
+5 126.163, 126.730, 127A.160, 127A.230, 127B.370, 127B.750,
+6 127C.420, 127C.870, 127E.120, 128.090, 130.312, 130.712,
+7 136.050, 159.044, 159A.044, 164.041, 172.075, 172.245,
+8 176.01334, 176.01385, 176.015, 176.0625, 176.09129, 176.156,
+9 176A.630, 178.4715, 178.5691, 178.5717, 179.495, 179A.070,
+10 179A.165, 179D.160, 180.600, 200.3771, 200.3772, 200.5095,
+11 200.604, 202.3662, 205.4651, 209.392, 209.3923, 209.3925,
+12 209.419, 209.429, 209.521, 211A.140, 213.010, 213.040, 213.095,
+13 213.131, 217.105, 217.110, 217.464, 217.475, 218A.350, 218F.150,
+14 218G.130, 218G.240, 218G.350, 218G.615, 223.250, 226.462,
+15 226.796, 228.270, 228.380, 228.450, 228.495, 228.570, 231.069,
+16 231.1285, 231.1473, 232.1369, 232.49925, 233.190, 237.300,
+17 239.0105, 239.0113, 239.014, 239B.026, 239B.027, 239B.030,
+18 239B.040, 239B.050, 239C.140, 239C.210, 239C.230, 239C.250,
+19 239C.270, 239C.420, 240.007, 240A.260, 241.020, 241.029,
+20 241.030, 241.039, 242.105, 242.1289, 242.129, 244.264, 244.335,
+21 244.3635, 247.540, 247.545, 247.550, 247.560, 250.087, 250.130,
+22 250.140, 250.145, 250.150, 268.095, 268.0978, 268.490, 268.910,
+23 269.174, 271A.105, 281.195, 281.805, 281A.350, 281A.680,
+24 281A.685, 281A.750, 281A.755, 281A.780, 284.4068, 284.4086,
+25 286.110, 286.118, 287.0438, 289.025, 289.080, 289.387, 289.830,
+26 293.4855, 293.5002, 293.503, 293.504, 293.558, 293.57697,
+27 293.870, 293.906, 293.908, 293.909, 293.910, 293B.135, 293D.510,
+28 331.110, 332.061, 332.351, 333.333, 333.335, 338.070, 338.1379,
+29 338.1571, 338.1593, 338.1725, 338.1727, 348.420, 349.597,
+30 349.775, 353.205, 353A.049, 353A.085, 353A.100, 353C.240,
+31 353D.250, 360.240, 360.247, 360.255, 360.755, 360.889, 360.890,
+32 360.945, 360.950, 361.044, 361.2242, 361.610, 365.138, 366.160,
+33 368A.180, 370.257, 370.327, 372A.080, 378.290, 378.300,
+34 379.0075, 379.008, 379.1495, 385A.830, 385B.100, 387.626,
+35 387.631, 388.1455, 388.259, 388.501, 388.503, 388.513, 388.750,
+36 388A.247, 388A.249, 391.033, 391.035, 391.0365, 391.120,
+37 391.925, 392.029, 392.147, 392.264, 392.271, 392.315, 392.317,
+38 392.325, 392.327, 392.335, 392.850, 393.045, 394.167, 394.16975,
+39 394.1698, 394.447, 394.460, 394.465, 396.1415, 396.1425, 396.143,
+40 396.159, 396.3295, 396.405, 396.525, 396.535, 396.9685, 398.310,
+41 398A.115, 408.3885, 408.3886, 408.3888, 408.5484, 412.153,
+42 414.280, 416.070, 422.2749, 422.305, 422A.342, 422A.350,
+43 422A.6772, 422A.609, 425.400, 427A.1236, 427A.872, 427A.940,
+44 432.028, 432.205, 432B.175, 432B.280, 432B.290, 432B.4018,
+45 432B.407, 432B.430, 432B.560, 432B.5902, 432C.140, 432C.150,
+-
+*AB83*
+
+– 23 –
+1 433.534, 433A.360, 439.4941, 439.4988, 439.5282, 439.840,
+2 439.914, 439A.116, 439A.124, 439B.2839, 439B.420, 439B.754,
+3 439B.760, 439B.845, 440.170, 441A.195, 441A.220, 441A.230,
+4 442.330, 442.395, 442.735, 442.774, 445A.665, 445B.570,
+5 445B.7773, 449.209, 449.245, 449A.112, 449B.180, 449B.480,
+6 449B.580, 450.140, 450B.188, 450B.805, 453.164, 453.720,
+7 458.055, 458.280, 459.050, 459.3866, 459.555, 459.7056, 459.846,
+8 463.120, 463.15993, 463.240, 463.3403, 463.3407, 463.790,
+9 467.1005, 480.535, 480.545, 481.063, 481.091, 481.093, 482.170,
+10 482.368, 482.5536, 483.340, 483.363, 483.575, 483.659, 483.800,
+11 484A.469, 484B.830, 484B.833, 484E.070, 485.316, 489.431,
+12 501.344, 503.452, 522.040, 534A.031, 561.285, 571.160, 584.655,
+13 587.877, 598.0964, 598.098, 598A.110, 598A.420, 599B.090,
+14 603.070, 603A.210, 604A.303, 604A.710, 604D.500, 604D.600,
+15 612.265, 616B.012, 616B.015, 616B.315, 616B.350, 618.341,
+16 618.425, 622.238, 622.310, 623.131, 623A.137, 624.110, 624.265,
+17 624.327, 625.425, 625A.185, 628.418, 628B.230, 628B.760,
+18 629.043, 629.047, 629.069, 630.133, 630.2671, 630.2672, 630.2673,
+19 630.2687, 630.30665, 630.336, 630A.327, 630A.555, 631.332,
+20 631.368, 632.121, 632.125, 632.3415, 632.3423, 632.405, 633.283,
+21 633.301, 633.427, 633.4715, 633.4716, 633.4717, 633.524, 634.055,
+22 634.1303, 634.214, 634A.169, 634A.185, 634B.730, 635.111,
+23 635.158, 636.262, 636.342, 637.085, 637.145, 637B.192, 637B.248,
+24 637B.288, 638.087, 638.089, 639.183, 639.2485, 639.570, 640.075,
+25 640.152, 640.154, 640A.185, 640A.220, 640B.405, 640B.730,
+26 640C.580, 640C.600, 640C.620, 640C.745, 640C.760, 640D.135,
+27 640D.190, 640E.225, 640E.340, 641.090, 641.221, 641.2215,
+28 641A.191, 641A.217, 641A.262, 641A.305, 641B.170, 641B.281,
+29 641B.282, 641C.455, 641C.760, 641D.260, 641D.320, 642.524,
+30 643.189, 644A.870, 645.180, 645.625, 645A.050, 645A.082,
+31 645B.060, 645B.092, 645C.220, 645C.225, 645D.130, 645D.135,
+32 645G.510, 645H.320, 645H.330, 647.0945, 647.0947, 648.033,
+33 648.197, 649.065, 649.067, 652.126, 652.228, 653.900, 654.110,
+34 656.105, 657A.510, 661.115, 665.130, 665.133, 669.275, 669.285,
+35 669A.310, 670B.680, 671.365, 671.415, 673.450, 673.480, 675.380,
+36 676A.340, 676A.370, 677.243, 678A.470, 678C.800, 679B.122,
+37 679B.124, 679B.152, 679B.159, 679B.190, 679B.285, 679B.480,
+38 679B.690, 680A.270, 681A.440, 681B.260, 681B.410, 681B.540,
+39 683A.0873, 685A.077, 686A.289, 686B.170, 686C.306, 687A.060,
+40 687A.115, 687B.404, 687C.010, 688C.230, 688C.480, 688C.490,
+41 689A.696, 692A.117, 692C.190, 692C.3507, 692C.3536,
+42 692C.3538, 692C.354, 692C.420, 693A.480, 693A.615, 696B.550,
+43 696C.120, 703.196, 704B.325, 706.1725, 706A.230, 710.159,
+44 711.600, and section 9 of this act, sections 35, 38 and 41 of chapter
+45 478, Statutes of Nevada 2011 and section 2 of chapter 391, Statutes
+-
+*AB83*
+
+– 24 –
+1 of Nevada 2013 and unless otherwise declared by law to be
+2 confidential, all public books and public records of a governmental
+3 entity must be open at all times during office hours to inspection by
+4 any person, and may be fully copied or an abstract or memorandum
+5 may be prepared from those public books and public records. Any
+6 such copies, abstracts or memoranda may be used to supply the
+7 general public with copies, abstracts or memoranda of the records or
+8 may be used in any other way to the advantage of the governmental
+9 entity or of the general public. This section does not supersede or in
+10 any manner affect the federal laws governing copyrights or enlarge,
+11 diminish or affect in any other manner the rights of a person in any
+12 written book or record which is copyrighted pursuant to federal law.
+13 2. A governmental entity may not reject a book or record
+14 which is copyrighted solely because it is copyrighted.
+15 3. A governmental entity that has legal custody or control of a
+16 public book or record shall not deny a request made pursuant to
+17 subsection 1 to inspect or copy or receive a copy of a public book or
+18 record on the basis that the requested public book or record contains
+19 information that is confidential if the governmental entity can
+20 redact, delete, conceal or separate, including, without limitation,
+21 electronically, the confidential information from the information
+22 included in the public book or record that is not otherwise
+23 confidential.
+24 4. If requested, a governmental entity shall provide a copy of a
+25 public record in an electronic format by means of an electronic
+26 medium. Nothing in this subsection requires a governmental entity
+27 to provide a copy of a public record in an electronic format or by
+28 means of an electronic medium if:
+29 (a) The public record:
+30 (1) Was not created or prepared in an electronic format; and
+31 (2) Is not available in an electronic format; or
+32 (b) Providing the public record in an electronic format or by
+33 means of an electronic medium would:
+34 (1) Give access to proprietary software; or
+35 (2) Require the production of information that is confidential
+36 and that cannot be redacted, deleted, concealed or separated from
+37 information that is not otherwise confidential.
+38 5. An officer, employee or agent of a governmental entity who
+39 has legal custody or control of a public record:
+40 (a) Shall not refuse to provide a copy of that public record in the
+41 medium that is requested because the officer, employee or agent has
+42 already prepared or would prefer to provide the copy in a different
+43 medium.
+44 (b) Except as otherwise provided in NRS 239.030, shall, upon
+45 request, prepare the copy of the public record and shall not require
+-
+*AB83*
+
+– 25 –
+1 the person who has requested the copy to prepare the copy himself
+2 or herself.
+3 Sec. 38. The Office of the Medicaid Inspector General shall
+4 publish the first report required by section 10 of this act on or before
+5 October 1, 2028, which must contain the information required by
+6 that section concerning the fiscal year ending on June 30, 2028.
+7 Sec. 39. 1. The provisions of section 24 of this act do not
+8 apply to any contract entered into before July 1, 2027, until the
+9 contract is amended, extended or renewed.
+10 2. On and after July 1, 2027, the Nevada Health Authority shall
+11 not enter into, renew or extend any contract described in section 24
+12 of this act unless the contract complies with the provisions of
+13 section 24 of this act.
+14 3. Except as otherwise provided in the terms of a contract
+15 between the Authority and a Medicaid managed care organization to
+16 provide health care services to recipients of Medicaid that was
+17 entered into before July 1, 2027, and, on the date on which an
+18 improper payment was made, was in effect and had not been
+19 amended, extended or renewed, the provisions of section 24 of this
+20 act apply to any improper payment made on or after July 1, 2027.
+21 Sec. 40. The amendatory provisions of section 35 of this act
+22 apply to a cause of action:
+23 1. That has accrued before July 1, 2027, if the applicable
+24 period of limitations has commenced but not yet expired on July 1,
+25 2027; or
+26 2. That accrues on or after July 1, 2027.
+27 Sec. 41. 1. This section becomes effective upon passage and
+28 approval.
+29 2. Sections 1 to 40, inclusive, of this act become effective:
+30 (a) Upon passage and approval for the purpose of adopting any
+31 regulations and performing any other preparatory administrative
+32 tasks that are necessary to carry out the provisions of this act; and
+33 (b) On July 1, 2027, for all other purposes.
+34 3. Section 14 of this act expires by limitation on the effective
+35 date of the initial contract entered into between the Nevada Health
+36 Authority and the state pharmacy benefit manager pursuant to NRS
+37 422.4053, as amended by section 12 of chapter 390, Statutes of
+38 Nevada 2025, at page 2605.
+H
+-
+*AB83*

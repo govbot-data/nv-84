@@ -1,0 +1,353 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 68
+SENATE BILL NO. 68–SENATOR BUCK
+PREFILED NOVEMBER 17, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Eliminates the premium tax on annuity contracts.
+(BDR 57-20)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to insurance; eliminating the applicability of the
+general tax on insurance premiums to annuity contracts;
+and providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law imposes against each insurer doing business in this State an annual
+2 tax of 3.5 percent of the net premiums and considerations written by the insurer.
+3 (NRS 680B.027) Existing law exempts from this premium tax the premiums
+4 written and considerations received by an insurer for certain annuity contracts
+5 issued in connection with the funding of certain pensions, annuities or profit-
+6 sharing plans, often referred to as “qualified annuities.” However, under existing
+7 law, premiums written and considerations received by an insurer for other, non-
+8 qualified annuity contracts are considered income and are taxable for the purpose of
+9 the insurance premium tax. (NRS 680B.025) Section 2 of this bill eliminates the
+10 applicability of the insurance premium tax to such premiums written and
+11 considerations and certain other moneys received by an insurer for non-qualified
+12 annuity contracts, thereby eliminating the applicability of the premium tax to
+13 annuity contracts altogether. Sections 1, 3 and 4 of this bill accordingly make
+14 conforming changes to eliminate references to the applicability of the insurance
+15 premium tax to annuity contracts.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 680A.070 is hereby amended to read as
+2 follows:
+3 680A.070 A certificate of authority is not required of an
+4 insurer with respect to any of the following:
+-
+*SB68*
+
+– 2 –
+1 1. Investigation, settlement or litigation of claims under its
+2 policies lawfully written in this State, or liquidation of assets and
+3 liabilities of the insurer, other than collection of new premiums, all
+4 as resulting from its former authorized operations in this State.
+5 2. Except as otherwise provided in subsection 2 of NRS
+6 680A.060, transactions thereunder after issuance of a policy
+7 covering only subjects of insurance that are not resident, located or
+8 expressly to be performed in this State at the time of issuance, and
+9 lawfully solicited, written and delivered outside this State.
+10 3. Prosecution or defense of suits at law, except that no insurer
+11 unlawfully transacting insurance in this State without a certificate of
+12 authority may institute or maintain, other than defend, any action at
+13 law or in equity in any court of this State, either directly or through
+14 an assignee or successor in interest, to enforce any right, claim or
+15 demand arising out of such an insurance transaction until the
+16 insurer, assignee or successor has obtained a certificate of authority.
+17 This provision does not apply to any suit or action by the receiver,
+18 rehabilitator or liquidator of such an insurer, assignee or successor
+19 under laws similar to those contained in chapter 696B of NRS.
+20 4. Transactions pursuant to surplus lines coverages lawfully
+21 written under chapter 685A of NRS.
+22 5. A suit, action or proceeding for the enforcement or defense
+23 of its rights relative to its investments in this State.
+24 6. Reinsurance, except as to a domestic reinsurer or the
+25 reinsurance of a domestic insurer, unless the reinsurance is
+26 authorized pursuant to subsection 1 of NRS 681A.110.
+27 7. Transactions in this State involving group life insurance,
+28 group health or blanket health insurance, or group annuities where
+29 the master policy or contract of such groups was lawfully solicited,
+30 issued and delivered pursuant to the laws of a state in which the
+31 insurer was authorized to transact insurance, to a group organized
+32 for purposes other than the procurement of insurance or to a group
+33 approved pursuant to NRS 688B.030 or 689B.026, and where the
+34 policyholder is domiciled or otherwise has a bona fide situs.
+35 8. The issuance of annuities by an affiliate of an authorized
+36 insurer if the affiliate:
+37 (a) Is approved by the Commissioner;
+38 (b) Is organized as a nonprofit educational corporation; and
+39 (c) Issues annuities only to nonprofit institutions of education
+40 and research . [; and
+41 (d) Reports and pays any premium tax on the annuities required
+42 pursuant to chapter 680B of NRS.]
+43 9. Transactions, other than for workers’ compensation
+44 insurance or for industrial insurance provided pursuant to chapters
+45 616A to 617, inclusive, of NRS, involving the procurement of
+-
+*SB68*
+
+– 3 –
+1 excess liability insurance above underlying liability coverage or
+2 self-insured retention of at least $25,000,000, if procured from an
+3 unauthorized alien or foreign insurer who does not solicit, negotiate
+4 or enter into such transactions in this State by any means, and if
+5 procured by a person:
+6 (a) Whose total annual premiums for property and casualty
+7 insurance, not including workers’ compensation or industrial
+8 insurance, is $1,000,000 or more; and
+9 (b) Who employs 250 or more full-time employees.
+10  A person who procures insurance in accordance with this
+11 subsection shall report and pay any premium tax on the insurance
+12 required pursuant to NRS 680B.040.
+13 Sec. 2. NRS 680B.025 is hereby amended to read as follows:
+14 680B.025 For the purposes of NRS 680B.025 to 680B.039,
+15 inclusive [:
+16 1. “Total] , “total income derived from direct premiums
+17 written”:
+18 [(a)] 1. Does not include [premiums] :
+19 (a) Premiums written or considerations received from life
+20 insurance policies or annuity contracts issued in connection with the
+21 funding of a pension, annuity or profit-sharing plan qualified or
+22 exempt pursuant to sections 401, 403, 404, 408, 457 or 501 of the
+23 United States Internal Revenue Code as renumbered from time to
+24 time.
+25 (b) [Does not include payments] Premiums written or
+26 considerations received from any other annuity contract not
+27 described in paragraph (a).
+28 (c) Any money accepted by an insurer pursuant to an
+29 agreement which provides for an accumulation of money to
+30 purchase an annuity contract at a future date.
+31 (d) Payments received by an insurer from the Secretary of
+32 Health and Human Services pursuant to a contract entered into
+33 pursuant to section 1876 of the Social Security Act, 42 U.S.C. §
+34 1395mm.
+35 [(c)] 2. As to title insurance, consists of the total amount
+36 charged by the company for the sale of policies of title insurance.
+37 [2. Money accepted by a life insurer pursuant to an agreement
+38 which provides for an accumulation of money to purchase annuities
+39 at future dates may be considered as “total income derived from
+40 direct premiums written” either upon receipt or upon the actual
+41 application of the money to the purchase of annuities, but any
+42 interest credited to money accumulated while under the latter
+43 alternative must also be included in “total income derived from
+44 direct premiums written,” and any money taxed upon receipt,
+45 including any interest later credited thereto, is not subject to taxation
+-
+*SB68*
+
+– 4 –
+1 upon the purchase of annuities. Each life insurer shall signify on its
+2 return covering premiums for the calendar year 1971 or for the first
+3 calendar year it transacts business in this State, whichever is later,
+4 its election between those two alternatives. Thereafter an insurer
+5 shall not change his or her election without the consent of the
+6 Commissioner. Any such money taxed as “total income derived
+7 from direct premiums written” is, in the event of withdrawal of the
+8 money before its actual application to the purchase of annuities,
+9 eligible to be included as “return premiums” pursuant to the
+10 provisions of NRS 680B.030.]
+11 Sec. 3. NRS 680B.030 is hereby amended to read as follows:
+12 680B.030 1. Each insurer and each formerly authorized
+13 insurer with respect to insurance transacted while an authorized
+14 insurer and property bondsman shall, on or before March 15 of each
+15 year, or within any reasonable extension of time therefor which the
+16 Executive Director of the Department of Taxation may for good
+17 cause have granted on or before that date, file with the Department
+18 of Taxation a report in such form as prescribed by the Executive
+19 Director of the Department of Taxation in cooperation with the
+20 Commissioner, showing total income derived from direct premiums
+21 written, including policy, membership and other fees and
+22 assessments [,] and all other considerations for insurance [,] or bail
+23 [or annuity] contracts written during the next preceding calendar
+24 year on account of policies and contracts covering property, subjects
+25 or risks located, resident or to be performed in this State, with
+26 proper proportionate allocation of premiums as to such persons,
+27 property, subjects or risks in this State insured under policies and
+28 contracts covering persons, property, subjects or risks located or
+29 resident in more than one state, after deducting from the total
+30 income derived from direct premiums written:
+31 (a) The amount of return premiums; and
+32 (b) Dividends, savings and unabsorbed premium deposits
+33 returned to policyholders in cash or credited to their accounts.
+34 2. The report must be:
+35 (a) Accompanied by a payment made payable to the Department
+36 of Taxation in an amount equal to all of the tax required to be paid
+37 on net direct premiums and net direct considerations written during
+38 the preceding calendar year, less any quarterly payments made for
+39 the same period pursuant to NRS 680B.032; and
+40 (b) Verified by the oath or affirmation of the insurer’s president,
+41 vice president, secretary, treasurer or manager.
+42 Sec. 4. NRS 363C.210 is hereby amended to read as follows:
+43 363C.210 1. In computing the commerce tax owed by a
+44 business entity pursuant to this chapter, the business entity is
+45 entitled to deduct from its gross revenue the following amounts, to
+-
+*SB68*
+
+– 5 –
+1 the extent such amounts are included in gross revenue of the
+2 business entity:
+3 (a) Any gross revenue which this State is prohibited from taxing
+4 pursuant to the Constitution or laws of the United States or the
+5 Nevada Constitution.
+6 (b) Any gross revenue of the business entity attributable to
+7 dividends and interest upon any bonds or securities of the Federal
+8 Government, the State of Nevada or a political subdivision of this
+9 State.
+10 (c) If a business entity is required to pay a license fee pursuant
+11 to NRS 463.370, the amount of its gross receipts used to determine
+12 the amount of that fee.
+13 (d) If the business entity is required to pay a tax on the net
+14 proceeds from mineral extraction and royalties subject to the excise
+15 tax pursuant to the provisions of NRS 362.100 to 362.240, inclusive,
+16 the amount of the gross proceeds used to determine the amount of
+17 that tax.
+18 (e) If the business entity is required to pay the tax imposed by
+19 chapter 369 of NRS, an amount equal to the amount of the excise
+20 tax paid pursuant to that chapter by the business entity.
+21 (f) If the business entity is required to pay the tax imposed
+22 pursuant to chapter 680B of NRS:
+23 (1) The amount of the total income derived from direct
+24 premiums written and all other considerations for insurance [,] or
+25 bail [or annuity] contracts used to determine the amount of the tax
+26 imposed pursuant to chapter 680B of NRS;
+27 (2) Any amounts excluded from total income derived from
+28 direct premiums pursuant to NRS 680B.025; and
+29 (3) Gross premiums upon policies on risks located in this
+30 State received by a factory mutual and amounts deducted from such
+31 gross premiums to determine the amount of the tax imposed by NRS
+32 680B.027 upon the factory mutual pursuant to NRS 680B.033.
+33 (g) If the business entity is required to pay the tax imposed
+34 pursuant to NRS 694C.450, the amount of the net direct premiums,
+35 as defined in that section, used to determine the amount of that tax.
+36 (h) If the business entity is required to pay the tax imposed
+37 pursuant to NRS 685A.180, the amount of the premiums, as defined
+38 in that section, used to determine the amount of that tax.
+39 (i) Except as otherwise provided by paragraph (j), the total
+40 amount of payments received by a health care provider:
+41 (1) From Medicaid, Medicare, the Children’s Health
+42 Insurance Program, the Fund for Hospital Care to Indigent Persons
+43 created pursuant to NRS 428.175 or TRICARE;
+44 (2) For professional services provided in relation to a
+45 workers’ compensation claim; and
+-
+*SB68*
+
+– 6 –
+1 (3) For the actual cost to the health care provider for any
+2 uncompensated care provided by the health care provider, except
+3 that if the health care provider later receives payment for all or part
+4 of that care, the health care provider must include the amount of the
+5 payment in his or her gross receipts for the calendar quarter in
+6 which the payment is received.
+7 (j) If the business entity is engaging in a business in this State as
+8 a health care provider that is a health care institution, an amount
+9 equal to 50 percent of the amounts described in paragraph (i) that
+10 are received by the health care institution.
+11 (k) If the business entity is engaging in business in this State as
+12 a professional employer organization, the amount of any payments
+13 received from a client company for wages, payroll taxes on those
+14 wages, employee benefits and workers’ compensation benefits for
+15 employees leased to the client company.
+16 (l) The amount of any pass-through revenue of the business
+17 entity.
+18 (m) The tax basis of securities and loans sold by the business
+19 entity, as determined for the purposes of federal income taxation.
+20 (n) The amount of revenue received by the business entity that is
+21 directly derived from the operation of a facility that is:
+22 (1) Located on property owned or leased by the Federal
+23 Government; and
+24 (2) Managed or operated primarily to house members of the
+25 Armed Forces of the United States.
+26 (o) Interest income other than interest on credit sales.
+27 (p) Dividends and distributions from corporations, and
+28 distributive or proportionate shares of receipts and income from a
+29 pass-through entity.
+30 (q) Receipts from the sale, exchange or other disposition of an
+31 asset described in section 1221 or 1231 of the Internal Revenue
+32 Code, 26 U.S.C. § 1221 or 1231, without regard to the length of
+33 time the business entity held the asset.
+34 (r) Receipts from a hedging transaction, as defined in section
+35 1221 of the Internal Revenue Code, 26 U.S.C. § 1221, or a
+36 transaction accorded hedge accounting treatment under Statement
+37 No. 133 of the Financial Accounting Standards Board, Accounting
+38 for Derivative Instruments and Hedging Activities, to the extent the
+39 transaction is entered into primarily to protect a financial position,
+40 including, without limitation, managing the risk of exposure to
+41 foreign currency fluctuations that affect assets, liabilities, profits,
+42 losses, equity or investments in foreign operations, to interest rate
+43 fluctuations or to commodity price fluctuations. For the purposes of
+44 this paragraph, receipts from the actual transfer of title of real or
+45 tangible personal property to another business entity are not receipts
+-
+*SB68*
+
+– 7 –
+1 from a hedging transaction or a transaction accorded hedge
+2 accounting treatment.
+3 (s) Proceeds received by a business entity that are attributable to
+4 the repayment, maturity or redemption of the principal of a loan,
+5 bond, mutual fund, certificate of deposit or marketable instrument.
+6 (t) The principal amount received under a repurchase agreement
+7 or on account of any transaction properly characterized as a loan.
+8 (u) Proceeds received from the issuance of the business entity’s
+9 own stock, options, warrants, puts or calls, from the sale of the
+10 business entity’s treasury stock or as contributions to the capital of
+11 the business entity.
+12 (v) Proceeds received on account of payments from insurance
+13 policies, except those proceeds received for the loss of business
+14 revenue.
+15 (w) Damages received as a result of litigation in excess of
+16 amounts that, if received without litigation, would not have been
+17 included in the gross receipts of the business entity pursuant to this
+18 section.
+19 (x) Bad debts expensed for the purposes of federal income
+20 taxation.
+21 (y) Returns and refunds to customers.
+22 (z) Amounts realized from the sale of an account receivable to
+23 the extent the receipts from the underlying transaction were included
+24 in the gross receipts of the business entity.
+25 (aa) If the business entity owns an interest in a passive entity,
+26 the business entity’s share of the net income of the passive entity,
+27 but only to the extent the net income of the passive entity was
+28 generated by the gross revenue of another business entity.
+29 2. As used in this section:
+30 (a) “Children’s Health Insurance Program” means the program
+31 established pursuant to 42 U.S.C. §§ 1397aa to 1397jj, inclusive, to
+32 provide health insurance for uninsured children from low-income
+33 families in this State.
+34 (b) “Client company” has the meaning ascribed to it in
+35 NRS 611.400.
+36 (c) “Health care institution” means:
+37 (1) A medical facility as defined in NRS 449.0151; and
+38 (2) A pharmacy as defined in NRS 639.012.
+39 (d) “Health care provider” means a business that receives any
+40 payments listed in paragraph (i) of subsection 1 as a provider of
+41 health care services, including, without limitation, mental health
+42 care services.
+43 (e) “Medicaid” means the program established pursuant to Title
+44 XIX of the Social Security Act, 42 U.S.C. §§ 1396 et seq., to
+-
+*SB68*
+
+– 8 –
+1 provide assistance for part or all of the cost of medical care rendered
+2 on behalf of indigent persons.
+3 (f) “Medicare” means the program of health insurance for aged
+4 persons and persons with disabilities established pursuant to Title
+5 XVIII of the Social Security Act, 42 U.S.C. §§ 1395 et seq.
+6 (g) “Professional employer organization” has the meaning
+7 ascribed to it in NRS 611.400.
+8 Sec. 5. This act becomes effective on July 1, 2027.
+H
+-
+*SB68*

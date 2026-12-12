@@ -1,0 +1,574 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 63
+ASSEMBLY BILL NO. 63–COMMITTEE ON
+LEGISLATIVE OPERATIONS AND ELECTIONS
+(ON BEHALF OF THE COMMISSION ON ETHICS)
+PREFILED NOVEMBER 16, 2026
+____________
+Referred to Committee on Legislative Operations and Elections
+SUMMARY—Revises various provisions relating to the Nevada
+Ethics in Government Law. (BDR 23-181)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to ethics in government; defining the term
+“appearance of impropriety”; revising provisions relating
+to gifts; prohibiting a public officer or employee from
+using his or her position or power in government to take
+certain actions; revising provisions relating to the
+activities of certain public officers or employees after the
+public officer or employee leaves the service of an
+agency; requiring a public officer to complete a training
+course which instructs the public officer on certain
+requirements relating to the code of ethical standards;
+revising provisions relating to the confidentiality of
+certain persons who file an ethics complaint; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 With certain exceptions, the Nevada Ethics in Government Law (Ethics Law)
+2 governs the conduct of public officers and employees, and in certain situations,
+3 former public officers and employees after the end of their period of public service
+4 or employment. (Chapter 281A of NRS) The Ethics Law sets forth various
+5 provisions relating to the acceptance of gifts and prohibits a public officer or
+6 employee from seeking or accepting any gift, service, favor, employment,
+7 engagement, emolument or economic opportunity, for the public officer or
+8 employee or any person to whom the public officer or employee has a commitment
+9 in a private capacity, which would tend improperly to influence a reasonable person
+10 in the public officer’s or employee’s position to depart from the faithful and
+-
+*AB63*
+
+– 2 –
+11 impartial discharge of the public officer’s or employee’s public duties. (NRS
+12 281A.400) Section 3 of this bill defines the term “gift” for the purposes of such
+13 provisions. Section 5 of this bill requires the Commission on Ethics, in determining
+14 whether a public officer or employee has sought or accepted a gift or engagement
+15 that would tend improperly to influence a reasonable person in the public officer’s
+16 or employee’s position to depart from the faithful and impartial discharge of the
+17 public officer’s or employee’s public duties, to consider certain factors. Section 10
+18 of this bill makes the provisions of section 5 applicable to proceedings concerning
+19 an ethics complaint.
+20 Section 7 of this bill adds to the statutory ethical standards by prohibiting
+21 public officers and employees from using their position or power in government to
+22 cause unwarranted harm or damage to another person to benefit a significant
+23 pecuniary or personal interest of the public officer or employee or any person to
+24 whom the public officer or employee has a commitment in a private capacity.
+25 Existing law prohibits a public officer or employee from using governmental
+26 time, property, equipment or other facility to benefit a significant personal or
+27 pecuniary interest of the public officer or employee or any person to whom the
+28 public officer or employee has a commitment in a private capacity but does not
+29 prohibit a limited use of state property and resources for personal purposes under
+30 certain circumstances, including that the limited use does not create the appearance
+31 of impropriety. Existing law further prohibits a State Legislator from using
+32 governmental time, property, equipment or other facility for a nongovernmental
+33 purpose or for the private benefit of the State Legislator or any other person but
+34 does not prohibit a limited use of state property and resources for personal purposes
+35 under certain circumstances, including that the limited use does not create the
+36 appearance of impropriety. (NRS 281A.400) Section 2 of this bill defines
+37 “appearance of impropriety” for this purpose.
+38 Under existing law a public officer or employee is not allowed to use the public
+39 officer’s or employee’s position in government to secure or grant unwarranted
+40 privileges, preferences, exemptions or advantages for the public officer or
+41 employee, any business entity in which the public officer or employee has a
+42 significant pecuniary interest or any person to whom the public officer or employee
+43 has a commitment in a private capacity. “Unwarranted” is defined under existing
+44 law to mean without justification or adequate reason. (NRS 281A.400) Section 4 of
+45 this bill reorganizes the definition of “unwarranted” into a separate section of the
+46 Nevada Revised Statutes.
+47 Section 6 of this bill applies the definitions set forth in sections 2-4 to the
+48 Ethics Law.
+49 Existing law requires each public officer to: (1) acknowledge certain actions
+50 and duties relating to the statutory ethical standards; and (2) execute and file with
+51 the Commission such an acknowledgment. (NRS 281A.500) Section 9 of this bill
+52 additionally requires each public officer to: (1) complete a training course which
+53 instructs the public officer on certain provisions of the Ethics Law; and (2) include
+54 that he or she has completed such training in the acknowledgment. Section 9
+55 requires certain persons and entities to inform a public officer of the requirements
+56 of section 9 on or before the date on which the public officer swears or affirms the
+57 oath of office. Section 12 of this bill provides that section 9 applies to a public
+58 officer who is elected or appointed to the position on or after October 1, 2027.
+59 Existing law prohibits a public officer or employee who serves in a state agency
+60 of the Executive Department or an agency of any county, city or other political
+61 subdivision from, for 1 year after leaving the service of the agency, representing or
+62 counseling for compensation a private person upon any issue which was under
+63 consideration by the agency during the public officer’s or employee’s service.
+64 (NRS 281A.410) Section 8 of this bill instead prohibits such a public officer or
+-
+*AB63*
+
+– 3 –
+65 employee from performing such actions for 1 year upon any issue before the
+66 agency.
+67 Existing law establishes procedures governing the submission, consideration
+68 and disposition of an ethics complaint, including procedures for the confidentiality
+69 of the identity of a person who files an ethics complaint. (NRS 281A.700-
+70 281A.790) Under such procedures, if such a person asks that his or her identity as
+71 the requester is kept confidential, existing law: (1) requires the Commission to keep
+72 his or her identity confidential if he or she is a public officer or employee who
+73 works for the same public body, agency or employer as the public officer or
+74 employee who is the subject of the ethics complaint; and (2) authorizes the
+75 Commission to keep the identity of the requester confidential if he or she offers
+76 sufficient facts and circumstances showing a reasonable likelihood that disclosure
+77 of his or her identity will subject the requester or a member of his or her household
+78 to a bona fide threat of physical violence. (NRS 281A.750) Section 11 of this bill
+79 additionally: (1) requires the Commission to keep the identity of the requester
+80 confidential if he or she is a public officer or employee who worked for the same
+81 public body, agency or employer as the public officer or employee who is the
+82 subject of the ethics complaint at the time the conduct alleged in the complaint
+83 occurred; and (2) authorizes the Commission to keep the identity of a requester
+84 confidential if he or she offers sufficient facts and circumstances showing a
+85 reasonable likelihood that disclosure of his or her identity will result in substantial
+86 economic harm to the requester or a member of his or her household.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 281A of NRS is hereby amended by
+2 adding thereto the provisions set forth as sections 2 to 5, inclusive,
+3 of this act.
+4 Sec. 2. “Appearance of impropriety” means a reasonable
+5 person would find, based on the given set of facts and
+6 circumstances, that a public officer’s or employee’s limited use of
+7 governmental property, equipment or other facilities for personal
+8 purposes is inappropriate, disproportionate, excessive or
+9 unreasonable under that given set of facts and circumstances.
+10 Sec. 3. 1. “Gift” means any payment, conveyance, transfer,
+11 distribution, deposit, advance, loan, forbearance, subscription,
+12 pledge or rendering of money, services or anything else of value,
+13 unless consideration of equal or greater value is received.
+14 2. The term does not include:
+15 (a) Food and refreshments provided outside of a meal which
+16 are of modest value, including, without limitation, soft drinks,
+17 coffee and donuts.
+18 (b) Items with little to no intrinsic value, including, without
+19 limitation, greeting cards or any plaques, certificates or trophies
+20 presented to a person for ceremonial purposes.
+-
+*AB63*
+
+– 4 –
+1 (c) Any commercially reasonable loans from banks and other
+2 financial institutions that are made on terms that are generally
+3 available to the public.
+4 (d) Opportunities and benefits, including, without limitation,
+5 favorable rates, price reductions or discounts or free attendance or
+6 participation at events, which are available to the public or to
+7 members of specified groups or organizations, including, without
+8 limitation, employees of the government or uniformed military
+9 personnel.
+10 (e) Rewards and prizes awarded to competitors of events or
+11 contests, including, without limitation, random drawings which
+12 are open to the public.
+13 Sec. 4. “Unwarranted” means without justification or
+14 adequate reason.
+15 Sec. 5. 1. The Commission, in determining whether a
+16 public officer or employee has sought or accepted a gift or
+17 engagement that would tend improperly to influence a reasonable
+18 person to depart from the faithful and impartial discharge of the
+19 public officer’s or employee’s public duties, shall consider the
+20 following, if applicable, and without limitation:
+21 (a) The value of the gift or engagement;
+22 (b) Whether the public officer or employee has power in his or
+23 her capacity as a public officer or employee to make official
+24 decisions that may involve the person or entity offering the gift or
+25 engagement;
+26 (c) Whether the person or entity offering the gift or
+27 engagement has a substantial interest in any matter which the
+28 public officer or employee has power over in his or her capacity as
+29 a public officer or employee;
+30 (d) Whether the engagement primarily provides educational
+31 information or opportunities for collaboration on matters which
+32 clearly relate to the duties of the public officer or employee;
+33 (e) Whether there is any existing relationship between the
+34 person or entity offering the gift or engagement that is not based
+35 on the public officer or employee’s status as a public officer or
+36 employee;
+37 (f) Any verbal or written language relating to the offer of the
+38 gift or engagement, including, without limitation:
+39 (1) Any invitation;
+40 (2) Any request from the public officer or employee; and
+41 (3) Any other exchange or communication related to the
+42 gift or engagement;
+43 (g) Whether the gift or engagement is for ceremonial purposes
+44 and such a purpose is clear; and
+-
+*AB63*
+
+– 5 –
+1 (h) The extent to which attendance at an event is available to
+2 the general public and media outlets, including, without
+3 limitation, consideration of the duration or scope of attendance at
+4 the event that is offered to the general public and media outlets.
+5 2. The factors set forth in this section are not exclusive or
+6 exhaustive and the Commission or review panel, as appropriate,
+7 may consider other factors in the determination of the matter if
+8 the factors bear a reasonable relationship to the determination of
+9 whether a violation occurred.
+10 Sec. 6. NRS 281A.030 is hereby amended to read as follows:
+11 281A.030 As used in this chapter, unless the context otherwise
+12 requires, the words and terms defined in NRS 281A.032 to
+13 281A.170, inclusive, and sections 2, 3 and 4 of this act have the
+14 meanings ascribed to them in those sections.
+15 Sec. 7. NRS 281A.400 is hereby amended to read as follows:
+16 281A.400 A code of ethical standards is hereby established to
+17 govern the conduct of public officers and employees:
+18 1. A public officer or employee shall not seek or accept any
+19 gift, service, favor, employment, engagement, emolument or
+20 economic opportunity, for the public officer or employee or any
+21 person to whom the public officer or employee has a commitment in
+22 a private capacity, which would tend improperly to influence a
+23 reasonable person in the public officer’s or employee’s position to
+24 depart from the faithful and impartial discharge of the public
+25 officer’s or employee’s public duties.
+26 2. A public officer or employee shall not use the public
+27 officer’s or employee’s position in government to secure or grant
+28 unwarranted privileges, preferences, exemptions or advantages for
+29 the public officer or employee, any business entity in which the
+30 public officer or employee has a significant pecuniary interest or
+31 any person to whom the public officer or employee has a
+32 commitment in a private capacity. [As used in this subsection,
+33 “unwarranted” means without justification or adequate reason.]
+34 3. A public officer or employee shall not participate as an agent
+35 of government in the negotiation or execution of a contract between
+36 the government and the public officer or employee, any business
+37 entity in which the public officer or employee has a significant
+38 pecuniary interest or any person to whom the public officer or
+39 employee has a commitment in a private capacity.
+40 4. A public officer or employee shall not accept any salary,
+41 retainer, augmentation, expense allowance or other compensation
+42 from any private source, for the public officer or employee or any
+43 person to whom the public officer or employee has a commitment in
+44 a private capacity, for the performance of the public officer’s or
+45 employee’s duties as a public officer or employee.
+-
+*AB63*
+
+– 6 –
+1 5. If a public officer or employee acquires, through the public
+2 officer’s or employee’s public duties or relationships, any
+3 information which by law or practice is not at the time available to
+4 people generally, the public officer or employee shall not use the
+5 information to further a significant pecuniary interest of the public
+6 officer or employee or any other person or business entity.
+7 6. A public officer or employee shall not suppress any
+8 governmental report or other official document because it might
+9 tend to affect unfavorably a significant pecuniary interest of the
+10 public officer or employee or any person to whom the public officer
+11 or employee has a commitment in a private capacity.
+12 7. Except for State Legislators who are subject to the
+13 restrictions set forth in subsection 8, a public officer or employee
+14 shall not use governmental time, property, equipment or other
+15 facility to benefit a significant personal or pecuniary interest of the
+16 public officer or employee or any person to whom the public officer
+17 or employee has a commitment in a private capacity. This
+18 subsection does not prohibit:
+19 (a) A limited use of governmental property, equipment or other
+20 facility for personal purposes if:
+21 (1) The public officer or employee who is responsible for
+22 and has authority to authorize the use of such property, equipment
+23 or other facility has established a policy allowing the use or the use
+24 is necessary as a result of emergency circumstances;
+25 (2) The use does not interfere with the performance of the
+26 public officer’s or employee’s public duties;
+27 (3) The cost or value related to the use is nominal; and
+28 (4) The use does not create the appearance of impropriety;
+29 (b) The use of mailing lists, computer data or other information
+30 lawfully obtained from a governmental agency which is available to
+31 members of the general public for nongovernmental purposes; or
+32 (c) The use of telephones or other means of communication if
+33 there is not a special charge for that use.
+34  If a governmental agency incurs a cost as a result of a use that is
+35 authorized pursuant to this subsection or would ordinarily charge a
+36 member of the general public for the use, the public officer or
+37 employee shall promptly reimburse the cost or pay the charge to the
+38 governmental agency.
+39 8. A State Legislator shall not:
+40 (a) Use governmental time, property, equipment or other facility
+41 for a nongovernmental purpose or for the private benefit of the State
+42 Legislator or any other person. This paragraph does not prohibit:
+43 (1) A limited use of state property and resources for personal
+44 purposes if:
+-
+*AB63*
+
+– 7 –
+1 (I) The use does not interfere with the performance of the
+2 State Legislator’s public duties;
+3 (II) The cost or value related to the use is nominal; and
+4 (III) The use does not create the appearance of
+5 impropriety;
+6 (2) The use of mailing lists, computer data or other
+7 information lawfully obtained from a governmental agency which is
+8 available to members of the general public for nongovernmental
+9 purposes; or
+10 (3) The use of telephones or other means of communication
+11 if there is not a special charge for that use.
+12 (b) Require or authorize a legislative employee, while on duty,
+13 to perform personal services or assist in a private activity, except:
+14 (1) In unusual and infrequent situations where the
+15 employee’s service is reasonably necessary to permit the State
+16 Legislator or legislative employee to perform that person’s official
+17 duties; or
+18 (2) Where such service has otherwise been established as
+19 legislative policy.
+20 9. A public officer or employee shall not attempt to benefit a
+21 significant personal or pecuniary interest of the public officer or
+22 employee or any person to whom the public officer or employee has
+23 a commitment in a private capacity through the influence of a
+24 subordinate.
+25 10. A public officer or employee shall not seek other
+26 employment or contracts for the public officer or employee or any
+27 person to whom the public officer or employee has a commitment in
+28 a private capacity through the use of the public officer’s or
+29 employee’s official position.
+30 11. A public officer or employee shall not use the public
+31 officer’s or employee’s position or power in government to take
+32 any actions or compel a subordinate to take any actions that would
+33 cause unwarranted harm or damage to another person to benefit a
+34 significant personal or pecuniary interest of the public officer or
+35 employee or any person to whom the public officer or employee
+36 has a commitment in a private capacity.
+37 Sec. 8. NRS 281A.410 is hereby amended to read as follows:
+38 281A.410 In addition to the requirements of the code of ethical
+39 standards and the other provisions of this chapter:
+40 1. Except as otherwise provided in NRS 678A.360, if a public
+41 officer or employee serves in a state agency of the Executive
+42 Department or an agency of any county, city or other political
+43 subdivision, the public officer or employee:
+44 (a) Shall not accept compensation from any private person to
+45 represent or counsel the private person on any issue pending before
+-
+*AB63*
+
+– 8 –
+1 the agency in which that public officer or employee serves, if the
+2 agency makes decisions; and
+3 (b) If the public officer or employee leaves the service of the
+4 agency, shall not, for 1 year after leaving the service of the agency,
+5 represent or counsel for compensation a private person upon any
+6 issue [which was under consideration by] before the agency .
+7 [during the public officer’s or employee’s service.] As used in this
+8 paragraph, “issue” includes a case, proceeding, application, contract
+9 or determination, but does not include the proposal or consideration
+10 of legislative measures or administrative regulations.
+11 2. Except as otherwise provided in subsection 3, a State
+12 Legislator or a member of a local legislative body, or a public
+13 officer or employee whose public service requires less than half of
+14 his or her time, may represent or counsel a private person before an
+15 agency in which he or she does not serve.
+16 3. A member of a local legislative body shall not represent or
+17 counsel a private person for compensation before another local
+18 agency if the territorial jurisdiction of the other local agency
+19 includes any part of the county in which the member serves. The
+20 Commission may relieve the member from the strict application of
+21 the provisions of this subsection if:
+22 (a) The member files a request for an advisory opinion from the
+23 Commission pursuant to NRS 281A.675; and
+24 (b) The Commission determines that such relief is not contrary
+25 to:
+26 (1) The best interests of the public;
+27 (2) The continued ethical integrity of each local agency
+28 affected by the matter; and
+29 (3) The provisions of this chapter.
+30 4. For the purposes of subsection 3, the request for an advisory
+31 opinion, the advisory opinion and all meetings, hearings and
+32 proceedings of the Commission in such a matter are governed by the
+33 provisions of NRS 281A.670 to 281A.690, inclusive.
+34 5. Unless permitted by this section, a public officer or
+35 employee shall not represent or counsel a private person for
+36 compensation before any state agency of the Executive or
+37 Legislative Department.
+38 Sec. 9. NRS 281A.500 is hereby amended to read as follows:
+39 281A.500 1. On or before the date on which a public officer
+40 swears or affirms the oath of office, the public officer must be
+41 informed of the statutory ethical standards , the duty to complete the
+42 training required by subsection 6, and the duty to file an
+43 acknowledgment of the statutory ethical standards and completion
+44 of such training in accordance with this section by:
+-
+*AB63*
+
+– 9 –
+1 (a) For an appointed public officer, the appointing authority of
+2 the public officer; and
+3 (b) For an elected public officer of:
+4 (1) The county and other political subdivisions within the
+5 county except cities, the county clerk;
+6 (2) The city, the city clerk;
+7 (3) The Legislative Department of the State Government, the
+8 Director of the Legislative Counsel Bureau; and
+9 (4) The Executive Department of the State Government, the
+10 Director of the Department of Administration, or his or her
+11 designee.
+12 2. Within 30 days after a public employee begins employment:
+13 (a) The Director of the Department of Administration, or his or
+14 her designee, shall provide each new public employee of a state
+15 agency with the information prepared by the Commission
+16 concerning the statutory ethical standards; and
+17 (b) The manager of each local agency, or his or her designee,
+18 shall provide each new public employee of the local agency with the
+19 information prepared by the Commission concerning the statutory
+20 ethical standards.
+21 3. Each public officer shall acknowledge that the public
+22 officer:
+23 (a) Has received, read and understands the statutory ethical
+24 standards; [and]
+25 (b) Has a responsibility to inform himself or herself of any
+26 amendments to the statutory ethical standards as soon as reasonably
+27 practicable after each session of the Legislature [.] ; and
+28 (c) Has completed the training required by subsection 6.
+29 4. The acknowledgment must be executed on a form prescribed
+30 by the Commission and must be filed with the Commission [:
+31 (a) If the public officer is elected to office at the general
+32 election, on or before January 15 of the year following the public
+33 officer’s election.
+34 (b) If the public officer is elected to office at an election other
+35 than the general election or is appointed to office,] on or before the
+36 [30th] 90th day following the date on which the public officer
+37 swears or affirms the oath of office.
+38 5. Except as otherwise provided in this subsection, a public
+39 officer shall execute and file the acknowledgment once for each
+40 term of office. If the public officer serves at the pleasure of
+41 the appointing authority and does not have a definite term of office,
+42 the public officer, in addition to executing and filing the
+43 acknowledgment after the public officer swears or affirms the oath
+44 of office in accordance with subsection 4, shall execute and file the
+-
+*AB63*
+
+– 10 –
+1 acknowledgment on or before January 15 of each even-numbered
+2 year while the public officer holds that office.
+3 6. Each public officer shall, on or before the 90th day
+4 following the date on which the public officer swears or affirms
+5 the oath of office, complete a training course which instructs the
+6 public officer on the provisions of NRS 281A.400 to 281A.550,
+7 inclusive.
+8 7. For the purposes of this section, the acknowledgment is
+9 timely filed if, on or before the last day for filing, the
+10 acknowledgment is filed in one of the following ways:
+11 (a) Delivered in person to the principal office of the
+12 Commission in Carson City.
+13 (b) Mailed to the Commission by first-class mail, or other class
+14 of mail that is at least as expeditious, postage prepaid. Filing by mail
+15 is complete upon timely depositing the acknowledgment with the
+16 United States Postal Service.
+17 (c) Dispatched to a third-party commercial carrier for delivery to
+18 the Commission within 3 calendar days. Filing by third-party
+19 commercial carrier is complete upon timely depositing the
+20 acknowledgment with the third-party commercial carrier.
+21 (d) Transmitted to the Commission by facsimile machine or
+22 other electronic means authorized by the Commission. Filing by
+23 facsimile machine or other electronic means is complete upon
+24 receipt of the transmission by the Commission.
+25 [7.] 8. If a public officer is serving in a public office ,
+26 completes the training required by this section and executes and
+27 files the acknowledgment for that office as required by the
+28 applicable provisions of this section, the public officer shall be
+29 deemed to have satisfied the requirements of this section for any
+30 other office held concurrently by him or her.
+31 [8.] 9. The form for making the acknowledgment must
+32 contain:
+33 (a) The address of the Internet website of the Commission where
+34 a public officer may view the statutory ethical standards and print a
+35 copy of the standards; and
+36 (b) The telephone number and mailing address of the
+37 Commission where a public officer may make a request to obtain a
+38 printed copy of the statutory ethical standards from the Commission.
+39 [9.] 10. Whenever the Commission, or any public officer or
+40 employee as part of the public officer’s or employee’s official
+41 duties, provides a public officer with a printed copy of the form for
+42 making the acknowledgment, a printed copy of the statutory ethical
+43 standards must be included with the form.
+-
+*AB63*
+
+– 11 –
+1 [10.] 11. The Commission shall retain each acknowledgment
+2 filed pursuant to this section for 6 years after the date on which the
+3 acknowledgment was filed.
+4 [11.] 12. Willful refusal to complete the training required by
+5 this section or to execute and file the acknowledgment required by
+6 this section shall be deemed to be:
+7 (a) A willful violation of this chapter for the purposes of NRS
+8 281A.785 and 281A.790; and
+9 (b) Nonfeasance in office for the purposes of NRS 283.440 and,
+10 if the public officer is removable from office pursuant to NRS
+11 283.440, the Commission may file a complaint in the appropriate
+12 court for removal of the public officer pursuant to that section. This
+13 paragraph grants an exclusive right to the Commission, and no other
+14 person may file a complaint against the public officer pursuant to
+15 NRS 283.440 based on any violation of this section.
+16 [12. As used in this section, “general election” has the meaning
+17 ascribed to it in NRS 293.060.]
+18 Sec. 10. NRS 281A.700 is hereby amended to read as follows:
+19 281A.700 The provisions of NRS 281A.700 to 281A.790,
+20 inclusive, and section 5 of this act apply to proceedings concerning
+21 an ethics complaint.
+22 Sec. 11. NRS 281A.750 is hereby amended to read as follows:
+23 281A.750 1. Except as otherwise provided in this section and
+24 NRS 281A.755, all information, communications, records,
+25 documents or other materials in the possession of the Commission,
+26 the review panel or their staff that are related to an ethics complaint
+27 are confidential and are not public records pursuant to chapter 239
+28 of NRS until:
+29 (a) The review panel determines whether there is just and
+30 sufficient cause for the Commission to render an opinion in the
+31 matter and serves written notice of its determination on the public
+32 officer or employee who is the subject of the ethics complaint; or
+33 (b) The public officer or employee who is the subject of the
+34 ethics complaint authorizes the Commission, in writing, to make the
+35 information, communications, records, documents or other materials
+36 that are related to the ethics complaint publicly available,
+37  whichever occurs first.
+38 2. Except as otherwise provided in subsection 3, if a person
+39 who files an ethics complaint asks that his or her identity as the
+40 requester be kept confidential, the Commission:
+41 (a) Shall keep the identity of the requester confidential if he or
+42 she is a public officer or employee who [works] :
+43 (1) Works for the same public body, agency or employer as
+44 the public officer or employee who is the subject of the ethics
+45 complaint [.] ; or
+-
+*AB63*
+
+– 12 –
+1 (2) Worked for the same public body, agency or employer
+2 as the public officer or employee who is the subject of the ethics
+3 complaint at the time the conduct alleged in the complaint
+4 occurred.
+5 (b) May keep the identity of the requester confidential if he or
+6 she offers sufficient facts and circumstances showing a reasonable
+7 likelihood that disclosure of his or her identity will [subject] :
+8 (1) Subject the requester or a member of his or her household
+9 to a bona fide threat of physical force or violence.
+10 (2) Result in substantial economic harm to the requester or
+11 a member of his or her household.
+12 3. If the Commission keeps the identity of the requester
+13 confidential, the Commission shall not render an opinion in the
+14 matter unless there is sufficient evidence without the testimony of
+15 the requester to consider the propriety of the conduct of the public
+16 officer or employee who is the subject of the ethics complaint. If the
+17 Executive Director intends to present the testimony of the requester
+18 as evidence for consideration by the Commission at the adjudicatory
+19 hearing or in rendering an opinion in the matter and the public
+20 officer or employee who is the subject of the ethics complaint
+21 submits a written discovery request to the Commission pursuant to
+22 NRS 281A.755, the Commission shall disclose the name of the
+23 requester only as a proposed witness within a reasonable time before
+24 the adjudicatory hearing on the matter.
+25 Sec. 12. 1. The provisions of section 9 of this act apply to a
+26 public officer who is elected or appointed to the position on or after
+27 October 1, 2027.
+28 2. As used in this section, “public officer” has the meaning
+29 ascribed to it in NRS 281A.160.
+H
+-
+*AB63*

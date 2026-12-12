@@ -1,0 +1,1015 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 89
+SENATE BILL NO. 89–COMMITTEE ON FINANCE
+(ON BEHALF OF THE CLARK COUNTY SCHOOL DISTRICT)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Finance
+SUMMARY—Revises provisions relating to funding for education.
+(BDR 34-540)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to education; revising provisions governing the
+apportionment of the State Education Fund to school
+districts, charter schools and university schools for
+profoundly gifted pupils; revising provisions governing
+the preparation, adoption and amendment of budgets by
+school districts; revising provisions governing the
+preparation of the state budget for the funding of
+education; and providing other matters properly relating
+thereto.
+Legislative Counsel’s Digest:
+1 Existing law declares that “the proper objective of state financial aid to public
+2 education is to ensure each Nevada child a reasonably equal educational
+3 opportunity” and establishes the Pupil-Centered Funding Plan as the formula for
+4 distribution of state financial aid to the public schools in this State to accomplish
+5 that objective. (NRS 387.121) Existing law creates the State Education Fund for the
+6 purpose of supporting the operation of the public schools in this State and identifies
+7 the sources of revenue for the Fund. (NRS 387.1212) Under existing law, the
+8 money in the State Education Fund is apportioned to each school district, charter
+9 school and university school for profoundly gifted pupils based on a count of pupil
+10 enrollment reported to the Department of Education by the school district, charter
+11 school or university school for the immediately preceding quarter of the school
+12 year. (NRS 387.1223, 387.123, 387.124, 387.1241, 387.1242) Sections 3-6 of this
+13 bill revise the formula for apportioning the revenue in the State Education Fund so
+14 that certain apportionments to a school district, charter school or university school
+15 for profoundly gifted pupils are based on the greater of the: (1) enrollment on
+16 October 1 of the immediately preceding school year rather than the average daily
+-
+*SB89*
+
+– 2 –
+17 enrollment reported to the Department for the immediately preceding quarter of the
+18 current school year; or (2) the percentage increase in that enrollment on October 1
+19 over the immediately preceding 3 school years. Section 3 also: (1) requires the use
+20 of enrollment on October 1 of the current school year if a school district, charter
+21 school or university school for profoundly gifted pupils causes a deliberate decrease
+22 in enrollment in the current school for the purpose of receiving an apportionment
+23 that is disproportionate to pupil enrollment; (2) establishes requirements for
+24 establishing an allocation for charter schools or university schools for profoundly
+25 gifted pupils that have added a grade level or did not have enrollment in the
+26 immediately preceding school year because those schools were not in operation;
+27 and (3) authorizes the Department to adjust allocations if actual enrollment growth
+28 makes such adjustments necessary. Sections 1, 7 and 8 of this bill make
+29 conforming changes to reflect that certain apportionments from the State Education
+30 Fund would no longer be based on the average daily enrollment reported for the
+31 immediately preceding quarter of the school year.
+32 Existing law establishes requirements for the preparation and adoption of
+33 budgets by local governments, including, without limitation, school districts. (NRS
+34 354.470-354.626) Under existing law, a school district is required to: (1) submit a
+35 tentative budget to the Department of Taxation and the Department of Education on
+36 or before April 15 of each year; and (2) hold a public hearing on the tentative
+37 budget not sooner than the third Monday in May and not later than the last day in
+38 May. (NRS 354.596) A school district is required to adopt a final budget on or
+39 before June 8 of each year. (NRS 354.598) Section 10 of this bill revises the
+40 deadline for the adoption of a final budget by a school district from June 8 of each
+41 year to June 30 of each year. Section 11 of this bill requires an amended budget of
+42 a school district to include the actual beginning balance of a fund, any material
+43 changes in anticipated revenues or expenditures, a disclosure of any decline in pupil
+44 enrollment and the incorporation of any such decline in projected revenues and
+45 expenditures for future fiscal years.
+46 Section 12 of this bill applies to fiscal years commencing on or after July 1,
+47 2028, the provisions of this bill relating to apportionments from the State Education
+48 Fund and the preparation, adoption and amendment of budgets by school districts.
+49 Section 9 of this bill removes the authority of the Governor, when preparing
+50 the proposed budget for the next biennium, to waive the requirement to: (1) reserve
+51 for appropriation to the State Education Fund certain amounts if the Governor
+52 determines such reservation is not practicable; and (2) recommend certain levels of
+53 funding for appropriation from the State Education Fund if the Governor
+54 determines such levels of funding to not be practicable. (NRS 387.12455) Section 2
+55 of this bill removes from legislative intent that the Legislature will establish certain
+56 funding levels for the State Education Fund if practicable, thereby establishing
+57 legislative intent to establish those funding levels for the State Education Fund but
+58 not requiring the Legislature to provide that level of funding.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 387.1213 is hereby amended to read as
+2 follows:
+3 387.1213 1. The Education Stabilization Account is hereby
+4 created in the State Education Fund. Except as otherwise provided
+5 in this section, each year after the close of the previous fiscal year
+6 and before the close of the then current fiscal year, each county
+-
+*SB89*
+
+– 3 –
+1 school district shall transfer from the county school district fund to
+2 the Education Stabilization Account any amount by which the actual
+3 ending fund balance of the county school district fund exceeds 16.6
+4 percent of the total actual expenditures for the fund. The interest and
+5 income earned on the money in the Account, after deducting any
+6 applicable charges, must be credited to the Account.
+7 2. Money transferred pursuant to subsection 1 to the Education
+8 Stabilization Account is a continuing appropriation solely for the
+9 purpose of authorizing the expenditure of the transferred money for
+10 the purposes set forth in this section.
+11 3. The balance in the Education Stabilization Account must not
+12 exceed 20 percent of the total of all appropriations and
+13 authorizations from the State Education Fund, excluding the
+14 Education Stabilization Account, for the immediately preceding
+15 fiscal year. Any money transferred to the Education Stabilization
+16 Account which exceeds this amount must instead be transferred to
+17 the State Education Fund.
+18 4. If the Interim Finance Committee finds that:
+19 (a) Upon submission of a request from the Department, [the
+20 actual enrollment growth for a fiscal year exceeds the projected
+21 enrollment growth by an amount that] the Interim Finance
+22 Committee determines [would make] that actual enrollment growth
+23 for a fiscal year makes a transfer of money to the State Education
+24 Fund necessary to fund [the excess enrollment;] an adjustment to
+25 the apportionment of the State Education Fund pursuant to
+26 subsection 8 of NRS 387.1223;
+27 (b) The collection of revenue in any fiscal year will result in the
+28 State Education Fund receiving less money than authorized for
+29 expenditure from the State Education Fund;
+30 (c) Upon submission of a request from the Department, any
+31 amount of money which was deposited in the State Education Fund
+32 is found by an audit to have been deposited in error;
+33 (d) Upon submission of a request from the Department, any
+34 error in the application of the Pupil-Centered Funding Plan by the
+35 Department has created a shortfall in the State Education Fund; or
+36 (e) Upon submission of a request from the Department, the
+37 Department is required to undertake extraordinary measures to
+38 oversee or allocate resources to a school district or sponsor of a
+39 charter school that is designated as a focus school district or sponsor
+40 of a charter school or a priority school district or sponsor of a
+41 charter school pursuant to NRS 385A.915 or a public school that is
+42 designated as a focus school pursuant to NRS 385A.745 or as a
+43 persistently priority school pursuant to subsection 6 of
+44 NRS 388.113,
+-
+*SB89*
+
+– 4 –
+1  the Committee shall by resolution establish an amount of money
+2 to transfer from the Education Stabilization Account to the State
+3 Education Fund and direct the State Controller to transfer that
+4 amount to the State Education Fund. The State Controller shall
+5 thereupon make the transfer.
+6 5. When determining the actual ending fund balance for the
+7 purposes of subsection 1, each county school district shall exclude:
+8 (a) Any money deposited in the county school district fund on or
+9 before June 30, 2020;
+10 (b) Any money apportioned to the county school district for
+11 capital projects or debt service pursuant to subsection 2 of NRS
+12 362.170 and deposited in the county school district fund when
+13 authorized by law; and
+14 (c) Any money transferred to the county school district and
+15 authorized for expenditure as a continuing appropriation pursuant to
+16 paragraph (b) of subsection 6 of NRS 387.1214.
+17 6. If the Superintendent of Public Instruction determines that
+18 the money due from the State Education Fund to a county school
+19 district, charter school or university school for profoundly gifted
+20 pupils pursuant to NRS 387.185 exceeds the amount of money
+21 available in the State Education Fund because of a delay in expected
+22 receipts, he or she may request from the Director of the Office of
+23 Finance a temporary advance from the Education Stabilization
+24 Account for the payment of such money due. Upon receipt of such a
+25 request, the Director of the Office of Finance shall make a
+26 recommendation to the Interim Finance Committee to approve the
+27 temporary advance in whole or in part or to deny the request. If the
+28 Interim Finance Committee approves the request in whole or in part,
+29 the Director of the Office of Finance shall notify the State Controller
+30 and the Fiscal Analysis Division of the Legislative Counsel Bureau
+31 of the amount approved by the Interim Finance Committee, and the
+32 State Controller shall draw his or her warrant upon receipt of such a
+33 notice of approval. Any money which is temporarily advanced from
+34 the Education Stabilization Account pursuant to this subsection
+35 must be repaid by August 31 following the end of the fiscal year in
+36 which the temporary advance is made.
+37 7. The balance remaining in the State Education Fund,
+38 excluding the balance remaining in the Education Stabilization
+39 Account, that has not been committed for expenditure on or before
+40 June 30 of an odd-numbered fiscal year must be transferred to the
+41 Education Stabilization Account to the extent that such a transfer
+42 would not cause the balance in the Education Stabilization Account
+43 to exceed the limit established in subsection 3.
+-
+*SB89*
+
+– 5 –
+1 Sec. 2. NRS 387.1214 is hereby amended to read as follows:
+2 387.1214 1. After a direct legislative appropriation is made to
+3 the State Education Fund from the State General Fund pursuant to
+4 NRS 387.1212, the Legislature shall determine the statewide base
+5 per pupil funding amount for each fiscal year of the biennium,
+6 which is the amount of money expressed on a per pupil basis for the
+7 projected enrollment of the public schools in this State, determined
+8 to be sufficient by the Legislature to fund the costs of all public
+9 schools in this State to operate and provide general education to all
+10 pupils for any purpose for which specific funding is not
+11 appropriated pursuant to paragraph (a), (b) or (e) of subsection 2 or
+12 NRS 387.122. It is the intent of the Legislature that the statewide
+13 base per pupil funding amount for any fiscal year [, to the extent
+14 practicable,] be not less than the statewide base per pupil funding
+15 amount for the immediately preceding fiscal year, adjusted by the
+16 rate of inflation, unless the amount of money contained in the State
+17 Education Fund, excluding the Education Stabilization Account,
+18 decreases from the preceding fiscal year. If the amount of money
+19 contained in the State Education Fund, excluding the Education
+20 Stabilization Account, decreases from the preceding fiscal year, it is
+21 the intent of the Legislature that a proportional reduction be made in
+22 both the statewide base per pupil funding amount and the weighted
+23 funding appropriated pursuant to paragraph (e) of subsection 2.
+24 2. After a direct legislative appropriation is made to the State
+25 Education Fund from the State General Fund pursuant to NRS
+26 387.1212, the money in the State Education Fund, excluding any
+27 amount of money in the Education Stabilization Account, must be
+28 appropriated as established by law for each fiscal year of the
+29 biennium for the following purposes:
+30 (a) To each school district, an amount of money determined to
+31 be sufficient by the Legislature, when combined with any other
+32 resources available for this purpose, to provide food services and
+33 transportation for pupils and any other similar service that the
+34 Legislature deems appropriate.
+35 (b) To each school district, charter school or university school
+36 for profoundly gifted pupils, an amount of money determined to be
+37 sufficient by the Legislature, when combined with any other
+38 resources available for this purpose, to provide local funding to
+39 support pupils with disabilities.
+40 (c) To each school district, an amount of money determined to
+41 be sufficient by the Legislature, when combined with any other
+42 resources available for this purpose, to provide adjusted base per
+43 pupil funding for the enrollment basis certified by the Department
+44 pursuant to subsection 5 of NRS 387.1223 for each [pupil
+45 estimated to be enrolled in the] school district.
+-
+*SB89*
+
+– 6 –
+1 (d) To each charter school or university school for profoundly
+2 gifted pupils, an amount of money determined to be sufficient by the
+3 Legislature, when combined with any other resources available for
+4 this purpose, to provide:
+5 (1) The statewide base per pupil funding amount for the
+6 enrollment basis certified by the Department pursuant to
+7 subsection 5 of NRS 387.1223 for [each pupil estimated to be]
+8 pupils enrolled full-time in a program of distance education
+9 provided by the charter school or university school for profoundly
+10 gifted pupils; and
+11 (2) Adjusted base per pupil funding for the enrollment basis
+12 certified by the Department pursuant to subsection 5 of NRS
+13 387.1223 for [each pupil estimated to be] pupils enrolled in the
+14 charter school or university school for profoundly gifted pupils other
+15 than a pupil identified in subparagraph (1).
+16 (e) To each school district, charter school or university school
+17 for profoundly gifted pupils, an amount of money determined to be
+18 sufficient by the Legislature, when combined with any other
+19 resources available for this purpose, to provide additional weighted
+20 funding for each pupil estimated to be enrolled in the school district,
+21 charter school or university school for profoundly gifted pupils who
+22 is:
+23 (1) An English learner;
+24 (2) An at-risk pupil; or
+25 (3) A gifted and talented pupil.
+26 3. The adjusted base per pupil funding appropriated pursuant to
+27 paragraph (c) of subsection 2 for each school district must be
+28 determined by applying the cost adjustment factor established
+29 pursuant to NRS 387.1215 which applies to the school district and
+30 the attendance area adjustment established pursuant to NRS
+31 387.1218 which applies to each applicable area of the school district
+32 to the statewide base per pupil funding amount.
+33 4. The adjusted base per pupil funding appropriated pursuant to
+34 subparagraph (2) of paragraph (d) of subsection 2 for each charter
+35 school or university school for profoundly gifted pupils must be
+36 determined by applying the cost adjustment factor established
+37 pursuant to NRS 387.1215 which applies to the charter school or
+38 university school and, if applicable, the attendance area adjustment
+39 established pursuant to NRS 387.1218 to the statewide base per
+40 pupil funding amount.
+41 5. The weighted funding appropriated pursuant to paragraph (e)
+42 of subsection 2 must be established separately for each category of
+43 pupils identified in that paragraph and expressed as a multiplier to
+44 be applied to the statewide base per pupil funding amount
+45 determined pursuant to subsection 1. A pupil who belongs to more
+-
+*SB89*
+
+– 7 –
+1 than one category of pupils or for whom a school district, charter
+2 school or university school for profoundly gifted pupils is eligible to
+3 receive the statewide multiplier pursuant to NRS 387.122 must
+4 receive only the weighted funding for the single category to which
+5 the pupil belongs which has the largest multiplier or the statewide
+6 multiplier, whichever is larger. It is the intent of the Legislature that
+7 : [, to the extent practicable:]
+8 (a) The multiplier for each category of pupils for any fiscal year
+9 be not less than the multiplier for the immediately preceding fiscal
+10 year unless:
+11 (1) The amount of money contained in the State Education
+12 Fund, excluding the Education Stabilization Account, decreases
+13 from the preceding fiscal year, in which event it is the intent of the
+14 Legislature that a proportional reduction be made in both the
+15 statewide base per pupil funding amount and the weighted funding
+16 appropriated pursuant to paragraph (e) of subsection 2; or
+17 (2) The amount of money contained in the State Education
+18 Fund, excluding the Education Stabilization Account, increases
+19 from the preceding fiscal year but in an amount which, after funding
+20 the appropriations required by paragraphs (a) to (d), inclusive, of
+21 subsection 2, is insufficient to fund the multiplier for each category
+22 of pupils, in which event it is the intent of the Legislature that the
+23 remaining money in the State Education Fund be used to provide a
+24 multiplier for each category of pupils which is as close as
+25 practicable to the multiplier for the preceding fiscal year;
+26 (b) The recommendations of the Commission for the multiplier
+27 for each category of pupils be considered and the multiplier for one
+28 category of pupils may be changed by an amount that is not
+29 proportional to the change in the multiplier for one or more other
+30 categories of pupils if the Legislature determines that a
+31 disproportionate need to serve the pupils in the affected category
+32 exists; and
+33 (c) If the multipliers for all categories of pupils in a fiscal year
+34 are increased from the multipliers in the immediately preceding
+35 fiscal year, a proportional increase is considered for the statewide
+36 base per pupil funding amount.
+37 6. For any money identified in subsection 4 of NRS 362.170
+38 which is deposited to the credit of the State Education Fund:
+39 (a) The amount of such money for the county from which the
+40 money was collected that does not exceed the total amount of
+41 money appropriated pursuant to subsection 2 to the county school
+42 district is deemed to be the first money appropriated pursuant to
+43 subsection 2 for that county school district and the first money spent
+44 by that county school district from the county school district fund
+45 during the applicable fiscal year.
+-
+*SB89*
+
+– 8 –
+1 (b) The amount of such money for the county from which the
+2 money was collected which exceeds the total amount of money
+3 appropriated pursuant to subsection 2 to the county school district
+4 must be transferred to the county school district and is hereby
+5 authorized for expenditure as a continuing appropriation for the
+6 purpose of mitigating the adverse effects of the cyclical nature of the
+7 industry of extracting and processing minerals on the ability of
+8 the county school district to offer its pupils a reasonably equal
+9 educational opportunity.
+10 7. The weighted funding appropriated pursuant to paragraph (e)
+11 of subsection 2:
+12 (a) May not be used to settle or arbitrate disputes between a
+13 recognized organization representing employees of a school district
+14 or the governing body of a charter school and the school district or
+15 governing body or to settle any negotiations; and
+16 (b) May not be used to adjust the district-wide schedules of
+17 salaries and benefits of the employees of a school district.
+18 8. As used in this section, “rate of inflation” has the meaning
+19 ascribed to it in NRS 387.12455.
+20 Sec. 3. NRS 387.1223 is hereby amended to read as follows:
+21 387.1223 1. On or before October 1, January 1, April 1 and
+22 July 1, each school district, charter school and university school for
+23 profoundly gifted pupils shall report to the Department, in the form
+24 prescribed by the Department, the average daily enrollment of
+25 pupils pursuant to this section for the immediately preceding quarter
+26 of the school year. If October 1, January 1, April 1 or July 1 falls on
+27 a Saturday, Sunday or legal holiday, the report may be submitted
+28 before 5 p.m. on the next business day.
+29 2. Except as otherwise provided in [subsection 3,] subsections
+30 6 and 7, the yearly apportionment from the State Education Fund
+31 for each school district, charter school and university school for
+32 profoundly gifted pupils must be computed by:
+33 (a) Multiplying the adjusted base per pupil funding established
+34 for that school district, charter school or university school for
+35 profoundly gifted pupils for that school year by the sum of:
+36 (1) The [count of] enrollment basis certified by the
+37 Department pursuant to subsection 5 for pupils enrolled in
+38 kindergarten and grades 1 to 12, inclusive, in a public school in the
+39 school district, the charter school or the university school for
+40 profoundly gifted pupils . [based on the average daily enrollment of
+41 those pupils during the quarter.]
+42 (2) The [count of] enrollment basis certified by the
+43 Department pursuant to subsection 5 for pupils not included under
+44 subparagraph (1) who are enrolled full-time in a program of distance
+45 education provided by that school district, charter school or
+-
+*SB89*
+
+– 9 –
+1 university school for profoundly gifted pupils . [based on the
+2 average daily enrollment of those pupils during the quarter.]
+3 (3) The [count of] enrollment basis certified by the
+4 Department pursuant to subsection 5 for pupils who reside in the
+5 county and are enrolled:
+6 (I) In a public school of the school district and are
+7 concurrently enrolled part-time in a program of distance education
+8 provided by another school district or a charter school . [, based on
+9 the average daily enrollment of those pupils during the quarter.]
+10 (II) In a charter school and are concurrently enrolled part-
+11 time in a program of distance education provided by the school
+12 district . [, based on the average daily enrollment of those pupils
+13 during the quarter.]
+14 (4) The [count of] enrollment basis certified by the
+15 Department pursuant to subsection 5 for pupils not included under
+16 subparagraph (1), (2) or (3), who are receiving special education
+17 pursuant to the provisions of NRS 388.417 to 388.469, inclusive,
+18 and 388.5251 to 388.5267, inclusive, [based on the average daily
+19 enrollment of those pupils during the quarter and] excluding the
+20 [count of] enrollment basis certified by the Department pursuant
+21 to subsection 5 for pupils who have not attained the age of 5 years
+22 and who are receiving special education pursuant to NRS 388.435.
+23 (5) Six-tenths the [count of] enrollment basis certified by the
+24 Department pursuant to subsection 5 for pupils who have not
+25 attained the age of 5 years and who are receiving special education
+26 pursuant to NRS 388.435 . [, based on the average daily enrollment
+27 of those pupils during the quarter.]
+28 (6) The [count of] enrollment basis certified by the
+29 Department pursuant to subsection 5 for children detained in
+30 facilities for the detention of children, alternative programs and
+31 juvenile forestry camps receiving instruction pursuant to the
+32 provisions of NRS 388.550, 388.560 and 388.570 . [, based on the
+33 average daily enrollment of those pupils during the quarter.]
+34 (7) The [count of] enrollment basis certified by the
+35 Department pursuant to subsection 5 for pupils who are enrolled in
+36 classes for at least one semester pursuant to subsection 1 of NRS
+37 388A.471, subsection 1 of NRS 388A.474 or subsection 1 of NRS
+38 392.074, [based on the average daily enrollment of pupils during the
+39 quarter and] expressed as a percentage of the total time services
+40 [are] were provided to those pupils per school day in proportion to
+41 the total time services [are] were provided during a school day to
+42 pupils who are counted pursuant to subparagraph (1).
+43 (8) The [count of] enrollment basis certified by the
+44 Department pursuant to subsection 5 for pupils enrolled in a
+45 challenge school . [based on the average daily enrollment of those
+-
+*SB89*
+
+– 10 –
+1 pupils calculated in the manner set forth in an agreement entered
+2 into pursuant to NRS 388D.330.]
+3 (b) Adding to the amount computed in paragraph (a) the
+4 amounts appropriated pursuant to paragraphs (a), (b) and (e) of
+5 subsection 2 of NRS 387.1214.
+6 3. Except as otherwise provided in [subsection 4, if the
+7 enrollment of pupils in a school district or a charter school that is
+8 located within the school district based on the average daily
+9 enrollment of pupils during the quarter of the school year is less
+10 than or equal to 95 percent of the enrollment of pupils in the same
+11 school district or charter school based on the average daily
+12 enrollment of pupils during the same quarter of the immediately
+13 preceding school year, the enrollment of pupils during the same
+14 quarter of the immediately preceding school year must be used]
+15 subsections 6 and 7, for purposes of making the [monthly] yearly
+16 apportionments from the State Education Fund to that school district
+17 , [or] charter school or university school for profoundly gifted
+18 pupils pursuant to [NRS 387.124.] subsection 2, the enrollment
+19 basis for pupils in each category described in subparagraphs (1) to
+20 (8), inclusive, of paragraph (a) of subsection 2 is the greater of:
+21 (a) The enrollment of pupils in the applicable category on
+22 October 1 of the immediately preceding school year; or
+23 (b) The enrollment of pupils in the applicable category on
+24 October 1 of the immediately preceding school year, multiplied by
+25 1 plus the average percentage change in the enrollment of pupils
+26 in the applicable category on October 1 over the immediately
+27 preceding 3 school years.
+28 4. If a charter school or university school for profoundly
+29 gifted pupils is in its first year of operation or adds grade levels,
+30 the enrollment basis for purposes of making the yearly
+31 apportionment from the State Education Fund to the charter
+32 school or university school for profoundly gifted pupils is the
+33 statewide average of the enrollment of pupils in the applicable
+34 category set forth in subparagraphs (1) to (8), inclusive, of
+35 paragraph (a) of subsection 2 on October 1 of the immediately
+36 preceding school year, for all public schools in this State in which
+37 pupils in the same or similar grade level or levels are enrolled.
+38 5. Not later than December 15 of each year, the Department
+39 shall certify the enrollment basis calculated pursuant to subsection
+40 3 or 4, as applicable, for the ensuing fiscal year for each school
+41 district, charter school and university school for profoundly gifted
+42 pupils.
+43 [4.] 6. If the Department determines that a school district,
+44 charter school or university school for profoundly gifted pupils
+45 deliberately causes a decline in the enrollment of pupils in the
+-
+*SB89*
+
+– 11 –
+1 school district, charter school or university school for profoundly
+2 gifted pupils to receive [a higher] an apportionment pursuant to
+3 subsection 3 [,] that is disproportionate to the enrollment of pupils,
+4 including, without limitation, by eliminating grades or moving into
+5 smaller facilities, the enrollment number [from] on October 1 of the
+6 current school year must be used for purposes of apportioning
+7 money from the State Education Fund to that school district, charter
+8 school or university school for profoundly gifted pupils pursuant to
+9 NRS 387.124.
+10 [5.] 7. If the Department determines that the enrollment of
+11 pupils in a school district, charter school or university school for
+12 profoundly gifted pupils on October 1 of the current school year
+13 has grown from the enrollment of pupils in the same school
+14 district, charter school or university school for profoundly gifted
+15 pupils on October 1 of the immediately preceding school year, the
+16 Department shall adjust the yearly apportionment computed
+17 pursuant to subsection 2 for the school district, charter school or
+18 university school for profoundly gifted pupils as necessary to fund
+19 the excess enrollment.
+20 8. The Department shall prescribe a process for reconciling the
+21 quarterly reports submitted pursuant to subsection 1 to account for
+22 pupils who leave the school district or a public school during the
+23 school year.
+24 [6.] 9. Pupils who are excused from attendance at
+25 examinations or have completed their work in accordance with the
+26 rules of the board of trustees must be credited with attendance
+27 during that period.
+28 [7.] 10. Pupils who are incarcerated in a facility or institution
+29 operated by the Department of Corrections must not be counted for
+30 the purpose of computing the yearly apportionment pursuant to this
+31 section. The average daily attendance for such pupils must be
+32 reported to the Department of Education.
+33 [8.] 11. Pupils who are enrolled in courses which are approved
+34 by the Department as meeting the requirements for an adult to earn a
+35 high school diploma must not be counted for the purpose of
+36 computing the yearly apportionment pursuant to this section.
+37 Sec. 4. NRS 387.124 is hereby amended to read as follows:
+38 387.124 Except as otherwise provided in this section and NRS
+39 387.1241, 387.1242 and 387.528:
+40 1. On or before the first day of each month, the Superintendent
+41 of Public Instruction shall apportion the State Education Fund
+42 among the several county school districts, charter schools and
+43 university schools for profoundly gifted pupils in amounts
+44 approximating one-twelfth of their respective yearly apportionments
+45 less any amount set aside as a reserve or contained in the Education
+-
+*SB89*
+
+– 12 –
+1 Stabilization Account. Except as otherwise provided in NRS
+2 387.1244, the apportionment to a school district, computed on a
+3 yearly basis, equals the amounts established by law for each school
+4 year pursuant to paragraphs (a), (b) [, (c)] and (e) of subsection 2 of
+5 NRS 387.1214 for all pupils who attend a public school operated by
+6 the school district located in the county [.] and the amounts
+7 established by law for each school year pursuant to paragraph (c)
+8 of subsection 2 of NRS 387.1214 for the enrollment basis of the
+9 school district.
+10 2. Except as otherwise provided in NRS 387.1244, in addition
+11 to the apportionments made pursuant to this section, if a pupil is
+12 enrolled part-time in a program of distance education and part-time
+13 in a:
+14 (a) Public school other than a charter school, an apportionment
+15 must be made to the school district in which the pupil resides. The
+16 school district in which the pupil resides shall allocate a percentage
+17 of the apportionment to the school district or charter school that
+18 provides the program of distance education in the amount set forth
+19 in the agreement entered into pursuant to NRS 388.854.
+20 (b) Charter school, an apportionment must be made to the
+21 charter school in which the pupil is enrolled. The charter school in
+22 which the pupil is enrolled shall allocate a percentage of the
+23 apportionment to the school district or charter school that provides
+24 the program of distance education in the amount set forth in the
+25 agreement entered into pursuant to NRS 388.858.
+26 3. The Director of the State Department of Agriculture shall
+27 apportion, on or before August 1 of each year, the money designated
+28 as the “Nutrition State Match” pursuant to NRS 387.105 to those
+29 school districts that participate in the National School Lunch
+30 Program, 42 U.S.C. §§ 1751 et seq. The apportionment to a school
+31 district must be directly related to the district’s reimbursements for
+32 the Program as compared with the total amount of reimbursements
+33 for all school districts in this State that participate in the Program.
+34 Sec. 5. NRS 387.1241 is hereby amended to read as follows:
+35 387.1241 Except as otherwise provided in NRS 387.124,
+36 387.1242, 387.1244 and 387.528:
+37 1. The apportionment to a charter school, computed on a yearly
+38 basis, is equal to the amounts established by law for each school
+39 year pursuant to [paragraphs] paragraph (d) of subsection 2 of NRS
+40 387.1214 for the enrollment basis of the charter school, and the
+41 amounts established by law for each school year pursuant to
+42 paragraph (e) of subsection 2 of NRS 387.1214 for all pupils
+43 described in that paragraph who attend the charter school, minus
+44 the sponsorship fee prescribed by NRS 388A.414 and minus all the
+45 funds attributable to pupils who are enrolled in the charter school
+-
+*SB89*
+
+– 13 –
+1 but are concurrently enrolled part-time in a program of distance
+2 education provided by a school district or another charter school.
+3 2. The governing body of a charter school may submit a
+4 written request to the Superintendent of Public Instruction to
+5 receive, in the first year of operation of the charter school, an
+6 apportionment 30 days before the apportionment is required to be
+7 made pursuant to subsections 1 and 2 of NRS 387.124. Upon receipt
+8 of such a request, the Superintendent of Public Instruction may
+9 make the apportionment 30 days before the apportionment is
+10 required to be made. A charter school may receive all 12
+11 apportionments in advance in its first year of operation.
+12 Sec. 6. NRS 387.1242 is hereby amended to read as follows:
+13 387.1242 Except as otherwise provided in NRS 387.124,
+14 387.1241, 387.1244 and 387.528:
+15 1. The apportionment to a university school for profoundly
+16 gifted pupils, computed on a yearly basis, is equal to the amounts
+17 established by law for each school year pursuant to [paragraphs]
+18 paragraph (d) of subsection 2 of NRS 387.1214 for the enrollment
+19 basis of the university school and the amount established by law
+20 for each school year pursuant to paragraph (e) of subsection 2 of
+21 NRS 387.1214 for all pupils described in that paragraph who
+22 attend the university school.
+23 2. The governing body of a university school for profoundly
+24 gifted pupils may submit a written request to the Superintendent of
+25 Public Instruction to receive, in the first year of operation of the
+26 university school, an apportionment 30 days before the
+27 apportionment is required to be made pursuant to subsection 1 of
+28 NRS 387.124. Upon receipt of such a request, the Superintendent of
+29 Public Instruction may make the apportionment 30 days before the
+30 apportionment is required to be made. A university school for
+31 profoundly gifted pupils may receive all 12 apportionments in
+32 advance in its first year of operation.
+33 Sec. 7. NRS 387.1243 is hereby amended to read as follows:
+34 387.1243 1. The [first apportionment based on an estimated
+35 number of pupils and succeeding] apportionments are subject to
+36 adjustment from time to time as the need therefor may appear,
+37 including, without limitation, an adjustment made for a pupil who is
+38 not properly enrolled in or attending a public school, as determined
+39 through an independent audit or other examination conducted
+40 pursuant to NRS 387.1238 or through an annual audit of the count
+41 of pupils conducted pursuant to subsection 1 of NRS 387.304.
+42 2. On or before August 1 of each year, the board of trustees of
+43 a school district shall provide to the Department, in a format
+44 prescribed by the Department, the [count] enrollment basis of
+45 pupils calculated pursuant to subparagraph (7) of paragraph (a) of
+-
+*SB89*
+
+– 14 –
+1 subsection 2 of NRS 387.1223 who completed at least one semester
+2 during the immediately preceding school year.
+3 [3. If the final computation of apportionment for any school
+4 district, charter school or university school for profoundly gifted
+5 pupils exceeds the actual amount paid to the school district, charter
+6 school or university school for profoundly gifted pupils during the
+7 school year, the additional amount due must be paid before
+8 September 1. If the final computation of apportionment for any
+9 school district, charter school or university school for profoundly
+10 gifted pupils is less than the actual amount paid to the school
+11 district, charter school or university school for profoundly gifted
+12 pupils during the school year, the difference must be repaid to the
+13 State Education Fund by the school district, charter school or
+14 university school for profoundly gifted pupils before September 25.]
+15 Sec. 8. NRS 387.1244 is hereby amended to read as follows:
+16 387.1244 1. The Superintendent of Public Instruction may
+17 deduct from an apportionment otherwise payable to a school district,
+18 charter school or university school for profoundly gifted pupils
+19 pursuant to subsection 1 or 2 of NRS 387.124 if the school district,
+20 charter school or university school:
+21 (a) [Fails to repay an amount due pursuant to subsection 3 of
+22 NRS 387.1243. The amount of the deduction from the monthly
+23 apportionment must correspond to the amount due.
+24 (b)] Fails to repay an amount due the Department as a result of a
+25 determination that an expenditure was made which violates the
+26 terms of a grant administered by the Department. The amount of the
+27 deduction from the monthly apportionment must correspond to
+28 the amount due.
+29 [(c)] (b) Pays a claim determined to be unearned, illegal or
+30 unreasonably excessive as a result of an investigation conducted
+31 pursuant to NRS 387.3037. The amount of the deduction from the
+32 monthly apportionment must correspond to the amount of the claim
+33 which is determined to be unearned, illegal or unreasonably
+34 excessive.
+35  More than one deduction from an apportionment otherwise
+36 payable to a school district, charter school or university school for
+37 profoundly gifted pupils may be made pursuant to this subsection if
+38 grounds exist for each such deduction.
+39 2. The Superintendent of Public Instruction may authorize the
+40 withholding of the entire amount of an apportionment otherwise
+41 payable to a school district, charter school or university school for
+42 profoundly gifted pupils pursuant to subsection 1 or 2 of NRS
+43 387.124, or a portion thereof, if the school district, charter school or
+44 university school for profoundly gifted pupils fails to submit a
+45 report or other information that is required to be submitted to the
+-
+*SB89*
+
+– 15 –
+1 Superintendent, State Board or Department pursuant to a statute.
+2 Before authorizing a withholding pursuant to this subsection, the
+3 Superintendent of Public Instruction shall provide notice to the
+4 school district, charter school or university school for profoundly
+5 gifted pupils of the report or other information that is due and
+6 provide the school district, charter school or university school with
+7 an opportunity to comply with the statute. Any amount withheld
+8 pursuant to this subsection must be accounted for separately in the
+9 State Education Fund and must be carried forward to the next fiscal
+10 year.
+11 3. If, after an amount is withheld pursuant to subsection 2, the
+12 school district, charter school or university school for profoundly
+13 gifted pupils subsequently submits the report or other information
+14 required by a statute for which the withholding was made, the
+15 Superintendent of Public Instruction shall immediately authorize the
+16 payment of the amount withheld to the school district, charter school
+17 or university school for profoundly gifted pupils.
+18 4. The Superintendent of Public Instruction shall deduct from
+19 an apportionment otherwise payable to a school district, charter
+20 school or university school for profoundly gifted pupils pursuant to
+21 subsection 1 or 2 of NRS 387.124 if the Superintendent receives
+22 written notification from the Public Employees’ Retirement System
+23 pursuant to NRS 286.462 that the school district, charter school or
+24 university school failed to pay an amount due pursuant to subsection
+25 3 of NRS 286.460. The amount of the deduction from the monthly
+26 apportionment must correspond to the amount that is specified in the
+27 written notification.
+28 5. A school district, charter school or university school for
+29 profoundly gifted pupils may appeal to the State Board a decision of
+30 the Superintendent of Public Instruction to deduct or withhold from
+31 an apportionment pursuant to this section. The Secretary of the State
+32 Board shall place the subject of the appeal on the agenda of the next
+33 meeting for consideration by the State Board.
+34 Sec. 9. NRS 387.12455 is hereby amended to read as follows:
+35 387.12455 1. [Except as otherwise provided in subsection 5,
+36 for] For the purpose of establishing budgetary estimates for
+37 expenditures and revenues for the State Education Fund as
+38 prescribed by the State Budget Act, the Governor shall [, to the
+39 extent practicable,] ensure that an amount of money in the State
+40 General Fund is reserved in the proposed executive budget for
+41 transfer to the State Education Fund which is sufficient to fully
+42 fund:
+43 (a) If the Economic Forum projects that the revenue collected by
+44 the State for general, unrestricted uses will increase by a rate that is
+45 greater than the combined rate of inflation and the growth of
+-
+*SB89*
+
+– 16 –
+1 enrollment in the public schools in this State in the immediately
+2 preceding biennium, an amount of money in the State General Fund
+3 for transfer to the State Education Fund for the subsequent biennium
+4 which is not less than the amount of money transferred to the State
+5 Education Fund from the State General Fund for the immediately
+6 preceding biennium increased by an amount not less than the rate of
+7 increase for the revenue collected by the State as projected by the
+8 Economic Forum.
+9 (b) If the Economic Forum projects that the revenue collected by
+10 the State for general, unrestricted uses will increase by a rate that is
+11 not greater than the combined rate of inflation and the growth of
+12 enrollment in the public schools in this State in the immediately
+13 preceding biennium, an amount of money in the State General Fund
+14 for transfer to the State Education Fund for the subsequent biennium
+15 which is not less than the amount of money transferred to the State
+16 Education Fund from the State General Fund for the immediately
+17 preceding biennium increased by an amount not less than the
+18 combined rate of inflation and the growth of enrollment in the
+19 public schools in this State.
+20 (c) If the Economic Forum projects that the revenue collected by
+21 the State for general, unrestricted uses will decrease, an amount of
+22 money in the State General Fund for transfer to the State Education
+23 Fund for the subsequent biennium which is not less than the amount
+24 of money transferred to the State Education Fund from the State
+25 General Fund for the immediately preceding biennium decreased by
+26 an amount not greater than the rate of decrease for the revenue
+27 collected by the State as projected by the Economic Forum.
+28 2. [Except as otherwise provided in subsection 5, as] As part of
+29 the proposed executive budget, the Governor shall [, to the extent
+30 practicable,] include recommendations for:
+31 (a) The statewide base per pupil funding amount, which must be
+32 equal to the statewide base per pupil funding amount for the
+33 immediately preceding biennium increased by an amount not less
+34 than the combined rate of inflation and the growth of enrollment in
+35 the public schools in this State unless the amount of money
+36 contained in the State Education Fund, excluding the Education
+37 Stabilization Account, decreases from the immediately preceding
+38 biennium, in which event the Governor must recommend a
+39 proportional reduction to both the statewide base per pupil funding
+40 amount and the multiplier for each category of pupils pursuant to
+41 paragraph (b);
+42 (b) The multiplier for each category of pupils, which must not
+43 be less than the multiplier for the immediately preceding biennium
+44 unless:
+-
+*SB89*
+
+– 17 –
+1 (1) The amount of money contained in the State Education
+2 Fund, excluding the Education Stabilization Account, decreases
+3 from the immediately preceding biennium, in which event the
+4 Governor must recommend a proportional reduction to both the
+5 statewide base per pupil funding amount pursuant to paragraph (a)
+6 and the multiplier for each category of pupils; or
+7 (2) The amount of money contained in the State Education
+8 Fund, excluding the Education Stabilization Account, increases
+9 from the preceding fiscal year but in an amount which, after
+10 recommending the statewide base per pupil funding amount
+11 pursuant to paragraph (a), is insufficient to fund the multiplier for
+12 each category of pupils, in which event the Governor must
+13 recommend the remaining money in the State Education Fund,
+14 excluding the Education Stabilization Account, be used to provide a
+15 multiplier for each category of pupils which is as close as
+16 practicable to the multiplier for the preceding fiscal year; and
+17 (c) The amount of money to appropriate to the Department to
+18 make awards to school districts pursuant to NRS 387.900.
+19 3. When determining the amount of money to reserve for
+20 transfer from the State General Fund to the State Education Fund
+21 pursuant to subsection 1, the Governor shall consider the
+22 recommendations of the Commission, as revised by the Joint
+23 Interim Standing Committee on Education, if applicable, for an
+24 optimal level of funding for education and may reserve an additional
+25 amount of money for transfer to the State Education Fund that the
+26 Governor determines to be sufficient to fund any recommendation
+27 or any portion of a recommendation that the Governor includes in
+28 the proposed executive budget.
+29 4. As part of the proposed executive budget, the Governor may
+30 recommend to the Legislature a revision to any appropriation made
+31 by law pursuant to NRS 387.1214, including, without limitation, the
+32 statewide base per pupil funding amount, the adjusted base per pupil
+33 funding for any school district, the multiplier for weighted funding
+34 for any category of pupils or the creation or elimination of a
+35 category of pupils to receive additional weighted funding. The
+36 Governor may recommend additional funding for any
+37 recommendation made pursuant to this subsection.
+38 5. [If the Governor determines that it would be impracticable to
+39 prepare the proposed executive budget as described in subsection 1
+40 or 2, the Governor may instead include in the proposed executive
+41 budget a recommendation for such funding for the public schools in
+42 this State as he or she determines to be appropriate. If the Governor
+43 includes in the proposed executive budget recommendations
+44 pursuant to this subsection, the recommendations must be
+45 accompanied by such recommendations for legislation as the
+-
+*SB89*
+
+– 18 –
+1 Governor determines to be appropriate to improve the method by
+2 which funding for the public schools in this State is determined.
+3 6.] As used in this section, “rate of inflation” means the
+4 average percentage of increase or decrease in the Consumer Price
+5 Index for All Urban Consumers, West Region (All Items), as
+6 published by the United States Department of Labor for the
+7 immediately preceding 3 calendar years or, if that index ceases to be
+8 published by the United States Department of Labor, the published
+9 index that most closely resembles that index, as determined by the
+10 Governor.
+11 Sec. 10. NRS 354.598 is hereby amended to read as follows:
+12 354.598 1. At the time and place advertised for public
+13 hearing, or at any time and place to which the public hearing is from
+14 time to time adjourned, the governing body shall hold a public
+15 hearing on the tentative budget, at which time interested persons
+16 must be given an opportunity to be heard.
+17 2. At the public hearing, the governing body shall indicate
+18 changes, if any, to be made in the tentative budget and shall adopt a
+19 final budget by the favorable votes of a majority of all members of
+20 the governing body. Except as otherwise provided in this subsection,
+21 the final budget must be adopted on or before June 1 of each year.
+22 The final budgets of school districts must be adopted on or before
+23 June [8] 30 of each year. Should the governing body fail to adopt a
+24 final budget that complies with the requirements of law and the
+25 regulations of the Committee on Local Government Finance on or
+26 before the required date, the budget adopted and used for
+27 certification of the combined ad valorem tax rate by the Department
+28 of Taxation for the current year, adjusted as to content and rate in
+29 such a manner as the Department of Taxation may consider
+30 necessary, automatically becomes the budget for the ensuing fiscal
+31 year. When a budget has been so adopted by default, the governing
+32 body may not reconsider the budget without the express approval of
+33 the Department of Taxation. If the default budget creates a
+34 combined ad valorem tax rate in excess of the limit imposed by
+35 NRS 361.453, the Nevada Tax Commission shall adjust the budget
+36 as provided in NRS 361.4547 or 361.455.
+37 3. The final budget must be certified by a majority of all
+38 members of the governing body, and a copy of it, together with an
+39 affidavit of proof of publication of the notice of the public hearing,
+40 must be transmitted to the Nevada Tax Commission. If a tentative
+41 budget is adopted by default as provided in subsection 2, the clerk of
+42 the governing body shall certify the budget and transmit to the
+43 Nevada Tax Commission a copy of the budget, together with an
+44 affidavit of proof of the notice of the public hearing, if that notice
+-
+*SB89*
+
+– 19 –
+1 was published. Certified copies of the final budget must be
+2 distributed as determined by the Department of Taxation.
+3 4. Upon the adoption of the final budget or the amendment of
+4 the budget in accordance with NRS 354.598005, the several
+5 amounts stated in it as proposed expenditures are appropriated for
+6 the purposes indicated in the budget.
+7 5. No governing body may adopt any budget which
+8 appropriates for any fund any amount in excess of the budget
+9 resources of that fund.
+10 6. If a local government makes a change in its final budget
+11 which increases the combined ad valorem tax rate, the local
+12 government shall submit the amended final budget to the county
+13 auditor within 15 days after making the change.
+14 Sec. 11. NRS 354.598005 is hereby amended to read as
+15 follows:
+16 354.598005 1. If anticipated resources actually available
+17 during a budget period exceed those estimated, a local government
+18 may augment a budget in the following manner:
+19 (a) If it is desired to augment the appropriations of a fund to
+20 which ad valorem taxes are allocated as a source of revenue, the
+21 governing body shall, by majority vote of all members of the
+22 governing body, adopt a resolution reciting the appropriations to be
+23 augmented, and the nature of the unanticipated resources intended to
+24 be used for the augmentation. Before the adoption of the resolution,
+25 the governing body shall publish notice of its intention to act
+26 thereon in a newspaper of general circulation in the county for at
+27 least one publication. No vote may be taken upon the resolution
+28 until 3 days after the publication of the notice.
+29 (b) If it is desired to augment the budget of any fund other than a
+30 fund described in paragraph (a) or an enterprise or internal service
+31 fund, the governing body shall adopt, by majority vote of all
+32 members of the governing body, a resolution providing therefor at a
+33 regular meeting of the body.
+34 2. A budget augmentation becomes effective upon delivery to
+35 the Department of Taxation of an executed copy of the resolution
+36 providing therefor.
+37 3. Nothing in NRS 354.470 to 354.626, inclusive, precludes the
+38 amendment of a budget by increasing the total appropriation for any
+39 fiscal year to include a grant-in-aid, gift or bequest to a local unit of
+40 government which is required to be used for a specific purpose as a
+41 condition of the grant. Acceptance of such a grant and agreement to
+42 the terms imposed by the granting agency or person constitutes an
+43 appropriation to the purpose specified.
+44 4. A local government need not file an augmented budget for
+45 an enterprise or internal service fund with the Department of
+-
+*SB89*
+
+– 20 –
+1 Taxation but shall include the budget augmentation in the next
+2 quarterly report.
+3 5. Budget appropriations may be transferred between
+4 functions, funds or contingency accounts in the following manner, if
+5 such a transfer does not increase the total appropriation for any
+6 fiscal year and is not in conflict with other statutory provisions:
+7 (a) The person designated to administer the budget for a local
+8 government may transfer appropriations within any function.
+9 (b) The person designated to administer the budget may transfer
+10 appropriations between functions or programs within a fund, if:
+11 (1) The governing body is advised of the action at the next
+12 regular meeting; and
+13 (2) The action is recorded in the official minutes of the
+14 meeting.
+15 (c) Upon recommendation of the person designated to
+16 administer the budget, the governing body may authorize the
+17 transfer of appropriations between funds or from the contingency
+18 account, if:
+19 (1) The governing body announces the transfer of
+20 appropriations at a regularly scheduled meeting and sets forth the
+21 exact amounts to be transferred and the accounts, functions,
+22 programs and funds affected;
+23 (2) The governing body sets forth its reasons for the transfer;
+24 and
+25 (3) The action is recorded in the official minutes of the
+26 meeting.
+27 6. In any year in which the Legislature by law increases or
+28 decreases the revenues of a local government, and that increase or
+29 decrease was not included or anticipated in the local government’s
+30 final budget as adopted pursuant to NRS 354.598, the governing
+31 body of any such local government may, within 30 days of
+32 adjournment of the legislative session, file an amended budget with
+33 the Department of Taxation increasing or decreasing its anticipated
+34 revenues and expenditures from that contained in its final budget to
+35 the extent of the actual increase or decrease of revenues resulting
+36 from the legislative action.
+37 7. In any year in which the Legislature enacts a law requiring
+38 an increase or decrease in expenditures of a local government,
+39 which was not anticipated or included in its final budget as adopted
+40 pursuant to NRS 354.598, the governing body of any such local
+41 government may, within 30 days of adjournment of the legislative
+42 session, file an amended budget with the Department of Taxation
+43 providing for an increase or decrease in expenditures from that
+44 contained in its final budget to the extent of the actual amount made
+45 necessary by the legislative action.
+-
+*SB89*
+
+– 21 –
+1 8. An amended budget, as approved by the Department of
+2 Taxation, is the budget of the local government for the current fiscal
+3 year.
+4 9. On or before [January 1] December 31 of each school year,
+5 [each] a school district [shall] may adopt an amendment to its final
+6 budget . [after the average daily enrollment of pupils is reported for
+7 the preceding quarter pursuant to subsection 1 of NRS 387.1223.
+8 The amendment must reflect any adjustments necessary as a result
+9 of the report.] An amended budget of a school district must reflect
+10 the most recent apportionments of the State Education Fund made
+11 to the school district and include, without limitation, in the
+12 amended budget:
+13 (a) The actual beginning fund balance;
+14 (b) Any material change in anticipated revenues or
+15 expenditures; and
+16 (c) A disclosure of any decline in the enrollment of pupils in
+17 the school district and the incorporation of any such decline in the
+18 enrollment of pupils into projections of revenues and expenditures
+19 for future fiscal years.
+20 Sec. 12. 1. Sections 1 to 8, inclusive, of this act do not apply
+21 to any apportionment from the State Education Fund for a fiscal
+22 year commencing before July 1, 2028, and apply only to
+23 apportionments from the State Education Fund for a fiscal year
+24 commencing on or after July 1, 2028.
+25 2. The amendatory provisions of sections 10 and 11 of this act
+26 do not apply to the preparation or amendment of any budget of a
+27 school district for a fiscal year commencing before July 1, 2028, and
+28 apply only to the preparation and amendment of the budget of a
+29 school district for a fiscal year commencing on or after July 1, 2028.
+30 Sec. 13. This act becomes effective on July 1, 2027.
+H
+-
+*SB89*

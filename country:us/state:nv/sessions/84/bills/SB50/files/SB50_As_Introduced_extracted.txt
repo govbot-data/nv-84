@@ -1,0 +1,428 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 50
+SENATE BILL NO. 50–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE DIVISION OF PAROLE AND PROBATION
+OF THE DEPARTMENT OF PUBLIC SAFETY)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to probation and parole.
+(BDR 14-173)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to convicted persons; replacing the classifications
+of honorable and dishonorable discharge from probation
+and parole with a general discharge; revising the
+definition of “absconding” for purposes of supervision by
+the Division of Parole and Probation of the Department of
+Public Safety; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides for honorable and dishonorable discharges from
+2 probation and parole under certain circumstances. (NRS 176A.850, 213.154)
+3 Section 3 of this bill eliminates those classifications with respect to probation and
+4 instead requires a court to grant a general discharge from probation when the term
+5 of probation has expired. Section 5 of this bill similarly replaces honorable and
+6 dishonorable discharges from parole with a general discharge if the term of
+7 sentence has expired. Sections 1, 4 and 6 of this bill make conforming changes to
+8 reflect the elimination of the honorable and dishonorable classifications and
+9 replacement of those classifications with a general discharge.
+10 Existing law defines the term “absconding” to mean that a person under the
+11 supervision of the Division of Parole and Probation of the Department of Public
+12 Safety is actively avoiding supervision for a continuous period of 60 days or more.
+13 (NRS 176A.510) Section 2 of this bill revises that definition by: (1) eliminating the
+14 60-day requirement; and (2) specifying certain actions that constitute actively and
+15 continuously avoiding supervision.
+-
+*SB50*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 176A.500 is hereby amended to read as
+2 follows:
+3 176A.500 1. Except as otherwise provided in subsection 2,
+4 the period of probation or suspension of sentence may be
+5 indeterminate or may be fixed by the court and may at any time be
+6 extended or terminated by the court, but the period, including any
+7 extensions thereof, must not be more than:
+8 (a) Twelve months for a:
+9 (1) Gross misdemeanor; or
+10 (2) Suspension of sentence pursuant to NRS 176A.240,
+11 176A.260, 176A.290 or 453.3363;
+12 (b) Eighteen months for a category E felony;
+13 (c) Twenty-four months for a category C or D felony;
+14 (d) Thirty-six months for a category B felony; or
+15 (e) Notwithstanding the provisions of paragraphs (a) to (d),
+16 inclusive, 60 months for a violent or sexual offense as defined in
+17 NRS 202.876, a violation of NRS 200.508 or a violation of NRS
+18 574.100 that is punishable pursuant to subsection 6 of that section.
+19 2. The court may extend the period of probation or suspension
+20 of sentence ordered pursuant to subsection 1 for a period of not
+21 more than 12 months if such an extension is necessary for the
+22 defendant to complete his or her participation in a specialty court
+23 program.
+24 3. At any time during probation or suspension of sentence, the
+25 court may issue a warrant for violating any of the conditions of
+26 probation or suspension of sentence and cause the defendant to be
+27 arrested. Except for the purpose of giving a [dishonorable] general
+28 discharge from probation, and except as otherwise provided in this
+29 subsection, the time during which a warrant for violating any of the
+30 conditions of probation is in effect is not part of the period of
+31 probation. If the warrant is cancelled or probation is reinstated, the
+32 court may include any amount of that time as part of the period of
+33 probation.
+34 4. Any parole and probation officer or any peace officer with
+35 power to arrest may arrest a probationer without a warrant, or may
+36 deputize any other officer with power to arrest to do so by giving the
+37 probationer a written statement setting forth that the probationer has,
+38 in the judgment of the parole and probation officer, violated the
+39 conditions of probation. Except as otherwise provided in subsection
+40 5, the parole and probation officer or the peace officer, after making
+41 an arrest, shall present to the detaining authorities, if any, a
+42 statement of the charges against the probationer. The parole and
+-
+*SB50*
+
+– 3 –
+1 probation officer shall at once notify the court which granted
+2 probation of the arrest and detention or residential confinement of
+3 the probationer and shall submit a report in writing showing in what
+4 manner the probationer has violated the conditions of probation.
+5 5. A parole and probation officer or a peace officer may
+6 immediately release from custody without any further proceedings
+7 any person the officer arrests without a warrant for violating a
+8 condition of probation if the parole and probation officer or peace
+9 officer determines that there is no probable cause to believe that the
+10 person violated the condition of probation.
+11 6. A person who is sentenced to serve a period of probation for
+12 a felony or a gross misdemeanor must be allowed for the period of
+13 the probation a deduction of:
+14 (a) Ten days from that period for each month the person serves
+15 and is current with any fee to defray the costs of his or her
+16 supervision charged by the Division of Parole and Probation of the
+17 Department of Public Safety pursuant to NRS 213.1076 and with
+18 any payment of restitution ordered by the court, including, without
+19 limitation, any payment of restitution required pursuant to NRS
+20 176A.430. A person shall be deemed to be current with any such fee
+21 and payment of restitution for any given month if, during that
+22 month, the person makes at least the minimum monthly payment
+23 established by the court or, if the court does not establish a
+24 minimum monthly payment, by the Division.
+25 (b) Except as otherwise provided in subsection 8, 10 days from
+26 that period for each month the person serves and is actively involved
+27 in employment or enrolled in a program of education, rehabilitation
+28 or any other program approved by the Division.
+29 7. A person must be allowed a deduction pursuant to paragraph
+30 (a) or (b) of subsection 6 regardless of whether the person has
+31 satisfied the requirements of the other paragraph and must be
+32 allowed a deduction pursuant to paragraphs (a) and (b) of subsection
+33 6 if the person has satisfied the requirements of both paragraphs of
+34 that subsection.
+35 8. A person who is sentenced to serve a period of probation for
+36 a felony or a gross misdemeanor and who is a participant in a
+37 specialty court program must be allowed a deduction from the
+38 period of probation for being actively involved in employment or
+39 enrolled in a program of education, rehabilitation or any other
+40 program approved by the Division only if the person successfully
+41 completes the specialty court program. Such a deduction must not
+42 exceed the length of time remaining on the person’s period of
+43 probation.
+-
+*SB50*
+
+– 4 –
+1 Sec. 2. NRS 176A.510 is hereby amended to read as follows:
+2 176A.510 1. The Division shall adopt a written system of
+3 graduated sanctions for parole and probation officers to use when
+4 responding to a technical violation of the conditions of probation.
+5 The system must:
+6 (a) Set forth a menu of presumptive sanctions for the most
+7 common violations, including, without limitation, failure to report,
+8 willful failure to pay fines and fees, failure to participate in a
+9 required program or service, failure to complete community service
+10 and failure to refrain from the use of alcohol or controlled
+11 substances.
+12 (b) Take into account factors such as responsivity factors
+13 impacting a person’s ability to successfully complete any conditions
+14 of supervision, the severity of the current violation, the person’s
+15 previous criminal record, the number and severity of any previous
+16 violations and the extent to which graduated sanctions were imposed
+17 for previous violations.
+18 (c) Include guidance on the use of confinement in a jail or
+19 detention facility and electronic monitoring pursuant to
+20 subsection 3.
+21 2. The Division shall establish and maintain a program of
+22 initial and ongoing training for parole and probation officers
+23 regarding the system of graduated sanctions.
+24 3. As part of the system of graduated sanctions, the Division
+25 may, in response to a technical violation of the conditions of
+26 probation:
+27 (a) Impose confinement in a jail or detention facility for a period
+28 of not more than 10 days. The total number of days of confinement
+29 imposed pursuant to this paragraph must not, in the aggregate,
+30 exceed 30 days.
+31 (b) Place the person under a system of active electronic
+32 monitoring for a period of not more than 60 days using an electronic
+33 device approved by the Division. The device may be capable of
+34 using the Global Positioning System, but must be minimally
+35 intrusive and limited in capability to recording or transmitting
+36 information concerning the location of the person, including,
+37 without limitation, the transmission of still visual images which do
+38 not concern the activities of the person, and producing, upon
+39 request, reports or records of the person’s presence near or within a
+40 crime scene or prohibited area or his or her departure from a
+41 specified geographic location. A device which is capable of
+42 recording or transmitting:
+43 (1) Oral or wire communications or any auditory sound; or
+44 (2) Information concerning the activities of the person,
+45  must not be used.
+-
+*SB50*
+
+– 5 –
+1 4. Notwithstanding any rule or law to the contrary, a parole and
+2 probation officer shall use graduated sanctions established pursuant
+3 to this section when responding to a technical violation.
+4 5. A parole and probation officer intending to impose a
+5 graduated sanction shall provide the supervised person with notice
+6 of the intended sanction. The notice must inform the person of any
+7 alleged violation and the date thereof and the graduated sanction to
+8 be imposed.
+9 6. The failure of a supervised person to comply with a sanction
+10 may constitute a technical violation of the conditions of probation.
+11 7. The Division may not seek revocation of probation for a
+12 technical violation of the conditions of probation until all graduated
+13 sanctions have been exhausted. If the Division determines that all
+14 graduated sanctions have been exhausted, the Division shall submit
+15 a report to the court or Board outlining the reasons for the
+16 recommendation of revocation and the steps taken by the Division
+17 to change the supervised person’s behavior while in the community,
+18 including, without limitation, any graduated sanctions imposed
+19 before recommending revocation.
+20 8. As used in this section:
+21 (a) “Absconding” means that a person is actively and
+22 continuously avoiding supervision by [making his or her
+23 whereabouts unknown to] the Division [for a continuous period of
+24 60 days or more.] by taking two or more of the following actions:
+25 (1) Failing to report as instructed;
+26 (2) Changing address without providing forwarding
+27 information to the Division;
+28 (3) Leaving employment or ceasing participation in a
+29 treatment program, school or other resource program without
+30 notifying the Division; or
+31 (4) Eliminating a means by which the Division may contact
+32 the person without providing an alternate means of contact.
+33 (b) “Responsivity factors” has the meaning ascribed to it in
+34 NRS 213.107.
+35 (c) “Technical violation” means any alleged violation of the
+36 conditions of probation that does not constitute absconding and is
+37 not:
+38 (1) The commission of a:
+39 (I) New felony or gross misdemeanor;
+40 (II) Battery which constitutes domestic violence pursuant
+41 to NRS 200.485;
+42 (III) Violation of NRS 484C.110 or 484C.120;
+43 (IV) Crime of violence as defined in NRS 200.408 that is
+44 punishable as a misdemeanor;
+-
+*SB50*
+
+– 6 –
+1 (V) Harassment pursuant to NRS 200.571 or stalking or
+2 aggravated stalking pursuant to NRS 200.575;
+3 (VI) Violation of a temporary or extended order for
+4 protection against domestic violence issued pursuant to NRS 33.017
+5 to 33.100, inclusive, a restraining order or injunction that is in the
+6 nature of a temporary or extended order for protection against
+7 domestic violence issued in an action or proceeding brought
+8 pursuant to title 11 of NRS, a temporary or extended order for
+9 protection against stalking, aggravated stalking or harassment issued
+10 pursuant to NRS 200.591 or a temporary or extended order for
+11 protection against sexual assault pursuant to NRS 200.378;
+12 (VII) Violation of a stay away order involving a natural
+13 person who is the victim of the crime for which the supervised
+14 person is being supervised; or
+15 (VIII) Violation of a condition required pursuant to
+16 paragraph (i) or (l) of subsection 1 of NRS 176A.410 or NRS
+17 176A.413; or
+18 (2) Termination from a program which provides residential
+19 treatment, as ordered by a court, as a condition of supervision.
+20  The term does not include termination from a specialty court
+21 program.
+22 Sec. 3. NRS 176A.850 is hereby amended to read as follows:
+23 176A.850 1. A person [who:
+24 (a) Has fulfilled the conditions of probation for the entire period
+25 thereof;
+26 (b) Is recommended for earlier discharge by the Division; or
+27 (c) Has demonstrated fitness for honorable discharge but
+28 because of economic hardship, verified by the Division, has been
+29 unable to make restitution as ordered by the court,
+30  may be granted an honorable discharge from probation by order
+31 of the court.] whose term of probation has expired must be granted
+32 a general discharge from probation by order of the court.
+33 2. A person [whose term of probation has expired and:
+34 (a) Whose whereabouts are unknown;
+35 (b) Who has failed to make restitution in full as ordered by the
+36 court, without a verified showing of economic hardship; or
+37 (c) Who has otherwise failed to qualify for an honorable
+38 discharge as provided in subsection 1,
+39  is not eligible for an honorable discharge and must be given a
+40 dishonorable discharge. A dishonorable discharge releases the
+41 person from any further obligation, except as otherwise provided in
+42 subsection 3.] who is recommended for an early discharge
+43 pursuant to NRS 176A.840 may be granted a general discharge
+44 from probation.
+-
+*SB50*
+
+– 7 –
+1 3. Any amount of restitution remaining unpaid constitutes a
+2 civil liability arising upon the date of discharge and is enforceable
+3 pursuant to NRS 176.275.
+4 4. A person who has been discharged from probation:
+5 (a) Is free from the terms and conditions of probation.
+6 (b) Is immediately restored to the right to serve as a juror in a
+7 civil action.
+8 (c) Four years after the date of discharge from probation, is
+9 restored to the right to hold office.
+10 (d) Six years after the date of discharge from probation, is
+11 restored to the right to serve as a juror in a criminal action.
+12 (e) If the person meets the requirements of NRS 179.245, may
+13 apply to the court for the sealing of records relating to the
+14 conviction.
+15 (f) Must be informed of the provisions of this section and NRS
+16 179.245 in the person’s probation papers.
+17 (g) Is exempt from the requirements of chapter 179C of NRS,
+18 but is not exempt from the requirements of chapter 179D of NRS.
+19 (h) Shall disclose the conviction to a gaming establishment and
+20 to the State and its agencies, departments, boards, commissions and
+21 political subdivisions, if required in an application for employment,
+22 license or other permit. As used in this paragraph, “establishment”
+23 has the meaning ascribed to it in NRS 463.0148.
+24 (i) Except as otherwise provided in paragraph (h), need not
+25 disclose the conviction to an employer or prospective employer.
+26 5. The prior conviction of a person who has been discharged
+27 from probation may be used for purposes of impeachment. In any
+28 subsequent prosecution of the person, the prior conviction may be
+29 pleaded and proved if otherwise admissible.
+30 6. Upon discharge from probation, the person so discharged
+31 must be given an official document which provides:
+32 (a) That the person has received [an honorable] a general
+33 discharge [or dishonorable discharge, as applicable,] from
+34 probation;
+35 (b) That the person is restored to his or her civil right to serve as
+36 a juror in a civil action as of the date of his or her discharge from
+37 probation;
+38 (c) The date on which the person’s civil right to hold office will
+39 be restored pursuant to paragraph (c) of subsection 4; and
+40 (d) The date on which the person’s civil right to serve as a juror
+41 in a criminal action will be restored pursuant to paragraph (d) of
+42 subsection 4.
+43 7. A person who has been discharged from probation in this
+44 State or elsewhere and whose official documentation of discharge
+45 from probation is lost, damaged or destroyed may file a written
+-
+*SB50*
+
+– 8 –
+1 request with a court of competent jurisdiction to restore the person’s
+2 civil rights pursuant to this section. Upon verification that the person
+3 has been discharged from probation and is eligible to be restored to
+4 the civil rights set forth in subsection 4, the court shall issue an
+5 order restoring the person to the civil rights set forth in subsection 4.
+6 A person must not be required to pay a fee to receive such an order.
+7 8. A person who has been discharged from probation in this
+8 State or elsewhere may present:
+9 (a) Official documentation of discharge from probation, if it
+10 contains the provisions set forth in subsection 6; or
+11 (b) A court order restoring the person’s civil rights,
+12  as proof that the person has been restored to the civil rights set
+13 forth in subsection 4.
+14 Sec. 4. NRS 179.2445 is hereby amended to read as follows:
+15 179.2445 [1. Except as otherwise provided in subsection 2,
+16 upon] Upon the filing of a petition for the sealing of records
+17 pursuant to NRS 179.245, 179.247, 179.255, 179.259 or 179.2595,
+18 there is a rebuttable presumption that the records should be sealed if
+19 the applicant satisfies all statutory requirements for the sealing of
+20 the records.
+21 [2. The presumption set forth in subsection 1 does not apply to
+22 a defendant who is given a dishonorable discharge from probation
+23 pursuant to NRS 176A.850 and applies to the court for the sealing
+24 of records relating to the conviction.]
+25 Sec. 5. NRS 213.154 is hereby amended to read as follows:
+26 213.154 1. The Division shall issue [an honorable] a general
+27 discharge to a parolee whose term of sentence has expired . [if the
+28 parolee has:
+29 (a) Fulfilled the conditions of his or her parole for the entire
+30 period of his or her parole; or
+31 (b) Demonstrated his or her fitness for honorable discharge but
+32 because of economic hardship, verified by a parole and probation
+33 officer, has been unable to make restitution as ordered by the court.]
+34 2. [The Division shall issue a dishonorable discharge to a
+35 parolee whose term of sentence has expired if:
+36 (a) The whereabouts of the parolee are unknown;
+37 (b) The parolee has failed to make full restitution as ordered by
+38 the court, without a verified showing of economic hardship; or
+39 (c) The parolee has otherwise failed to qualify for an honorable
+40 discharge pursuant to subsection 1.
+41 3.] Any amount of restitution that remains unpaid by a person
+42 after the person has been discharged from parole constitutes a civil
+43 liability as of the date of discharge and is enforceable pursuant to
+44 NRS 176.275.
+-
+*SB50*
+
+– 9 –
+1 Sec. 6. NRS 213.155 is hereby amended to read as follows:
+2 213.155 1. A person who receives a general discharge from
+3 parole pursuant to NRS 213.154:
+4 (a) Is immediately restored to the right to serve as a juror in a
+5 civil action.
+6 (b) Four years after the date of his or her discharge from parole,
+7 is restored to the right to hold office.
+8 (c) Six years after the date of his or her discharge from parole, is
+9 restored to the right to serve as a juror in a criminal action.
+10 2. Upon his or her discharge from parole, a person so
+11 discharged must be given an official document which provides:
+12 (a) That the person has received [an honorable] a general
+13 discharge [or dishonorable discharge, as applicable,] from parole;
+14 (b) That the person is restored to his or her civil right to serve as
+15 a juror in a civil action as of the date of his or her discharge from
+16 parole;
+17 (c) The date on which his or her civil right to hold office will be
+18 restored to the person pursuant to paragraph (b) of subsection 1; and
+19 (d) The date on which his or her civil right to serve as a juror in
+20 a criminal action will be restored to the person pursuant to
+21 paragraph (c) of subsection 1.
+22 3. A person who has been discharged from parole in this State
+23 or elsewhere and whose official documentation of his or her
+24 discharge from parole is lost, damaged or destroyed may file a
+25 written request with a court of competent jurisdiction to restore his
+26 or her civil rights pursuant to this section. Upon verification that the
+27 person has been discharged from parole and is eligible to be restored
+28 to the civil rights set forth in subsection 1, the court shall issue an
+29 order restoring the person to the civil rights set forth in subsection 1.
+30 A person must not be required to pay a fee to receive such an order.
+31 4. A person who has been discharged from parole in this State
+32 or elsewhere may present:
+33 (a) Official documentation of his or her discharge from parole, if
+34 it contains the provisions set forth in subsection 2; or
+35 (b) A court order restoring his or her civil rights,
+36  as proof that the person has been restored to the civil rights set
+37 forth in subsection 1.
+38 5. The Board may adopt regulations necessary or convenient
+39 for the purposes of this section.
+H
+-
+*SB50*

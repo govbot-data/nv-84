@@ -1,0 +1,3374 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE (§ 7)
+A.B. 81
+ASSEMBLY BILL NO. 81–COMMITTEE ON REVENUE
+(ON BEHALF OF STOREY COUNTY)
+PREFILED NOVEMBER 18, 2026
+____________
+Referred to Committee on Revenue
+SUMMARY—Revises provisions relating to economic
+development. (BDR 32-575)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+CONTAINS UNFUNDED MANDATE (§§ 9, 10, 11)
+(NOT REQUESTED BY AFFECTED LOCAL GOVERNMENT)
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to taxation; revising the requirements to obtain
+certain economic development incentives; revising the
+amount and duration of certain partial abatements of
+taxes; authorizing the Office of Economic Development
+within the Office of the Governor to approve certain
+applications for a partial abatement of taxes without
+holding a public meeting; authorizing a qualified
+contractor of a data center or colocated business to claim
+certain partial abatements awarded to the data center;
+requiring the Office to submit a report regarding certain
+partial abatements; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the Office of Economic Development within the Office
+2 of the Governor to approve transferable tax credits and abatements or partial
+3 abatements of certain property taxes, business taxes and sales and use taxes for
+4 businesses that are locating or expanding in this State and that satisfy certain
+5 requirements, including, without limitation, requirements relating to employment
+6 and capital investment. (NRS 231.1555, 274.310, 274.320, 274.330, 360.750,
+7 360.753, 360.754, 360.759, 360.889, 360.945) Section 6 of this bill prohibits a
+8 person who intends to locate or expand a data center, in whole or in part, on federal
+9 land from receiving such transferable tax credits or abatements or partial
+-
+*AB81*
+
+– 2 –
+10 abatements of taxes. Section 6 additionally requires: (1) the termination of any
+11 abatement, partial abatement or approval for transferable tax credits for a business
+12 that has been approved for such an abatement, partial abatement or transferable tax
+13 credits if the business locates, expands or commences construction of a data center,
+14 in whole or in part, on federal land; and (2) repayment of the amount of any
+15 abatement, partial abatement or transferable tax credits received after such a
+16 termination of the abatement, partial abatement or approval for transferable tax
+17 credits. Sections 9, 10, 12, 13, 19 and 21-23 of this bill require an applicant for
+18 such transferable tax credits, abatements or partial abatements to submit with their
+19 application: (1) a written statement attesting that the business or project of the
+20 person does not include a data center; or (2) a written statement attesting that
+21 the data center will not be located on federal land and documentation showing the
+22 ownership of the land on which the data center will be located. Section 27 of this
+23 bill provides that section 6 does not affect any existing abatement or approval of
+24 transferable tax credits. Sections 3-5 of this bill define certain terms for the
+25 purposes of the provisions of law governing certain partial abatements of taxes and
+26 transferable tax credits and sections 14 and 24 of this bill update references to
+27 those definitions. Section 8 of this bill makes a conforming change to reflect that
+28 chapter 360 of NRS would have more than one definition if this bill is enacted.
+29 Section 9 revises the requirements for an applicant to obtain a partial abatement
+30 of certain taxes for locating or expanding a business in this State. Section 9: (1)
+31 revises the eligibility criteria for this partial abatement so that certain criteria
+32 applicable to a business expanding or locating in a county whose population is less
+33 than 100,000 (currently all counties other than Clark and Washoe Counties) also
+34 apply to a business expanding or locating in certain defined eligible rural
+35 communities; and (2) authorizes the board of county commissioners of a county to
+36 identify eligible rural communities by resolution. Section 9 authorizes the Office to
+37 approve a partial abatement for a business which intends to expand in a county and
+38 has already received a partial abatement for expanding in that county if the Office
+39 makes certain findings at a public meeting. Section 9 authorizes the Office to adopt
+40 regulations designating a category of business as ineligible for the partial abatement
+41 and imposes certain additional procedural requirements to adopt such regulations.
+42 Sections 9, 15 and 16 of this bill authorize a reduced partial abatement of certain
+43 taxes for locating or expanding a business in this State that satisfies less stringent
+44 requirements related to employment and capital investment. Section 11 of this bill
+45 authorizes the Office to take action on a partial abatement for the location or
+46 expansion of a business without holding a public meeting if certain requirements
+47 are met.
+48 Existing law authorizes the Office to approve a partial abatement of certain
+49 taxes that specifically apply to persons who intend to locate or expand a data center
+50 in this State if certain requirements are met. Existing law requires an applicant for
+51 the partial abatement to enter into an agreement with the Office which, among other
+52 requirements, states that the data center will continue in operation for a period of
+53 time after the partial abatement becomes effective, the duration of which is
+54 specified by the Office. (NRS 360.754) Sections 10 and 14 reduce the minimum
+55 period that a data center must continue in operation after the partial abatement
+56 becomes effective from 10 years to 5 years. Section 10 requires the agreement
+57 between the applicant and the Office to include a requirement for the applicant to
+58 report certain information regarding the employees who worked on the construction
+59 of the data center. Section 10 increases the number of full-time employees which a
+60 data center is required to employ as a condition of the abatement, authorizes the
+61 employees of a colocated business to count towards this number and imposes
+62 requirements for calculating the number of employees employed by a data center or
+63 colocated business. Section 10 increases: (1) the total capital investment which the
+64 data center is required to make in each county in which the data center is located;
+-
+*AB81*
+
+– 3 –
+65 and (2) the average hourly wage that must be paid by the data center to its
+66 employees. Section 10 requires the data center, by not later than the date which is 2
+67 years after the date on which the abatement becomes effective, to pay not less than
+68 65 percent of the cost of the premiums for coverage of an employee under the
+69 health insurance plan offered to employees of the data center.
+70 Section 10 requires an applicant who intends to locate or expand a data center
+71 in a county whose population is 100,000 or more (currently Clark and Washoe
+72 Counties) to obtain an endorsement from the governing body of the county and
+73 each city in which the data center is or will be located. Section 11 establishes the
+74 procedures for the governing body of a county or city to issue or decline to issue
+75 such an endorsement and authorizes such an endorsement to place limitations on
+76 the partial abatement which may be approved by the Office for an applicant.
+77 Section 7 of this bill requires the Department of Taxation to conduct certain audits
+78 of a data center which receives a partial abatement, the cost of which must be
+79 reimbursed by the data center, and section 17 of this bill applies this audit to
+80 colocated business and qualified contractors of the data center. Sections 7 and 20
+81 of this bill provide for the confidentiality of the audit report for a certain period.
+82 Section 11 requires the Office to notify certain local governmental entities upon
+83 receiving an application for the partial abatement and authorizes those entities to
+84 designate a representative to engage with the Office regarding the application.
+85 Existing law requires at least 50 percent of the employees engaged in the
+86 construction of a data center receiving a partial abatement to be Nevada residents,
+87 unless this requirement is waived by the Executive Director of the Office. (NRS
+88 360.754) Section 10 revises the requirements for obtaining such a waiver, including
+89 the process to apply for a waiver and the procedures the Executive Director of the
+90 Office must undertake to approve such a waiver.
+91 Section 17 reduces the duration of the partial abatement of certain sales and use
+92 taxes which is available for locating or expanding a data center. Section 17
+93 authorizes a qualified contractor of a data center to claim the abatement of sales and
+94 use taxes on certain transactions if certain requirements are met. Section 26 of this
+95 bill authorizes a qualified contractor of a data center which was approved for an
+96 abatement before the effective date of this bill, or a colocated business of such a
+97 data center, to: (1) claim the abatement of sales and use taxes on certain
+98 transactions if certain requirements are met; and (2) avoid the imposition of certain
+99 taxes, penalties or interest on transactions that occurred before the effective date of
+100 this bill if the qualified contractor paid taxes at the rate authorized for the data
+101 center under the partial abatement.
+102 Existing law requires the Office to submit a biennial report to the Director of
+103 the Legislative Counsel Bureau for transmission to the Legislature regarding
+104 abatements from taxation which are approved by the Office. (NRS 231.0685)
+105 Section 18 of this bill revises the contents of this report. Section 25 of this bill
+106 requires the Office to submit a report to the Director of the Legislative Counsel
+107 Bureau for transmission to the Legislature regarding any partial abatements granted
+108 to a data center after January 1, 2027, and before September 1, 2030.
+-
+*AB81*
+
+– 4 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 360 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 7, inclusive, of this
+3 act.
+4 Sec. 2. As used in this chapter, unless the context otherwise
+5 requires, the words and terms defined in NRS 360.005 and
+6 sections 3, 4 and 5 of this act have the meanings ascribed to them
+7 in those sections.
+8 Sec. 3. “Colocated business” means a person who enters into
+9 a contract with a data center that is qualified to receive a partial
+10 abatement pursuant to NRS 360.754 to use or occupy all or part of
+11 the data center.
+12 Sec. 4. “Data center” means one or more buildings located
+13 at one or more physical locations in this State which house a
+14 group of networked server computers for the purpose of
+15 centralizing the storage, management and dissemination of data
+16 and information pertaining to one or more businesses and
+17 includes any modular or preassembled components, associated
+18 telecommunications and storage systems and, if the data center
+19 includes more than one building or physical location, any network
+20 or connection between such buildings or physical locations.
+21 Sec. 5. “Primary job” means a permanent position of
+22 employment at a physical location of a business in this State, if the
+23 employee filling that position works an average of at least 30
+24 hours per week and:
+25 1. Not less than one-half of the revenue generated at that
+26 location is derived from sales to purchasers located outside of this
+27 State; or
+28 2. The business at that location produces goods or provides
+29 services of a kind that purchasers in this State would otherwise
+30 obtain from sources outside of this State and the Office of
+31 Economic Development finds that the business will displace such
+32 purchases a measurable amount.
+33 Sec. 6. 1. Notwithstanding any other provision of law, a
+34 person who intends to locate or expand a data center, in whole or
+35 in part, on federal land is not eligible for any transferable tax
+36 credits or any abatement or partial abatement of taxes pursuant to
+37 NRS 231.1555, 274.310, 274.320, 274.330, 360.750, 360.754,
+38 360.890 or 360.950 with respect to the data center.
+39 2. Notwithstanding any other provision of law:
+40 (a) If the Office of Economic Development has approved an
+41 application for an abatement or partial abatement of taxes
+42 pursuant to NRS 274.310, 274.320, 274.330, 360.750, 360.754,
+-
+*AB81*
+
+– 5 –
+1 360.890 or 360.950, or an application for transferable tax credits
+2 pursuant to NRS 231.1555, 360.890 or 360.950, submitted by a
+3 business that intends to locate or expand a data center in this
+4 State; and
+5 (b) During the period for which the abatement, partial
+6 abatement or transferable tax credits are approved, the business
+7 locates, expands or commences construction of a data center, in
+8 whole or in part, on federal land,
+9  each abatement or partial abatement approved for the business
+10 or any colocated business pursuant to NRS 274.310, 274.320,
+11 274.330, 360.750, 360.754, 360.890 or 360.950, and any approval
+12 for transferable tax credits approved for the business pursuant to
+13 NRS 231.1555, 360.890 or 360.950, terminates on the date on
+14 which the business locates, expands or commences construction of
+15 the data center, in whole or in part, on federal land.
+16 3. If, after the termination of an abatement, partial abatement
+17 or approval for transferable tax credits pursuant to subsection 2, a
+18 business uses any abatement or partial abatement to reduce its tax
+19 liability or is issued transferable tax credits, approval of which has
+20 been terminated pursuant to subsection 2, the business shall:
+21 (a) Repay to the Department or, if the abatement or partial
+22 abatement was from the property tax imposed pursuant to chapter
+23 361 of NRS, to the county treasurer, the amount of the abatement
+24 or partial abatement that was received after termination of the
+25 approval of the abatement or partial abatement pursuant to
+26 subsection 2. Except as otherwise provided in NRS 360.232 and
+27 360.320, the business shall, in addition to the amount of the
+28 abatement or partial abatement required to be paid pursuant to
+29 this subsection, pay interest on the amount due at the rate most
+30 recently established pursuant to NRS 99.040 for each month, or
+31 portion thereof, from the last day of the month following the
+32 period for which the payment would have been made had the
+33 abatement or partial abatement not been received until the date of
+34 payment of the tax.
+35 (b) Repay to the Department or the Nevada Gaming Control
+36 Board, as applicable, any portion of the transferable tax credits
+37 that were issued to the business after the termination of the
+38 approval of the transferable tax credits pursuant to subsection 2.
+39 Transferable tax credits:
+40 (1) Issued before the approval for transferable tax credits
+41 was terminated pursuant to subsection 2 are not subject to
+42 forfeiture or repayment.
+43 (2) That were purchased in good faith are not subject to
+44 forfeiture or repayment by the transferee unless the transferee
+-
+*AB81*
+
+– 6 –
+1 submitted fraudulent information in connection with the
+2 purchase.
+3 4. If an application submitted pursuant to NRS 231.1555,
+4 274.310, 274.320, 274.330, 360.750, 360.754, 360.890 or 360.950
+5 is denied pursuant to subsection 1 or if an abatement, partial
+6 abatement or approval for transferable tax credits is terminated
+7 pursuant to subsection 2, the Office of Economic Development
+8 shall provide notice of that denial or termination, as applicable, to
+9 the Department and to the board of county commissioners, the
+10 county assessor and the county treasurer of each county in which
+11 the data center that applied or was approved for an abatement,
+12 partial abatement or transferable tax credits is located.
+13 5. For the purposes of this section, a data center is located on
+14 federal land if any of the following is situated, in whole or in part,
+15 on federal land:
+16 (a) Any building housing a group of networked server
+17 computers of the data center;
+18 (b) Any substation which serves the data center and is located
+19 on the site of the data center; or
+20 (c) Any water production, treatment or storage facility that
+21 serves the data center.
+22 6. A data center is not located on federal land merely because
+23 the data center:
+24 (a) Holds a right of way, easement or permit for a road,
+25 transmission line, pipeline or other linear facility that crosses
+26 federal land; or
+27 (b) Is supplied electricity by a facility for the generation of
+28 electricity or a facility for the storage of energy which is located in
+29 whole or in part on federal land, if the facility is not owned or
+30 controlled by the data center or a colocated business.
+31 7. As used in this section, “federal land” means any real
+32 property, or any interest in real property, the fee title to which is
+33 held by the United States or any agency or instrumentality thereof.
+34 The term does not include any real property for which fee title has
+35 been conveyed out of federal ownership on or before the date on
+36 which an application for any transferable tax credits or abatement
+37 or partial abatement of taxes pursuant to NRS 231.1555, 274.310,
+38 274.320, 274.330, 360.750, 360.754, 360.890 or 360.950 is
+39 submitted.
+40 Sec. 7. 1. If the Office of Economic Development approves
+41 an application submitted by a business that intends to locate or
+42 expand a data center in this State for a partial abatement pursuant
+43 to NRS 360.754, in addition to satisfying the requirements of NRS
+44 360.755, the agreement with the Office must provide that the
+45 business:
+-
+*AB81*
+
+– 7 –
+1 (a) Agrees to allow the Department to conduct audits of the
+2 business in accordance with this section to determine whether
+3 the data center is in full compliance with the requirements for the
+4 partial abatement; and
+5 (b) Consents to the disclosure of the audit reports in the
+6 manner set forth in this section.
+7 2. Except as otherwise provided in this subsection, the
+8 Department shall conduct audits of the business in accordance
+9 with this section to determine whether the data center is in full
+10 compliance with the requirements for the partial abatement during
+11 the entire period covered by the audit. The Department, in
+12 consultation with the Office of Economic Development, may
+13 contract with an independent certified public accountant licensed
+14 pursuant to chapter 628 of NRS, or with an independent auditing
+15 firm authorized to do business in this State, to perform any audit
+16 required by this section. A person with whom the Department
+17 enters into a contract pursuant to this subsection:
+18 (a) Shall not, during the term of the partial abatement and
+19 while the contract with the Department is in effect, accept or
+20 perform any other work for the business that owns or operates a
+21 data center which the person is required to audit pursuant to this
+22 section or any affiliate of that business.
+23 (b) Must certify to the Department, before commencing an
+24 audit, that the person has not engaged in any work in violation of
+25 paragraph (a).
+26 3. The Department, or the person with whom the Department
+27 has entered into a contract pursuant to subsection 2, shall
+28 commence an audit required by this section:
+29 (a) If the term of the partial abatement is 5 years or less, on
+30 the date on which the partial abatement terminates; or
+31 (b) If the term of the partial abatement is longer than 5 years,
+32 on:
+33 (1) The date which is 5 years after the date on which the
+34 partial abatement becomes effective; and
+35 (2) The date on which the partial abatement terminates.
+36 4. Not later than 30 days before the commencement of each
+37 audit required by this section, the business shall submit to the
+38 Department, or the person with whom the Department has entered
+39 into a contract pursuant to subsection 2, a certification, executed
+40 under penalty of perjury by an officer of the business, together
+41 with sufficient documentation to support the certification, stating:
+42 (a) With respect to an audit commenced pursuant to
+43 paragraph (a) of subsection 3, that the data center remained in
+44 full compliance with each requirement for the partial abatement
+45 continuously during the term of the partial abatement.
+-
+*AB81*
+
+– 8 –
+1 (b) With respect to an audit commenced pursuant to
+2 subparagraph (1) of paragraph (b) of subsection 3, that the data
+3 center is in full compliance with each requirement for the partial
+4 abatement or, for any requirement with a deadline that has not
+5 expired, that the data center is making progress towards satisfying
+6 the requirement.
+7 (c) With respect to an audit commenced pursuant to
+8 subparagraph (2) of paragraph (b) of subsection 3, that the data
+9 center remained in full compliance with each requirement for the
+10 partial abatement continuously during the term of the abatement.
+11 (d) The name of each colocated business of the data center
+12 and the number of employees employed by the colocated business
+13 at the data center as of the date of the certification.
+14 5. As part of each audit conducted pursuant to this section,
+15 the Department, or the person with whom the Department has
+16 entered into a contract pursuant to subsection 2, shall determine:
+17 (a) Whether any colocated business has contracted to use or
+18 occupy all or part of the data center and the identity of each such
+19 colocated business; and
+20 (b) The taxable personal property owned, claimed, possessed,
+21 controlled or managed by the data center and any colocated
+22 business, including, without limitation, the cost of acquiring each
+23 piece of personal property, the cost of any improvements to the
+24 property other than routine maintenance and repairs and the year
+25 the property was acquired.
+26 6. Any audit conducted pursuant to this section must be
+27 limited in scope to determining whether the data center is
+28 complying or has complied with the requirements for the partial
+29 abatement approved pursuant to NRS 360.754.
+30 7. The data center shall reimburse the Department for the
+31 cost of any audit conducted pursuant to this section.
+32 8. The Department shall:
+33 (a) Upon request, provide the audit report to the Office of
+34 Economic Development.
+35 (b) Provide the information described in subsection 5 to the
+36 county assessor and county treasurer of each county in which
+37 the data center is located upon receipt of such information by the
+38 Department.
+39 9. Except as otherwise provided in subsection 8, any audit
+40 report prepared by or provided to the Department pursuant to this
+41 section is confidential and privileged pursuant to NRS 360.255.
+42 Until the business has exhausted all appeals to the Department
+43 and the Nevada Tax Commission relating to the audit, the
+44 information contained in the audit report provided to the Office of
+-
+*AB81*
+
+– 9 –
+1 Economic Development and the information provided to the
+2 county assessor and counter treasurer pursuant to subsection 8:
+3 (a) Is confidential proprietary information of the business;
+4 (b) Is not a public record; and
+5 (c) Must not be disclosed to any person who is not an officer or
+6 employee of the Office of Economic Development, the office of the
+7 county assessor or the office of the county treasurer, unless the
+8 business consents to the disclosure.
+9 10. After the business has exhausted all appeals to the
+10 Department and the Nevada Tax Commission relating to the
+11 audit:
+12 (a) The audit report provided to the Office of Economic
+13 Development, and the information provided to the county assessor
+14 and county treasurer pursuant to subsection 8, is a public record;
+15 (b) Upon request by any person, the Executive Director of the
+16 Office of Economic Development shall disclose the audit report to
+17 the person who made the request, except for any information in
+18 the audit report that is protected from disclosure pursuant to
+19 subsection 11; and
+20 (c) Upon request by any person, the county assessor or county
+21 treasurer shall disclose any information provided by the county
+22 assessor or county treasurer pursuant to subsection 8 to the person
+23 who made the request, except for any information that is protected
+24 from disclosure pursuant to subsection 11.
+25 11. Before the Executive Director of the Office of Economic
+26 Development discloses the audit report to the public or the county
+27 assessor or county treasurer discloses any information provided
+28 pursuant to subsection 8 to the public, the business may submit a
+29 request to the Executive Director to protect from disclosure any
+30 information which, under generally accepted business practices,
+31 would be considered a trade secret or other confidential
+32 proprietary information of the business. After consulting with the
+33 business, the Executive Director shall determine whether to
+34 protect the information from disclosure. The decision of the
+35 Executive Director is final and is not subject to judicial review. If
+36 the Executive Director determines to protect the information from
+37 disclosure, the protected information:
+38 (a) Is confidential proprietary information of the business;
+39 (b) Is not a public record;
+40 (c) Must be redacted by the Executive Director from any audit
+41 report that is disclosed to the public or, with respect to information
+42 provided to the county assessor or county treasurer pursuant to
+43 subsection 8 that is protected information, must be redacted by the
+44 county assessor or county treasurer, as applicable, from any
+45 information that is disclosed to the public; and
+-
+*AB81*
+
+– 10 –
+1 (d) Must not be disclosed to any person who is not an officer
+2 or employee of the Office of Economic Development unless the
+3 business consents to the disclosure or, with respect to information
+4 provided to the county assessor or county treasurer pursuant to
+5 subsection 8 that is protected information, must not be disclosed to
+6 any person who is not an officer or employee of the county
+7 assessor or county treasurer unless the business consents to the
+8 disclosure.
+9 Sec. 8. NRS 360.005 is hereby amended to read as follows:
+10 360.005 [As used in this chapter, “retailer”] “Retailer” has the
+11 meaning ascribed to it in NRS 372.055.
+12 Sec. 9. NRS 360.750 is hereby amended to read as follows:
+13 360.750 1. A person who intends to locate or expand a
+14 business in this State may apply to the Office of Economic
+15 Development pursuant to this section for a partial abatement of one
+16 or more of the taxes imposed on the:
+17 (a) New business pursuant to chapter 361, 363B or 374 of NRS.
+18 (b) Expanded business pursuant to chapter 361 or 363B of NRS
+19 or a partial abatement of the local sales and use taxes imposed on
+20 the expanded business. As used in this paragraph, “local sales and
+21 use taxes” means the taxes imposed on the gross receipts of any
+22 retailer from the sale of tangible personal property sold at retail, or
+23 stored, used or otherwise consumed, in the political subdivision in
+24 which the business is to be located or expanded, except the taxes
+25 imposed by the Sales and Use Tax Act and the Local School
+26 Support Tax Law.
+27 2. The Office of Economic Development shall approve an
+28 application for a partial abatement pursuant to this section if the
+29 Office makes the following determinations:
+30 (a) The business [offers primary jobs and] is consistent with:
+31 (1) The State Plan for Economic Development developed by
+32 the Executive Director of the Office of Economic Development
+33 pursuant to subsection 2 of NRS 231.053; and
+34 (2) Any guidelines adopted by the Executive Director of the
+35 Office to implement the State Plan for Economic Development.
+36 (b) Except as otherwise provided in subsection 4, the business
+37 offers primary jobs.
+38 (c) Not later than 1 year after the date on which the application
+39 was received by the Office, the applicant has executed an agreement
+40 with the Office which must:
+41 (1) Comply with the requirements of NRS 360.755;
+42 (2) State the date on which the abatement becomes effective,
+43 as agreed to by the applicant and the Office, which must not be
+44 earlier than the date on which the Office received the application
+-
+*AB81*
+
+– 11 –
+1 and not later than 1 year after the date on which the Office approves
+2 the application;
+3 (3) State that the business will, after the date on which the
+4 abatement becomes effective, continue in operation in this State for
+5 a period specified by the Office, which must be at least 5 years, and
+6 will continue to meet the eligibility requirements set forth in this
+7 subsection;
+8 (4) State that the business will [offer primary jobs;] meet the
+9 requirements of paragraph (b); and
+10 (5) Bind the successors in interest of the business for the
+11 specified period.
+12 [(c)] (d) The business is registered pursuant to the laws of this
+13 State or the applicant commits to obtain a valid business license and
+14 all other permits required by the county, city or town in which the
+15 business operates.
+16 [(d)] (e) Except as otherwise provided in subsection 4, 5 or 6,
+17 the average hourly wage that will be paid by the business to its new
+18 employees in this State is at least 100 percent of the average
+19 statewide hourly wage as established by the Employment Security
+20 Division of the Department of Employment, Training and
+21 Rehabilitation on July 1 of each fiscal year.
+22 [(e)] (f) The business will, by the eighth calendar quarter
+23 following the calendar quarter in which the abatement becomes
+24 effective, offer a health insurance plan for all employees that
+25 includes an option for health insurance coverage for dependents of
+26 the employees, and the health care benefits the business offers to its
+27 employees in this State will meet the minimum requirements for
+28 health care benefits established by the Office.
+29 [(f)] (g) Except as otherwise provided in this subsection ,
+30 subsection 4 and NRS 361.0687, if the business is a new business in
+31 a county whose population is 100,000 or more or a city whose
+32 population is 60,000 or more, the business meets at least one of the
+33 following requirements:
+34 (1) The business will have 50 or more full-time employees
+35 on the payroll of the business by the eighth calendar quarter
+36 following the calendar quarter in which the abatement becomes
+37 effective who will be employed at the location of the business in
+38 that county or city until at least the date which is 5 years after the
+39 date on which the abatement becomes effective.
+40 (2) Establishing the business will require the business to
+41 make, not later than the date which is 2 years after the date on which
+42 the abatement becomes effective, a capital investment of at least
+43 $1,000,000 in this State in capital assets that will be retained at the
+44 location of the business in that county or city until at least the date
+-
+*AB81*
+
+– 12 –
+1 which is 5 years after the date on which the abatement becomes
+2 effective.
+3 [(g)] (h) Except as otherwise provided in subsection 4 and
+4 NRS 361.0687, if the business is a new business in a county whose
+5 population is less than 100,000, in an area of a county whose
+6 population is 100,000 or more that is located within the geographic
+7 boundaries of an area that is designated as rural by the United States
+8 Department of Agriculture and at least 20 miles outside of the
+9 geographic boundaries of an area designated as urban by the United
+10 States Department of Agriculture, [or] in a city whose population is
+11 less than 60,000 [,] or in an eligible rural community, the business
+12 meets at least one of the following requirements:
+13 (1) The business will have 10 or more full-time employees
+14 on the payroll of the business by the eighth calendar quarter
+15 following the calendar quarter in which the abatement becomes
+16 effective who will be employed at the location of the business in
+17 that county or city until at least the date which is 5 years after the
+18 date on which the abatement becomes effective.
+19 (2) Establishing the business will require the business to
+20 make, not later than the date which is 2 years after the date on which
+21 the abatement becomes effective, a capital investment of at least
+22 $250,000 in this State in capital assets that will be retained at the
+23 location of the business in that county or city until at least the date
+24 which is 5 years after the date on which the abatement becomes
+25 effective.
+26 [(h) If]
+27 (i) Except as otherwise provided in subsections 4 and 5, if the
+28 business is an existing business, the business meets at least one of
+29 the following requirements:
+30 (1) For a business in:
+31 (I) Except as otherwise provided in sub-subparagraph (II),
+32 a county whose population is 100,000 or more or a city whose
+33 population is 60,000 or more, the business will, by the eighth
+34 calendar quarter following the calendar quarter in which the
+35 abatement becomes effective, increase the number of employees on
+36 its payroll in that county or city by 10 percent more than it
+37 employed in the fiscal year immediately preceding the fiscal year in
+38 which the abatement becomes effective or by twenty-five
+39 employees, whichever is greater, who will be employed at the
+40 location of the business in that county or city until at least the date
+41 which is 5 years after the date on which the abatement becomes
+42 effective; or
+43 (II) A county whose population is less than 100,000, an
+44 area of a county whose population is 100,000 or more that is located
+45 within the geographic boundaries of an area that is designated as
+-
+*AB81*
+
+– 13 –
+1 rural by the United States Department of Agriculture and at least 20
+2 miles outside of the geographic boundaries of an area designated as
+3 urban by the United States Department of Agriculture, [or] a city
+4 whose population is less than 60,000 [,] or an eligible rural
+5 community, the business will, by the eighth calendar quarter
+6 following the calendar quarter in which the abatement becomes
+7 effective, increase the number of employees on its payroll in that
+8 county or city by 10 percent more than it employed in the fiscal year
+9 immediately preceding the fiscal year in which the abatement
+10 becomes effective or by six employees, whichever is greater, who
+11 will be employed at the location of the business in that county or
+12 city until at least the date which is 5 years after the date on which
+13 the abatement becomes effective.
+14 (2) The business will expand by making a capital investment
+15 in this State, not later than the date which is 2 years after the date on
+16 which the abatement becomes effective, in an amount equal to at
+17 least 20 percent of the value of the tangible property possessed by
+18 the business in the fiscal year immediately preceding the fiscal year
+19 in which the abatement becomes effective, and the capital
+20 investment will be in capital assets that will be retained at the
+21 location of the business in that county or city until at least the date
+22 which is 5 years after the date on which the abatement becomes
+23 effective. The determination of the value of the tangible property
+24 possessed by the business in the immediately preceding fiscal year
+25 must be made by the:
+26 (I) County assessor of the county in which the business
+27 will expand, if the business is locally assessed; or
+28 (II) Department, if the business is centrally assessed.
+29 [(i)] (j) The applicant has provided in the application an
+30 estimate of the total number of new employees which the business
+31 anticipates hiring in this State by the eighth calendar quarter
+32 following the calendar quarter in which the abatement becomes
+33 effective if the Office approves the application.
+34 [(j)] (k) Except as otherwise provided in subsection 3, if the
+35 business will have at least 50 full-time employees on the payroll of
+36 the business by the eighth calendar quarter following the calendar
+37 quarter in which the abatement becomes effective, the business, by
+38 the earlier of the eighth calendar quarter following the calendar
+39 quarter in which the abatement becomes effective or the date on
+40 which the business has at least 50 full-time employees on the payroll
+41 of the business, has a policy for paid family and medical leave and
+42 agrees that all employees who have been employed by the business
+43 for at least 1 year will be eligible for at least 12 weeks of paid
+44 family and medical leave at a rate of at least 55 percent of the
+-
+*AB81*
+
+– 14 –
+1 regular wage of the employee. The business will agree in writing
+2 that if the Office approves the application, the business will not:
+3 (1) Prohibit, interfere with or otherwise discourage an
+4 employee from taking paid family and medical leave:
+5 (I) For any reason authorized pursuant to the Family and
+6 Medical Leave Act of 1993, 29 U.S.C. §§ 2601 et seq.
+7 (II) To care for any adult child, sibling or domestic
+8 partner of the employee.
+9 (2) Discriminate, discipline or discharge an employee for
+10 taking paid family and medical leave:
+11 (I) For any reason authorized pursuant to the Family and
+12 Medical Leave Act of 1993, 29 U.S.C. §§ 2601 et seq.
+13 (II) To care for any adult child, sibling or domestic
+14 partner of the employee.
+15 (3) Prohibit, interfere with or otherwise discourage an
+16 employee or other person from bringing a proceeding or testifying
+17 in a proceeding against the business for a violation of the policy for
+18 paid family and medical leave that is required pursuant to this
+19 paragraph.
+20 (l) The applicant has provided with the application:
+21 (1) If the business is not a data center, a written statement,
+22 signed by the applicant under penalty of perjury, stating that the
+23 business is not a data center; or
+24 (2) If the business is a data center:
+25 (I) A written statement, signed by the applicant under
+26 penalty of perjury, stating that the data center will not be located,
+27 in whole or in part, on federal land; and
+28 (II) A title report or equivalent documentary evidence
+29 showing the ownership of all land on which the data center is or
+30 will be located.
+31 3. For purposes of paragraph [(j)] (k) of subsection 2, the
+32 Office of Economic Development shall determine that a business
+33 meets the requirements of that paragraph if the business has a policy
+34 for paid family and medical leave for employees on the payroll of
+35 the business outside of this State that meets or exceeds the
+36 requirements for a policy for paid family and medical leave pursuant
+37 to that paragraph and the business agrees in writing that its
+38 employees on the payroll in this State are eligible for paid family
+39 and medical leave under such policy.
+40 4. Notwithstanding the provisions of subsection 2, the Office
+41 of Economic Development:
+42 (a) Shall not consider an application for a partial abatement
+43 pursuant to this section unless the Office has requested a letter of
+44 acknowledgment of the request for the abatement from any affected
+45 county, school district, city or town.
+-
+*AB81*
+
+– 15 –
+1 (b) Shall consider the level of health care benefits provided by
+2 the business to its employees, the policy of paid family and medical
+3 leave provided by the business to its employees, the projected
+4 economic impact of the business and the projected tax revenue of
+5 the business after deducting projected revenue from the abated
+6 taxes.
+7 (c) Shall approve an application for a partial abatement
+8 pursuant to this section submitted by a business that does not meet
+9 the requirements set forth in paragraph (b), (g), (h) or (i) of
+10 subsection 2 if:
+11 (1) The business meets all of the other requirements of
+12 subsection 2;
+13 (2) The business, by the eighth calendar quarter following
+14 the calendar quarter in which the abatement becomes effective,
+15 will have or will have added five or more full-time employees on
+16 the payroll of the business who will be employed at the location of
+17 the business in the county or city in which the business is locating
+18 or expanding until at least the date which is 5 years after the date
+19 on which the abatement becomes effective; and
+20 (3) Establishing or expanding the business will require the
+21 business to make, not later than the date which is 2 years after the
+22 date on which the abatement becomes effective, a capital
+23 investment of at least $100,000 in this State in capital assets that
+24 will be retained at the location of the business in the county or city
+25 in which the business is locating or expanding until at least the
+26 date which is 5 years after the date on which the abatement
+27 becomes effective.
+28 (d) May, if the Office determines that such action is necessary:
+29 (1) Approve an application for a partial abatement pursuant
+30 to this section by a business that does not meet the requirements set
+31 forth in paragraph [(f),] (g) , [or] (h) or (i) of subsection 2;
+32 (2) Make any of the requirements set forth in paragraphs [(d)
+33 to (h),] (e) to (i), inclusive, of subsection 2 more stringent; or
+34 (3) Add additional requirements that a business must meet to
+35 qualify for a partial abatement pursuant to this section.
+36 5. Notwithstanding any other provision of law, the Office of
+37 Economic Development shall not approve an application for a
+38 partial abatement pursuant to this section if:
+39 (a) The applicant intends to locate or expand in a county in
+40 which the rate of unemployment is 7 percent or more and the
+41 average hourly wage that will be paid by the applicant to its new
+42 employees in this State is less than 70 percent of the average
+43 statewide hourly wage, as established by the Employment Security
+44 Division of the Department of Employment, Training and
+45 Rehabilitation on July 1 of each fiscal year.
+-
+*AB81*
+
+– 16 –
+1 (b) The applicant intends to locate or expand in a county in
+2 which the rate of unemployment is less than 7 percent and the
+3 average hourly wage that will be paid by the applicant to its new
+4 employees in this State is less than 85 percent of the average
+5 statewide hourly wage, as established by the Employment Security
+6 Division of the Department of Employment, Training and
+7 Rehabilitation on July 1 of each fiscal year.
+8 (c) The applicant intends to locate in a county but has already
+9 received a partial abatement pursuant to this section for locating that
+10 business in that county.
+11 (d) The applicant intends to expand in a county but has already
+12 received a partial abatement pursuant to this section for expanding
+13 that business in that county [.] unless, at the public meeting
+14 conducted pursuant to NRS 360.757 for the purpose of taking
+15 action on the application, the Office of Economic Development
+16 makes each of the following findings on the record of the public
+17 meeting:
+18 (1) The expansion of the business in that county is a
+19 distinct undertaking from, and is not a continuation, phase or
+20 extension of, the expansion for which the business has received a
+21 partial abatement pursuant to this section.
+22 (2) The increase in the number of employees on the payroll
+23 of the business and the capital investment required by paragraph
+24 (i) of subsection 2 will be in addition to, and not counted toward,
+25 meeting the requirements of paragraph (i) of subsection 2 for the
+26 partial abatement for which the business has received a partial
+27 abatement pursuant to this section for expanding the business.
+28 (3) The applicant met the requirements for the partial
+29 abatement received by the business pursuant to this section for the
+30 expansion of the business during the entire duration of the partial
+31 abatement or, if such a partial abatement remains in effect, has
+32 met all requirements for the partial abatement as of the date on
+33 which the applicant submitted the application for the partial
+34 abatement under consideration.
+35 (4) The applicant has not changed the name or identity of
+36 the business to evade the provisions of this paragraph or
+37 paragraph (c).
+38 (e) The applicant has changed the name or identity of the
+39 business to evade the provisions of paragraph (c) or (d).
+40 6. Notwithstanding any other provision of law, if the Office of
+41 Economic Development approves an application for a partial
+42 abatement pursuant to this section, in determining the types of taxes
+43 imposed on a new or expanded business for which the partial
+44 abatement will be approved and the amount of the partial abatement:
+-
+*AB81*
+
+– 17 –
+1 (a) If the new or expanded business is located in a county in
+2 which the rate of unemployment is 7 percent or more and the
+3 average hourly wage that will be paid by the business to its new
+4 employees in this State is less than 85 percent of the average
+5 statewide hourly wage, as established by the Employment Security
+6 Division of the Department of Employment, Training and
+7 Rehabilitation on July 1 of each fiscal year, the Office shall not:
+8 (1) Approve an abatement of the taxes imposed pursuant to
+9 chapter 361 of NRS which exceeds 25 percent of the taxes on
+10 personal property payable by the business each year.
+11 (2) Approve an abatement of the taxes imposed pursuant to
+12 chapter 363B of NRS which exceeds 25 percent of the amount of
+13 tax otherwise due pursuant to NRS 363B.110.
+14 (b) If the new or expanded business is located in a county in
+15 which the rate of unemployment is less than 7 percent and the
+16 average hourly wage that will be paid by the business to its new
+17 employees in this State is less than 100 percent of the average
+18 statewide hourly wage, as established by the Employment Security
+19 Division of the Department of Employment, Training and
+20 Rehabilitation on July 1 of each fiscal year, the Office shall not:
+21 (1) Approve an abatement of the taxes imposed pursuant to
+22 chapter 361 of NRS which exceeds 25 percent of the taxes on
+23 personal property payable by the business each year.
+24 (2) Approve an abatement of the taxes imposed pursuant to
+25 chapter 363B of NRS which exceeds 25 percent of the amount of
+26 tax otherwise due pursuant to NRS 363B.110.
+27 7. If the Office of Economic Development approves an
+28 application for a partial abatement pursuant to this section, the
+29 Office shall immediately forward a certificate of eligibility for the
+30 abatement to:
+31 (a) The Department;
+32 (b) The Nevada Tax Commission; and
+33 (c) If the partial abatement is from the property tax imposed
+34 pursuant to chapter 361 of NRS, the county treasurer.
+35 8. An applicant for a partial abatement pursuant to this section
+36 or an existing business whose partial abatement is in effect shall,
+37 upon the request of the Executive Director of the Office of
+38 Economic Development, furnish the Executive Director with copies
+39 of all records necessary to verify that the applicant meets the
+40 requirements of subsection 2.
+41 9. If an applicant for a partial abatement pursuant to this
+42 section fails to execute the agreement described in paragraph [(b)]
+43 (c) of subsection 2 within 1 year after the date on which the
+44 application was received by the Office, the applicant shall not be
+-
+*AB81*
+
+– 18 –
+1 approved for a partial abatement pursuant to this section unless the
+2 applicant submits a new application.
+3 10. If a business whose partial abatement has been approved
+4 pursuant to this section and is in effect ceases:
+5 (a) To meet the requirements set forth in subsection 2; or
+6 (b) Operation before the time specified in the agreement
+7 described in paragraph [(b)] (c) of subsection 2,
+8  the business shall repay to the Department or, if the partial
+9 abatement was from the property tax imposed pursuant to chapter
+10 361 of NRS, to the county treasurer, the amount of the partial
+11 abatement that was allowed pursuant to this section before the
+12 failure of the business to comply unless the Nevada Tax
+13 Commission determines that the business has substantially complied
+14 with the requirements of this section. Except as otherwise provided
+15 in NRS 360.232 and 360.320, the business shall, in addition to the
+16 amount of the partial abatement required to be paid pursuant to this
+17 subsection, pay interest on the amount due at the rate most recently
+18 established pursuant to NRS 99.040 for each month, or portion
+19 thereof, from the last day of the month following the period for
+20 which the payment would have been made had the partial abatement
+21 not been approved until the date of payment of the tax.
+22 11. A county treasurer:
+23 (a) Shall deposit any money that he or she receives pursuant to
+24 subsection 10 in one or more of the funds established by a local
+25 government of the county pursuant to NRS 354.6113 or 354.6115;
+26 and
+27 (b) May use the money deposited pursuant to paragraph (a) only
+28 for the purposes authorized by NRS 354.6113 and 354.6115.
+29 12. The Office of Economic Development may adopt [such] :
+30 (a) Regulations designating any category of business that is
+31 ineligible for a partial abatement pursuant to this section because
+32 the category is not consistent with the State Plan for Economic
+33 Development or because granting an application for a partial
+34 abatement pursuant to this section to a business in that category
+35 would not be in the best interest of this State according to the
+36 criteria set forth in NRS 360.7573. In addition to any requirement
+37 of NRS 233B.060 to provide notice of intent to adopt, amend or
+38 repeal a regulation and any requirement of NRS 233B.061 to
+39 provide notice of a workshop on such a regulation, not later than
+40 15 days before a workshop conducted pursuant to NRS 233B.061
+41 on a regulation described in this paragraph and not later than 30
+42 days before adopting, amending or repealing such a regulation,
+43 the Office shall provide notice of the regulation to the board of
+44 county commissioners of each county. At a meeting to adopt,
+45 amend or repeal a regulation described in this paragraph, the
+-
+*AB81*
+
+– 19 –
+1 Office shall adopt written findings regarding how the designation
+2 is consistent with the State Plan for Economic Development
+3 developed by the Executive Director of the Office of Economic
+4 Development pursuant to subsection 2 of NRS 231.053 or is in the
+5 best interest of this State according to the criteria set forth in
+6 NRS 360.7573.
+7 (b) Such other regulations as the Office of Economic
+8 Development determines to be necessary to carry out the provisions
+9 of this section and NRS 360.755.
+10 13. The Nevada Tax Commission:
+11 (a) Shall adopt regulations regarding:
+12 (1) The capital investment that a new business must make to
+13 meet the requirement set forth in paragraph [(f) or] (g) or (h) of
+14 subsection 2; and
+15 (2) Any security that a business is required to post to qualify
+16 for a partial abatement pursuant to this section.
+17 (b) May adopt such other regulations as the Nevada Tax
+18 Commission determines to be necessary to carry out the provisions
+19 of this section and NRS 360.755.
+20 14. The board of county commissioners of a county whose
+21 population is 100,000 or more may, by resolution adopted at a
+22 public meeting, identify each eligible rural community in that
+23 county. The board of county commissioners shall transmit any
+24 such resolution to the Office of Economic Development and the
+25 Office shall maintain and publish a list of all eligible rural
+26 communities so identified. The eligibility of a business located in
+27 an eligible rural community for a partial abatement of taxes
+28 pursuant to this section is not dependent upon the eligible rural
+29 community being identified by the board of county commissioners
+30 in such a resolution.
+31 15. An applicant for a partial abatement pursuant to this section
+32 who is aggrieved by a final decision of the Office of Economic
+33 Development may petition for judicial review in the manner
+34 provided in chapter 233B of NRS.
+35 [15.] 16. For the purposes of this section, an employee is a
+36 “full-time employee” if he or she is in a permanent position of
+37 employment and works an average of 30 hours per week during the
+38 applicable period set forth in subsection 2.
+39 17. As used in this section, “eligible rural community” means
+40 any geographic area, other than a city, which:
+41 (a) Is located in a county whose population is 100,000 or
+42 more;
+43 (b) Has a population of less than 30,000, as determined by the
+44 population certified by the Governor pursuant to NRS 360.285;
+45 and
+-
+*AB81*
+
+– 20 –
+1 (c) Is located not less than 50 miles from the boundary of the
+2 most populous incorporated city in that county, measured along
+3 the shortest route over public highways.
+4 Sec. 10. NRS 360.754 is hereby amended to read as follows:
+5 360.754 1. A person who intends to locate or expand a data
+6 center in this State may apply to the Office of Economic
+7 Development pursuant to this section for a partial abatement of one
+8 or more of the taxes imposed on the new or expanded data center
+9 pursuant to chapter 361 or 374 of NRS.
+10 2. The Office of Economic Development shall approve an
+11 application for a partial abatement pursuant to this section if the
+12 Office makes the following determinations:
+13 (a) The application is consistent with the State Plan for
+14 Economic Development developed by the Executive Director of the
+15 Office of Economic Development pursuant to subsection 2 of NRS
+16 231.053 and any guidelines adopted by the Executive Director of the
+17 Office to implement the State Plan for Economic Development.
+18 (b) Not later than 1 year after the date on which the application
+19 was received by the Office, the applicant has executed an agreement
+20 with the Office of Economic Development which must:
+21 (1) Comply with the requirements of NRS 360.755 [;] and
+22 section 7 of this act;
+23 (2) State the date on which the abatement becomes effective,
+24 as agreed to by the applicant and the Office of Economic
+25 Development, which must not be earlier than the date on which the
+26 Office received the application and not later than 1 year after the
+27 date on which the Office approves the application;
+28 (3) State that the data center will, after the date on which the
+29 abatement becomes effective, continue in operation in this State for
+30 a period specified by the Office of Economic Development, which
+31 must be at least [10] 5 years, and will continue to meet the eligibility
+32 requirements set forth in this subsection; [and]
+33 (4) Require the applicant, not later than 90 days after the
+34 end of each calendar year during which construction of the data
+35 center occurs, to submit to the Office of Economic Development a
+36 certified report which includes the following information, stated
+37 separately for each calendar quarter:
+38 (I) The total number of hours that all employees worked
+39 on the construction of the data center during that year; and
+40 (II) The total number of hours that employees who are
+41 Nevada residents worked on the construction of the data center
+42 during that year; and
+43 (5) Bind the successors in interest of the applicant for the
+44 specified period.
+-
+*AB81*
+
+– 21 –
+1 (c) The applicant is registered pursuant to the laws of this State
+2 or the applicant commits to obtain a valid business license and all
+3 other permits required by each county, city or town in which the
+4 data center operates.
+5 (d) If the applicant is seeking a partial abatement for a period of
+6 not more than [10] 5 years, the applicant meets the following
+7 requirements:
+8 (1) The data center or any combination of the data center
+9 and one or more colocated businesses will, by not later than the
+10 date that is 5 years after the date on which the abatement becomes
+11 effective, have or have added [10] 15 or more full-time employees
+12 who are residents of Nevada and who will be employed at the data
+13 center and will continue to employ [10] 15 or more full-time
+14 employees who are residents of Nevada at the data center until at
+15 least the date which is [10] 5 years after the date on which the
+16 abatement becomes effective. In calculating the number of full-
+17 time employees for the purposes of this subparagraph, an
+18 employee may be counted only once and only by one data center.
+19 (2) Establishing or expanding the data center will require the
+20 data center or any combination of the data center and one or more
+21 colocated businesses to make in each county in this State in which
+22 the data center is located, by not later than the date which is 5 years
+23 after the date on which the abatement becomes effective, a
+24 cumulative capital investment of at least [$25,000,000] $50,000,000
+25 in capital assets that will be used or located at the data center.
+26 (3) The average hourly wage that will be paid by the data
+27 center to its employees in this State is at least [100] 110 percent of
+28 the average statewide hourly wage as established by the
+29 Employment Security Division of the Department of Employment,
+30 Training and Rehabilitation on July 1 of each fiscal year and:
+31 (I) The data center will, by not later than the date which is
+32 2 years after the date on which the abatement becomes effective,
+33 provide a health insurance plan for all employees employed at the
+34 data center that includes an option for health insurance coverage for
+35 dependents of the employees [;] and for which the data center pays
+36 not less than 65 percent of the cost of the premiums for coverage
+37 under the health insurance plan for each employee and any
+38 dependents of an employee who are covered by the plan; and
+39 (II) The health care benefits provided to employees
+40 employed at the data center will meet the minimum requirements for
+41 health care benefits established by the Office of Economic
+42 Development by regulation pursuant to subsection 13.
+43 (4) At least 50 percent of the employees engaged in the
+44 construction of the data center are residents of Nevada, unless
+45 waived by the Executive Director of the Office of Economic
+-
+*AB81*
+
+– 22 –
+1 Development upon proof satisfactory to the Executive Director of
+2 the Office of Economic Development , in the manner required by
+3 subsection 12, that there is an insufficient number of residents of
+4 Nevada available and qualified for such employment. The
+5 percentage of employees engaged in the construction of the data
+6 center who are Nevada residents must be determined by dividing
+7 the number of hours worked by Nevada residents by the number of
+8 hours worked by all employees engaged in the construction of the
+9 data center, including the hours worked by the employees of every
+10 contractor and subcontractor engaged in the construction of the
+11 data center.
+12 (e) If the applicant is seeking a partial abatement for a period of
+13 [10] 5 years or more but not more than [20] 10 years, the applicant
+14 meets the following requirements:
+15 (1) The data center or any combination of the data center
+16 and one or more colocated businesses will, by not later than the
+17 date that is 5 years after the date on which the abatement becomes
+18 effective, have or have added [50] 60 or more full-time employees
+19 who are residents of Nevada and who will be employed at the data
+20 center and will continue to employ [50] 60 or more full-time
+21 employees who are residents of Nevada at the data center until at
+22 least the date which is [20] 10 years after the date on which the
+23 abatement becomes effective. In calculating the number of full-
+24 time employees for the purposes of this subparagraph, an
+25 employee may be counted only once and only by one data center.
+26 (2) Establishing or expanding the data center will require the
+27 data center or any combination of the data center and one or more
+28 colocated businesses to make in each county in this State in which
+29 the data center is located, by not later than the date which is 5 years
+30 after the date on which the abatement becomes effective, a
+31 cumulative capital investment of at least [$100,000,000]
+32 $200,000,000 in capital assets that will be used or located at the data
+33 center.
+34 (3) The average hourly wage that will be paid by the data
+35 center to its employees in this State is at least [100] 110 percent of
+36 the average statewide hourly wage as established by the
+37 Employment Security Division of the Department of Employment,
+38 Training and Rehabilitation on July 1 of each fiscal year and:
+39 (I) The data center will, by not later than the date which is
+40 2 years after the date on which the abatement becomes effective,
+41 provide a health insurance plan for all employees employed at the
+42 data center that includes an option for health insurance coverage for
+43 dependents of the employees [;] and for which the data center pays
+44 not less than 65 percent of the cost of the premiums for coverage
+-
+*AB81*
+
+– 23 –
+1 under the health insurance plan for each employee and any
+2 dependents of an employee who are covered by the plan; and
+3 (II) The health care benefits provided to employees
+4 employed at the data center will meet the minimum requirements for
+5 health care benefits established by the Office of Economic
+6 Development by regulation pursuant to subsection 13.
+7 (4) At least 50 percent of the employees engaged in the
+8 construction of the data center are residents of Nevada, unless
+9 waived by the Executive Director of the Office of Economic
+10 Development upon proof satisfactory to the Executive Director of
+11 the Office of Economic Development , in the manner required by
+12 subsection 12, that there is an insufficient number of residents of
+13 Nevada available and qualified for such employment. The
+14 percentage of employees engaged in the construction of the data
+15 center who are Nevada residents must be determined by dividing
+16 the number of hours worked by Nevada residents by the number of
+17 hours worked by all employees engaged in the construction of the
+18 data center, including the hours worked by the employees of every
+19 contractor and subcontractor engaged in the construction of the
+20 data center.
+21 (f) The applicant has provided in the application [an] :
+22 (1) If the application is for the expansion of a data center,
+23 the name of each colocated business of the data center and the
+24 number of employees employed by the colocated business at the
+25 data center; and
+26 (2) An estimate of the total number of new employees which
+27 the data center , and each colocated business, anticipates hiring in
+28 this State if the Office of Economic Development approves the
+29 application.
+30 (g) The applicant has provided with the application:
+31 (1) A written statement, signed by the applicant under
+32 penalty of perjury, stating that the data center will not be located,
+33 in whole or in part, on federal land; and
+34 (2) A title report or equivalent documentary evidence
+35 showing the ownership of all land on which the data center is or
+36 will be located.
+37 (h) If the applicant is seeking a partial abatement of the taxes
+38 imposed by the Local School Support Tax Law, the application has
+39 been approved by a vote of at least two-thirds of the members of the
+40 Board of Economic Development created by NRS 231.033.
+41 3. Notwithstanding the provisions of subsection 2, the Office
+42 of Economic Development:
+43 (a) Shall not consider an application for a partial abatement
+44 pursuant to this section unless the Office of Economic Development
+45 has [requested] :
+-
+*AB81*
+
+– 24 –
+1 (1) Requested a letter of acknowledgment of the request for
+2 the abatement from each affected county, school district, fire
+3 protection district, city or town [.] ; and
+4 (2) If the data center is or will be located, in whole or in
+5 part, in a county whose population is 100,000 or more, received or
+6 is deemed to have received a certificate of endorsement of the
+7 application pursuant to NRS 360.757 from that county and any
+8 incorporated city in that county in which the data center is or will
+9 be located, in whole or in part.
+10 (b) If a data center is located or expanded, in whole or in part,
+11 in a county whose population is 100,000 or more, shall not
+12 approve a partial abatement pursuant to this section which is
+13 inconsistent with any limitation or condition included in a
+14 certificate of endorsement issued pursuant to NRS 360.757.
+15 (c) Shall not approve an application for a partial abatement
+16 pursuant to this section unless the data center satisfies the
+17 requirements of paragraph (d) or (e) of subsection 2, except that
+18 the Office may waive the requirements of subparagraph (4) of
+19 paragraph (d) of subsection 2 or subparagraph (4) of paragraph
+20 (e) of subsection 2 pursuant to subsection 12.
+21 (d) Shall consider the level of health care benefits provided to
+22 employees employed at the data center, the projected economic
+23 impact of the data center and the projected tax revenue of the data
+24 center after deducting projected revenue from the abated taxes.
+25 [(c)] (e) May, if the Office of Economic Development
+26 determines that such action is necessary:
+27 (1) [Approve an application for a partial abatement pursuant
+28 to this section by a data center that does not meet the requirements
+29 set forth in paragraph (d) or (e) of subsection 2;
+30 (2)] Make the requirements set forth in paragraphs (d) and
+31 (e) of subsection 2 more stringent; or
+32 [(3)] (2) Add additional requirements that an applicant must
+33 meet to qualify for a partial abatement pursuant to this section.
+34 4. If the Office of Economic Development approves an
+35 application for a partial abatement pursuant to this section, the
+36 Office shall immediately forward a certificate of eligibility for the
+37 abatement to:
+38 (a) The Department;
+39 (b) The Nevada Tax Commission; and
+40 (c) If the partial abatement is from the property tax imposed
+41 pursuant to chapter 361 of NRS, the county treasurer of each county
+42 in which the data center is or will be located.
+43 5. If the Office of Economic Development approves an
+44 application for a partial abatement pursuant to this section, the
+45 Office may also approve a partial abatement of taxes for each
+-
+*AB81*
+
+– 25 –
+1 colocated business that enters into a contract to use or occupy, for a
+2 period of at least 2 years, all or a portion of the new or expanded
+3 data center. Each such colocated business shall obtain a state
+4 business license issued by the Secretary of State. The percentage
+5 amount of a partial abatement approved for a colocated business
+6 pursuant to this subsection must not exceed the percentage amount
+7 of the partial abatement approved for the data center. The duration
+8 of a partial abatement approved for a colocated business pursuant to
+9 this subsection must not exceed the duration of the contract or
+10 contracts entered into between the colocated business and the data
+11 center, including the duration of any contract or contracts extended
+12 or renewed by the parties. If a colocated business ceases to meet the
+13 requirements set forth in this subsection, the colocated business
+14 shall repay the amount of the abatement that was allowed in the
+15 same manner in which a data center is required by subsection 8 to
+16 repay the Department or a county treasurer. If a data center ceases to
+17 meet the requirements of subsection 2 [or] , ceases operation before
+18 the time specified in the agreement described in paragraph (b) of
+19 subsection 2 [,] or fails to submit the certification and
+20 documentation required pursuant to subsection 4 of section 7 of
+21 this act, any partial abatement approved for a colocated business
+22 ceases to be in effect, but the colocated business is not required to
+23 repay the amount of the abatement that was allowed before the date
+24 on which the abatement ceases to be in effect. A data center shall
+25 provide the Executive Director of the Office and the Department
+26 with a list of the colocated businesses that are qualified to receive a
+27 partial abatement pursuant to this subsection and shall notify the
+28 Executive Director within 30 days after any change to the list. The
+29 Executive Director shall provide the list and any updates to the list
+30 to the Department and the county treasurer of each affected county.
+31 6. An applicant for a partial abatement pursuant to this section
+32 or a data center whose partial abatement is in effect shall, upon the
+33 request of the Executive Director of the Office of Economic
+34 Development, furnish the Executive Director with copies of all
+35 records necessary to verify that the applicant meets the requirements
+36 of subsection 2.
+37 7. If an applicant for a partial abatement pursuant to this
+38 section fails to execute the agreement described in paragraph (b) of
+39 subsection 2 within 1 year after the date on which the application
+40 was received by the Office, the applicant shall not be approved for a
+41 partial abatement pursuant to this section unless the applicant
+42 submits a new application.
+43 8. If a data center whose partial abatement has been approved
+44 pursuant to this section and is in effect [ceases:] :
+-
+*AB81*
+
+– 26 –
+1 (a) [To] Ceases to meet the requirements set forth in subsection
+2 2; [or]
+3 (b) [Operation] Ceases operation before the time specified in
+4 the agreement described in paragraph (b) of subsection 2 [,] ; or
+5 (c) Fails to submit the certification and documentation
+6 required pursuant to subsection 4 of section 7 of this act.
+7  the data center shall repay to the Department or, if the partial
+8 abatement was from the property tax imposed pursuant to chapter
+9 361 of NRS, to the county treasurer, the amount of the partial
+10 abatement that was allowed pursuant to this section before the
+11 failure of the data center to comply unless the Nevada Tax
+12 Commission determines that the data center has substantially
+13 complied with the requirements of this section. Except as otherwise
+14 provided in NRS 360.232 and 360.320, the data center shall, in
+15 addition to the amount of the partial abatement required to be repaid
+16 pursuant to this subsection, pay interest on the amount due at the
+17 rate most recently established pursuant to NRS 99.040 for each
+18 month, or portion thereof, from the last day of the month following
+19 the period for which the payment would have been made had the
+20 partial abatement not been approved until the date of payment of the
+21 tax.
+22 9. A county treasurer:
+23 (a) Shall deposit any money that he or she receives pursuant to
+24 subsection 5 or 8 in one or more of the funds established by a local
+25 government of the county pursuant to NRS 354.6113 or 354.6115;
+26 and
+27 (b) May use the money deposited pursuant to paragraph (a) only
+28 for the purposes authorized by NRS 354.6113 and 354.6115.
+29 10. An applicant for a partial abatement pursuant to this section
+30 who is aggrieved by a final decision of the Office of Economic
+31 Development may petition for judicial review in the manner
+32 provided in chapter 233B of NRS.
+33 11. For an employee to be considered a resident of Nevada for
+34 the purposes of this section, a data center must maintain the
+35 following documents in the personnel file of the employee:
+36 (a) A copy of the current and valid Nevada driver’s license of
+37 the employee or a current and valid identification card for the
+38 employee issued by the Department of Motor Vehicles;
+39 (b) If the employee is a registered owner of one or more motor
+40 vehicles in Nevada, a copy of the current motor vehicle registration
+41 of at least one of those vehicles;
+42 (c) Proof that the employee is a full-time employee; and
+43 (d) Proof that the employee is covered by the health insurance
+44 plan which the data center is required to provide pursuant to
+45 sub-subparagraph (I) of subparagraph (3) of paragraph (d) of
+-
+*AB81*
+
+– 27 –
+1 subsection 2 or sub-subparagraph (I) of subparagraph (3) of
+2 paragraph (e) of subsection 2.
+3 12. For the purpose of obtaining from the Executive Director
+4 of the Office of Economic Development any waiver of the
+5 requirements set forth in subparagraph (4) of paragraph (d) of
+6 subsection 2 or subparagraph (4) of paragraph (e) of subsection 2 [,
+7 a] :
+8 (a) A data center must submit to the Executive Director of the
+9 Office of Economic Development [written documentation of the
+10 efforts to meet the requirements and documented proof that an
+11 insufficient number of Nevada residents is available and qualified
+12 for employment.] :
+13 (1) Evidence that each unfilled position necessary for the
+14 construction of the data center has been listed with the
+15 Employment Security Division of the Department of Employment,
+16 Training and Rehabilitation for not less than 30 days;
+17 (2) Documentation of the wage offered and the number of
+18 applicants for each unfilled position;
+19 (3) A statement of the craft or classification in which
+20 residents of Nevada are asserted to be unavailable and the number
+21 of employees required in that craft or classification for the
+22 construction of the data center; and
+23 (4) A description of the efforts made to recruit residents of
+24 Nevada for each unfilled position through apprenticeship
+25 programs registered with the State Apprenticeship Council and
+26 through labor organizations representing workers in that craft or
+27 classification, if any.
+28 (b) The Executive Director of the Office must:
+29 (1) At least 30 days before any public meeting conducted
+30 for the purpose of taking action on a request for a waiver, provide
+31 notice of the request and the date, time and location of the public
+32 meeting at which the Executive Director will consider the request
+33 to the governing body of the county, the board of trustees of the
+34 school district, the governing body of the city, if any, and the fire
+35 protection district, if any, in which the data center is or will be
+36 located or expanded;
+37 (2) Issue, at a public meeting, a written order containing:
+38 (I) The factual basis for the determination of the Office
+39 that an insufficient number of residents of Nevada are available
+40 and qualified;
+41 (II) The anticipated effect of the waiver on the county in
+42 which the data center will be located or expanded;
+43 (III) Each craft or classification to which the waiver
+44 applies; and
+-
+*AB81*
+
+– 28 –
+1 (IV) The amount by which the waiver reduces the
+2 percentage of the employees engaged in the construction of the
+3 data center who are required to be residents of Nevada, which
+4 must not reduce that requirement to zero; and
+5 (3) Not later than 30 days after issuing an order pursuant
+6 to subparagraph (2), transmit the order, together with the
+7 documentation submitted pursuant to paragraph (a), to the board
+8 of county commissioners of each county in which the data center
+9 will be located or expanded.
+10 (c) A waiver issued by the Executive Director of the Office
+11 pursuant to this subsection is effective for not more than one
+12 calendar quarter and may be renewed only upon a new submission
+13 of the information required by paragraph (a) and the issuance of a
+14 new order pursuant to paragraph (b).
+15 13. The Office of Economic Development:
+16 (a) Shall adopt regulations relating to the minimum level of
+17 health care benefits that a data center must provide to its employees
+18 to meet the requirement set forth in paragraph (d) or (e) of
+19 subsection 2;
+20 (b) May adopt such other regulations as the Office determines to
+21 be necessary to carry out the provisions of this section; and
+22 (c) Shall not approve any application for a partial abatement
+23 submitted pursuant to this section which is received on or after
+24 January 1, 2036.
+25 14. The Nevada Tax Commission:
+26 (a) Shall adopt regulations regarding:
+27 (1) The capital investment necessary to meet the requirement
+28 set forth in paragraph (d) or (e) of subsection 2; and
+29 (2) Any security that a data center is required to post to
+30 qualify for a partial abatement pursuant to this section.
+31 (b) May adopt such other regulations as the Nevada Tax
+32 Commission determines to be necessary to carry out the provisions
+33 of this section.
+34 15. As used in this section, unless the context otherwise
+35 requires:
+36 (a) [“Colocated business” means a person who enters into a
+37 contract with a data center that is qualified to receive an abatement
+38 pursuant to this section to use or occupy all or part of the data
+39 center.
+40 (b) “Data center” means one or more buildings located at one or
+41 more physical locations in this State which house a group of
+42 networked server computers for the purpose of centralizing the
+43 storage, management and dissemination of data and information
+44 pertaining to one or more businesses and includes any modular or
+45 preassembled components, associated telecommunications and
+-
+*AB81*
+
+– 29 –
+1 storage systems and, if the data center includes more than one
+2 building or physical location, any network or connection between
+3 such buildings or physical locations.
+4 (c)] “Average hourly wage” means the total wages paid during
+5 a calendar year by a data center to its full-time employees who are
+6 residents of Nevada, exclusive of any bonus, commission, overtime
+7 premium, equity compensation and employer contributions to any
+8 benefit plan, divided by the total hours worked by those employees
+9 during that year.
+10 (b) “Full-time employee” means a person who is in a permanent
+11 position of employment and works an average of 30 hours per week
+12 during the applicable period set forth in paragraph (d) or (e) of
+13 subsection 2.
+14 Sec. 11. NRS 360.757 is hereby amended to read as follows:
+15 360.757 1. [The] A person who intends to locate or expand
+16 a data center, in whole or in part, in a county whose population is
+17 100,000 or more and apply for a partial abatement of taxes
+18 pursuant to NRS 360.754 must, not later than the date on which
+19 the applicant submits an application for the partial abatement to
+20 the Office of Economic Development, apply for a certificate of
+21 endorsement of the application by submitting a request for such a
+22 certificate, which must include the information required by
+23 subsection 3 to be included in a notice of an application, to the
+24 board of county commissioners of that county and the governing
+25 body of any incorporated city located in that county in which the
+26 data center will be located or expanded, in whole or in part. Upon
+27 receipt of a request for a certificate of endorsement, the board of
+28 county commissioners shall notify the board of trustees of the
+29 county school district and the governing body of each fire
+30 protection district in which the data center will be located or
+31 expanded. Not later than 45 days after receipt of such a notice, the
+32 governing body of a fire protection district or board of trustees of a
+33 school district may submit written comments to the city or county
+34 regarding the request for an endorsement.
+35 2. Not later than 60 days after a request for a certificate of
+36 endorsement is submitted pursuant to subsection 1, the board of
+37 county commissioners and the governing body of any incorporated
+38 city receiving such a request shall consider the request at a public
+39 meeting and issue or decline to issue a certificate of endorsement.
+40 If the board of county commissioners or governing body of the city
+41 does not issue or decline to issue a certificate of endorsement of
+42 the application within 60 days after receipt of the request, the
+43 board of county commissioners or governing body of the
+44 incorporated city is deemed to have issued a certificate of
+-
+*AB81*
+
+– 30 –
+1 endorsement of the application. The board of county
+2 commissioners or governing body of the incorporated city:
+3 (a) Shall make written findings concerning a request for a
+4 certificate of endorsement, which must address:
+5 (1) The effect of the proposed partial abatement on the
+6 revenue of the county or city and of each local government which
+7 will provide any local government service and infrastructure to the
+8 site of the data center;
+9 (2) The anticipated demand by the data center for utilities,
+10 including electricity and water, and the impact of the data center
+11 on roads, housing, public services and utility infrastructure;
+12 (3) The capacity of the county or city and of each local
+13 government which will provide any local government service and
+14 infrastructure to the site of the data center to serve the data center;
+15 and
+16 (4) Any written comments received from the board of
+17 trustees of the school district and the governing body of a fire
+18 protection district pursuant to subsection 1.
+19 (b) May include in any certificate of endorsement issued
+20 pursuant to this subsection:
+21 (1) The types of taxes for which the board of county
+22 commissioners or governing body of the incorporated city has
+23 endorsed a partial abatement pursuant to NRS 360.754;
+24 (2) The duration of the partial abatement endorsed by the
+25 board of county commissioners or governing body of the
+26 incorporated city, which may be shorter than the duration sought
+27 by the applicant;
+28 (3) The amount of the partial abatement endorsed by the
+29 board of county commissioners or governing body of the
+30 incorporated city, which may be less than the amount sought by
+31 the applicant; and
+32 (4) Any conditions on the partial abatement which are
+33 endorsed by the board of county commissioners or governing body
+34 of the incorporated city, which may be more stringent than any
+35 conditions or requirements set forth in NRS 360.754.
+36 (c) Shall transmit to the Office of Economic Development the
+37 written findings required by paragraph (a) and:
+38 (1) The certificate of endorsement issued by the board of
+39 county commissioners or governing body of the incorporated city;
+40 or
+41 (2) Written notice that the board of county commissioners
+42 or governing body of the incorporated city is declining to issue a
+43 certificate of endorsement.
+44 3. Not later than 15 days after receiving an application
+45 pursuant to NRS 360.754 from a person who intends to locate or
+-
+*AB81*
+
+– 31 –
+1 expand a data center in this State, the Executive Director of the
+2 Office of Economic Development shall provide notice of the
+3 application to the governing body of each county, city and fire
+4 protection district in which the data center is or will be located and
+5 the governing body of any other local governmental entity that
+6 provides or will provide any local government service and
+7 infrastructure to the site of the data center, including, without
+8 limitation, any general improvement district, water district, water
+9 and sanitation district, sewer district, television maintenance
+10 district or any other district organized pursuant to chapter 318 of
+11 NRS. The notice must include:
+12 (a) The name of the applicant;
+13 (b) The location of the site at which the data center is or will
+14 be located;
+15 (c) The projected demand of the data center, upon the
+16 completion of all phases of construction described in the
+17 application, for:
+18 (1) Electricity, stated in megawatts; and
+19 (2) Water, stated in acre-feet per year or gallons per day;
+20 (d) The projected number of people who will be employed in
+21 the construction of the data center;
+22 (e) The projected number of full-time employees who will be
+23 employed at the data center upon completion of all phases of
+24 construction described in the application; and
+25 (f) A description of each local government service and all
+26 infrastructure that the applicant anticipates will be required to
+27 serve the data center.
+28 4. Not later than 15 days before the meeting at which the
+29 Office of Economic Development will take final action on the
+30 application, each governing body which is entitled to receive a
+31 notice pursuant to subsection 3 may designate a representative to
+32 engage directly with the Office concerning the application. Upon
+33 execution of a nondisclosure agreement, a representative
+34 designated pursuant to this subsection is entitled to review the
+35 application and any information submitted in support of the
+36 application.
+37 5. Except as otherwise provided in subsection 7, the Office of
+38 Economic Development shall not take any action on an application
+39 for any abatement of taxes pursuant to NRS 274.310, 274.320,
+40 274.330, 360.750, 360.753 or 360.754 or any other specific statute
+41 unless the Office:
+42 (a) Takes that action at a public meeting conducted for that
+43 purpose; and
+44 (b) At least 30 days before the meeting, provides notice of the
+45 application to:
+-
+*AB81*
+
+– 32 –
+1 (1) The governing body of the county, the board of trustees
+2 of the school district and the governing body of the city or town, if
+3 any, in which the pertinent business is or will be located;
+4 (2) The governing body of any other political subdivision
+5 that could be affected by the abatement; and
+6 (3) The general public.
+7 [2.] 6. The notice required by [this section] subsection 5 must
+8 set forth the date, time and location of the meeting at which the
+9 Office of Economic Development will consider the application.
+10 [3.] 7. The Executive Director of the Office of Economic
+11 Development may take action on an application for a partial
+12 abatement of tax submitted pursuant to NRS 360.750, without
+13 conducting a public meeting on that application, if:
+14 (a) The projected value of the partial abatement of taxes,
+15 computed for the term of the partial abatement, is less than
+16 $500,000;
+17 (b) Not later than 15 days after receiving the application, the
+18 Office provides notice of the application and the intent of the
+19 Executive Director to approve the application without conducting
+20 a public meeting to:
+21 (1) The board of county commissioners of the county, the
+22 board of trustees of the school district and the governing body of
+23 the city or town, if any, in which the business is locating or
+24 expanding; and
+25 (2) The governing body of any other local government that
+26 could be affected by the partial abatement;
+27 (c) No board or governing body that received notice pursuant
+28 to paragraph (b), within 30 days after receiving such notice,
+29 submitted to the Office an objection to the approval of the
+30 application; and
+31 (d) If the application is approved, the Executive Director
+32 reports the approval to the Board of Economic Development at the
+33 next regularly scheduled meeting of the Board.
+34 8. The Office of Economic Development shall adopt
+35 regulations [relating to the notice required by] to carry out the
+36 provisions of this section.
+37 9. As used in this section, “local government service and
+38 infrastructure” includes, without limitation:
+39 (a) Fire suppression;
+40 (b) Emergency medical services;
+41 (c) Law enforcement;
+42 (d) Emergency management, hazardous materials incident
+43 response and emergency mitigation and planning;
+44 (e) Specialized life-safety response and prevention training;
+45 (f) Solid waste management;
+-
+*AB81*
+
+– 33 –
+1 (g) Roads;
+2 (h) Stormwater management;
+3 (i) Water and sewer; and
+4 (j) Any other services or infrastructure agreed upon by the
+5 applicant and the county, city or fire protection district.
+6 Sec. 12. NRS 360.889 is hereby amended to read as follows:
+7 360.889 1. On behalf of a project, the lead participant in the
+8 project may apply to the Office of Economic Development for:
+9 (a) A certificate of eligibility for transferable tax credits which
+10 may be applied to:
+11 (1) Any tax imposed by chapters 363A and 363B of NRS;
+12 (2) The gaming license fees imposed by the provisions of
+13 NRS 463.370;
+14 (3) Any tax imposed by chapter 680B of NRS; or
+15 (4) Any combination of the fees and taxes described in
+16 subparagraphs (1), (2) and (3).
+17 (b) A partial abatement of property taxes, employer excise taxes
+18 or local sales and use taxes, or any combination of any of those
+19 taxes.
+20 2. For a project to be eligible for the transferable tax credits
+21 described in paragraph (a) of subsection 1 and the partial abatement
+22 of the taxes described in paragraph (b) of subsection 1, the lead
+23 participant in the project must, on behalf of the project:
+24 (a) Submit an application that meets the requirements of
+25 subsection 5;
+26 (b) Provide documentation satisfactory to the Office that
+27 approval of the application would promote the economic
+28 development of this State and aid the implementation of the State
+29 Plan for Economic Development developed by the Executive
+30 Director of the Office pursuant to subsection 2 of NRS 231.053;
+31 (c) Provide documentation satisfactory to the Office that the
+32 participants in the project collectively will make a total new capital
+33 investment of at least $1 billion in this State within the 10-year
+34 period immediately following approval of the application;
+35 (d) Provide documentation satisfactory to the Office that the
+36 participants in the project are engaged in a common business
+37 purpose or industry;
+38 (e) Provide documentation satisfactory to the Office that the
+39 place of business of each participant is or will be located within the
+40 geographic boundaries of the project site or sites;
+41 (f) Provide documentation satisfactory to the Office that each
+42 participant in the project is registered pursuant to the laws of this
+43 State or commits to obtaining a valid business license and all other
+44 permits required by the county, city or town in which the project
+45 operates;
+-
+*AB81*
+
+– 34 –
+1 (g) Provide documentation satisfactory to the Office of the
+2 number of employees engaged in the construction of the project;
+3 (h) Provide documentation satisfactory to the Office of the
+4 number of qualified employees employed or anticipated to be
+5 employed at the project by the participants;
+6 (i) Provide documentation satisfactory to the Office that each
+7 employer engaged in the construction of the project provides a plan
+8 of health insurance and that each employee engaged in the
+9 construction of the project is offered coverage under the plan of
+10 health insurance provided by his or her employer;
+11 (j) Provide documentation satisfactory to the Office that each
+12 participant in the project provides a plan of health insurance and that
+13 each employee employed at the project by each participant is
+14 offered coverage under the plan of health insurance provided by his
+15 or her employer;
+16 (k) Provide documentation satisfactory to the Office that at least
+17 50 percent of the employees engaged in construction of the project
+18 and 50 percent of the employees employed at the project are
+19 residents of Nevada, unless waived by the Executive Director of the
+20 Office upon proof satisfactory to the Executive Director of the
+21 Office that there is an insufficient number of Nevada residents
+22 available and qualified for such employment;
+23 (l) Agree to provide the Office with a full compliance audit of
+24 the participants in the project at the end of each fiscal year which:
+25 (1) Shows the amount of money invested in this State by
+26 each participant in the project;
+27 (2) Shows the number of employees engaged in the
+28 construction of the project and the number of those employees who
+29 are residents of Nevada;
+30 (3) Shows the number of employees employed at the project
+31 by each participant and the number of those employees who are
+32 residents of Nevada; and
+33 (4) Is certified by an independent certified public accountant
+34 in this State who is approved by the Office;
+35 (m) Pay the cost of the audit required by paragraph (l);
+36 (n) Enter into an agreement with the governing body of the city
+37 or county in which the qualified project is located that:
+38 (1) Requires the lead participant to pay the cost of any
+39 engineering or design work necessary to determine the cost of
+40 infrastructure improvements required to be made by the governing
+41 body pursuant to an economic development financing proposal
+42 approved pursuant to NRS 360.990; and
+43 (2) Requires the lead participant to seek reimbursement for
+44 any costs paid by the lead participant pursuant to subparagraph (1)
+45 from the proceeds of bonds issued pursuant to NRS 360.991;
+-
+*AB81*
+
+– 35 –
+1 (o) If the qualified project is or will be located in an economic
+2 diversification district created pursuant to NRS 271B.070 and the
+3 governing body of the county, city or fire protection district in
+4 which the project is located so requires, enter into an agreement
+5 with the governing body that requires the lead participant to make
+6 payments:
+7 (1) In a specified amount or according to an agreed upon
+8 formula; and
+9 (2) Which do not exceed the lesser of:
+10 (I) In total for all such agreements, 10 percent of the
+11 amount of the partial abatement of property taxes and local sales and
+12 use taxes approved for the project; or
+13 (II) The amount necessary to defray, in whole or in part,
+14 the cost of local government services and infrastructure necessary to
+15 serve the qualified project during the term of the use of any money
+16 pledged pursuant to NRS 271B.070; and
+17 (p) Meet any other requirements prescribed by the Office.
+18 3. In addition to meeting the requirements set forth in
+19 subsection 2, for a project located on more than one site in this State
+20 to be eligible for the partial abatement of the taxes described in
+21 paragraph (b) of subsection 1, the lead participant must, on behalf of
+22 the project, submit an application that meets the requirements of
+23 subsection 5 on or before June 30, 2019, and provide documentation
+24 satisfactory to the Office that:
+25 (a) The initial project will have a total of 500 or more full-time
+26 employees employed at the site of the initial project and the average
+27 hourly wage that will be paid to employees of the initial project in
+28 this State is at least 120 percent of the average statewide hourly
+29 wage as established by the Employment Security Division of the
+30 Department of Employment, Training and Rehabilitation on July 1
+31 of each fiscal year;
+32 (b) Each participant in the project must be a subsidiary or
+33 affiliate of the lead participant; and
+34 (c) Each participant offers primary jobs and:
+35 (1) Except as otherwise provided in subparagraph (2),
+36 satisfies the requirements of paragraph [(f) or] (g) or (h) of
+37 subsection 2 of NRS 360.750, regardless of whether the business is
+38 a new business or an existing business; and
+39 (2) If a participant owns, operates, manufactures, services,
+40 maintains, tests, repairs, overhauls or assembles an aircraft or any
+41 component of an aircraft, that the participant satisfies the applicable
+42 requirements of paragraph (f) or (g) of subsection 2 of
+43 NRS 360.753.
+44  If any participant is a data center, [as defined in NRS 360.754,]
+45 any capital investment by that participant must not be counted in
+-
+*AB81*
+
+– 36 –
+1 determining whether the participants in the project collectively will
+2 make a total new capital investment of at least $1 billion in this
+3 State within the 10-year period immediately following approval of
+4 the application, as required by paragraph (c) of subsection 2.
+5 4. In addition to meeting the requirements set forth in
+6 subsection 2, a project is eligible for the transferable tax credits
+7 described in paragraph (a) of subsection 1 only if the Interim
+8 Finance Committee approves a written request for the issuance of
+9 the transferable tax credits. Such a request may only be submitted
+10 by the Office and only after the Office has approved the application
+11 submitted for the project pursuant to subsection 2. The Interim
+12 Finance Committee may approve a request submitted pursuant to
+13 this subsection only if the Interim Finance Committee determines
+14 that approval of the request:
+15 (a) Will not impede the ability of the Legislature to carry out its
+16 duty to provide for an annual tax sufficient to defray the estimated
+17 expenses of the State for each fiscal year as set forth in Article 9,
+18 Section 2 of the Nevada Constitution; and
+19 (b) Will promote the economic development of this State and
+20 aid the implementation of the State Plan for Economic Development
+21 developed by the Executive Director of the Office pursuant to
+22 subsection 2 of NRS 231.053.
+23 5. An application submitted pursuant to subsection 2 must
+24 include:
+25 (a) A detailed description of the project, including a description
+26 of the common purpose or business endeavor in which the
+27 participants in the project are engaged;
+28 (b) A detailed description of the location of the project,
+29 including a precise description of the geographic boundaries of the
+30 project site or sites;
+31 (c) The name and business address of each participant in the
+32 project, which must be an address in this State;
+33 (d) A detailed description of the plan by which the participants
+34 in the project intend to comply with the requirement that the
+35 participants collectively make a total new capital investment of at
+36 least $1 billion in this State in the 10-year period immediately
+37 following approval of the application;
+38 (e) If the application includes one or more partial abatements, an
+39 agreement executed by the Office with the lead participant in the
+40 project not later than 1 year after the date on which the application
+41 was received by the Office which:
+42 (1) Complies with the requirements of NRS 360.755;
+43 (2) States the date on which any partial abatement of
+44 property taxes becomes effective, as agreed to by the applicant and
+45 the Office, which must not be earlier than July 1 of the fiscal year in
+-
+*AB81*
+
+– 37 –
+1 which the agreement is executed by the Office and not later than 1
+2 year after the date on which the Office approves the application;
+3 (3) States that the project will, after the date on which a
+4 certificate of eligibility for the partial abatement is approved
+5 pursuant to NRS 360.893, continue in operation in this State for a
+6 period specified by the Office; and
+7 (4) Binds successors in interest of the lead participant for the
+8 specified period;
+9 (f) A copy of each agreement, if any, required by paragraph (o)
+10 of subsection 2; [and]
+11 (g) If the project does not include a data center, a written
+12 statement, signed by the lead participant under penalty of perjury,
+13 stating that the project does not include a data center;
+14 (h) If the project includes a data center:
+15 (1) A written statement, signed by the lead participant
+16 under penalty of perjury, stating that the data center will not be
+17 located, in whole or in part, on federal land; and
+18 (2) A title report or equivalent documentary evidence
+19 showing the ownership of all land on which the data center is or
+20 will be located; and
+21 (i) Any other information required by the Office.
+22 6. For an employee to be considered a resident of Nevada for
+23 the purposes of this section, each participant in the project must
+24 maintain the following documents in the personnel file of the
+25 employee:
+26 (a) A copy of the:
+27 (1) Current and valid Nevada driver’s license of the
+28 employee originally issued by the Department of Motor Vehicles
+29 more than 60 days before the hiring of the employee or a current and
+30 valid identification card for the employee originally issued by the
+31 Department of Motor Vehicles more than 60 days before the hiring
+32 of the employee; or
+33 (2) If the employee is a veteran of the Armed Forces of the
+34 United States, a current and valid Nevada driver’s license of the
+35 employee or a current and valid identification card for the employee
+36 issued by the Department of Motor Vehicles;
+37 (b) If the employee is a registered owner of one or more motor
+38 vehicles in Nevada, a copy of the current motor vehicle registration
+39 of at least one of those vehicles;
+40 (c) Proof that the employee is employed full-time and scheduled
+41 to work for an average minimum of 30 hours per week; and
+42 (d) Proof that the employee is offered coverage under a plan of
+43 health insurance provided by his or her employer.
+44 7. For the purpose of obtaining from the Executive Director of
+45 the Office any waiver of the requirement set forth in paragraph (k)
+-
+*AB81*
+
+– 38 –
+1 of subsection 2, the lead participant in the project must submit to the
+2 Executive Director of the Office written documentation of the
+3 efforts to meet the requirement and documented proof that an
+4 insufficient number of Nevada residents is available and qualified
+5 for employment.
+6 8. The Executive Director of the Office shall make available to
+7 the public and post on the Internet website of the Office:
+8 (a) Any request for a waiver of the requirements set forth in
+9 paragraph (k) of subsection 2; and
+10 (b) Any approval of such a request for a waiver that is granted
+11 by the Executive Director of the Office.
+12 9. The Executive Director of the Office shall post a request for
+13 a waiver of the requirements set forth in paragraph (k) of subsection
+14 2 on the Internet website of the Office within 3 days after receiving
+15 the request and shall keep the request posted on the Internet website
+16 for not less than 5 days. The Executive Director of the Office shall
+17 ensure that the Internet website allows members of the public to post
+18 comments regarding the request.
+19 10. The Executive Director of the Office shall consider any
+20 comments posted on the Internet website concerning any request for
+21 a waiver of the requirements set forth in paragraph (k) of subsection
+22 2 before making a decision regarding whether to approve the
+23 request. If the Executive Director of the Office approves the request
+24 for a waiver, the Executive Director of the Office must post the
+25 approval on the Internet website of the Office within 3 days and
+26 ensure that the Internet website allows members of the public to post
+27 comments regarding the approval.
+28 11. If an applicant for one or more partial abatements pursuant
+29 to this section fails to execute the agreement described in paragraph
+30 (e) of subsection 5 within 1 year after the date on which the
+31 application was received by the Office, the applicant shall not be
+32 approved for a partial abatement pursuant to this section unless the
+33 applicant submits a new application.
+34 12. The records, files and communications exchanged between
+35 the lead participant in a project and a county, city or fire protection
+36 district for the purpose of negotiating and entering into an
+37 agreement required pursuant to paragraph (o) of subsection 2 are
+38 confidential, not a public record and must not be disclosed to any
+39 person who is not an officer or employee of the county, city or fire
+40 protection district, unless the lead participant consents to the
+41 disclosure. Notwithstanding the provisions of this subsection, a
+42 meeting of the governing body of a city, county or fire protection
+43 district to approve an agreement required pursuant to paragraph (o)
+44 of subsection 2 must be conducted in accordance with the provisions
+45 of chapter 241 of NRS.
+-
+*AB81*
+
+– 39 –
+1 13. The incorporated city in which a project is located, or the
+2 county in which a project is located if the project is not located in an
+3 incorporated city, shall serve as the lead negotiator for the purpose
+4 of negotiating and entering into any agreement required pursuant to
+5 paragraph (o) of subsection 2. The governing body of a county, city
+6 or fire protection district which requires an agreement pursuant to
+7 paragraph (o) of subsection 2 but which is not the lead negotiator
+8 pursuant to this subsection may enter into an interlocal agreement
+9 with the lead negotiator concerning the representation of the county,
+10 city or fire protection district, as applicable, by the lead negotiator.
+11 An interlocal agreement entered into pursuant to this subsection
+12 must not require a county, city or fire protection district to
+13 compensate the lead negotiator or otherwise impose any monetary
+14 obligation on the parties to the interlocal agreement.
+15 14. As used in this section, “local government services and
+16 infrastructure” includes, without limitation:
+17 (a) Fire suppression;
+18 (b) Emergency medical services;
+19 (c) Law enforcement;
+20 (d) Emergency management, hazardous materials incident
+21 response and emergency mitigation and planning;
+22 (e) Specialized life-safety response and prevention training;
+23 (f) Solid waste management;
+24 (g) Roads;
+25 (h) Stormwater management;
+26 (i) Water and sewer; and
+27 (j) Any other services or infrastructure agreed upon by the lead
+28 participant of a project and the county, city or fire protection district.
+29 Sec. 13. NRS 360.945 is hereby amended to read as follows:
+30 360.945 1. On behalf of a project, the lead participant in the
+31 project may apply to the Office of Economic Development for:
+32 (a) A certificate of eligibility for transferable tax credits which
+33 may be applied to:
+34 (1) Any tax imposed by chapters 363A and 363B of NRS;
+35 (2) The gaming license fees imposed by the provisions of
+36 NRS 463.370;
+37 (3) Any tax imposed by chapter 680B of NRS; or
+38 (4) Any combination of the fees and taxes described in
+39 subparagraphs (1), (2) and (3).
+40 (b) An abatement of property taxes, employer excise taxes or
+41 local sales and use taxes, or any combination of any of those taxes.
+42 2. For a project to be eligible for the transferable tax credits
+43 described in paragraph (a) of subsection 1 and abatement of the
+44 taxes described in paragraph (b) of subsection 1, the lead participant
+45 in the project must, on behalf of the project:
+-
+*AB81*
+
+– 40 –
+1 (a) Submit an application that meets the requirements of
+2 subsection 3;
+3 (b) Provide documentation satisfactory to the Office that
+4 approval of the application would promote the economic
+5 development of this State and aid the implementation of the State
+6 Plan for Economic Development developed by the Executive
+7 Director of the Office pursuant to subsection 2 of NRS 231.053;
+8 (c) Provide documentation satisfactory to the Office that the
+9 participants in the project collectively will make a total new capital
+10 investment of at least $3.5 billion in this State within the 10-year
+11 period immediately following approval of the application;
+12 (d) Provide documentation satisfactory to the Office that the
+13 participants in the project are engaged in a common business
+14 purpose or industry;
+15 (e) Provide documentation satisfactory to the Office that the
+16 place of business of each participant is or will be located within the
+17 geographic boundaries of the project site;
+18 (f) Provide documentation satisfactory to the Office that each
+19 participant in the project is registered pursuant to the laws of this
+20 State or commits to obtaining a valid business license and all other
+21 permits required by the county, city or town in which the project
+22 operates;
+23 (g) Provide documentation satisfactory to the Office of the
+24 number of employees engaged in the construction of the project;
+25 (h) Provide documentation satisfactory to the Office of the
+26 number of qualified employees employed or anticipated to be
+27 employed at the project by the participants;
+28 (i) Provide documentation satisfactory to the Office that each
+29 employer engaged in the construction of the project provides a plan
+30 of health insurance and that each employee engaged in the
+31 construction of the project is offered coverage under the plan of
+32 health insurance provided by his or her employer;
+33 (j) Provide documentation satisfactory to the Office that each
+34 participant in the project provides a plan of health insurance and that
+35 each employee employed at the project by each participant is
+36 offered coverage under the plan of health insurance provided by his
+37 or her employer;
+38 (k) Provide documentation satisfactory to the Office that at least
+39 50 percent of the employees engaged in construction of the project
+40 and 50 percent of the employees employed at the project are
+41 residents of Nevada, unless waived by the Executive Director of the
+42 Office upon proof satisfactory to the Executive Director of the
+43 Office that there is an insufficient number of Nevada residents
+44 available and qualified for such employment;
+-
+*AB81*
+
+– 41 –
+1 (l) Agree to provide the Office with a full compliance audit of
+2 the participants in the project at the end of each fiscal year which:
+3 (1) Shows the amount of money invested in this State by
+4 each participant in the project;
+5 (2) Shows the number of employees engaged in the
+6 construction of the project and the number of those employees who
+7 are residents of Nevada;
+8 (3) Shows the number of employees employed at the project
+9 by each participant and the number of those employees who are
+10 residents of Nevada; and
+11 (4) Is certified by an independent certified public accountant
+12 in this State who is approved by the Office;
+13 (m) Pay the cost of the audit required by paragraph (l);
+14 (n) Enter into an agreement with the governing body of the city
+15 or county in which the qualified project is located that:
+16 (1) Requires the lead participant to pay the cost of any
+17 engineering or design work necessary to determine the cost of
+18 infrastructure improvements required to be made by the governing
+19 body pursuant to an economic development financing proposal
+20 approved pursuant to NRS 360.990; and
+21 (2) Requires the lead participant to seek reimbursement for
+22 any costs paid by the lead participant pursuant to subparagraph (1)
+23 from the proceeds of bonds of the State of Nevada issued pursuant
+24 to NRS 360.991;
+25 (o) If the qualified project is or will be located in an economic
+26 diversification district created pursuant to NRS 271B.070 and the
+27 governing body of the county, city or fire protection district in
+28 which the project is located so requires, enter into an agreement
+29 with the governing body that requires the lead participant to make
+30 payments:
+31 (1) In a specified amount or according to an agreed upon
+32 formula; and
+33 (2) Which do not exceed the lesser of:
+34 (I) In total for all such agreements, 10 percent of the
+35 amount of the partial abatement of property taxes and local sales and
+36 use taxes approved for the project; or
+37 (II) The amount necessary to defray, in whole or in part,
+38 the cost of local government services and infrastructure necessary to
+39 serve the qualified project during the term of the use of any money
+40 pledged pursuant to NRS 271B.070; and
+41 (p) Meet any other requirements prescribed by the Office.
+42 3. An application submitted pursuant to subsection 2 must
+43 include:
+-
+*AB81*
+
+– 42 –
+1 (a) A detailed description of the project, including a description
+2 of the common purpose or business endeavor in which the
+3 participants in the project are engaged;
+4 (b) A detailed description of the location of the project,
+5 including a precise description of the geographic boundaries of the
+6 project site;
+7 (c) The name and business address of each participant in the
+8 project, which must be an address in this State;
+9 (d) A detailed description of the plan by which the participants
+10 in the project intend to comply with the requirement that the
+11 participants collectively make a total new capital investment of at
+12 least $3.5 billion in this State in the 10-year period immediately
+13 following approval of the application;
+14 (e) If the application includes one or more abatements, an
+15 agreement executed by the Office with the lead participant in the
+16 project not later than 1 year after the date on which the application
+17 was received by the Office which:
+18 (1) Complies with the requirements of NRS 360.755;
+19 (2) States the date on which any abatement of property taxes
+20 becomes effective, as agreed to by the applicant and the Office,
+21 which must not be earlier than July 1 of the fiscal year in which the
+22 agreement is executed by the Office and not later than 1 year after
+23 the date on which the Office approves the application;
+24 (3) States that the project will, after the date on which a
+25 certificate of eligibility for the abatement is approved pursuant to
+26 NRS 360.965, continue in operation in this State for a period
+27 specified by the Office; and
+28 (4) Binds successors in interest of the lead participant for the
+29 specified period;
+30 (f) A copy of each agreement, if any, required pursuant to
+31 paragraph (o) of subsection 2; [and]
+32 (g) If the project does not include a data center, a written
+33 statement, signed by the lead participant under penalty of perjury,
+34 stating that the project does not include a data center;
+35 (h) If the project includes a data center:
+36 (1) A written statement, signed by the lead participant
+37 under penalty of perjury, stating that the data center will not be
+38 located, in whole or in part, on federal land; and
+39 (2) A title report or equivalent documentary evidence
+40 showing the ownership of all land on which the data center is or
+41 will be located; and
+42 (i) Any other information required by the Office.
+43 4. For an employee to be considered a resident of Nevada for
+44 the purposes of this section, each participant in the project must
+-
+*AB81*
+
+– 43 –
+1 maintain the following documents in the personnel file of the
+2 employee:
+3 (a) A copy of the current and valid Nevada driver’s license of
+4 the employee or a current and valid identification card for the
+5 employee issued by the Department of Motor Vehicles;
+6 (b) If the employee is a registered owner of one or more motor
+7 vehicles in Nevada, a copy of the current motor vehicle registration
+8 of at least one of those vehicles;
+9 (c) Proof that the employee is employed full-time and scheduled
+10 to work for an average minimum of 30 hours per week; and
+11 (d) Proof that the employee is offered coverage under a plan of
+12 health insurance provided by his or her employer.
+13 5. For the purpose of obtaining from the Executive Director of
+14 the Office any waiver of the requirement set forth in paragraph (k)
+15 of subsection 2, the lead participant in the project must submit to the
+16 Executive Director of the Office written documentation of the
+17 efforts to meet the requirement and documented proof that an
+18 insufficient number of Nevada residents is available and qualified
+19 for employment.
+20 6. The Executive Director of the Office shall make available to
+21 the public and post on the Internet website for the Office:
+22 (a) Any request for a waiver of the requirements set forth in
+23 paragraph (k) of subsection 2; and
+24 (b) Any approval of such a request for a waiver that is granted
+25 by the Executive Director of the Office.
+26 7. The Executive Director of the Office shall post a request for
+27 a waiver of the requirements set forth in paragraph (k) of subsection
+28 2 on the Internet website of the Office within 3 days after receiving
+29 the request and shall keep the request posted on the Internet website
+30 for not less than 5 days. The Executive Director of the Office shall
+31 ensure that the Internet website allows members of the public to post
+32 comments regarding the request.
+33 8. The Executive Director of the Office shall consider any
+34 comments posted on the Internet website concerning any request for
+35 a waiver of the requirements set forth in paragraph (k) of subsection
+36 2 before making a decision regarding whether to approve the
+37 request. If the Executive Director of the Office approves the request
+38 for a waiver, the Executive Director of the Office must post the
+39 approval on the Internet website of the Office within 3 days and
+40 ensure that the Internet website allows members of the public to post
+41 comments regarding the approval.
+42 9. If an applicant for one or more abatements pursuant to this
+43 section fails to execute the agreement described in paragraph (e) of
+44 subsection 3 within 1 year after the date on which the application
+45 was received by the Office, the applicant shall not be approved for
+-
+*AB81*
+
+– 44 –
+1 an abatement pursuant to this section unless the applicant submits a
+2 new application.
+3 10. The records, files and communications exchanged between
+4 the lead participant in a project and a county, city or fire protection
+5 district for the purpose of negotiating and entering into an
+6 agreement required pursuant to paragraph (o) of subsection 2 are
+7 confidential, not a public record and must not be disclosed to any
+8 person who is not a party to the negotiations, unless the lead
+9 participant consents to the disclosure. Notwithstanding the
+10 provisions of this subsection, a meeting of the governing body of a
+11 city, county or fire protection district to approve an agreement
+12 required pursuant to paragraph (o) of subsection 2 must be
+13 conducted in accordance with the provisions of chapter 241 of NRS.
+14 11. The incorporated city in which a project is located, or the
+15 county in which a project is located if the project is not located in an
+16 incorporated city, shall serve as the lead negotiator for the purpose
+17 of negotiating and entering into any agreement required pursuant to
+18 paragraph (o) of subsection 2. The governing body of a county, city
+19 or fire protection district which requires an agreement pursuant to
+20 paragraph (o) of subsection 2 but which is not the lead negotiator
+21 pursuant to this subsection may enter into an interlocal agreement
+22 with the lead negotiator concerning the representation of the county,
+23 city or fire protection district, as applicable, by the lead negotiator.
+24 An interlocal agreement entered into pursuant to this subsection
+25 must not require a county, city or fire protection district to
+26 compensate the lead negotiator or otherwise impose any monetary
+27 obligation on the parties to the interlocal agreement.
+28 12. As used in this section, “local government services and
+29 infrastructure” includes, without limitation:
+30 (a) Fire suppression;
+31 (b) Emergency medical services;
+32 (c) Law enforcement;
+33 (d) Emergency management, hazardous materials incident
+34 response and emergency mitigation and planning;
+35 (e) Specialized life-safety response and prevention training;
+36 (f) Solid waste management;
+37 (g) Roads;
+38 (h) Stormwater management;
+39 (i) Water and sewer; and
+40 (j) Any other services or infrastructure agreed upon by the lead
+41 participant of a project and the county, city or fire protection district.
+42 Sec. 14. NRS 361.0683 is hereby amended to read as follows:
+43 361.0683 1. A person who intends to locate or expand a data
+44 center in this State may, pursuant to NRS 360.754, apply to the
+45 Office of Economic Development for a partial abatement from the
+-
+*AB81*
+
+– 45 –
+1 taxes imposed by this chapter on personal property located at the
+2 data center.
+3 2. If a partial abatement from the taxes imposed by this chapter
+4 on personal property located at the data center is approved by the
+5 Office of Economic Development pursuant to NRS 360.754:
+6 (a) The partial abatement must:
+7 (1) For an applicant seeking an abatement pursuant to
+8 paragraph (d) of subsection 2 of NRS 360.754:
+9 (I) Be for a duration of at least 1 year but not more than
+10 [10] 5 years; and
+11 (II) Not exceed 75 percent of the taxes payable by the
+12 data center each year pursuant to this chapter on personal property
+13 located at the data center;
+14 (2) For an applicant seeking an abatement pursuant to
+15 paragraph (e) of subsection 2 of NRS 360.754:
+16 (I) Be for a duration of at least [10] 5 years but not more
+17 than [20] 10 years; and
+18 (II) Subject to any limitation on the abatement set forth in
+19 NRS 360.750, not exceed 75 percent of the taxes payable by the
+20 data center each year pursuant to this chapter on personal property
+21 located at the data center; and
+22 (3) Be administered and carried out in the manner set forth in
+23 NRS 360.754.
+24 (b) The Executive Director of the Office of Economic
+25 Development shall notify the county assessor of each county in
+26 which the data center is located of the approval of the partial
+27 abatement, including, without limitation, the duration and
+28 percentage of the partial abatement that the Office granted and the
+29 applicability of the partial abatement to any colocated business. The
+30 Executive Director shall, on or before April 15 of each year, advise
+31 the county assessor of each county in which a data center qualifies
+32 for a partial abatement during the current fiscal year as to whether
+33 the data center or any colocated business is still eligible for the
+34 partial abatement in the next succeeding fiscal year.
+35 3. As used in this section:
+36 (a) “Colocated business” has the meaning ascribed to it in [NRS
+37 360.754.] section 3 of this act.
+38 (b) “Data center” has the meaning ascribed to it in [NRS
+39 360.754.] section 4 of this act.
+40 Sec. 15. NRS 361.0687 is hereby amended to read as follows:
+41 361.0687 1. A person who intends to locate or expand a
+42 business in this State may, pursuant to NRS 360.750, apply to the
+43 Office of Economic Development for a partial abatement from the
+44 taxes imposed by this chapter.
+-
+*AB81*
+
+– 46 –
+1 2. For a business to qualify pursuant to NRS 360.750 for a
+2 partial abatement from the taxes imposed by this chapter, the Office
+3 of Economic Development must determine that, in addition to
+4 meeting the other requirements set forth in subsection 2 of that
+5 section:
+6 (a) Except as otherwise provided in paragraph (b), if the
+7 business is a new business in a county whose population is 100,000
+8 or more or a city whose population is 60,000 or more, the business
+9 will, not later than the date which is 2 years after the date on which
+10 the abatement becomes effective, make a capital investment in the
+11 county or city of:
+12 (1) At least $5,000,000 if the business is an industrial or
+13 manufacturing business; or
+14 (2) At least $1,000,000 if the business is not an industrial or
+15 manufacturing business,
+16  in capital assets that will be retained at the location of the
+17 business in that county or city until at least the date which is 5 years
+18 after the date on which the abatement becomes effective.
+19 (b) If the business is a new business in a county whose
+20 population is less than 100,000, in an area of a county whose
+21 population is 100,000 or more that is located within the geographic
+22 boundaries of an area that is designated as rural by the United States
+23 Department of Agriculture and at least 20 miles outside of the
+24 geographic boundaries of an area designated as urban by the United
+25 States Department of Agriculture, [or] in a city whose population is
+26 less than 60,000 [,] or in an eligible rural community as defined in
+27 NRS 360.750, the business will, not later than the date which is 2
+28 years after the date on which the abatement becomes effective, make
+29 a capital investment in the county or city of:
+30 (1) At least $1,000,000 if the business is an industrial or
+31 manufacturing business; or
+32 (2) At least $250,000 if the business is not an industrial or
+33 manufacturing business,
+34  in capital assets that will be retained at the location of the
+35 business in that county or city until at least the date which is 5 years
+36 after the date on which the abatement becomes effective.
+37 3. Except as otherwise provided in NRS 701A.210, if a partial
+38 abatement from the taxes imposed by this chapter is approved by the
+39 Office of Economic Development pursuant to NRS 360.750:
+40 (a) The partial abatement must:
+41 (1) Be for a duration of at least 1 year but not more than 10
+42 years;
+43 (2) Subject to any limitation on the abatement set forth in
+44 NRS 360.750 [, not] :
+-
+*AB81*
+
+– 47 –
+1 (I) For a business that qualifies for the partial
+2 abatement pursuant to paragraph (c) of subsection 4 of NRS
+3 360.750, not exceed 25 percent of the taxes on the personal
+4 property payable by a business each year pursuant to this chapter;
+5 or
+6 (II) For any other business, not exceed 50 percent of the
+7 taxes on personal property payable by a business each year pursuant
+8 to this chapter; and
+9 (3) Be administered and carried out in the manner set forth in
+10 NRS 360.750.
+11 (b) The Executive Director of the Office of Economic
+12 Development shall notify the county assessor of the county in which
+13 the business is or will be located of the approval of the partial
+14 abatement, including, without limitation, the duration and
+15 percentage of the partial abatement that the Office granted. The
+16 Executive Director shall, on or before April 15 of each year, advise
+17 the county assessor of each county in which a business qualifies for
+18 a partial abatement during the current fiscal year as to whether the
+19 business is still eligible for the partial abatement in the next
+20 succeeding fiscal year.
+21 Sec. 16. NRS 363B.120 is hereby amended to read as follows:
+22 363B.120 1. Except as otherwise provided in NRS 360.750,
+23 an employer that qualifies pursuant to the provisions of NRS
+24 360.750 [is] :
+25 (a) For an employer who qualifies pursuant to the provisions
+26 of paragraph (c) of subsection 4 of NRS 360.750, is entitled to an
+27 exemption of 25 percent of the amount of tax otherwise due
+28 pursuant to NRS 363B.110.
+29 (b) For any other employer, is entitled to an exemption of 50
+30 percent of the amount of tax otherwise due pursuant to NRS
+31 363B.110 during the first 4 years of its operation.
+32 2. If a partial abatement from the taxes otherwise due pursuant
+33 to NRS 363B.110 is approved by the Office of Economic
+34 Development pursuant to NRS 360.750, the partial abatement must
+35 be administered and carried out in the manner set forth in
+36 NRS 360.750.
+37 Sec. 17. NRS 374.356 is hereby amended to read as follows:
+38 374.356 1. A person who intends to locate or expand a data
+39 center in this State may, pursuant to NRS 360.754, apply to the
+40 Office of Economic Development for a partial abatement from the
+41 taxes imposed by this chapter on the gross receipts from the sale,
+42 and the storage, use or other consumption, of eligible machinery or
+43 equipment for use at a data center which has been approved for a
+44 partial abatement pursuant to NRS 360.754.
+45 2. If an application for a partial abatement is approved:
+-
+*AB81*
+
+– 48 –
+1 (a) For an applicant seeking an abatement pursuant to paragraph
+2 (d) of subsection 2 of NRS 360.754, the data center and any
+3 colocated business or qualified contractor is eligible for an
+4 abatement from the tax imposed by this chapter for a period of not
+5 more than [10] 5 years.
+6 (b) For an applicant seeking an abatement pursuant to paragraph
+7 (e) of subsection 2 of NRS 360.754, the data center and any
+8 colocated business or qualified contractor is eligible for an
+9 abatement from the tax imposed by this chapter for a period of not
+10 more than [20] 10 years.
+11 (c) The abatement must be administered and carried out in the
+12 manner set forth in NRS 360.754.
+13 3. A qualified contractor is eligible to claim the partial
+14 abatement pursuant to NRS 360.754 only with respect to eligible
+15 machinery or equipment purchased, stored, used or otherwise
+16 consumed for incorporation into, installation at or use at the data
+17 center for which the partial abatement was approved. Before a
+18 qualified contractor may claim the abatement pursuant to this
+19 section:
+20 (a) The data center must provide to the Department a list of all
+21 contractors of the data center or any colocated business to whom
+22 the abatement will apply.
+23 (b) The qualified contractor must register with the Department
+24 and identify the data center, the partial abatement and the
+25 contract pursuant to which the eligible machinery or equipment
+26 will be purchased, stored, used or otherwise consumed.
+27 4. Each colocated business and each qualified contractor
+28 shall:
+29 (a) Agree to the conducting of audits of the colocated business
+30 or qualified contractor in the same manner as required for the
+31 data center pursuant to NRS 360.755 and section 7 of this act to
+32 determine whether the colocated business or qualified contractor
+33 is in full compliance with the requirements for the partial
+34 abatement; and
+35 (b) If the colocated business or qualified contractor ceases to
+36 meet the requirements for the partial abatement, repay the amount
+37 of the abatement that was allowed in the same manner in which a
+38 data center is required by subsection 8 of NRS 360.754 to repay
+39 the Department or a county treasurer.
+40 5. As used in this section:
+41 (a) “Colocated business” has the meaning ascribed to it in [NRS
+42 360.754.] section 3 of this act.
+43 (b) “Data center” has the meaning ascribed to it in [NRS
+44 360.754.] section 4 of this act.
+-
+*AB81*
+
+– 49 –
+1 (c) “Eligible machinery or equipment” means machinery or
+2 equipment necessary to and specifically related to the business of
+3 the data center or colocated business. The term does not include
+4 vehicles, buildings or the structural components of buildings.
+5 (d) “Qualified contractor” means a contractor, subcontractor
+6 or other person who purchases, stores, uses or otherwise
+7 consumes eligible machinery or equipment pursuant to a contract
+8 with a data center for which a partial abatement has been
+9 approved pursuant to NRS 360.754, or with a colocated business
+10 at such a data center.
+11 Sec. 18. NRS 231.0685 is hereby amended to read as follows:
+12 231.0685 The Office shall, on or before January 15 of each
+13 odd-numbered year, prepare and submit to the Director of the
+14 Legislative Counsel Bureau for transmission to the Legislature a
+15 report concerning the abatements from taxation [that the Office
+16 approved] pursuant to NRS 274.310, 274.320, 274.330, 360.750,
+17 360.753 or 360.754. The report must set forth [, for] :
+18 1. For each abatement from taxation that the Office approved
+19 during the fiscal years which are 3 fiscal years and 6 fiscal years
+20 immediately preceding the submission of the report:
+21 [1.] (a) The dollar amount of the abatement;
+22 [2.] (b) The location of the business for which the abatement
+23 was approved;
+24 [3.] (c) The value of infrastructure included as an incentive for
+25 the business;
+26 [4.] (d) If applicable, the number of employees that the business
+27 for which the abatement was approved employs or will employ;
+28 [5.] (e) Whether the business for which the abatement was
+29 approved is a new business or an existing business [;] and, if
+30 applicable, whether an existing business previously received an
+31 abatement for expanding in this State;
+32 [6.] (f) The economic sector in which the business operates, the
+33 number of primary jobs related to the business, the average wage
+34 paid to employees of the business and the assessed values of
+35 personal property and real property of the business;
+36 [7.] (g) Any information concerning whether the business for
+37 which the abatement was approved participates or has participated
+38 in a program of workforce development, as defined in NRS 231.146,
+39 implemented by the Executive Director; and
+40 [8.] (h) Any other information that the Office determines to be
+41 useful.
+42 2. For each regulation adopted by the Office pursuant to
+43 paragraph (a) of subsection 12 of NRS 360.750 in the preceding
+44 biennium:
+-
+*AB81*
+
+– 50 –
+1 (a) The categories of businesses designated as ineligible for a
+2 partial abatement pursuant to NRS 360.750;
+3 (b) A copy of the written findings supporting the adoption of
+4 the regulation; and
+5 (c) A copy of any written comments made by the board of
+6 county commissioners of any county regarding the proposed
+7 regulation.
+8 3. Each waiver granted by the Office pursuant to subsection
+9 12 of NRS 360.754 in the preceding biennium and a copy of the
+10 order granting the waiver.
+11 Sec. 19. NRS 231.1555 is hereby amended to read as follows:
+12 231.1555 1. A person who intends to locate or expand a
+13 business in this State may apply to the Office for a certificate of
+14 eligibility for transferable tax credits which may be applied to:
+15 (a) Any tax imposed by chapter 363A or 363B of NRS;
+16 (b) The gaming license fee imposed by the provisions of
+17 NRS 463.370;
+18 (c) Any tax imposed by chapter 680B of NRS; or
+19 (d) Any combination of the fees and taxes described in
+20 paragraphs (a), (b) and (c).
+21 2. After considering any advice and recommendations of the
+22 Board, the Executive Director shall establish:
+23 (a) Procedures for applying to the Office for a certificate of
+24 eligibility for transferable tax credits which must:
+25 (1) Include, without limitation, a requirement that the
+26 applicant set forth in the application:
+27 (I) The proposed use of the transferable tax credits;
+28 (II) The plans, projects and programs for which the
+29 transferable tax credits will be used;
+30 (III) The expected benefits of the issuance of the
+31 transferable tax credits; [and]
+32 (IV) A statement of the short-term and long-term impacts
+33 of the issuance of the transferable tax credits; [and]
+34 (V) If the applicant is applying for the issuance of
+35 transferable tax credits for a business that is not a data center, a
+36 written statement, signed by the applicant under penalty of
+37 perjury, stating that the business is not a data center; or
+38 (VI) If the applicant is applying for the issuance of
+39 transferable tax credits for a business that is a data center, a
+40 written statement, signed by the applicant under penalty of
+41 perjury, stating that the data center will not be located, in whole or
+42 in part, on federal land and a title report or equivalent
+43 documentary evidence showing the ownership of all land on which
+44 the data center is or will be located; and
+-
+*AB81*
+
+– 51 –
+1 (2) Allow the applicant to revise the application upon the
+2 recommendation of the Executive Director.
+3 (b) The criteria which a person to whom a certificate of
+4 eligibility for transferable tax credits has been issued must satisfy to
+5 be issued a certificate of transferable tax credits.
+6 3. After receipt of an application pursuant to this section, the
+7 Executive Director shall review and evaluate the application and
+8 determine whether the approval of the application would promote
+9 the economic development of this State and aid the implementation
+10 of the State Plan for Economic Development developed by the
+11 Executive Director pursuant to subsection 2 of NRS 231.053.
+12 4. If the applicant is requesting transferable tax credits in an
+13 amount of $100,000 or less, the Executive Director may approve the
+14 application, subject to the provisions of subsection 6, if the
+15 Executive Director determines that approving the application will
+16 promote the economic development of this State and aid the
+17 implementation of the State Plan for Economic Development.
+18 5. If the applicant is requesting transferable tax credits in an
+19 amount greater than $100,000, the Executive Director shall submit
+20 the application and the Executive Director’s review and evaluation
+21 of the application pursuant to subsection 3 to the Board, and the
+22 Board may approve the application, subject to the provisions of
+23 subsection 6, if the Board determines that approving the application
+24 will promote the economic development of this State and aid the
+25 implementation of the State Plan for Economic Development.
+26 6. The Executive Director or the Board shall not approve any
+27 application for transferable tax credits for:
+28 (a) A period of more than 5 fiscal years;
+29 (b) Fiscal Year 2015-2016; or
+30 (c) Any fiscal year if the approval of the application would
+31 cause the total amount of transferable tax credits issued pursuant to
+32 this section to exceed:
+33 (1) For Fiscal Year 2016-2017, $1,000,000.
+34 (2) For Fiscal Year 2017-2018, $2,000,000.
+35 (3) For Fiscal Year 2018-2019, $2,000,000.
+36 (4) For Fiscal Year 2019-2020, $3,000,000.
+37 (5) For a fiscal year beginning on or after July 1, 2020,
+38 $5,000,000.
+39 7. If the Executive Director or the Board approves an
+40 application and issues a certificate of eligibility for transferable tax
+41 credits, the Office shall immediately forward a copy of the
+42 certificate of eligibility which identifies the estimated amount of the
+43 tax credits available pursuant to this section to:
+44 (a) The applicant;
+45 (b) The Department of Taxation; and
+-
+*AB81*
+
+– 52 –
+1 (c) The Nevada Gaming Control Board.
+2 8. Within 14 days after the Office determines that a person to
+3 whom a certificate of eligibility for transferable tax credits has been
+4 issued satisfies the criteria established by the Executive Director
+5 pursuant to subsection 2, the Office shall notify the person that
+6 transferable tax credits will be issued. Within 30 days after the
+7 receipt of the notice, the person shall make an irrevocable
+8 declaration of the amount of transferable tax credits that will be
+9 applied to each fee or tax set forth in paragraphs (a), (b) and (c) of
+10 subsection 1, thereby accounting for all of the credits which will be
+11 issued. Upon receipt of the declaration, the Office shall issue to the
+12 person a certificate of transferable tax credits in the amount
+13 approved by the Executive Director or the Board, as applicable, for
+14 the fees or taxes included in the declaration. The Office shall notify
+15 the Department of Taxation and the Nevada Gaming Control Board
+16 of all transferable tax credits issued, segregated by each fee or tax
+17 set forth in paragraphs (a), (b) and (c) of subsection 1, and the
+18 amount of any transferable tax credits transferred.
+19 Sec. 20. NRS 239.010 is hereby amended to read as follows:
+20 239.010 1. Except as otherwise provided in this section and
+21 NRS 1.4683, 1.4687, 1A.110, 3.2203, 41.0397, 41.071, 49.095,
+22 49.293, 62D.420, 62D.440, 62E.516, 62E.620, 62H.025, 62H.030,
+23 62H.170, 62H.220, 62H.320, 75A.100, 75A.150, 76.160, 78.152,
+24 80.113, 81.850, 82.183, 86.246, 86.54615, 87.515, 87.5413,
+25 87A.200, 87A.580, 87A.640, 88.3355, 88.5927, 88.6067, 88A.345,
+26 88A.7345, 89.045, 89.251, 90.703, 90.730, 91.160, 116.757,
+27 116A.270, 116B.880, 118B.026, 119.260, 119.265, 119.267,
+28 119.280, 119A.280, 119A.653, 119A.677, 119B.370, 119B.382,
+29 120A.640, 120A.690, 125.130, 125B.140, 126.141, 126.161,
+30 126.163, 126.730, 127A.160, 127A.230, 127B.370, 127B.750,
+31 127C.420, 127C.870, 127E.120, 128.090, 130.312, 130.712,
+32 136.050, 159.044, 159A.044, 164.041, 172.075, 172.245,
+33 176.01334, 176.01385, 176.015, 176.0625, 176.09129, 176.156,
+34 176A.630, 178.4715, 178.5691, 178.5717, 179.495, 179A.070,
+35 179A.165, 179D.160, 180.600, 200.3771, 200.3772, 200.5095,
+36 200.604, 202.3662, 205.4651, 209.392, 209.3923, 209.3925,
+37 209.419, 209.429, 209.521, 211A.140, 213.010, 213.040, 213.095,
+38 213.131, 217.105, 217.110, 217.464, 217.475, 218A.350, 218F.150,
+39 218G.130, 218G.240, 218G.350, 218G.615, 223.250, 226.462,
+40 226.796, 228.270, 228.380, 228.450, 228.495, 228.570, 231.069,
+41 231.1285, 231.1473, 232.1369, 232.49925, 233.190, 237.300,
+42 239.0105, 239.0113, 239.014, 239B.026, 239B.027, 239B.030,
+43 239B.040, 239B.050, 239C.140, 239C.210, 239C.230, 239C.250,
+44 239C.270, 239C.420, 240.007, 240A.260, 241.020, 241.029,
+45 241.030, 241.039, 242.105, 242.1289, 242.129, 244.264, 244.335,
+-
+*AB81*
+
+– 53 –
+1 244.3635, 247.540, 247.545, 247.550, 247.560, 250.087, 250.130,
+2 250.140, 250.145, 250.150, 268.095, 268.0978, 268.490, 268.910,
+3 269.174, 271A.105, 281.195, 281.805, 281A.350, 281A.680,
+4 281A.685, 281A.750, 281A.755, 281A.780, 284.4068, 284.4086,
+5 286.110, 286.118, 287.0438, 289.025, 289.080, 289.387, 289.830,
+6 293.4855, 293.5002, 293.503, 293.504, 293.558, 293.57697,
+7 293.870, 293.906, 293.908, 293.909, 293.910, 293B.135, 293D.510,
+8 331.110, 332.061, 332.351, 333.333, 333.335, 338.070, 338.1379,
+9 338.1571, 338.1593, 338.1725, 338.1727, 348.420, 349.597,
+10 349.775, 353.205, 353A.049, 353A.085, 353A.100, 353C.240,
+11 353D.250, 360.240, 360.247, 360.255, 360.755, 360.889, 360.890,
+12 360.945, 360.950, 361.044, 361.2242, 361.610, 365.138, 366.160,
+13 368A.180, 370.257, 370.327, 372A.080, 378.290, 378.300,
+14 379.0075, 379.008, 379.1495, 385A.830, 385B.100, 387.626,
+15 387.631, 388.1455, 388.259, 388.501, 388.503, 388.513, 388.750,
+16 388A.247, 388A.249, 391.033, 391.035, 391.0365, 391.120,
+17 391.925, 392.029, 392.147, 392.264, 392.271, 392.315, 392.317,
+18 392.325, 392.327, 392.335, 392.850, 393.045, 394.167, 394.16975,
+19 394.1698, 394.447, 394.460, 394.465, 396.1415, 396.1425, 396.143,
+20 396.159, 396.3295, 396.405, 396.525, 396.535, 396.9685, 398.310,
+21 398A.115, 408.3885, 408.3886, 408.3888, 408.5484, 412.153,
+22 414.280, 416.070, 422.2749, 422.305, 422A.342, 422A.350,
+23 422A.6772, 422A.609, 425.400, 427A.1236, 427A.872, 427A.940,
+24 432.028, 432.205, 432B.175, 432B.280, 432B.290, 432B.4018,
+25 432B.407, 432B.430, 432B.560, 432B.5902, 432C.140, 432C.150,
+26 433.534, 433A.360, 439.4941, 439.4988, 439.5282, 439.840,
+27 439.914, 439A.116, 439A.124, 439B.2839, 439B.420, 439B.754,
+28 439B.760, 439B.845, 440.170, 441A.195, 441A.220, 441A.230,
+29 442.330, 442.395, 442.735, 442.774, 445A.665, 445B.570,
+30 445B.7773, 449.209, 449.245, 449A.112, 449B.180, 449B.480,
+31 449B.580, 450.140, 450B.188, 450B.805, 453.164, 453.720,
+32 458.055, 458.280, 459.050, 459.3866, 459.555, 459.7056, 459.846,
+33 463.120, 463.15993, 463.240, 463.3403, 463.3407, 463.790,
+34 467.1005, 480.535, 480.545, 481.063, 481.091, 481.093, 482.170,
+35 482.368, 482.5536, 483.340, 483.363, 483.575, 483.659, 483.800,
+36 484A.469, 484B.830, 484B.833, 484E.070, 485.316, 489.431,
+37 501.344, 503.452, 522.040, 534A.031, 561.285, 571.160, 584.655,
+38 587.877, 598.0964, 598.098, 598A.110, 598A.420, 599B.090,
+39 603.070, 603A.210, 604A.303, 604A.710, 604D.500, 604D.600,
+40 612.265, 616B.012, 616B.015, 616B.315, 616B.350, 618.341,
+41 618.425, 622.238, 622.310, 623.131, 623A.137, 624.110, 624.265,
+42 624.327, 625.425, 625A.185, 628.418, 628B.230, 628B.760,
+43 629.043, 629.047, 629.069, 630.133, 630.2671, 630.2672, 630.2673,
+44 630.2687, 630.30665, 630.336, 630A.327, 630A.555, 631.332,
+45 631.368, 632.121, 632.125, 632.3415, 632.3423, 632.405, 633.283,
+-
+*AB81*
+
+– 54 –
+1 633.301, 633.427, 633.4715, 633.4716, 633.4717, 633.524, 634.055,
+2 634.1303, 634.214, 634A.169, 634A.185, 634B.730, 635.111,
+3 635.158, 636.262, 636.342, 637.085, 637.145, 637B.192, 637B.248,
+4 637B.288, 638.087, 638.089, 639.183, 639.2485, 639.570, 640.075,
+5 640.152, 640.154, 640A.185, 640A.220, 640B.405, 640B.730,
+6 640C.580, 640C.600, 640C.620, 640C.745, 640C.760, 640D.135,
+7 640D.190, 640E.225, 640E.340, 641.090, 641.221, 641.2215,
+8 641A.191, 641A.217, 641A.262, 641A.305, 641B.170, 641B.281,
+9 641B.282, 641C.455, 641C.760, 641D.260, 641D.320, 642.524,
+10 643.189, 644A.870, 645.180, 645.625, 645A.050, 645A.082,
+11 645B.060, 645B.092, 645C.220, 645C.225, 645D.130, 645D.135,
+12 645G.510, 645H.320, 645H.330, 647.0945, 647.0947, 648.033,
+13 648.197, 649.065, 649.067, 652.126, 652.228, 653.900, 654.110,
+14 656.105, 657A.510, 661.115, 665.130, 665.133, 669.275, 669.285,
+15 669A.310, 670B.680, 671.365, 671.415, 673.450, 673.480, 675.380,
+16 676A.340, 676A.370, 677.243, 678A.470, 678C.800, 679B.122,
+17 679B.124, 679B.152, 679B.159, 679B.190, 679B.285, 679B.480,
+18 679B.690, 680A.270, 681A.440, 681B.260, 681B.410, 681B.540,
+19 683A.0873, 685A.077, 686A.289, 686B.170, 686C.306, 687A.060,
+20 687A.115, 687B.404, 687C.010, 688C.230, 688C.480, 688C.490,
+21 689A.696, 692A.117, 692C.190, 692C.3507, 692C.3536,
+22 692C.3538, 692C.354, 692C.420, 693A.480, 693A.615, 696B.550,
+23 696C.120, 703.196, 704B.325, 706.1725, 706A.230, 710.159,
+24 711.600, and section 7 of this act, sections 35, 38 and 41 of chapter
+25 478, Statutes of Nevada 2011 and section 2 of chapter 391, Statutes
+26 of Nevada 2013 and unless otherwise declared by law to be
+27 confidential, all public books and public records of a governmental
+28 entity must be open at all times during office hours to inspection by
+29 any person, and may be fully copied or an abstract or memorandum
+30 may be prepared from those public books and public records. Any
+31 such copies, abstracts or memoranda may be used to supply the
+32 general public with copies, abstracts or memoranda of the records or
+33 may be used in any other way to the advantage of the governmental
+34 entity or of the general public. This section does not supersede or in
+35 any manner affect the federal laws governing copyrights or enlarge,
+36 diminish or affect in any other manner the rights of a person in any
+37 written book or record which is copyrighted pursuant to federal law.
+38 2. A governmental entity may not reject a book or record
+39 which is copyrighted solely because it is copyrighted.
+40 3. A governmental entity that has legal custody or control of a
+41 public book or record shall not deny a request made pursuant to
+42 subsection 1 to inspect or copy or receive a copy of a public book or
+43 record on the basis that the requested public book or record contains
+44 information that is confidential if the governmental entity can
+45 redact, delete, conceal or separate, including, without limitation,
+-
+*AB81*
+
+– 55 –
+1 electronically, the confidential information from the information
+2 included in the public book or record that is not otherwise
+3 confidential.
+4 4. If requested, a governmental entity shall provide a copy of a
+5 public record in an electronic format by means of an electronic
+6 medium. Nothing in this subsection requires a governmental entity
+7 to provide a copy of a public record in an electronic format or by
+8 means of an electronic medium if:
+9 (a) The public record:
+10 (1) Was not created or prepared in an electronic format; and
+11 (2) Is not available in an electronic format; or
+12 (b) Providing the public record in an electronic format or by
+13 means of an electronic medium would:
+14 (1) Give access to proprietary software; or
+15 (2) Require the production of information that is confidential
+16 and that cannot be redacted, deleted, concealed or separated from
+17 information that is not otherwise confidential.
+18 5. An officer, employee or agent of a governmental entity who
+19 has legal custody or control of a public record:
+20 (a) Shall not refuse to provide a copy of that public record in the
+21 medium that is requested because the officer, employee or agent has
+22 already prepared or would prefer to provide the copy in a different
+23 medium.
+24 (b) Except as otherwise provided in NRS 239.030, shall, upon
+25 request, prepare the copy of the public record and shall not require
+26 the person who has requested the copy to prepare the copy himself
+27 or herself.
+28 Sec. 21. NRS 274.310 is hereby amended to read as follows:
+29 274.310 1. A person who intends to locate a business in this
+30 State within:
+31 (a) A historically underutilized business zone, as defined in 15
+32 U.S.C. § 632;
+33 (b) A redevelopment area created pursuant to chapter 279 of
+34 NRS;
+35 (c) An area eligible for a community development block grant
+36 pursuant to 24 C.F.R. Part 570; or
+37 (d) An enterprise community established pursuant to 24 C.F.R.
+38 Part 597,
+39  may submit a request to the governing body of the county, city or
+40 town in which the business would operate for an endorsement of an
+41 application by the person to the Office of Economic Development
+42 for a partial abatement of one or more of the taxes imposed pursuant
+43 to chapter 361 of NRS or the local sales and use taxes. The
+44 governing body of the county, city or town shall provide notice of
+45 the request to the board of trustees of the school district in which the
+-
+*AB81*
+
+– 56 –
+1 business would operate. The notice must set forth the date, time and
+2 location of the hearing at which the governing body will consider
+3 whether to endorse the application. As used in this subsection,
+4 “local sales and use taxes” means the taxes imposed on the gross
+5 receipts of any retailer from the sale of tangible personal property
+6 sold at retail, or stored, used or otherwise consumed, in the political
+7 subdivision in which the business is located, except the taxes
+8 imposed by the Sales and Use Tax Act and the Local School
+9 Support Tax Law.
+10 2. The governing body of a county, city or town shall develop
+11 procedures for:
+12 (a) Evaluating whether such an abatement would be beneficial
+13 for the economic development of the county, city or town.
+14 (b) Issuing a certificate of endorsement for an application for
+15 such an abatement that is found to be beneficial for the economic
+16 development of the county, city or town.
+17 3. A person whose application has been endorsed by the
+18 governing body of the county, city or town, as applicable, pursuant
+19 to this section may submit the application to the Office of Economic
+20 Development. The Office shall approve the application if the Office
+21 makes the following determinations:
+22 (a) The business is consistent with:
+23 (1) The State Plan for Economic Development developed by
+24 the Administrator pursuant to subsection 2 of NRS 231.053; and
+25 (2) Any guidelines adopted by the Administrator to
+26 implement the State Plan for Economic Development.
+27 (b) Not later than 1 year after the date on which the application
+28 was received by the Office, the applicant has executed an agreement
+29 with the Office which states:
+30 (1) The date on which the abatement becomes effective, as
+31 agreed to by the applicant and the Office, which must not be earlier
+32 than the date on which the Office received the application and not
+33 later than 1 year after the date on which the Office approves the
+34 application; and
+35 (2) That the business will, after the date on which the
+36 abatement becomes effective:
+37 (I) Commence operation and continue in operation in the
+38 historically underutilized business zone, as defined in 15 U.S.C. §
+39 632, redevelopment area created pursuant to chapter 279 of NRS,
+40 area eligible for a community development block grant pursuant to
+41 24 C.F.R. Part 570 or enterprise community established pursuant to
+42 24 C.F.R. Part 597 for a period specified by the Office, which must
+43 be at least 5 years; and
+44 (II) Continue to meet the eligibility requirements set forth
+45 in this subsection.
+-
+*AB81*
+
+– 57 –
+1  The agreement must bind successors in interest of the business
+2 for the specified period.
+3 (c) The business is registered pursuant to the laws of this State
+4 or the applicant commits to obtain a valid business license and all
+5 other permits required by the county, city or town in which the
+6 business will operate.
+7 (d) The applicant invested or commits to invest a minimum of
+8 $500,000 in capital assets that will be retained at the location of the
+9 business in the historically underutilized business zone, as defined
+10 in 15 U.S.C. § 632, redevelopment area created pursuant to chapter
+11 279 of NRS, area eligible for a community development block grant
+12 pursuant to 24 C.F.R. Part 570 or enterprise community established
+13 pursuant to 24 C.F.R. Part 597 until at least the date which is 5 years
+14 after the date on which the abatement becomes effective.
+15 (e) The applicant has provided with the application:
+16 (1) If the business is not a data center, a written statement,
+17 signed by the applicant under penalty of perjury, stating that the
+18 business is not a data center; or
+19 (2) If the business is a data center:
+20 (I) A written statement, signed by the applicant under
+21 penalty of perjury, stating that the data center will not be located,
+22 in whole or in part, on federal land; and
+23 (II) A title report or equivalent documentary evidence
+24 showing the ownership of all land on which the data center is or
+25 will be located.
+26 4. If the Office of Economic Development approves an
+27 application for a partial abatement, the Office shall immediately
+28 forward a certificate of eligibility for the abatement to:
+29 (a) The Department of Taxation;
+30 (b) The Nevada Tax Commission; and
+31 (c) If the partial abatement is from the property tax imposed
+32 pursuant to chapter 361 of NRS, the county treasurer of the county
+33 in which the business will be located.
+34 5. If the Office of Economic Development approves an
+35 application for a partial abatement pursuant to this section:
+36 (a) The partial abatement must be for a duration of not less than
+37 1 year but not more than 5 years.
+38 (b) If the abatement is from the property tax imposed pursuant
+39 to chapter 361 of NRS, the partial abatement must not exceed 75
+40 percent of the taxes on personal property payable by a business each
+41 year pursuant to that chapter.
+42 6. If an applicant for a partial abatement pursuant to this
+43 section fails to execute the agreement described in paragraph (b) of
+44 subsection 3 within 1 year after the date on which the application
+45 was received by the Office, the applicant shall not be approved for a
+-
+*AB81*
+
+– 58 –
+1 partial abatement pursuant to this section unless the applicant
+2 submits a new request pursuant to subsection 1.
+3 7. If a business whose partial abatement has been approved
+4 pursuant to this section and is in effect ceases:
+5 (a) To meet the eligibility requirements for the partial
+6 abatement; or
+7 (b) Operation before the time specified in the agreement
+8 described in paragraph (b) of subsection 3,
+9  the business shall repay to the Department of Taxation or, if the
+10 partial abatement was from the property tax imposed pursuant to
+11 chapter 361 of NRS, to the county treasurer, the amount of the
+12 partial abatement that was allowed pursuant to this section before
+13 the failure of the business to comply unless the Nevada Tax
+14 Commission determines that the business has substantially complied
+15 with the requirements of this section. Except as otherwise provided
+16 in NRS 360.232 and 360.320, the business shall, in addition to the
+17 amount of the partial abatement required to be paid pursuant to this
+18 subsection, pay interest on the amount due at the rate most recently
+19 established pursuant to NRS 99.040 for each month, or portion
+20 thereof, from the last day of the month following the period for
+21 which the payment would have been made had the partial abatement
+22 not been approved until the date of payment of the tax.
+23 8. The Office of Economic Development may adopt such
+24 regulations as the Office determines to be necessary or advisable to
+25 carry out the provisions of this section.
+26 9. An applicant for an abatement who is aggrieved by a final
+27 decision of the Office of Economic Development may petition for
+28 judicial review in the manner provided in chapter 233B of NRS.
+29 Sec. 22. NRS 274.320 is hereby amended to read as follows:
+30 274.320 1. A person who intends to expand a business in this
+31 State within:
+32 (a) A historically underutilized business zone, as defined in 15
+33 U.S.C. § 632;
+34 (b) A redevelopment area created pursuant to chapter 279 of
+35 NRS;
+36 (c) An area eligible for a community development block grant
+37 pursuant to 24 C.F.R. Part 570; or
+38 (d) An enterprise community established pursuant to 24 C.F.R.
+39 Part 597,
+40  may submit a request to the governing body of the county, city or
+41 town in which the business operates for an endorsement of an
+42 application by the person to the Office of Economic Development
+43 for a partial abatement of the local sales and use taxes imposed on
+44 capital equipment. The governing body of the county, city or town
+45 shall provide notice of the request to the board of trustees of the
+-
+*AB81*
+
+– 59 –
+1 school district in which the business operates. The notice must set
+2 forth the date, time and location of the hearing at which the
+3 governing body will consider whether to endorse the application. As
+4 used in this subsection, “local sales and use taxes” means the taxes
+5 imposed on the gross receipts of any retailer from the sale of
+6 tangible personal property sold at retail, or stored, used or otherwise
+7 consumed, in the political subdivision in which the business is
+8 located, except the taxes imposed by the Sales and Use Tax Act and
+9 the Local School Support Tax Law.
+10 2. The governing body of a county, city or town shall develop
+11 procedures for:
+12 (a) Evaluating whether such an abatement would be beneficial
+13 for the economic development of the county, city or town.
+14 (b) Issuing a certificate of endorsement for an application for
+15 such an abatement that is found to be beneficial for the economic
+16 development of the county, city or town.
+17 3. A person whose application has been endorsed by the
+18 governing body of the county, city or town, as applicable, pursuant
+19 to this section may submit the application to the Office of Economic
+20 Development. The Office shall approve the application if the Office
+21 makes the following determinations:
+22 (a) The business is consistent with:
+23 (1) The State Plan for Economic Development developed by
+24 the Administrator pursuant to subsection 2 of NRS 231.053; and
+25 (2) Any guidelines adopted by the Administrator to
+26 implement the State Plan for Economic Development.
+27 (b) Not later than 1 year after the date on which the application
+28 was received by the Office, the applicant has executed an agreement
+29 with the Office which states:
+30 (1) The date on which the abatement becomes effective, as
+31 agreed to by the applicant and the Office, which must not be earlier
+32 than the date on which the Office received the application and not
+33 later than 1 year after the date on which the Office approves the
+34 application; and
+35 (2) That the business will, after the date on which the
+36 abatement becomes effective:
+37 (I) Continue in operation in the historically underutilized
+38 business zone, as defined in 15 U.S.C. § 632, redevelopment area
+39 created pursuant to chapter 279 of NRS, area eligible for a
+40 community development block grant pursuant to 24 C.F.R. Part 570
+41 or enterprise community established pursuant to 24 C.F.R. Part 597
+42 for a period specified by the Office, which must be at least 5 years;
+43 and
+44 (II) Continue to meet the eligibility requirements set forth
+45 in this subsection.
+-
+*AB81*
+
+– 60 –
+1  The agreement must bind successors in interest of the business
+2 for the specified period.
+3 (c) The business is registered pursuant to the laws of this State
+4 or the applicant commits to obtain a valid business license and all
+5 other permits required by the county, city or town in which the
+6 business operates.
+7 (d) The applicant invested or commits to invest a minimum of
+8 $250,000 in capital equipment that will be retained at the location of
+9 the business in the historically underutilized business zone, as
+10 defined in 15 U.S.C. § 632, redevelopment area created pursuant to
+11 chapter 279 of NRS, area eligible for a community development
+12 block grant pursuant to 24 C.F.R. Part 570 or enterprise community
+13 established pursuant to 24 C.F.R. Part 597 until at least the date
+14 which is 5 years after the date on which the abatement becomes
+15 effective.
+16 (e) The application is accompanied by:
+17 (1) If the business is not a data center, a written statement,
+18 signed by the applicant under penalty of perjury, stating that the
+19 business is not a data center; or
+20 (2) If the business is a data center:
+21 (I) A written statement, signed by the applicant under
+22 penalty of perjury, stating that the data center will not be located,
+23 in whole or in part, on federal land; and
+24 (II) A title report or equivalent documentary evidence
+25 showing the ownership of all land on which the data center is or
+26 will be located.
+27 4. If the Office of Economic Development approves an
+28 application for a partial abatement, the Office shall immediately
+29 forward a certificate of eligibility for the abatement to:
+30 (a) The Department of Taxation; and
+31 (b) The Nevada Tax Commission.
+32 5. If the Office of Economic Development approves an
+33 application for a partial abatement pursuant to this section:
+34 (a) The partial abatement must be for a duration of not less than
+35 1 year but not more than 5 years.
+36 (b) If the abatement is from the property tax imposed pursuant
+37 to chapter 361 of NRS, the partial abatement must not exceed 75
+38 percent of the taxes on personal property payable by a business each
+39 year pursuant to that chapter.
+40 6. If an applicant for a partial abatement pursuant to this
+41 section fails to execute the agreement described in paragraph (b) of
+42 subsection 3 within 1 year after the date on which the application
+43 was received by the Office, the applicant shall not be approved for a
+44 partial abatement pursuant to this section unless the applicant
+45 submits a new request pursuant to subsection 1.
+-
+*AB81*
+
+– 61 –
+1 7. If a business whose partial abatement has been approved
+2 pursuant to this section and is in effect ceases:
+3 (a) To meet the eligibility requirements for the partial
+4 abatement; or
+5 (b) Operation before the time specified in the agreement
+6 described in paragraph (b) of subsection 3,
+7  the business shall repay to the Department of Taxation the
+8 amount of the partial abatement that was allowed pursuant to this
+9 section before the failure of the business to comply unless the
+10 Nevada Tax Commission determines that the business has
+11 substantially complied with the requirements of this section. Except
+12 as otherwise provided in NRS 360.232 and 360.320, the business
+13 shall, in addition to the amount of the partial abatement required to
+14 be paid pursuant to this subsection, pay interest on the amount due
+15 at the rate most recently established pursuant to NRS 99.040 for
+16 each month, or portion thereof, from the last day of the month
+17 following the period for which the payment would have been made
+18 had the partial abatement not been approved until the date of
+19 payment of the tax.
+20 8. The Office of Economic Development may adopt such
+21 regulations as the Office determines to be necessary or advisable to
+22 carry out the provisions of this section.
+23 9. An applicant for an abatement who is aggrieved by a final
+24 decision of the Office of Economic Development may petition for
+25 judicial review in the manner provided in chapter 233B of NRS.
+26 Sec. 23. NRS 274.330 is hereby amended to read as follows:
+27 274.330 1. A person who owns a business which is located
+28 within an enterprise community established pursuant to 24 C.F.R.
+29 Part 597 in this State may submit a request to the governing body of
+30 the county, city or town in which the business is located for an
+31 endorsement of an application by the person to the Office of
+32 Economic Development for a partial abatement of one or more of
+33 the taxes imposed pursuant to chapter 361 of NRS or the local sales
+34 and use taxes. The governing body of the county, city or town shall
+35 provide notice of the request to the board of trustees of the school
+36 district in which the business operates. The notice must set forth the
+37 date, time and location of the hearing at which the governing body
+38 will consider whether to endorse the application. As used in this
+39 subsection, “local sales and use taxes” means the taxes imposed on
+40 the gross receipts of any retailer from the sale of tangible personal
+41 property sold at retail, or stored, used or otherwise consumed, in the
+42 political subdivision in which the business is located, except the
+43 taxes imposed by the Sales and Use Tax Act and the Local School
+44 Support Tax Law.
+-
+*AB81*
+
+– 62 –
+1 2. The governing body of a county, city or town shall develop
+2 procedures for:
+3 (a) Evaluating whether such an abatement would be beneficial
+4 for the economic development of the county, city or town.
+5 (b) Issuing a certificate of endorsement for an application for
+6 such an abatement that is found to be beneficial for the economic
+7 development of the county, city or town.
+8 3. A person whose application has been endorsed by the
+9 governing body of the county, city or town, as applicable, pursuant
+10 to this section may submit the application to the Office of Economic
+11 Development. The Office shall approve the application if the Office
+12 makes the following determinations:
+13 (a) The business is consistent with:
+14 (1) The State Plan for Economic Development developed by
+15 the Administrator pursuant to subsection 2 of NRS 231.053; and
+16 (2) Any guidelines adopted by the Administrator to
+17 implement the State Plan for Economic Development.
+18 (b) Not later than 1 year after the date on which the application
+19 was received by the Office, the applicant has executed an agreement
+20 with the Office which states:
+21 (1) The date on which the abatement becomes effective, as
+22 agreed to by the applicant and the Office, which must not be earlier
+23 than the date on which the Office received the application and not
+24 later than 1 year after the date on which the Office approves the
+25 application; and
+26 (2) That the business will, after the date on which the
+27 abatement becomes effective:
+28 (I) Continue in operation in the enterprise community for
+29 a period specified by the Office, which must be at least 5 years; and
+30 (II) Continue to meet the eligibility requirements set forth
+31 in this subsection.
+32  The agreement must bind successors in interest of the business
+33 for the specified period.
+34 (c) The business is registered pursuant to the laws of this State
+35 or the applicant commits to obtain a valid business license and all
+36 other permits required by the county, city or town in which the
+37 business operates.
+38 (d) The business:
+39 (1) Employs one or more dislocated workers who reside in
+40 the enterprise community; and
+41 (2) Pays such employees a wage of not less than 100 percent
+42 of the federally designated level signifying poverty for a family of
+43 four persons and provides medical benefits to the employees and
+44 their dependents which meet the minimum requirements for medical
+45 benefits established by the Office.
+-
+*AB81*
+
+– 63 –
+1 (e) The application is accompanied by:
+2 (1) If the business is not a data center, a written statement,
+3 signed by the applicant under penalty of perjury, stating that the
+4 business is not a data center; or
+5 (2) If the business is a data center:
+6 (I) A written statement, signed by the applicant under
+7 penalty of perjury, stating that the data center will not be located,
+8 in whole or in part, on federal land; and
+9 (II) A title report or equivalent documentary evidence
+10 showing the ownership of all land on which the data center is or
+11 will be located.
+12 4. If the Office of Economic Development approves an
+13 application for a partial abatement, the Office shall:
+14 (a) Determine the percentage of employees of the business
+15 which meet the requirements of paragraph (d) of subsection 3 and
+16 grant a partial abatement equal to that percentage; and
+17 (b) Immediately forward a certificate of eligibility for the
+18 abatement to:
+19 (1) The Department of Taxation;
+20 (2) The Nevada Tax Commission; and
+21 (3) If the partial abatement is from the property tax imposed
+22 pursuant to chapter 361 of NRS, the county treasurer of the county
+23 in which the business is located.
+24 5. If the Office of Economic Development approves an
+25 application for a partial abatement pursuant to this section:
+26 (a) The partial abatement must be for a duration of not less than
+27 1 year but not more than 5 years.
+28 (b) If the abatement is from the property tax imposed pursuant
+29 to chapter 361 of NRS, the partial abatement must not exceed 75
+30 percent of the taxes on personal property payable by a business each
+31 year pursuant to that chapter.
+32 6. If an applicant for a partial abatement pursuant to this
+33 section fails to execute the agreement described in paragraph (b) of
+34 subsection 3 within 1 year after the date on which the application
+35 was received by the Office, the applicant shall not be approved for a
+36 partial abatement pursuant to this section unless the applicant
+37 submits a new request pursuant to subsection 1.
+38 7. If a business whose partial abatement has been approved
+39 pursuant to this section and is in effect ceases:
+40 (a) To meet the eligibility requirements for the partial
+41 abatement; or
+42 (b) Operation before the time specified in the agreement
+43 described in paragraph (b) of subsection 3,
+44  the business shall repay to the Department of Taxation or, if the
+45 partial abatement was from the property tax imposed pursuant to
+-
+*AB81*
+
+– 64 –
+1 chapter 361 of NRS, to the county treasurer, the amount of the
+2 partial abatement that was allowed pursuant to this section before
+3 the failure of the business to comply unless the Nevada Tax
+4 Commission determines that the business has substantially complied
+5 with the requirements of this section. Except as otherwise provided
+6 in NRS 360.232 and 360.320, the business shall, in addition to the
+7 amount of the partial abatement required to be paid pursuant to this
+8 subsection, pay interest on the amount due at the rate most recently
+9 established pursuant to NRS 99.040 for each month, or portion
+10 thereof, from the last day of the month following the period for
+11 which the payment would have been made had the partial abatement
+12 not been approved until the date of payment of the tax.
+13 8. The Office of Economic Development:
+14 (a) Shall adopt regulations relating to the minimum level of
+15 benefits that a business must provide to its employees to qualify for
+16 an abatement pursuant to this section.
+17 (b) May adopt such other regulations as the Office determines to
+18 be necessary or advisable to carry out the provisions of this section.
+19 9. An applicant for an abatement who is aggrieved by a final
+20 decision of the Office of Economic Development may petition for
+21 judicial review in the manner provided in chapter 233B of NRS.
+22 10. As used in this section, “dislocated worker” means a person
+23 who:
+24 (a) Has been terminated, laid off or received notice of
+25 termination or layoff from employment;
+26 (b) Is eligible for or receiving or has exhausted his or her
+27 entitlement to unemployment compensation;
+28 (c) Has been dependent on the income of another family
+29 member but is no longer supported by that income;
+30 (d) Has been self-employed but is no longer receiving an income
+31 from self-employment because of general economic conditions in
+32 the community or natural disaster; or
+33 (e) Is currently unemployed and unable to return to a previous
+34 industry or occupation.
+35 Sec. 24. NRS 704.021 is hereby amended to read as follows:
+36 704.021 “Public utility” or “utility” does not include:
+37 1. Persons engaged in the production and sale of natural gas,
+38 other than sales to the public, or engaged in the transmission of
+39 natural gas other than as a common carrier transmission or
+40 distribution line or system.
+41 2. Persons engaged in the business of furnishing, for
+42 compensation, water or services for the disposal of sewage, or both,
+43 to persons within this State if:
+44 (a) They serve 25 persons or less; and
+-
+*AB81*
+
+– 65 –
+1 (b) Their gross sales for water or services for the disposal of
+2 sewage, or both, amounted to $25,000 or less during the
+3 immediately preceding 12 months.
+4 3. Persons not otherwise engaged in the business of furnishing,
+5 producing or selling water or services for the disposal of sewage, or
+6 both, but who sell or furnish water or services for the disposal of
+7 sewage, or both, as an accommodation in an area where water or
+8 services for the disposal of sewage, or both, are not available from a
+9 public utility, cooperative corporations and associations or political
+10 subdivisions engaged in the business of furnishing water or services
+11 for the disposal of sewage, or both, for compensation, to persons
+12 within the political subdivision.
+13 4. Persons who are engaged in the production and sale of
+14 energy, including electricity, to public utilities, cities, counties or
+15 other entities which are reselling the energy to the public.
+16 5. Persons who are subject to the provisions of NRS 590.465 to
+17 590.645, inclusive.
+18 6. Persons who are engaged in the sale or use of special fuel as
+19 defined in NRS 366.060.
+20 7. Persons who provide water from water storage, transmission
+21 and treatment facilities if those facilities are for the storage,
+22 transmission or treatment of water from mining operations.
+23 8. Persons who are video service providers, as defined in NRS
+24 711.151, except for those operations of the video service provider
+25 which consist of providing a telecommunication service to the
+26 public, in which case the video service provider is a public utility
+27 only with regard to those operations of the video service provider
+28 which consist of providing a telecommunication service to the
+29 public.
+30 9. Persons who own or operate a net metering system described
+31 in paragraph (c) or (d) of subsection 1 of NRS 704.771.
+32 10. Persons who own or operate a net metering system or
+33 systems described in paragraph (a) of subsection 1 of NRS 704.771
+34 and deliver electricity to multiple persons, units or spaces on the
+35 premises if:
+36 (a) The electricity is delivered only to persons, units or spaces
+37 located on the premises on which the net metering system or
+38 systems are located;
+39 (b) The residential or commercial units or spaces do not have
+40 individual meters measuring electricity use by an individual unit or
+41 space; and
+42 (c) Persons occupying the individual units or spaces are not
+43 charged for electricity based upon volumetric usage at the person’s
+44 individual unit or space.
+-
+*AB81*
+
+– 66 –
+1 11. Persons who for compensation own or operate individual
+2 systems which use renewable energy to generate electricity and sell
+3 the electricity generated from those systems to not more than one
+4 customer of the public utility per individual system if each
+5 individual system is:
+6 (a) Located on the premises of another person;
+7 (b) Used to produce not more than 150 percent of that other
+8 person’s requirements for electricity on an annual basis for the
+9 premises on which the individual system is located; and
+10 (c) Not part of a larger system that aggregates electricity
+11 generated from renewable energy for resale or use on premises other
+12 than the premises on which the individual system is located.
+13  As used in this subsection, “renewable energy” has the meaning
+14 ascribed to it in NRS 704.7715.
+15 12. Persons who own, control, operate or manage a facility that
+16 supplies electricity only for use to charge electric vehicles.
+17 13. Any plant or equipment that is used by a data center to
+18 produce, deliver or furnish electricity at agreed-upon prices for or to
+19 persons on the premises of the data center for the sole purpose of
+20 those persons storing, processing or distributing data, but only with
+21 regard to those operations which consist of providing electric
+22 service. As used in this subsection, “data center” has the meaning
+23 ascribed to it in [NRS 360.754.] section 4 of this act.
+24 Sec. 25. 1. On or before September 1, 2030, the Office of
+25 Economic Development, in consultation with the Department of
+26 Taxation, shall prepare and submit to the Director of the Legislative
+27 Counsel Bureau, for transmittal to the Legislature, a report
+28 containing:
+29 (a) For each partial abatement approved pursuant to NRS
+30 360.754, as amended by section 10 of this act, on or after January 1,
+31 2027:
+32 (1) The amount of taxes abated, stated separately for each
+33 county and each tax abated;
+34 (2) The number of full-time employees who are residents of
+35 Nevada employed at the data center since the data center received
+36 the partial abatement;
+37 (3) The total capital investment made by the data center to
+38 locate or expand in Nevada; and
+39 (4) The average hourly wage paid to employees of the data
+40 center.
+41 (b) For the period on or after January 1, 2027, the number of
+42 waivers granted pursuant to subsection 12 of NRS 360.754, as
+43 amended by section 10 of this act, and, for each such waiver:
+44 (1) The craft or classification to which the waiver applied;
+-
+*AB81*
+
+– 67 –
+1 (2) The amount by which the waiver reduced the percentage
+2 of employees engaged in the construction of the data center who
+3 were required to be residents of Nevada; and
+4 (3) The order issued by the Executive Director of the Office
+5 of Economic Development for the waiver pursuant to paragraph (b)
+6 of subsection 12 of NRS 360.754, as amended by section 10 of this
+7 act.
+8 (c) For each data center for which an abatement was approved
+9 pursuant to NRS 360.754, as amended by section 10 of this act, on
+10 or after January 1, 2027:
+11 (1) The result of each audit conducted pursuant to NRS
+12 360.755 or section 7 of this act excluding any information which is
+13 confidential proprietary information of the data center pursuant to
+14 those sections.
+15 (2) A list of each data center that was required to repay the
+16 amount of the partial abatement pursuant to subsection 8 of
+17 NRS 360.754.
+18 (3) A list of each data center that ceased to meet the
+19 requirements of subsection 2 of NRS 360.754 , as amended by
+20 section 10 of this act, ceased operation before the time specified in
+21 the agreement described in paragraph (b) of subsection 2 of NRS
+22 360.754, as amended by section 10 of this act, or failed to submit
+23 the certification and documentation required pursuant to subsection
+24 4 of section 7 of this act, but was not required to repay the amount
+25 of the partial abatement after a determination that the data center
+26 substantially complied with the requirements of NRS 360.754, as
+27 amended by section 10 of this act.
+28 (4) The projected and actual demand by each data center for
+29 electricity and water and as measured at the time of the report.
+30 (5) Whether the data center provides a health insurance
+31 policy for which the data center pays any part of the premium for
+32 coverage of the employee and the percentage of that premium paid
+33 by the data center.
+34 (d) An estimate of the total revenue forgone by the State and by
+35 each affected county, school district, city and fire protection district
+36 as a result of every partial abatement granted pursuant to NRS
+37 360.754, as amended by section 10 of this act, on or after January 1,
+38 2027.
+39 (e) An estimate of the revenue generated in the State and each
+40 affected county, school district, city and fire protection district by
+41 the data centers for which a partial abatement was granted pursuant
+42 to NRS 360.754, as amended by section 10 of this act, on or after
+43 January 1, 2027.
+-
+*AB81*
+
+– 68 –
+1 (f) Recommendations regarding whether to continue, modify or
+2 terminate the partial abatements authorized by NRS 360.754, as
+3 amended by section 10 of this act.
+4 2. Each amount which is required to be included in the report
+5 pursuant to subsection 1 must be stated separately for each calendar
+6 year and cumulatively since January 1, 2027.
+7 3. The Office of Economic Development may contract with an
+8 independent certified public accountant licensed pursuant to chapter
+9 628 of NRS, an independent auditing firm or other independent
+10 entity with expertise relating to electric utilities or water resource
+11 management for the purposes of fulfilling the requirements of
+12 subparagraph (4) of paragraph (c) of subsection 1.
+13 4. The Office of Economic Development shall:
+14 (a) Transmit a copy of the report to the board of county
+15 commissioners of each county in which a data center for which an
+16 abatement was approved pursuant to NRS 360.754, as amended by
+17 section 10 of this act, on or after January 1, 2027, is or was located.
+18 (b) Make the report available to the public on the Internet
+19 website of the Office.
+20 Sec. 26. 1. Except as otherwise provided in this section, the
+21 amendatory provisions of sections 9, 10, 12, 13, 14, 17, 19, 21, 22
+22 and 23 of this act do not modify the terms of any partial abatement
+23 or application for transferable tax credits approved before the
+24 effective date of this act, including, without limitation, the duration
+25 of such a partial abatement.
+26 2. A qualified contractor of a data center for which a partial
+27 abatement was approved pursuant to NRS 360.754, as amended by
+28 section 10 of this act, before the effective date of this act, or a
+29 qualified contractor of a colocated business of such a data center, is
+30 eligible for the abatement pursuant to NRS 374.356, as amended by
+31 section 17 of this act, while the partial abatement of the data center
+32 remains in effect. To claim the abatement, the data center and a
+33 qualified contractor must comply with the provisions of subsection
+34 3 of NRS 374.356, as amended by section 17 of this act.
+35 3. If a qualified contractor of a data center for which a partial
+36 abatement was approved pursuant to NRS 360.754 before the
+37 effective date of this act, or qualified contractor of a colocated
+38 business of such a data center, complies with the provisions of
+39 subsection 4:
+40 (a) The Department of Taxation shall not issue a deficiency
+41 determination, and shall not assess any tax, penalty or interest,
+42 against the qualified contractor for any prior period purchase for
+43 which the tax imposed by chapter 374 of NRS was reported and
+44 paid at the rate allowable under the partial abatement if the basis for
+45 the deficiency determination or the assessment of the tax, penalty or
+-
+*AB81*
+
+– 69 –
+1 interest is that the purchase was made by the qualified contractor
+2 and not the data center or a colocated business of the data center.
+3 (b) If a deficiency determination described in paragraph (a) was
+4 issued before the effective date of this act and has not become final
+5 or been paid in full before the effective date of this act, the
+6 deficiency determination is void to the extent that it conflicts with
+7 the provisions of paragraph (a) and the Department of Taxation shall
+8 waive any penalty or interest relating to that portion of the
+9 deficiency determination.
+10 4. Within 180 days after the effective date of this act, a
+11 qualified contractor who wishes to benefit from the provisions of
+12 subsection 3 shall submit to the Department of Taxation, in such
+13 form as the Department may prescribe, documentation:
+14 (a) Identifying the data center with which the qualified
+15 contractor has a contract;
+16 (b) Identifying the partial abatement for which the data center
+17 was approved;
+18 (c) Demonstrating the existence of a contract with the data
+19 center; and
+20 (d) Identifying each prior period purchase for which the benefit
+21 is claimed.
+22 5. This section does not authorize any person to receive a
+23 refund or credit of any tax, penalty or interest which was paid before
+24 the effective date of this act.
+25 6. As used in this section:
+26 (a) “Prior period purchase” means a purchase or the storage, use
+27 or other consumption of eligible machinery or equipment intended
+28 for incorporation into, installation at or use at a data center for
+29 which a partial abatement was approved pursuant to NRS 360.754,
+30 as amended by section 10 of this act, by a qualified contractor of the
+31 data center which occurred before the effective date of this act and
+32 during the period in which the partial abatement was in effect.
+33 (b) “Qualified contractor” has the meaning ascribed to it in NRS
+34 374.356, as amended by section 17 of this act.
+35 Sec. 27. The provisions of section 6 of this act shall not be
+36 construed to impair any transferable tax credits or any abatement or
+37 partial abatement approved before the effective date of this act for
+38 the remaining term of such transferable tax credits, abatement or
+39 partial abatement. However, such transferable tax credits, abatement
+40 or partial abatement may not be extended, expanded, renewed or
+41 modified on or after the effective date of this act.
+42 Sec. 28. The provisions of NRS 354.599 do not apply to any
+43 additional expenses of a local government that are related to the
+44 provisions of this act.
+-
+*AB81*
+
+– 70 –
+1 Sec. 29. The provisions of NRS 218D.380 do not apply to any
+2 provision of this act which adds or revises a requirement to submit a
+3 report to the Legislature.
+4 Sec. 30. 1. This act becomes effective upon passage and
+5 approval.
+6 2. Sections 10 and 14 of this act expire by limitation on
+7 December 31, 2056.
+8 3. Section 12 of this act expires by limitation on June 30, 2032.
+9 4. Section 13 of this act expires by limitation on June 30, 2036.
+H
+-
+*AB81*

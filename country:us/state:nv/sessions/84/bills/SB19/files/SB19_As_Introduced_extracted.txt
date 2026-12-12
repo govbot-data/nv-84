@@ -1,0 +1,149 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 19
+SENATE BILL NO. 19–COMMITTEE ON JUDICIARY
+(ON BEHALF OF THE RECORDS, COMMUNICATIONS
+AND COMPLIANCE DIVISION OF THE
+DEPARTMENT OF PUBLIC SAFETY)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to the statewide program
+to track sexual assault forensic evidence kits.
+(BDR 15-162)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to crimes; changing the dates by which the
+biannual report concerning the statewide program to track
+sexual assault forensic evidence kits must be submitted
+and posted on the Internet website of the agency
+establishing the program; revising the period for which
+certain information is reported; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the Attorney General to designate a department or
+2 division of the Executive Department of State Government to establish a statewide
+3 program to track sexual assault forensic evidence kits. Existing law requires the
+4 program to allow: (1) providers of health care who perform forensic medical
+5 examinations, law enforcement agencies, prosecutors, forensic laboratories and
+6 other entities having sexual assault forensic evidence kits in their custody to track
+7 the status and location of those kits; and (2) a victim to anonymously track or
+8 receive updates on the status and location of the victim’s sexual assault forensic
+9 evidence kit. Under existing law, the department or division establishing the
+10 program is required to submit to the Governor and the Joint Interim Standing
+11 Committee on the Judiciary, and post on its Internet website, a biannual report
+12 concerning the number and status of sexual assault forensic kits in the program and
+13 the average and median time for genetic marker analysis to be completed. (NRS
+14 200.3788) This bill revises the deadline for the submission and posting of this
+-
+*SB19*
+
+– 2 –
+15 report by requiring the report to be submitted and posted on or before February 1
+16 and August 1 of each year instead of on or before January 1 and July 1 of each year.
+17 Section 1 additionally revises the period for which certain information is reported
+18 by requiring that information to be reported for the previous 6-month period ending
+19 on December 31 and June 30, respectively, instead of for the 6-month period before
+20 January 1 and July 1. (NRS 200.3788)
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 200.3788 is hereby amended to read as
+2 follows:
+3 200.3788 1. A statewide program to track sexual assault
+4 forensic evidence kits must be established in this State. The
+5 Attorney General shall, pursuant to the recommendation of the
+6 Committee on Domestic Violence and Sexual Assault appointed
+7 pursuant to NRS 228.470, designate a department or division of the
+8 Executive Department of State Government to establish the
+9 program. The designated department or division may contract with
+10 any appropriate public or private agency, organization or institution
+11 to carry out the provisions of this section.
+12 2. The program to track sexual assault forensic evidence kits
+13 must:
+14 (a) Track the location and status of sexual assault forensic
+15 evidence kits, including, without limitation, the initial forensic
+16 medical examination, receipt by a law enforcement agency and
+17 receipt and genetic marker analysis at a forensic laboratory.
+18 (b) Allow providers of health care who perform forensic medical
+19 examinations, law enforcement agencies, prosecutors, forensic
+20 laboratories and any other entities having sexual assault forensic
+21 evidence kits in their custody to track the status and location of
+22 sexual assault forensic evidence kits.
+23 (c) Allow a victim of sexual assault to anonymously track or
+24 receive, by telephone or on an Internet website, updates regarding
+25 the status and location of his or her sexual assault forensic evidence
+26 kit.
+27 3. The department or division designated pursuant to
+28 subsection 1 shall, on or before [January] February 1 and [July]
+29 August 1 of each year, submit to the Governor and the Director of
+30 the Legislative Counsel Bureau for transmittal to the Joint Interim
+31 Standing Committee on the Judiciary and post on the Internet
+32 website maintained by the department or division a report
+33 concerning the statewide program to track sexual assault forensic
+34 evidence kits. The report submitted on or before February 1 and
+35 August 1 of each year must include:
+-
+*SB19*
+
+– 3 –
+1 (a) The number of sexual assault forensic evidence kits in the
+2 program in each county.
+3 (b) The number of sexual assault forensic evidence kits for
+4 which genetic marker analysis has been completed for each county
+5 for the [last 6 months.] previous 6-month period ending on
+6 December 31 and June 30, respectively.
+7 (c) The number of sexual assault forensic evidence kits added to
+8 the program in each county during the [last 6 months.] previous 6-
+9 month period ending on December 31 and June 30, respectively.
+10 (d) The number of sexual assault forensic evidence kits for
+11 which genetic marker analysis has been requested but not completed
+12 for each county.
+13 (e) For this State as a whole and each county, the average and
+14 median time between a forensic medical examination and receipt of
+15 a sexual assault forensic evidence kit by a forensic laboratory for
+16 genetic marker analysis, overall and for the [last 6 months.]
+17 previous 6-month period ending on December 31 and June 30,
+18 respectively.
+19 (f) For this State as a whole and each county, the average and
+20 median time between receipt of a sexual assault forensic evidence
+21 kit by a forensic laboratory and genetic marker analysis, overall and
+22 for the [last 6 months.] previous 6-month period ending on
+23 December 31 and June 30, respectively.
+24 (g) The number of sexual assault forensic evidence kits in each
+25 county awaiting genetic marker analysis for more than 1 year and 6
+26 months after forensic medical examination.
+27 4. Each law enforcement agency, prosecutor, forensic
+28 laboratory and provider of health care who performs forensic
+29 medical examinations in this State shall participate in the statewide
+30 program to track sexual assault forensic evidence kits for the
+31 purpose of tracking the status of any sexual assault forensic
+32 evidence kits in the custody of the agency, prosecutor, laboratory or
+33 provider, or a third party under contract with such agency,
+34 prosecutor, laboratory or provider.
+35 5. Any agency or person who acts pursuant to this section in
+36 good faith and without gross negligence is immune from civil
+37 liability for those acts.
+38 6. The department or division designated pursuant to
+39 subsection 1 may apply for and accept any gift, donation, bequest,
+40 grant or other source of money to carry out the provisions of this
+41 section.
+42 Sec. 2. The provisions of NRS 218D.380 do not apply to any
+43 provision of this act which adds or revises a requirement to submit a
+44 report to the Legislature.
+-
+*SB19*
+
+– 4 –
+1 Sec. 3. This act becomes effective upon passage and approval.
+H
+-
+*SB19*

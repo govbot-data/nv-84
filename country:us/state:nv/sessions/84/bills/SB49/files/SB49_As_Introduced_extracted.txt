@@ -1,0 +1,259 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 49
+SENATE BILL NO. 49–COMMITTEE ON
+GROWTH AND INFRASTRUCTURE
+(ON BEHALF OF THE DEPARTMENT OF MOTOR VEHICLES)
+PREFILED NOVEMBER 10, 2026
+____________
+Referred to Committee on Growth and Infrastructure
+SUMMARY—Revises provisions relating to the sales of certain
+vehicles. (BDR 43-169)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to vehicles; classifying persons engaged in the
+business of selling at retail trailers manufactured and sold
+at a manufacturing facility owned by such persons as new
+vehicle dealers for the purposes of licensure and
+regulation; prohibiting manufacturers of vehicles from
+selling new vehicles to such persons under certain
+circumstances; classifying persons engaged in the
+business of making specialty equipment modifications of
+vehicles for recreational purposes as used vehicle dealers
+for the purposes of licensure and regulation; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law provides for the licensure and regulation of a manufacturer of
+2 vehicles, a new vehicle dealer and a used vehicle dealer. (NRS 482.318-
+3 482.363105) In addition, with certain exceptions, existing law generally requires a
+4 manufacturer of new vehicles that wishes to sell its vehicles in this State to
+5 establish a franchise with a new vehicle dealer for the sale of those vehicles. (NRS
+6 482.078, 482.322, 482.350, 482.36385) A “used vehicle dealer” is a vehicle dealer
+7 who acquires used vehicles for resale and who is authorized to sell new vehicles
+8 only: (1) at wholesale under certain circumstances to new vehicle dealers or to
+9 vehicle auctioneers; or (2) at retail if the new vehicle has been substantially
+10 modified by the used vehicle dealer or a third party for use by a driver or passenger
+11 who is a person with a disability. (NRS 482.133, 482.350) Section 3 of this bill
+12 revises the definition of a “used vehicle” to include any vehicle purchased from a
+-
+*SB49*
+
+– 2 –
+13 new vehicle dealer for the purpose of specialty equipment modification for
+14 recreational purposes where the vehicle identification number is not altered during
+15 the process of such modification, thereby authorizing a person performing such
+16 modifications to be licensed as a used vehicle dealer and sell such modified
+17 vehicles at retail. Sections 1, 2 and 4 of this bill classify as a new vehicle dealer a
+18 person who is engaged solely in the business of selling at retail trailers
+19 manufactured and sold at a manufacturing facility owned by the person, thereby
+20 authorizing such a person to sell such trailers at retail without entering into a
+21 franchise agreement with another new vehicle dealer. Section 5 of this bill prohibits
+22 a manufacturer from selling a new vehicle to such a person classified as a new
+23 vehicle dealer pursuant to sections 1, 2 and 4 unless that person also has a
+24 franchise agreement with the manufacturer. (NRS 482.36385)
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 482.060 is hereby amended to read as follows:
+2 482.060 “Manufacturer” means every person engaged in the
+3 business of manufacturing motor vehicles, trailers or semitrailers.
+4 The term does not include a person engaged solely in the business
+5 of selling at retail trailers manufactured and sold at a
+6 manufacturing facility owned by that person.
+7 Sec. 2. NRS 482.078 is hereby amended to read as follows:
+8 482.078 “New vehicle dealer” means any:
+9 1. Vehicle dealer licensed under the provisions of this chapter
+10 as a new vehicle dealer who has a franchise from a manufacturer of
+11 vehicles to sell new vehicles and who acquires new or new and used
+12 vehicles for resale; [or]
+13 2. Manufacturer described in NRS 482.36349 that is licensed
+14 under the provisions of this chapter as a new vehicle dealer[.] ; or
+15 3. A person engaged solely in the business of selling at retail
+16 trailers manufactured and sold at a manufacturing facility owned
+17 by that person.
+18 Sec. 3. NRS 482.132 is hereby amended to read as follows:
+19 482.132 Except as otherwise provided in NRS 482.366605,
+20 “used vehicle” means a vehicle that:
+21 1. Has been registered with the Department or with the
+22 appropriate agency of authority of any other state, the District of
+23 Columbia, any territory or possession of the United States or foreign
+24 state, province or country and, if equipped with an odometer,
+25 registers more than 2,500 miles on the odometer; [or]
+26 2. Regardless of mileage, is at least 1 model year old, as
+27 determined by the vehicle manufacturer, and has been registered
+28 with the Department or with the appropriate agency of authority of
+29 any other state, the District of Columbia, any territory or possession
+30 of the United States or foreign state, province or country for 30 days
+-
+*SB49*
+
+– 3 –
+1 or more, if no exemptions for registration exist under the laws of
+2 this State or the laws of the jurisdiction in which the vehicle was
+3 registered [.] ; or
+4 3. Was purchased from a new vehicle dealer for the purpose
+5 of specialty equipment modification for recreational purposes, the
+6 vehicle identification number of which is not altered during the
+7 process of making any such modification.
+8 Sec. 4. NRS 482.350 is hereby amended to read as follows:
+9 482.350 1. Except for a manufacturer described in subsection
+10 2 of NRS 482.078 [:] or a person described in subsection 3 of
+11 NRS 482.078:
+12 (a) A new vehicle dealer’s license shall not be furnished to any
+13 dealer in new vehicles, trailers or semitrailers unless the dealer first
+14 furnishes the Department an instrument executed by or on behalf of
+15 the manufacturer certifying that the dealer is an authorized
+16 franchised dealer for the make or makes of vehicle concerned.
+17 (b) New vehicle dealers are authorized to sell at retail only those
+18 new vehicles for which they are certified as franchised dealers by
+19 the manufacturer.
+20 2. In addition to selling used vehicles, a used vehicle dealer
+21 may:
+22 (a) Sell at wholesale a new vehicle taken in trade or acquired as
+23 a result of a sales contract to a new vehicle dealer who is licensed
+24 and authorized to sell that make of vehicle;
+25 (b) Sell at wholesale a new vehicle through a wholesale vehicle
+26 auction provided that the wholesale vehicle auctioneer:
+27 (1) Does not take an ownership interest in the vehicle; and
+28 (2) Auctions the vehicle to a vehicle dealer who is licensed
+29 and authorized to sell that make of vehicle or to an automobile
+30 wrecker who is licensed in this State or any other state;
+31 (c) Sell a new vehicle on consignment from a person not
+32 licensed as a vehicle dealer, rebuilder or a long-term or short-term
+33 lessor; or
+34 (d) Sell a new vehicle if it has been substantially modified by
+35 the used vehicle dealer or a third party for use by a driver or
+36 passenger who is a person with a disability.
+37 3. As used in this section:
+38 (a) “Person with a disability” has the meaning ascribed to it in
+39 NRS 433.5473.
+40 (b) “Substantially modified” means equipped or adapted for the
+41 purpose of aiding or allowing a person with a disability to operate,
+42 travel in, enter, exit or load a vehicle. The term includes, without
+43 limitation:
+44 (1) Mechanical or structural changes to a vehicle that allow a
+45 person with a disability to safely drive or ride as a passenger;
+-
+*SB49*
+
+– 4 –
+1 (2) A device or mechanism that is used for loading or
+2 unloading a wheelchair or scooter and is mounted on the roof, in the
+3 passenger area, in the trunk or other storage area of a vehicle; and
+4 (3) Mechanical or electrical adaptive control devices that are
+5 installed in a vehicle to enable a person with mobility restrictions to
+6 control, without limitation, the accelerator, foot brake, turn signals,
+7 dimmer switch, steering wheel or parking brake of a vehicle.
+8 Sec. 5. NRS 482.36385 is hereby amended to read as follows:
+9 482.36385 It is an unfair act or practice for any manufacturer,
+10 distributor or factory branch, directly or through any representative,
+11 to:
+12 1. Compete with a dealer. A manufacturer or distributor shall
+13 not be deemed to be competing when operating a previously
+14 existing dealership temporarily for a reasonable period, or in a bona
+15 fide retail operation which is for sale to any qualified person at a fair
+16 and reasonable price, or in a bona fide relationship in which a
+17 person has made a significant investment subject to loss in the
+18 dealership and can reasonably expect to acquire full ownership of
+19 the dealership on reasonable terms and conditions.
+20 2. Discriminate unfairly among its dealers, or fail without good
+21 cause to comply with franchise agreements, with respect to warranty
+22 reimbursement or authority granted to its dealers to make warranty
+23 adjustments with retail customers.
+24 3. Fail to compensate a dealer fairly for the work and services
+25 which the dealer is required to perform in connection with the
+26 delivery and preparation obligations under any franchise, or fail to
+27 compensate a dealer fairly for labor, parts and other expenses
+28 incurred by the dealer under the manufacturer’s warranty
+29 agreements or any recall service or repairs. The manufacturer shall
+30 set forth in writing the respective obligations of a dealer and the
+31 manufacturer in the preparation of a vehicle for delivery, and as
+32 between them a dealer’s liability for a defective product is limited to
+33 the obligation so set forth. Fair compensation includes diagnosis and
+34 reasonable administrative and clerical costs. The dealer’s
+35 compensation for parts and labor to satisfy a warranty or a recall
+36 service or repair must not be less than the amount of money charged
+37 to its various retail customers for parts and labor that are not
+38 covered by a warranty. If parts are supplied by the manufacturer,
+39 including exchanged parts and assembled components, the dealer is
+40 entitled with respect to each part to an amount not less than the
+41 dealer’s normal retail markup for the part. This subsection does not
+42 apply to compensation for any part, system, fixture, appliance,
+43 furnishing, accessory or feature of a motor home or recreational
+44 vehicle that is designed, used and maintained primarily for
+45 nonvehicular, residential purposes.
+-
+*SB49*
+
+– 5 –
+1 4. Fail to:
+2 (a) Pay all claims made by dealers for compensation for delivery
+3 and preparation work, transportation claims, special campaigns and
+4 work to satisfy warranties and recall service or repairs within 30
+5 days after approval, or fail to approve or disapprove such claims
+6 within 30 days after receipt;
+7 (b) Disapprove any claim without notice to the dealer in writing
+8 of the grounds for disapproval; or
+9 (c) Accept an amended claim for labor and parts if the amended
+10 claim is submitted not later than 60 days after the date on which the
+11 manufacturer or distributor notifies the dealer that the claim has
+12 been disapproved and the disapproval was based on the dealer’s
+13 failure to comply with a specific requirement for processing the
+14 claim, including, without limitation, a clerical error or other
+15 administrative technicality that does not relate to the legitimacy of
+16 the claim.
+17  Failure to approve or disapprove or to pay within the specified
+18 time limits in an individual case does not constitute a violation of
+19 this section if the failure is because of reasons beyond the control of
+20 the manufacturer, distributor or factory branch.
+21 5. Sell a new vehicle to a person who is [not] :
+22 (a) Not licensed as a new vehicle dealer under the provisions of
+23 this chapter [.] ; or
+24 (b) Licensed as a new vehicle dealer and engaged in the
+25 business of selling at retail trailers manufactured and sold at a
+26 manufacturing facility owned by that person and who is licensed
+27 as a new vehicle dealer, unless that person is also an authorized
+28 franchised dealer for the make or makes of vehicle concerned.
+29 6. Use false, deceptive or misleading advertising or engage in
+30 deceptive acts in connection with the manufacturer’s or distributor’s
+31 business.
+32 7. Perform an audit to confirm a claim for compensation
+33 pursuant to NRS 482.363574, warranty repair, sales incentive or
+34 rebate more than 9 months after the date on which the claim was
+35 made. An audit of a dealer’s records pursuant to this subsection may
+36 be conducted by the manufacturer or distributor on a reasonable
+37 basis, and a dealer’s claim for warranty or sales incentive
+38 compensation or compensation pursuant to NRS 482.363574 must
+39 not be denied except for good cause, including, without limitation,
+40 performance of nonwarranty repairs, lack of material
+41 documentation, fraud or misrepresentation. A dealer’s failure to
+42 comply with the specific requirements of the manufacturer or
+43 distributor for processing the claim does not constitute grounds for
+44 the denial of the claim or the reduction of the amount of
+45 compensation to the dealer if reasonable documentation or other
+-
+*SB49*
+
+– 6 –
+1 evidence has been presented to substantiate the claim. The
+2 manufacturer or distributor shall not deny a claim or reduce the
+3 amount of compensation to the dealer for warranty repairs to resolve
+4 a condition discovered by the dealer during the course of a separate
+5 repair.
+6 8. Prohibit or prevent a dealer from appealing the results of an
+7 audit to confirm a warranty repair, sales incentive, claim for
+8 compensation made pursuant to NRS 482.363574 or rebate, or to
+9 require that such an appeal be conducted at a location other than the
+10 dealer’s place of business.
+11 Sec. 6. This act becomes effective on July 1, 2027.
+H
+-
+*SB49*

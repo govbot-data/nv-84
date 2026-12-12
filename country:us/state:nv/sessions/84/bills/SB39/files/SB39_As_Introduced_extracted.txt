@@ -1,0 +1,64 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 39
+SENATE BILL NO. 39–SENATOR DALY
+PREFILED NOVEMBER 9, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to public works.
+(BDR 28-193)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public works; authorizing an action seeking an
+alternate writ of mandamus to require a public body to
+award certain contracts and authorizing a court to award
+attorney’s fees and costs to a party that prevails on such
+an alternate writ of mandamus; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law prescribes general procedures and requirements for contracts for a
+2 public work. (Chapter 338 of NRS) Section 1 of this bill authorizes a party found
+3 by a court of competent jurisdiction to have legal standing to bring an action in
+4 district court against a public body to obtain an alternate writ of mandamus
+5 requiring the public body to award a contract pursuant to the provisions of existing
+6 law relating to public works if: (1) the public body attempts to award certain
+7 contracts in compliance with certain provisions of law relating to public
+8 procurement; and (2) the work to be performed pursuant to the contract is not
+9 directly related to the normal operation of the public body or the normal
+10 maintenance of its property. Section 1 also authorizes a district court to award
+11 reasonable attorney’s fees and costs to a party that prevails on such an alternate writ
+12 of mandamus.
+-
+*SB39*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 338 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. A party found by a court of competent jurisdiction to have
+4 legal standing may bring an action against a public body in
+5 district court to obtain an alternate writ of mandamus requiring
+6 the public body to award a contract pursuant to the applicable
+7 provisions of this chapter if:
+8 (a) The public body attempts to award a contract in
+9 compliance with chapter 332 or 333 of NRS, as described in
+10 subsection 1 of NRS 338.011; and
+11 (b) The work to be performed pursuant to the contract is not
+12 directly related to the normal operation of the public body or the
+13 normal maintenance of its property.
+14 2. The district court may award reasonable attorney’s fees
+15 and costs to the prevailing party in an action filed pursuant to
+16 subsection 1.
+H
+-
+*SB39*

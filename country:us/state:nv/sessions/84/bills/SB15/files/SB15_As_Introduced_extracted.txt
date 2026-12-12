@@ -1,0 +1,77 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 15
+SENATE BILL NO. 15–COMMITTEE ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE DEPARTMENT OF
+INDIGENT DEFENSE SERVICES)
+PREFILED OCTOBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to indigent defense.
+(BDR 20-144)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to indigent defense; revising the requirements of
+certain reports relating to the provision of indigent
+defense services submitted to the Department of Indigent
+Defense Services; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law requires the board of county commissioners of each county with a
+2 public defender or which contracts for indigent defense services to provide an
+3 annual report to the Department of Indigent Defense Services concerning the
+4 provision of indigent defense services, unless the Department requires the report to
+5 be provided on a quarterly basis. (NRS 260.070) Section 1 of this bill revises the
+6 requirements of this annual report by: (1) removing the ability of the Department to
+7 require quarterly reporting; (2) authorizing a county to certify in its annual report
+8 that the plan for the provision of indigent defense services has not changed; and (3)
+9 excluding from the requirement to submit estimated costs in its annual report a
+10 county that has voluntarily transferred or has been required to transfer to the State
+11 Public Defender responsibility for the provision of indigent defense services.
+-
+*SB15*
+
+– 2 –
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 260.070 is hereby amended to read as follows:
+2 260.070 1. The public defender shall make an annual report
+3 to:
+4 (a) The board of county commissioners covering all cases
+5 handled by his or her office during the preceding year.
+6 (b) The Department of Indigent Defense Services created by
+7 NRS 180.400 which includes any information required by the
+8 Department.
+9 2. The board of county commissioners of each county with a
+10 public defender or which contracts for indigent defense services
+11 shall provide an annual report to the Department on or before
+12 May 31 of each year . [, unless the Department requires the report to
+13 be provided on a quarterly basis.] The report must include [any] :
+14 (a) Any information requested by the Department concerning
+15 the provision of indigent defense services in the county [and must
+16 include, without limitation, the] ;
+17 (b) The plan for the provision of indigent defense services for
+18 the county for the next fiscal year or, [if the Department requires the
+19 report to be provided on a quarterly basis, for the next quarter.] if no
+20 changes have been made to an existing plan for the provision of
+21 indigent defense services for the previous fiscal year, certification
+22 indicating that no changes have been made; and
+23 (c) The estimated cost to carry out the plan for the provision of
+24 indigent defense services for the next fiscal year, unless the county
+25 has voluntarily transferred or has been required to transfer
+26 responsibility for the provision of indigent defense services to the
+27 State Public Defender pursuant to NRS 180.450.
+28 3. As used in this section, “indigent defense services” has the
+29 meaning ascribed to it in NRS 180.004.
+H
+-
+*SB15*
