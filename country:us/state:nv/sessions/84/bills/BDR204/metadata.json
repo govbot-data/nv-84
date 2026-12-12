@@ -1,0 +1,62 @@
+{
+  "legislative_session": "84",
+  "identifier": "BDR 204",
+  "title": "Revises provisions relating to persons with a visual impairment.",
+  "from_organization": "~{\"classification\": \"legislature\"}",
+  "classification": [
+    "proposed bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-nv-84-bdr204"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Filed",
+      "date": "2026-07-22",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-28T06:36:32Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Koenig",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Koenig\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nv/government",
+    "name": "Nevada",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nv"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-28T06:36:32Z",
+    "text_extraction_latest_update": "2026-12-12T01:12:13.332387Z"
+  }
+}
