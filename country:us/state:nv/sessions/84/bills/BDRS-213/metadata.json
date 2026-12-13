@@ -30,11 +30,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Hibbetts",
+      "name": "Hafen",
       "classification": "sponsor",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Hibbetts\"}",
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Hafen\"}",
       "organization_id": null
     }
   ],
