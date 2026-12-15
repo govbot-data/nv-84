@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 103
+SENATE BILL NO. 103–SENATOR CRUZ-CRAWFORD
+PREFILED DECEMBER 14, 2026
+____________
+Referred to Committee on Finance
+SUMMARY—Makes an appropriation to the Nevada National
+Guard to pay the travel expenses of members of the
+Nevada National Guard. (BDR S-69)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: Contains Appropriation from the
+State General Fund not included in Executive Budget.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT making an appropriation to the Nevada National Guard to
+pay the travel expenses of members of the Nevada
+National Guard; and providing other matters properly
+relating thereto.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. 1. There is hereby appropriated from the State
+2 General Fund to the Nevada National Guard the sum of $4,000,000
+3 to pay the travel expenses of members of the Nevada National
+4 Guard.
+5 2. Any remaining balance of the appropriation made by
+6 subsection 1 must not be committed for expenditure after June 30,
+7 2029, by the entity to which the appropriation is made or any entity
+8 to which money from the appropriation is granted or otherwise
+9 transferred in any manner, and any portion of the appropriated
+10 money remaining must not be spent for any purpose after
+11 September 21, 2029, by either the entity to which the money was
+12 appropriated or the entity to which the money was subsequently
+13 granted or transferred, and must be reverted to the State General
+14 Fund on or before September 21, 2029.
+-
+*SB103*
+
+– 2 –
+1 Sec. 2. This act becomes effective upon passage and approval.
+H
+-
+*SB103*

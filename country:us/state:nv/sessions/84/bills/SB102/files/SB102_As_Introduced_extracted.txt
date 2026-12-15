@@ -1,0 +1,57 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 102
+SENATE BILL NO. 102–SENATOR CRUZ-CRAWFORD
+PREFILED DECEMBER 14, 2026
+____________
+Referred to Committee on Finance
+SUMMARY—Makes an appropriation to the Nevada Health
+Authority for compensating brokers who enroll
+persons in health plans under the Public Option.
+(BDR S-699)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: Contains Appropriation from the
+State General Fund not included in Executive Budget.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT making an appropriation to the Nevada Health Authority
+for compensating brokers for enrolling persons in health
+plans under the Public Option; and providing other
+matters properly relating thereto.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. 1. There is hereby appropriated from the State
+2 General Fund to the Nevada Health Authority for compensating
+3 brokers for enrolling persons in health plans under the Public Option
+4 established pursuant to NRS 695K.200 the following sums:
+5 For the Fiscal Year 2027-2028 ............................... $1,250,000
+6 For the Fiscal Year 2028-2029 ............................... $1,250,000
+7 2. Any balance of the sums appropriated by subsection 1
+8 remaining at the end of the respective fiscal years must not be
+9 committed for expenditure after June 30 of the respective fiscal
+10 years by the entity to which the appropriation is made or any entity
+11 to which money from the appropriation is granted or otherwise
+12 transferred in any manner, and any portion of the appropriated
+13 money remaining must not be spent for any purpose after
+14 September 15, 2028, and September 21, 2029, respectively, by
+15 either the entity to which the money was appropriated or the entity
+-
+*SB102*
+
+– 2 –
+1 to which the money was subsequently granted or transferred, and
+2 must be reverted to the State General Fund on or before
+3 September 15, 2028, and September 21, 2029, respectively.
+4 Sec. 2. This act becomes effective upon passage and approval.
+H
+-
+*SB102*

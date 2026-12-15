@@ -1,0 +1,233 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 98
+SENATE BILL NO. 98–SENATOR DALY
+PREFILED DECEMBER 14, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to industrial insurance.
+(BDR 53-648)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to industrial insurance; authorizing certain injured
+employees with a claim for an occupational disease of
+cancer to seek treatment or services from a physician who
+is not on the panel of physicians and chiropractic
+physicians maintained by the Administrator of the
+Division of Industrial Relations of the Department of
+Business and Industry if the panel contains fewer than 12
+physicians in the discipline or specialization of
+endocrinology or otolaryngology, as appropriate, under
+certain circumstances; specifying that a certain lack of
+physicians in the discipline or specialization of
+endocrinology and otolaryngology on the panel may
+entitle certain injured employees with a claim for certain
+heart or lung diseases to seek treatment or services from a
+physician who is not on the panel under certain
+circumstances; and providing other matters properly
+relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law establishes the Nevada Industrial Insurance Act and the Nevada
+2 Occupational Diseases Act, which provide for the payment of compensation to
+3 employees who are injured or disabled as a result of an occupational injury or
+4 occupational disease. (Chapters 616A-616D and 617 of NRS) Existing law
+5 provides for the payment of compensation to certain firefighters, arson investigators
+6 and police officers who contract certain heart and lung diseases as an occupational
+7 disease under certain circumstances. (NRS 617.455, 617.457) Existing law
+8 similarly provides for the payment of compensation to certain firefighters,
+-
+*SB98*
+
+– 2 –
+9 investigators of fires or arson and instructors and officers for the provision of
+10 training concerning fire or hazardous materials who contract cancer as an
+11 occupational disease under certain circumstances. (NRS 617.453)
+12 Existing law requires the Administrator of the Division of Industrial Relations
+13 of the Department of Business and Industry to maintain a panel of physicians and
+14 chiropractic physicians to treat the injured employees of certain employers under
+15 the Nevada Industrial Insurance Act and the Nevada Occupational Diseases Act.
+16 (NRS 616C.087, 616C.090) Existing law authorizes an injured employee to choose
+17 a treating physician or chiropractic physician from the panel unless the insurer of
+18 the injured employee’s employer has entered into certain contracts with an
+19 organization for managed care or with providers of health care, in which case the
+20 injured employee is required to choose a physician or chiropractic physician in
+21 accordance with the provisions of the contract. (NRS 616C.090) Existing law
+22 provides an exception from those requirements to authorize certain injured
+23 employees who have filed a claim for the occupational diseases of lung disease or
+24 heart disease to seek treatment or other services from a physician or chiropractic
+25 physician of his or her own choice, who meets certain other requirements, if the
+26 panel of treating physicians or chiropractic physicians maintained by the
+27 Administrator contains fewer than 12 physicians or chiropractic physicians in a
+28 discipline or specialization appropriate for the treatment of or the provision of other
+29 services related to the occupational disease of the injured employee who are
+30 accepting new patients and available to make an appointment within 30 days.
+31 Existing law also provides that the injured employee or certain other persons who
+32 pay for the treatment or services may seek full reimbursement for the costs of the
+33 treatment or services from the employer of the injured employee or certain other
+34 persons who are obligated to provide applicable coverage or benefits to the injured
+35 employee. (NRS 616C.091)
+36 Section 1 of this bill similarly exempts an injured employee who has filed a
+37 claim for the occupational disease of cancer from the requirement to choose a
+38 treating physician or chiropractic physician in accordance with the provisions of his
+39 or her employer’s contract with an organization for managed care or with providers
+40 of health care if: (1) a physician in the discipline or specialization of endocrinology
+41 or otolaryngology is appropriate for the treatment of or the provision of other
+42 services relating to the occupational disease of the injured employee; and (2) the
+43 panel of treating physicians or chiropractic physicians maintained by the
+44 Administrator contains fewer than 12 physicians in that discipline or specialization
+45 who are accepting new patients and available to make an appointment within 30
+46 days. Section 1 also specifically includes endocrinology and otolaryngology among
+47 the disciplines or specializations of a physician whose lack of sufficient
+48 representation under existing law on the panel maintained by the Administrator
+49 entitles certain injured employees who have filed certain claims for heart or lung
+50 diseases to seek treatment or other services from a physician of their own choice.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 616C.091 is hereby amended to read as
+2 follows:
+3 616C.091 1. If an injured employee has filed a claim
+4 pursuant to NRS 617.455 or 617.457 and, at the time the claim is
+5 filed, the panel of physicians or chiropractic physicians maintained
+6 by the Administrator pursuant to NRS 616C.090 contains fewer than
+-
+*SB98*
+
+– 3 –
+1 12 physicians or chiropractic physicians in a discipline or
+2 specialization appropriate for the treatment of or the provision of
+3 other services relating to the occupational disease of the injured
+4 employee , including, without limitation, endocrinology and
+5 otolaryngology, who are accepting new patients and are available to
+6 meet with the injured employee within 30 days after the date on
+7 which the injured employee first contacts the physician or
+8 chiropractic physician to request an appointment, the injured
+9 employee may seek treatment or other services related to the
+10 occupational disease of the injured employee from a physician or
+11 chiropractic physician of his or her choice selected in accordance
+12 with subsection [2.] 3.
+13 2. If an injured employee has filed a claim pursuant to NRS
+14 617.453, a physician in the discipline or specialization of
+15 endocrinology or otolaryngology is appropriate for the treatment
+16 of or the provision of other services relating to the occupational
+17 disease of the injured employee and, at the time the claim is filed,
+18 the panel of physicians or chiropractic physicians maintained by
+19 the Administrator pursuant to NRS 616C.090 contains fewer than
+20 12 physicians in the discipline or specialization of endocrinology
+21 or otolaryngology, as applicable, who are accepting new patients
+22 and are available to meet with the injured employee within 30 days
+23 after the date on which the injured employee first contacts the
+24 physician to request an appointment, the injured employee may
+25 seek treatment or other services related to the occupational disease
+26 of the injured employee from a physician of his or her choice
+27 selected in accordance with subsection 3.
+28 3. An injured employee may select a physician or chiropractic
+29 physician of his or her choice pursuant to subsection 1 or 2, as
+30 applicable, from a list of all physicians or chiropractic physicians in
+31 the relevant discipline or specialization who have entered into a
+32 contract with an organization for managed care, under a health
+33 benefit plan or otherwise with a health insurer or casualty insurer of
+34 the employer of the injured employee, whether or not the physician
+35 or chiropractic physician has specifically contracted to provide
+36 treatment or other services to employees for injuries and diseases
+37 that are compensable pursuant to chapters 616A to 617, inclusive, of
+38 NRS, or has been previously approved pursuant to NRS 616B.527.
+39 [3.] 4. If an injured employee seeks treatment or services
+40 pursuant to subsection 1 [,] or 2, the treatment or services may be
+41 paid for by the injured employee or a health insurer or casualty
+42 insurer on behalf of the injured employee.
+43 [4.] 5. Full reimbursement of the amount paid by:
+44 (a) The injured employee who paid for his or her own treatment
+45 or services; or
+-
+*SB98*
+
+– 4 –
+1 (b) A health insurer or casualty insurer who paid for treatment or
+2 services on behalf of the injured employee,
+3  pursuant to subsection [3] 4 may be sought by the injured
+4 employee, health insurer or casualty insurer, as applicable, from the
+5 employer of the injured employee or an insurer, organization for
+6 managed care or third-party administrator, as applicable, who is
+7 obligated to provide applicable coverage or benefits to the injured
+8 employee.
+9 [5.] 6. To seek reimbursement as described in subsection [4,]
+10 5, the injured employee, health insurer or casualty insurer must
+11 submit a request for reimbursement to the employer of the injured
+12 employee or the employer’s insurer, organization for managed care
+13 or third-party administrator, as applicable. The request for
+14 reimbursement must include, without limitation:
+15 (a) The identity of the injured employee for whom the costs of
+16 treatment and services was paid.
+17 (b) A description of the treatment and services provided to the
+18 injured employee.
+19 (c) The identity of the person who paid for the treatment and
+20 services for the injured employee.
+21 (d) The costs of treatment and services for which reimbursement
+22 is being requested.
+23 [6.] 7. Not later than 30 days after receipt of a request for
+24 reimbursement submitted pursuant to subsection [5,] 6, the
+25 employer of the injured employee or the employer’s insurer,
+26 organization for managed care or third-party administrator, as
+27 applicable, from whom reimbursement is sought shall fully
+28 reimburse the injured employee, health insurer or casualty insurer,
+29 as applicable, who paid for treatment and services on behalf of the
+30 injured employee for the amount paid for the treatment or services
+31 as set forth in the request for reimbursement.
+32 [7.] 8. If the Administrator determines that an insurer,
+33 organization for managed care or third-party administrator has failed
+34 to fully reimburse an injured employee, health insurer or casualty
+35 insurer, as applicable, within the time required by subsection [6,] 7,
+36 the Administrator shall order the insurer, organization for managed
+37 care or third-party administrator to pay to the injured employee,
+38 health insurer or casualty insurer, as applicable, an amount equal to
+39 two times the amount of reimbursement that remains unpaid on the
+40 date on which the Administrator issues the order.
+41 [8.] 9. Any amount ordered by the Administrator to be paid
+42 pursuant to subsection [7] 8 is in addition to any amounts for:
+43 (a) Benefits to which the injured employee is entitled under the
+44 claim for the occupational disease set forth in NRS 617.453,
+45 617.455 or 617.457, as applicable; and
+-
+*SB98*
+
+– 5 –
+1 (b) Any fines and penalties imposed by the Administrator
+2 pursuant to NRS 616D.120.
+3 [9.] 10. As used in this section:
+4 (a) “Casualty insurer” means an insurer or other organization
+5 providing coverage or benefits under a policy or contract of
+6 casualty insurance in the manner described in subsection 2 of
+7 NRS 681A.020.
+8 (b) “Endocrinology” means the branch of medicine relating to
+9 the evaluation and treatment of hormonal, metabolic and
+10 glandular disorders, including, without limitation, such disorders
+11 that may be relevant to cardiac, stress-related and respiratory
+12 occupational diseases.
+13 (c) “Health benefit plan” means any type of policy, contract,
+14 agreement or plan providing health coverage or benefits in
+15 accordance with state or federal law.
+16 [(c)] (d) “Health insurer” means an insurer or other organization
+17 providing health coverage or benefits in accordance with state or
+18 federal law.
+19 (e) “Otolaryngology” means the branch of medicine relating to
+20 the evaluation and treatment of conditions of the ear, nose, throat,
+21 upper airway and related structures.
+22 Sec. 2. The amendatory provisions of this act apply
+23 prospectively with regard to any claim filed pursuant to chapters
+24 616A to 616D, inclusive, or 617 of NRS which is filed on or after
+25 July 1, 2027.
+26 Sec. 3. This act becomes effective on July 1, 2027.
+H
+-
+*SB98*
