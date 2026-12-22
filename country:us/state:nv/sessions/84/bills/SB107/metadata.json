@@ -19,7 +19,27 @@
       "identifier": "ocd-bill-nv-84-sb107"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "Prefiled. Referred to Committee on Finance. To printer.",
+      "date": "2026-12-17T08:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Finance",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Finance\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-22T17:04:05Z"
+      }
+    }
+  ],
   "sponsorships": [
     {
       "name": "Michelee \"Shelly\" Cruz-Crawford",
@@ -69,6 +89,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-18T15:52:03.018456Z",
-    "text_extraction_from_logs_update": ""
+    "text_extraction_from_logs_update": "",
+    "logs_latest_update": "2026-12-22T17:04:05Z"
   }
 }

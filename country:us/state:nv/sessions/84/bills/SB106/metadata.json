@@ -19,7 +19,27 @@
       "identifier": "ocd-bill-nv-84-sb106"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "Prefiled. Referred to Committee on Commerce and Labor. To printer.",
+      "date": "2026-12-17T08:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Commerce and Labor",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Commerce and Labor\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-22T17:04:06Z"
+      }
+    }
+  ],
   "sponsorships": [
     {
       "name": "Dina Neal",
@@ -69,6 +89,7 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-12-18T15:52:03.012350Z",
-    "text_extraction_from_logs_update": ""
+    "text_extraction_from_logs_update": "",
+    "logs_latest_update": "2026-12-22T17:04:06Z"
   }
 }
