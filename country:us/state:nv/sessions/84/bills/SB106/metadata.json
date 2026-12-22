@@ -88,8 +88,8 @@
     "division_id": "ocd-division/country:us/state:nv"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-18T15:52:03.012350Z",
-    "text_extraction_from_logs_update": "",
+    "text_extraction_latest_update": "2026-12-22T17:04:49.081709Z",
+    "text_extraction_from_logs_update": "2026-12-22T17:04:06Z",
     "logs_latest_update": "2026-12-22T17:04:06Z"
   }
 }
