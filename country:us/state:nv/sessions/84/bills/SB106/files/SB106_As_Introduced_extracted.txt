@@ -1,0 +1,961 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 106
+SENATE BILL NO. 106–SENATOR NEAL
+PREFILED DECEMBER 17, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Revises provisions relating to the environment.
+(BDR 52-11)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: Contains Appropriation from the
+State General Fund not included in Executive Budget.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to the environment; establishing requirements
+governing the provision of disposable foodware
+accessories and standard condiments when using a food
+delivery service platform; establishing certain
+requirements and restrictions for certain products
+containing intentionally added perfluoroalkyl and
+polyfluoroalkyl substances; setting forth requirements for
+a redevelopment agency relating to heat mitigation;
+requiring the Office of Emergency Management within
+the Office of the Governor to apply for grants of money to
+reduce heat island effects under certain circumstances;
+requiring certain emergency management plans to include
+plans for heat mitigation under certain circumstances;
+requiring the primary drinking water standards adopted by
+the State Environmental Commission to contain certain
+provisions relating to perfluoroalkyl and polyfluoroalkyl
+substances, pharmaceuticals and microplastics;
+establishing certain requirements related to food-contact
+surfaces in food establishments; requiring the State Board
+of Cosmetology to collect and test random samples of
+certain packaged products relating to hair; making an
+appropriation; providing penalties; and providing other
+matters properly relating thereto.
+-
+*SB106*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 Existing law prohibits a food delivery service platform provider from
+2 facilitating an online food order involving a food dispensing establishment unless
+3 the food delivery service platform provider has entered into a written agreement
+4 with the food dispensing establishment. (NRS 597.7635) Section 2 of this bill
+5 requires a food delivery service platform provider to provide a user with the option
+6 to request to receive disposable foodware accessories or standard condiments from
+7 the food dispensing establishment with his or her order. Section 2 also prohibits a
+8 food dispensing establishment that has a written agreement with a food delivery
+9 service platform provider from: (1) providing disposable foodware accessories or
+10 standard condiments with an order unless requested by the user; and (2) packaging
+11 or bundling disposable foodware accessories or standard condiments for single use
+12 in a manner that prevents the user from receiving only the disposable foodware
+13 accessory or standard condiments that the user requested. Section 25 of this bill
+14 makes a conforming change to apply certain existing definitions relating to food
+15 delivery service platform providers to section 2. Section 26 of this bill makes a
+16 violation of section 2 a deceptive trade practice.
+17 Existing law prohibits, with certain exceptions, the discharge, use or release of
+18 any Class B firefighting foam that contains intentionally added perfluoroalkyl and
+19 polyfluoroalkyl substances for the purpose of testing the Class B firefighting foam
+20 or firefighting training. (NRS 459.682) Beginning on January 1, 2028, section 22
+21 of this bill prohibits, with certain exceptions, a manufacturer from selling, offering
+22 for sale, distributing for sale or distributing for use in this State any carpet or rug,
+23 fabric treatment, food packaging, juvenile product, cosmetic, indoor textile
+24 furnishing or indoor upholstered furniture that contains intentionally added
+25 perfluoroalkyl and polyfluoroalkyl substances. Section 22 also authorizes a
+26 manufacturer of such products to include a sticker on the product label that states
+27 “NO PFAS” to inform the consumer that the product does not contain intentionally
+28 added perfluoroalkyl and polyfluoroalkyl substances.
+29 Section 23 of this bill requires, with certain exceptions, a manufacturer of
+30 cookware sold in this State that contains intentionally added perfluoroalkyl and
+31 polyfluoroalkyl substances to: (1) list those substances on the product label of the
+32 cookware and on any product listing for online sales; and (2) include on the product
+33 label of the cookware and on any product listing for online sales an Internet address
+34 and QR code for a website that contains certain information about the intentionally
+35 added perfluoroalkyl and polyfluoroalkyl substances. Section 23 also authorizes a
+36 manufacturer of cookware that does not contain intentionally added perfluoroalkyl
+37 and polyfluoroalkyl substances to include a sticker on the product label that states
+38 “NO PFAS” to inform the consumer that the product does not contain intentionally
+39 added perfluoroalkyl and polyfluoroalkyl substances. Sections 4-20 of this bill
+40 define certain terms related to such substances.
+41 Section 24 of this bill provides that a person who willfully and knowingly
+42 violates the provisions of section 22 or 23 is subject to a civil penalty of not more
+43 than $1,000 for each violation.
+44 Section 21 of this bill provides an exception to the requirements and
+45 prohibitions set forth in sections 3-24 of this bill to the extent that such provisions
+46 are preempted by or conflict with federal law.
+47 Existing law requires a redevelopment plan that contains a provision requiring
+48 that taxes be levied upon taxable property in the respective redevelopment area to
+49 allocate certain excess amounts of the levied taxes to pay the costs of
+50 redevelopment and certain debts relating to redevelopment. (NRS 279.676)
+51 Existing law further requires that a certain percentage of such allocated revenue be
+52 set aside for certain purposes relating to: (1) attainable housing; and (2) public
+53 educational facilities, activities and programs. (NRS 279.685, 279.6855) Section 27
+54 of this bill provides that the existence of heat islands in a redevelopment area may
+-
+*SB106*
+
+– 3 –
+55 be considered blight. Section 27 requires a redevelopment agency to: (1) set aside 1
+56 percent of such allocated revenue received on or after October 1, 2027, to increase,
+57 improve or enhance landscaping in existing neighborhoods to provide shade and
+58 reduce heat island effects in such neighborhoods; and (2) perform certain actions
+59 relating to heat mitigation. Section 27 also requires the redevelopment agency to
+60 prepare and submit annually a report to the Director of the Legislative Counsel
+61 Bureau for transmission to the Joint Interim Standing Committee on Government
+62 Affairs or to the Legislature, as appropriate, regarding the amount of such money
+63 expended for those purposes and present the results of the report and any updates to
+64 certain standing committees of the Legislature. Section 28 of this bill provides that
+65 the requirements of section 27 are an exception to the requirement that all such
+66 excess allocated revenue be pledged for the payment of the principal and interest on
+67 loans, advances and indebtedness relating to redevelopment. Section 29 of this bill
+68 makes a conforming change to indicate that the provisions of section 27 are among
+69 the requirements with which a redevelopment agency must comply.
+70 Section 37 of this bill requires a redevelopment agency to: (1) partner with
+71 certain organizations to identify drought tolerant trees to plant pursuant to the
+72 requirements of section 27; and (2) contract with an arborist or the University of
+73 Nevada Cooperative Extension of the Public Service Division of the Nevada
+74 System of Higher Education to identify and purchase tree seedlings for planting
+75 pursuant to the requirements of section 27.
+76 Existing law requires the Office of Emergency Management within the Office
+77 of the Governor to adopt regulations setting forth the manner in which federal funds
+78 received by the Office to finance projects related to emergency management and
+79 homeland security are allocated. (NRS 414.040) Section 30 of this bill requires the
+80 Office to apply, where appropriate and applicable, for grants of money from the
+81 Federal Government or other sources to reduce heat island effects where such heat
+82 island effects threaten the health and safety of the residents of this State and may
+83 result in or worsen an emergency or disaster.
+84 Existing law authorizes the Governor to prepare a state emergency management
+85 plan and requires the Chief of the Office to foster the adoption of plans for
+86 emergency operations. (NRS 414.040, 414.060) Existing law requires such plans to
+87 be developed and executed in collaboration with persons and organizations that
+88 advocate for the needs of victims of emergencies and disasters. (NRS 414.093)
+89 Section 31 of this bill requires such plans to include plans for mitigating any severe
+90 heat experienced by the victims of emergencies or disasters.
+91 Existing law requires the State Environmental Commission to adopt by
+92 regulation certain drinking water standards, including primary drinking water
+93 standards which prescribe the maximum permissible levels for contaminants in any
+94 public water system and provide for the monitoring and reporting of water quality.
+95 (NRS 445A.855) Section 32 of this bill requires those standards to prescribe,
+96 without limitation, the maximum permissible levels of and provide for the
+97 monitoring and reporting of the presence of perfluoroalkyl and polyfluoroalkyl
+98 substances, pharmaceuticals and microplastics in drinking water in any public water
+99 systems in this State.
+100 Existing law establishes certain requirements for food establishments. (Chapter
+101 580 of NRS) Section 33 of this bill: (1) requires a food establishment to ensure that
+102 each food-contact surface in the food establishment is maintained in good repair
+103 and free from excessive wear; (2) requires a food safety authority to visually
+104 inspect the condition and sanitation of all food-contact surfaces during routine
+105 inspections of a food establishment; and (3) authorizes a food safety authority to
+106 adopt certain requirements or protocols relating to the inspection of food-contact
+107 surfaces.
+108 Existing law creates the State Board of Cosmetology and requires the Board to
+109 oversee applicants for a license and persons licensed in cosmetology, schools of
+-
+*SB106*
+
+– 4 –
+110 cosmetology, cosmetological establishments and facilities in which threading is
+111 conducted. (NRS 644A.200, 644A.250) Section 34 of this bill requires, in any
+112 county whose population is 700,000 or more (currently only Clark County), the
+113 Board to collect and test random samples sold or offered for sale at retail stores for
+114 hair products in the county of packaged: (1) hair products to determine whether the
+115 hair products contain formaldehyde; and (2) braid hair, weaves and extensions to
+116 determine if the items contain known carcinogens. Section 34 authorizes the Board
+117 to contract or enter into a memorandum of understanding with a testing laboratory
+118 to conduct such testing.
+119 Section 35 of this bill makes an appropriation to the Nevada Center for Applied
+120 Research of the University of Nevada, Reno, to develop a scientific test to
+121 determine whether packaged synthetic hair braids contain formaldehyde and to
+122 purchase any necessary equipment and equipment warranties.
+123 Section 36 of this bill authorizes the Board to enter into a memorandum of
+124 understanding with the Nevada System of Higher Education, on behalf of the
+125 Nevada Center for Applied Research, relating to the testing required by section 34.
+126 Section 36 also requires that, if the Board enters into such a memorandum of
+127 understanding, the Board must submit a report to the Director of the Legislative
+128 Counsel Bureau for transmittal to the 85th Session of the Legislature that contains
+129 the results of the testing required by section 34.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 597 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 24, inclusive, of this
+3 act.
+4 Sec. 2. 1. A food delivery service platform provider shall
+5 provide the user with the option to request to receive disposable
+6 foodware accessories or standard condiments from a food
+7 dispensing establishment providing an online food order.
+8 2. A food dispensing establishment that has a written
+9 agreement with a food delivery service platform provider in
+10 accordance with NRS 597.7635 shall not:
+11 (a) Provide any disposable foodware accessories or standard
+12 condiments packaged for single use to a user of the food delivery
+13 service platform unless the disposable foodware accessories or
+14 standard condiment was requested by the user; or
+15 (b) Package or bundle disposable foodware accessories or
+16 standard condiments for single use in a manner that prevents a
+17 user from receiving only the disposable foodware accessories or
+18 standard condiments that the user requested.
+19 3. As used in this section:
+20 (a) “Disposable foodware accessory” means a single-use or
+21 disposable fork, knife, spoon, spork, chopsticks, condiment cup or
+22 packet, straw, stirrer, splash stick or cocktail stick. The term does
+23 not include containers, bowls, plates, trays, cartons, cups or lids.
+-
+*SB106*
+
+– 5 –
+1 (b) “Standard condiments” means a relish, spice, sauce,
+2 confection or seasoning that requires no additional preparation
+3 and is generally used on a food item after preparation. The term
+4 includes, without limitation, ketchup, mustard, mayonnaise, soy
+5 sauce, hot sauce, salsa, salt, pepper, sugar and sugar substitutes.
+6 Sec. 3. As used in sections 3 to 24, inclusive, of this act,
+7 unless the context otherwise requires, the words and terms defined
+8 in sections 4 to 20, inclusive, of this act have the meanings
+9 ascribed to them in those sections.
+10 Sec. 4. “Adult mattress” means any mattress other than a
+11 toddler mattress, crib mattress, or other sleep product for infants.
+12 Sec. 5. “Carpet or rug” means a fabric product marketed or
+13 intended for use as a floor covering in a household or business.
+14 Sec. 6. “Component” means an identifiable component of a
+15 product, regardless of whether the manufacturer of the product is
+16 the manufacturer of the component.
+17 Sec. 7. “Cookware” means a pot, pan, skillet, grill, baking
+18 sheet, baking mold, tray, bowl or cooking utensil that is used in a
+19 residence or kitchen to prepare, dispense or store food or
+20 beverages.
+21 Sec. 8. 1. “Cosmetic” means a product that is intended to
+22 be rubbed onto or introduced into, poured, sprinkled, sprayed on
+23 or otherwise applied to the human body for the purposes of
+24 cleaning, cleansing, beautifying, promoting or altering the
+25 appearance of a person, including, without limitation, any skin
+26 moisturizer, perfume, lipstick, nail polish, eye or facial makeup,
+27 shampoo, conditioner, permanent wave, hair dye or deodorant.
+28 2. The term does not include:
+29 (a) A product that requires a prescription for distribution or
+30 dispensation; or
+31 (b) Hydrofluoroolefins used as propellants in cosmetics.
+32 Sec. 9. “Fabric treatment” means a product applied to fabric
+33 to give the fabric one or more characteristics, including, without
+34 limitation, stain resistance or water resistance. The term does not
+35 include hydrofluoroolefins used as propellants in fabric
+36 treatments.
+37 Sec. 10. “Food packaging” means a package or packaging
+38 component that is used in direct contact with food and is
+39 composed, in substantial part, of paper, paperboard or other
+40 materials originally derived from plant fibers.
+41 Sec. 11. 1. “Intentionally added perfluoroalkyl and
+42 polyfluoroalkyl substances” means perfluoroalkyl and
+43 polyfluoroalkyl substances which a manufacturer has
+44 intentionally added to a product and which have a functional or
+45 technical effect on the product. The term includes, without
+-
+*SB106*
+
+– 6 –
+1 limitation, perfluoroalkyl and polyfluoroalkyl substances that are
+2 intentional breakdown products of an added chemical that also
+3 have a functional or technical effect on the product.
+4 2. The term does not include the use of recycled materials
+5 which may contain perfluoroalkyl and polyfluoroalkyl substances
+6 because of the use of perfluoroalkyl and polyfluoroalkyl
+7 substances in the original product.
+8 Sec. 12. 1. “Juvenile product” means a product designed
+9 by a manufacturer for use by an infant or child less than 12 years
+10 of age, including, without limitation, a bassinet, child restraint
+11 system for use in motor vehicles, changing pad, toddler mattress,
+12 crib mattress or other sleep product for infants, high chair, infant
+13 carrier, infant seat, polyurethane foam mat, pad or pillow, nap cot,
+14 play mat, playpen or stroller.
+15 2. The term does not include:
+16 (a) Electronic products, including, without limitation, any
+17 personal computer and any associated equipment, audio and video
+18 equipment, calculator, wireless phone, gaming console, handheld
+19 device incorporating a video screen or any associated peripheral
+20 device such as a mouse, keyboard, power supply unit or power
+21 cord;
+22 (b) An internal component of a juvenile product that is not
+23 designed or intended to come into direct contact with the skin or
+24 mouth of a child as a result of the reasonably foreseeable use of
+25 the product;
+26 (c) An adult mattress; or
+27 (d) An off-highway vehicle, as defined in NRS 490.060,
+28 designed for use by a child, a replacement part for such an off-
+29 highway vehicle and any protective clothing or equipment
+30 intended for use by a child while operating such an off-highway
+31 vehicle.
+32 Sec. 13. “Manufacturer” means a person that manufactures
+33 or assembles a product. The term includes, without limitation, the
+34 importer or first domestic distributor of the product if a product is
+35 imported into the United States and the manufacturer does not
+36 have a presence in the United States.
+37 Sec. 14. “Package” means the material that is intended or
+38 used to contain, protect, handle, deliver or present a product.
+39 Sec. 15. “Packaging component” means an individual part
+40 of a package, including, without limitation, the interior or exterior
+41 blocking, bracing, cushioning, weatherproofing, exterior
+42 strapping, coating, closure, ink or label.
+43 Sec. 16. “Perfluoroalkyl and polyfluoroalkyl substances” has
+44 the meaning ascribed to it in NRS 459.678.
+-
+*SB106*
+
+– 7 –
+1 Sec. 17. 1. “Product” means an item, and any component
+2 of such an item, that is manufactured, assembled or otherwise
+3 prepared for sale or distribution to a customer and that is sold or
+4 distributed for personal, residential, commercial or industrial use,
+5 including, without limitation, for use in making other products.
+6 2. The term does not include:
+7 (a) Any drug, medical device, biologic or diagnostic regulated
+8 by the United States Food and Drug Administration or the United
+9 States Department of Agriculture;
+10 (b) Any drug, medical device, biologic, parasiticide or
+11 diagnostic administered or used to treat animals regulated by the
+12 United States Food and Drug Administration pursuant to the
+13 Federal Food, Drug, and Cosmetic Act, 21 U.S.C. §§ 351 et seq.,
+14 the United States Department of Agriculture pursuant to the
+15 Virus-Serum-Toxin Act, 21 U.S.C. §§ 151 et seq. or the United
+16 States Environmental Protection Agency pursuant to the Federal
+17 Insecticide, Fungicide, and Rodenticide Act, 7 U.S.C. §§ 136 et
+18 seq.;
+19 (c) A veterinary pesticide product approved by the United
+20 States Environmental Protection Agency for use in animals;
+21 (d) Medical food, as defined in section 5(b)(3) of the Orphan
+22 Drug Act, 21 U.S.C. § 360ee(b)(3);
+23 (e) Infant formula as defined in NRS 597.990;
+24 (f) A motor vehicle or motor vehicle equipment that is subject
+25 to motor vehicle safety standards, as those terms are defined in 49
+26 U.S.C. § 30102, set forth in the Federal Motor Vehicle Safety
+27 Standards of the National Highway Traffic Safety Administration
+28 of the United States Department of Transportation;
+29 (g) Any packaging used for a product described in paragraphs
+30 (a) to (f), inclusive; or
+31 (h) A used product offered for sale or resale.
+32 Sec. 18. “Textile” means any product made in whole or in
+33 part from a natural or synthetic fiber, yarn or fabric, including,
+34 without limitation, leather, cotton, silk, jute, hemp, wool, nylon or
+35 polyester. The term does not include any textile used in a medical,
+36 professional or industrial setting.
+37 Sec. 19. “Textile furnishing” means a type of textile intended
+38 for use in households and businesses, including, without
+39 limitation, any drapery, floor covering, furnishing, bedding, towel
+40 or tablecloth. The term does not include a textile furnishing
+41 intended for use in a medical, professional or industrial setting.
+42 Sec. 20. “Upholstered furniture” means any article of
+43 furniture that is:
+44 1. Designed for sitting, resting or reclining; and
+45 2. Wholly or partially stuffed with filling material.
+-
+*SB106*
+
+– 8 –
+1 Sec. 21. The provisions of sections 3 to 24, inclusive, of this
+2 act do not apply to the extent that those provisions are preempted
+3 by or conflict with federal law, including, without limitation, any
+4 provision of federal law requiring the use of products that contain
+5 intentionally added perfluoroalkyl and polyfluoroalkyl substances
+6 or authorizing the use of intentionally added perfluoroalkyl and
+7 polyfluoroalkyl substances in a product or any product surface
+8 that comes into contact with food or beverages.
+9 Sec. 22. 1. A manufacturer shall not sell, offer for sale,
+10 distribute for sale or distribute for use in this State any of the
+11 following types of products if the product contains intentionally
+12 added perfluoroalkyl and polyfluoroalkyl substances:
+13 (a) Carpets or rugs;
+14 (b) Fabric treatments;
+15 (c) Food packaging;
+16 (d) Juvenile products;
+17 (e) Cosmetics;
+18 (f) Indoor textile furnishings; or
+19 (g) Indoor upholstered furniture.
+20 2. A manufacturer of the products described in subsection 1
+21 may include on the product label a sticker suitable to the size of
+22 the product label stating “NO PFAS” to inform the consumer of
+23 the product that the product does not contain intentionally added
+24 perfluoroalkyl and polyfluoroalkyl substances.
+25 3. The provisions of this section do not apply to:
+26 (a) A product which contains perfluoroalkyl and
+27 polyfluoroalkyl substances because of the use of recycled
+28 materials containing perfluoroalkyl and polyfluoroalkyl
+29 substances in the original product;
+30 (b) A carpet or rug that was manufactured or imported before
+31 January 1, 2028; or
+32 (c) Any other textile product, other than a carpet or rug, that
+33 was manufactured or imported before January 1, 2028.
+34 Sec. 23. 1. A manufacturer of cookware sold in this State
+35 that contains intentionally added perfluoroalkyl and
+36 polyfluoroalkyl substances in the handle of the product or in any
+37 product surface that comes into contact with any food or
+38 beverages shall:
+39 (a) Except as otherwise provided in subsection 3, list the
+40 presence of those substances on the product label, which must be
+41 prefaced by the phrase “This product contains:”;
+42 (b) Except as otherwise provided in subsection 3, include on
+43 the product label a statement, in both English and Spanish, that
+44 reads: “For more information about chemicals in this product,
+45 visit” followed by:
+-
+*SB106*
+
+– 9 –
+1 (1) An Internet address for a website that provides
+2 information about why the perfluoroalkyl and polyfluoroalkyl
+3 substances are intentionally added; and
+4 (2) A two dimensional bar code, commonly known as a QR
+5 code or other machine-readable code used for storing an Internet
+6 address for the website that provides information about why the
+7 perfluoroalkyl and polyfluoroalkyl substances are intentionally
+8 added;
+9 (c) Include in any product listing for online sales in this State
+10 the information required to be included on the product label
+11 pursuant to paragraphs (a) and (b); and
+12 (d) Ensure that the information required pursuant to
+13 paragraphs (a), (b) and (c) is clearly visible and legible to the
+14 consumer on the label and on the product listing for online sales.
+15 2. A manufacturer of cookware:
+16 (a) Shall not claim on the packaging for cookware that the
+17 cookware is free of perfluoroalkyl and polyfluoroalkyl substances
+18 unless no individual perfluoroalkyl or polyfluoroalkyl compound
+19 has been intentionally added to the cookware.
+20 (b) That does not contain intentionally added perfluoroalkyl
+21 and polyfluoroalkyl substances may include on the product label a
+22 sticker suitable to the size of the product stating “NO PFAS” to
+23 inform the consumer of the product that the product does not
+24 contain intentionally added perfluoroalkyl and polyfluoroalkyl
+25 substances.
+26 3. Cookware that meets the following requirements is exempt
+27 from the requirements of paragraphs (a) and (b) of subsection 1:
+28 (a) The surface area of the cookware cannot fit a product label
+29 of at least 2 square inches; and
+30 (b) The cookware does not have:
+31 (1) An exterior or wrapper on which a product label can
+32 appear or be affixed; or
+33 (2) A tag or other attachment with information about the
+34 product attached to the cookware.
+35 4. Except as otherwise provided in subsection 3, a
+36 manufacturer shall not sell, offer for sale, distribute for sale or
+37 distribute for use any cookware that contains one or more
+38 intentionally added perfluoroalkyl and polyfluoroalkyl substances
+39 in the handle of the product or in any product surface that comes
+40 into contact with food or beverages unless the manufacturer and
+41 the cookware comply with the requirements of this section.
+42 Sec. 24. A person who willfully and knowingly violates the
+43 provisions of section 22 or 23 of this act is subject to a civil penalty
+44 of not more than $1,000 for each violation.
+-
+*SB106*
+
+– 10 –
+1 Sec. 25. NRS 597.7625 is hereby amended to read as follows:
+2 597.7625 As used in NRS 597.7625 to 597.7642, inclusive,
+3 and section 2 of this act, unless the context otherwise requires, the
+4 words and terms defined in NRS 597.7626 to 597.7634, inclusive,
+5 have the meanings ascribed to them in those sections.
+6 Sec. 26. NRS 597.7642 is hereby amended to read as follows:
+7 597.7642 A person who knowingly violates NRS 597.7639,
+8 597.764 or 597.7641 or section 2 of this act is deemed to have
+9 committed a deceptive trade practice for the purposes of NRS
+10 598.0903 to 598.0999, inclusive.
+11 Sec. 27. Chapter 279 of NRS is hereby amended by adding
+12 thereto a new section to read as follows:
+13 1. For the purposes of this chapter, the existence of heat
+14 islands in a redevelopment area may be considered blight. Except
+15 as otherwise provided in this section, an agency that receives
+16 revenue pursuant to paragraph (b) of subsection 1 of NRS 279.676
+17 from taxes on the taxable property in the redevelopment area
+18 affected by the ordinance adopted pursuant to subsection 5 of NRS
+19 279.676 shall set aside 1 percent of the revenue received on or
+20 after October 1, 2027, to increase, improve or enhance
+21 landscaping in existing neighborhoods of the community in order
+22 to provide shade and reduce heat island effects in such
+23 neighborhoods. For the purposes of providing shade and reducing
+24 heat island effects, the agency shall:
+25 (a) Establish requirements to plant trees to provide shade,
+26 which must include, without limitation, a review of the orientation
+27 of the layout of existing buildings in the neighborhood and
+28 planning to promote heat reduction and the creation of canopies;
+29 (b) Create a system to track the seedling type, planting and life
+30 cycle for all trees planted as a result of this section;
+31 (c) If feasible, build or install structures to promote shade and
+32 reduce heat island effects based on available scientific studies on
+33 the reduction of heat island effects; and
+34 (d) Partner with the Southern Nevada Heat Resilience Lab at
+35 the Desert Research Institute to convene a working group,
+36 comprised of, without limitation, governmental entities and
+37 nonprofit organizations with experience relating to mitigating heat
+38 island effects to develop and implement a strategy to mitigate heat
+39 island effects in the redevelopment area.
+40 2. The money set aside pursuant to subsection 1 must be
+41 disbursed by the agency in continuing grant increments to the
+42 members of the working group convened pursuant to paragraph
+43 (d) of subsection 1 to carry out the provisions of subsection 1.
+-
+*SB106*
+
+– 11 –
+1 3. For each fiscal year, the agency shall prepare a written
+2 report concerning the amount of money expended for the purposes
+3 set forth in subsection 1 and shall:
+4 (a) Submit a copy of the report to the Director of the
+5 Legislative Counsel Bureau for transmittal to the Joint Interim
+6 Standing Committee on Government Affairs, if the report is
+7 received during an odd-numbered year, or to the next session of
+8 the Legislature, if the report is received during an even-numbered
+9 year; and
+10 (b) Present the results of the report and any updates to the
+11 results to:
+12 (1) The Joint Interim Standing Committee on Government
+13 Affairs upon the request of the Chair of the Committee; and
+14 (2) The Senate and Assembly Standing Committees on
+15 Government Affairs upon the request of the Chairs of the
+16 Committees.
+17 4. The obligation of an agency pursuant to subsection 1 to set
+18 aside 1 percent of the revenue allocated to and received by the
+19 agency pursuant to paragraph (b) of subsection 1 of NRS 279.676
+20 is subordinate to any existing obligations of the agency. As used in
+21 this subsection, “existing obligations” means the principal and
+22 interest, when due, on any bonds, notes or other indebtedness
+23 whether funded, refunded, assumed or otherwise incurred by an
+24 agency before October 1, 2027, to finance or refinance in whole or
+25 in part, the redevelopment of a redevelopment area. For the
+26 purposes of this subsection, obligations incurred by an agency on
+27 or after October 1, 2027, shall be deemed existing obligations of
+28 the agency if the net proceeds are used to refinance existing
+29 obligations of the agency.
+30 Sec. 28. NRS 279.680 is hereby amended to read as follows:
+31 279.680 Except as otherwise provided in subsection 6 of NRS
+32 279.676 and NRS 279.685 and 279.6855 [,] and section 27 of this
+33 act, in any redevelopment plan, or in the proceedings for the
+34 advance of money, or the making of loans, or the incurring of any
+35 indebtedness, whether funded, refunded, assumed or otherwise, by
+36 the redevelopment agency to finance or refinance, in whole or in
+37 part, the redevelopment project, the portion of taxes mentioned in
+38 paragraph (b) of subsection 1 of NRS 279.676 may be irrevocably
+39 pledged for the payment of the principal of and interest on those
+40 loans, advances or indebtedness.
+41 Sec. 29. NRS 374.358 is hereby amended to read as follows:
+42 374.358 1. A person who maintains a business or intends to
+43 locate a business in a historically underutilized business zone, as
+44 defined in 15 U.S.C. § 632, redevelopment area created pursuant to
+45 NRS 279.382 to 279.687, inclusive, and section 27 of this act, area
+-
+*SB106*
+
+– 12 –
+1 eligible for a community development block grant pursuant to 24
+2 C.F.R. Part 570 or enterprise community established pursuant to 24
+3 C.F.R. Part 597 in this State may, pursuant to the applicable
+4 provisions of NRS 274.310, 274.320 or 274.330, apply to the Office
+5 of Economic Development for an abatement from the taxes imposed
+6 by this chapter on the gross receipts from the sale, and the storage,
+7 use or other consumption, of eligible machinery or equipment for
+8 use by a business which has been approved for an abatement
+9 pursuant to NRS 274.310, 274.320 or 274.330.
+10 2. If an application for an abatement is approved pursuant to
+11 NRS 274.310, 274.320 or 274.330:
+12 (a) The taxpayer is eligible for an abatement from the tax
+13 imposed by this chapter for a duration of not less than 1 year but not
+14 more than 5 years.
+15 (b) The abatement must be administered and carried out in the
+16 manner set forth in the applicable provisions of NRS 274.310,
+17 274.320 or 274.330.
+18 3. As used in this section, unless the context otherwise
+19 requires, “eligible machinery or equipment” means machinery or
+20 equipment for which a deduction is authorized pursuant to 26 U.S.C.
+21 § 179. The term does not include:
+22 (a) Buildings or the structural components of buildings;
+23 (b) Equipment used by a public utility;
+24 (c) Equipment used for medical treatment;
+25 (d) Machinery or equipment used in mining; or
+26 (e) Machinery or equipment used in gaming.
+27 Sec. 30. NRS 414.040 is hereby amended to read as follows:
+28 414.040 1. An Office of Emergency Management is hereby
+29 created within the Office of the Governor. The Chief of the Office
+30 of Emergency Management is appointed by and holds office at the
+31 pleasure of the Governor. The Office of Emergency Management is
+32 the State Agency for Emergency Management for the purposes of
+33 the Compact ratified by the Legislature pursuant to NRS 415.010.
+34 The Chief is the State’s Director of Emergency Management for the
+35 purposes of that Compact.
+36 2. The Chief may employ technical, clerical, stenographic and
+37 other personnel as may be required, and may make such
+38 expenditures therefor and for other expenses of his or her office
+39 within the appropriation therefor, or from other money made
+40 available to him or her for purposes of emergency management, as
+41 may be necessary to carry out the purposes of this chapter.
+42 3. The Chief, subject to the direction and control of the
+43 Governor, shall carry out the program for emergency management
+44 in this State. The Chief shall coordinate the activities of all
+45 organizations for emergency management within the State, maintain
+-
+*SB106*
+
+– 13 –
+1 liaison with and cooperate with agencies and organizations of other
+2 states and of the Federal Government for emergency management
+3 and carry out such additional duties as may be prescribed by the
+4 Governor.
+5 4. The Chief shall assist in the development of comprehensive,
+6 coordinated plans for emergency management by adopting an
+7 integrated process, using the partnership of governmental entities,
+8 business and industry, volunteer organizations and other interested
+9 persons, for the mitigation of, preparation for, response to and
+10 recovery from emergencies or disasters. In adopting this process, the
+11 Chief shall:
+12 (a) Except as otherwise provided in NRS 232.3532, develop
+13 written plans for the mitigation of, preparation for, response to and
+14 recovery from emergencies and disasters. The plans developed by
+15 the Chief pursuant to this paragraph must include the information
+16 prescribed in NRS 414.041 to 414.044, inclusive.
+17 (b) Conduct activities designed to:
+18 (1) Eliminate or reduce the probability that an emergency
+19 will occur or to reduce the effects of unavoidable disasters;
+20 (2) Prepare state and local governmental agencies, private
+21 organizations and other persons to be capable of responding
+22 appropriately if an emergency or disaster occurs by fostering the
+23 adoption of plans for emergency operations, conducting exercises to
+24 test those plans, training necessary personnel and acquiring
+25 necessary resources;
+26 (3) Test periodically plans for emergency operations to
+27 ensure that the activities of state and local governmental agencies,
+28 private organizations and other persons are coordinated;
+29 (4) Provide assistance to victims, prevent further injury or
+30 damage to persons or property and increase the effectiveness of
+31 recovery operations; and
+32 (5) Restore the operation of vital community life-support
+33 systems and return persons and property affected by an emergency
+34 or disaster to a condition that is comparable to or better than what
+35 existed before the emergency or disaster occurred.
+36 5. In addition to any other requirement concerning the program
+37 of emergency management in this State, the Chief shall:
+38 (a) Maintain an inventory of any state or local services,
+39 equipment, supplies, personnel and other resources related to
+40 participation in the Nevada Intrastate Mutual Aid System
+41 established pursuant to NRS 414A.100;
+42 (b) Coordinate the provision of resources and equipment within
+43 this State in response to requests for mutual aid pursuant to NRS
+44 414.075 or chapter 414A of NRS;
+-
+*SB106*
+
+– 14 –
+1 (c) Coordinate with state agencies, local governments, Indian
+2 tribes or nations and special districts to use the personnel and
+3 equipment of those state agencies, local governments, Indian tribes
+4 or nations and special districts as agents of the State during a
+5 response to a request for mutual aid pursuant to NRS 414.075 or
+6 414A.130; and
+7 (d) Provide notice:
+8 (1) On or before February 15 of each year to the governing
+9 body of each political subdivision of whether the political
+10 subdivision has complied with the requirements of NRS 239C.250;
+11 (2) On or before February 15 of each year to the Chair of the
+12 Public Utilities Commission of Nevada of whether each utility that
+13 is not a governmental utility and each provider of new electric
+14 resources has complied with the requirements of NRS 239C.270;
+15 (3) On or before February 15 of each year to the Governor of
+16 whether each governmental utility described in subsection 1 of NRS
+17 239C.050 and each provider of new electric resources has complied
+18 with the requirements of NRS 239C.270;
+19 (4) On or before February 15 of each year to the governing
+20 body of each governmental utility described in subsection 2 of NRS
+21 239C.050 and each provider of new electric resources of whether
+22 each such governmental utility has complied with the requirements
+23 of NRS 239C.270;
+24 (5) On or before November 15 of each year to the
+25 Superintendent of Public Instruction of whether each board of
+26 trustees of a school district, governing body of a charter school or
+27 governing body of a private school has complied with the
+28 requirements of NRS 388.243 or 394.1687, as applicable; and
+29 (6) On or before November 15 of each year to the Chair of
+30 the Nevada Gaming Control Board of whether each resort hotel has
+31 complied with the requirements of NRS 463.790.
+32 6. The Office shall:
+33 (a) Execute, administer and enforce the provisions of chapters
+34 414 and 414A of NRS and perform such duties and exercise such
+35 powers required pursuant to those chapters;
+36 (b) Perform the duties required pursuant to chapter 415A of
+37 NRS;
+38 (c) Perform the duties required pursuant to NRS 353.2753 at the
+39 request of a state agency or local government;
+40 (d) Adopt regulations setting forth the manner in which federal
+41 funds received by the Office to finance projects related to
+42 emergency management and homeland security are allocated, except
+43 with respect to any funds committed by specific statute to the
+44 regulatory authority of another person or agency, including, without
+-
+*SB106*
+
+– 15 –
+1 limitation, funds accepted by the State Emergency Response
+2 Commission pursuant to NRS 459.740; [and]
+3 (e) Where appropriate and applicable, apply for grants of
+4 money from the Federal Government or other sources that will
+5 assist in the reduction of heat island effects where such heat
+6 island effects would threaten the health and safety of residents of
+7 this State and may result in or worsen an emergency or disaster;
+8 and
+9 (f) Submit a written report to the Nevada Commission on
+10 Homeland Security within 60 days of making a grant of money to a
+11 state agency, political subdivision or tribal government to pay for a
+12 project or program relating to the prevention of, detection of,
+13 mitigation of, preparedness for, response to and recovery from acts
+14 of terrorism that includes, without limitation:
+15 (1) The total amount of money that the state agency, political
+16 subdivision or tribal government has been approved to receive for
+17 the project or program;
+18 (2) A description of the project or program; and
+19 (3) An explanation of how the money may be used by the
+20 state agency, political subdivision or tribal government.
+21 7. The Office shall develop a written guide for the preparation
+22 and maintenance of an emergency response plan to assist a person or
+23 governmental entity that is required to file a plan pursuant to NRS
+24 239C.250, 239C.270, 388.243, 394.1687 or 463.790. The Office
+25 shall review the guide on an annual basis and revise the guide if
+26 necessary. On or before January 15 of each year, the Office shall
+27 post the guide on a publicly accessible Internet website maintained
+28 by the Office.
+29 8. The Office shall provide a copy of the written guide
+30 developed pursuant to subsection 7 to a person or governmental
+31 entity that is required to file a plan pursuant to NRS 239C.250,
+32 239C.270, 388.243, 394.1687 or 463.790 upon the request of such a
+33 person or entity.
+34 9. The Office may disseminate to a local public safety agency,
+35 as the Office determines is reasonably necessary in the event of an
+36 act of terrorism or related emergency or for emergency
+37 preparedness, coordination and response efforts:
+38 (a) A plan developed pursuant to NRS 388.243 or updated
+39 pursuant to NRS 388.245;
+40 (b) A plan developed pursuant to NRS 394.1687 or updated
+41 pursuant to NRS 394.1688; and
+42 (c) A deviation approved pursuant to NRS 388.251 or 394.1692.
+43 10. As used in this section, “public safety agency” has the
+44 meaning ascribed to it in NRS 388.2345.
+-
+*SB106*
+
+– 16 –
+1 Sec. 31. NRS 414.093 is hereby amended to read as follows:
+2 414.093 1. Any state emergency management plan prepared
+3 pursuant to NRS 414.060 and each plan for emergency operations
+4 specified in subparagraph (2) of paragraph (b) of subsection 4 of
+5 NRS 414.040 that is adopted by a state or local governmental
+6 agency must:
+7 (a) Be developed and executed in collaboration with persons and
+8 organizations that advocate for the needs of victims of emergencies
+9 and disasters; and
+10 (b) Include, without limitation:
+11 (1) Plans for providing assistance to victims of emergencies
+12 or disasters;
+13 (2) Procedures for coordinating and accepting donations on
+14 behalf of such victims of emergencies or disasters, including,
+15 without limitation, procedures that allow donations to be accepted in
+16 a manner that is convenient for donors and have low administrative
+17 costs; [and]
+18 (3) Plans for mitigating any severe heat experienced by
+19 victims of emergencies or disasters; and
+20 (4) Other provisions recommended by the Office for Victims
+21 of Crime of the United States Department of Justice for helping
+22 victims of mass violence and terrorism.
+23 2. Any state emergency management plan prepared pursuant to
+24 NRS 414.060 must include, without limitation, a prescribed chain of
+25 command that includes each person responsible for overseeing or
+26 executing any part of the response to an emergency or disaster.
+27 Sec. 32. NRS 445A.855 is hereby amended to read as follows:
+28 445A.855 1. The Commission shall adopt by regulation:
+29 [1.] (a) Primary drinking water standards which prescribe the
+30 maximum permissible levels for contaminants in any public water
+31 system and provide for the monitoring and reporting of water
+32 quality. In establishing the standards, the Commission shall
+33 consider, among other things, the standards established pursuant to
+34 the Federal Act.
+35 [2.] (b) Secondary drinking water standards which reasonably
+36 ensure that drinking water is aesthetically adequate.
+37 2. The primary drinking water standards adopted by
+38 regulation pursuant to paragraph (a) of subsection 1 must,
+39 without limitation:
+40 (a) Prescribe the maximum permissible levels of perfluoroalkyl
+41 and polyfluoroalkyl substances, pharmaceuticals and
+42 microplastics in any public water system; and
+43 (b) Provide for the monitoring and reporting of the presence of
+44 perfluoroalkyl and polyfluoroalkyl substances, pharmaceuticals
+45 and microplastics in any public water system.
+-
+*SB106*
+
+– 17 –
+1 3. As used in this section:
+2 (a) “Hydrolysis” means a reaction of a chemical with water
+3 which results in the cleavage of a chemical bond.
+4 (b) “Microplastic” means a solid polymeric material to which
+5 a chemical additive or other substance may have been added and
+6 whose dimensions are all greater than 1 nanometer and less than
+7 5,000 micrometers. The term does not include a solid polymeric
+8 material consisting of polymer that was derived in nature and has
+9 not been chemically modified, other than by hydrolysis.
+10 (c) “Particle” means a minute piece of matter with defined
+11 physical boundaries.
+12 (d) “Perfluoroalkyl and polyfluoroalkyl substances” has the
+13 meaning ascribed to it in NRS 459.678.
+14 (e) “Pharmaceutical” means all substances defined as a
+15 “drug” under NRS 585.080 and intended for human or veterinary
+16 use.
+17 (f) “Polymer” has the meaning ascribed to it in 40 C.F.R. §
+18 723.250.
+19 (g) “Polymeric material” means a particle of any composition
+20 that has:
+21 (1) A continuous polymer surface coating of any thickness;
+22 or
+23 (2) A polymer content of 1 percent or greater by mass.
+24 Sec. 33. Chapter 580 of NRS is hereby amended by adding
+25 thereto a new section to read as follows:
+26 1. Each food establishment shall ensure that each food-
+27 contact surface in the food establishment, including, without
+28 limitation, a cutting board, is maintained in good repair and free
+29 from excessive wear, signs of which may include, without
+30 limitation, chips, grooves, cracks, pits, or any other condition that
+31 impacts the ability to clean the food-contact surface or poses a risk
+32 for bacterial retention.
+33 2. A food safety authority shall visually inspect the condition
+34 of sanitation of all food-contact surfaces during any routine
+35 inspection of the food establishment performed by the food safety
+36 authority in accordance with the protocols of the food safety
+37 authority for such inspections and the recommendations set forth
+38 in the Food Code published by the United States Food and Drug
+39 Administration.
+40 3. The food safety authority may adopt any requirements or
+41 protocols necessary for the inspection of food-contact surfaces to
+42 align the protocols of the food safety authority with the Food Code
+43 published by the United States Food and Drug Administration,
+44 federal law or best practices in food safety.
+-
+*SB106*
+
+– 18 –
+1 4. Nothing in this section shall be construed to impose
+2 additional requirements on a food safety authority to perform
+3 inspections or take enforcement actions relating to food
+4 establishments beyond the requirements adopted by the food safety
+5 authority before July 1, 2029, if such requirements and protocols
+6 include the inspection of food-contact surfaces in a food
+7 establishment.
+8 5. As used in this section, “food-contact surface” means:
+9 (a) The surface of equipment or a utensil with which food
+10 normally comes into contact; or
+11 (b) The surface of equipment or a utensil from which food
+12 may drain, drip or splash back onto food or a surface normally in
+13 contact with food.
+14 Sec. 34. Chapter 644A of NRS is hereby amended by adding
+15 thereto a new section to read as follows:
+16 1. In any county whose population is 700,000 or more, the
+17 Board shall collect and test random samples sold or offered for
+18 sale at retail stores for hair products in the county of packaged:
+19 (a) Hair products, to determine if the hair products contain
+20 formaldehyde; and
+21 (b) Braid hair, weaves and extensions, to determine if the braid
+22 hair, weaves or extensions contain known carcinogens.
+23 2. The Board may contract or enter into a memorandum of
+24 understanding with a testing laboratory to conduct the testing
+25 required by subsection 1.
+26 3. As used in this section, “retail store for hair products”
+27 means a retail establishment in which 90 percent or more of the
+28 business of the establishment involves the sale of hair products,
+29 braid hair, weaves or extensions.
+30 Sec. 35. 1. There is hereby appropriated from the State
+31 General Fund to the Nevada Center for Applied Research of the
+32 University of Nevada, Reno, the sum of $75,000 to develop a
+33 scientific test to determine whether packaged synthetic hair braids
+34 contain formaldehyde and to purchase any equipment and
+35 equipment warranties necessary to develop and perform the test.
+36 2. Any remaining balance of the appropriation made by
+37 subsection 1 must not be committed for expenditure after June 30,
+38 2029, by the entity to which the appropriation is made or any entity
+39 to which money from the appropriation is granted or otherwise
+40 transferred in any manner, and any portion of the appropriated
+41 money remaining must not be spent for any purpose after
+42 September 21, 2029, by either the entity to which the money was
+43 appropriated or the entity to which the money was subsequently
+44 granted or transferred, and must be reverted to the State General
+45 Fund on or before September 21, 2029.
+-
+*SB106*
+
+– 19 –
+1 Sec. 36. 1. The State Board of Cosmetology may enter into a
+2 memorandum of understanding with the Nevada System of Higher
+3 Education, on behalf of the Nevada Center for Applied Research of
+4 the University of Nevada, Reno, relating to the testing required by
+5 section 34 of this act. A memorandum of understanding entered into
+6 pursuant to this section must require:
+7 (a) The staff of the Board to:
+8 (1) Collect the random samples pursuant to subsection 1 of
+9 section 34 of this act and transmit the samples to the Nevada Center
+10 for Applied Research; and
+11 (2) Receive training from the staff of the Nevada Center for
+12 Applied Research on collecting the necessary number of samples;
+13 and
+14 (b) The Nevada Center for Applied Research to:
+15 (1) Test the random samples within a period of time
+16 specified in the memorandum;
+17 (2) Provide a written report to the State Board of
+18 Cosmetology with the results of the testing; and
+19 (3) Prepare an invoice to the Board for each batch of samples
+20 tested.
+21 2. If the State Board of Cosmetology enters into a
+22 memorandum of understanding pursuant to subsection 1, on or
+23 before December 31, 2028, the State Board of Cosmetology shall
+24 submit a report to the Director of the Legislative Counsel Bureau for
+25 transmittal to the 85th Session of the Legislature which includes the
+26 results of the written report that the Board received pursuant to
+27 paragraph (b) of subsection 1.
+28 Sec. 37. A redevelopment agency that is subject to the
+29 requirements established in section 27 of this act shall:
+30 1. Establish partnerships with the Southern Nevada Water
+31 Authority, the Desert Research Institute of the Nevada System of
+32 Higher Education and the University of Nevada Cooperative
+33 Extension of the Public Service Division of the Nevada System of
+34 Higher Education to identify drought tolerant trees to plant that will
+35 provide shade, conserve water and reduce heat island effects in
+36 accordance with the requirements of section 27 of this act;
+37 2. Contract with an arborist or the University of Nevada
+38 Cooperative Extension of the Public Service Division of the Nevada
+39 System of Higher Education to identify and purchase tree seedlings
+40 for planting; and
+41 3. On or before September 30, 2030, disburse any money that
+42 is set aside pursuant to section 27 of this act in continuing grant
+43 increments to the members of the working group convened pursuant
+44 to paragraph (d) of subsection 1 of section 27 of this act to carry out
+45 the provisions of section 27 of this act.
+-
+*SB106*
+
+– 20 –
+1 Sec. 38. The provisions of NRS 218D.380 do not apply to any
+2 provision of this act which adds or revises a requirement to submit a
+3 report to the Legislature.
+4 Sec. 39. 1. This section and section 38 of this act become
+5 effective upon passage and approval.
+6 2. Sections 34, 35 and 36 of this act become effective on
+7 July 1, 2027.
+8 3. Sections 30 and 31 of this act become effective on
+9 October 1, 2027.
+10 4. Sections 27, 28, 29 and 37 of this act become effective on
+11 October 1, 2027, and expire by limitation on September 30, 2030.
+12 5. Sections 1 to 26, inclusive, and 32 of this act become
+13 effective on January 1, 2028.
+14 6. Section 33 of this act becomes effective on July 1, 2029.
+H
+-
+*SB106*
