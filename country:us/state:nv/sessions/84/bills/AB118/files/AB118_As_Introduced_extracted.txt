@@ -1,0 +1,160 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 118
+ASSEMBLY BILL NO. 118–ASSEMBLYMEMBER JACKSON
+PREFILED DECEMBER 28, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to public safety.
+(BDR 23-248)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to public safety; requiring certain uniformed peace
+officers to prominently and clearly display identification;
+requiring law enforcement agencies to adopt policies and
+procedures governing the display of such identification;
+prohibiting the impersonation of federal law enforcement
+officers; restricting certain activities of bail enforcement
+agents relating to immigration enforcement; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets forth provisions governing peace officers and law
+2 enforcement agencies in this State. (Chapter 289 of NRS) Section 1 of this bill
+3 requires certain uniformed peace officers to display identification that includes the
+4 name of the law enforcement agency and the name or identification number of the
+5 peace officer. Section 1 also requires law enforcement agencies to adopt policies
+6 and procedures governing the display of such identification and establishes
+7 exceptions to the identification requirements for certain peace officers, including
+8 those conducting undercover investigations, wearing certain personal protective
+9 equipment, responding to exigent circumstances while off duty or facing a
+10 significant danger to his or her physical safety if identified.
+11 Existing law prohibits a person from falsely impersonating certain public
+12 officers or assuming the uniform or badge of such officers and performing an act
+13 purporting to be official that injures or defrauds another person. Under existing law,
+14 a person who commits either such act is guilty of a gross misdemeanor. (NRS
+15 199.430) Section 2 of this bill expands these prohibitions to include impersonating
+16 a federal law enforcement officer, including, without limitation, a federal
+17 immigration officer or agent, or assuming the uniform or badge of such an officer
+18 and performing an act purporting to be official that injures or defrauds another
+19 person.
+-
+*AB118*
+
+– 2 –
+20 Existing law authorizes bail enforcement agents to locate, apprehend and
+21 surrender defendants in connection with the enforcement of bail bonds. Existing
+22 law also provides that a bail enforcement agent who arrests a defendant in this State
+23 or any other jurisdiction is not acting for or on behalf of this State. (NRS 178.526,
+24 697.055, 697.325) Section 3 of this bill prohibits a bail enforcement agent from
+25 using his or her position to locate, apprehend or surrender a defendant for any
+26 purpose relating to immigration enforcement, except pursuant to a lawful court
+27 order, subpoena or warrant. Section 3 also prohibits a bail enforcement agent from
+28 disclosing personally identifiable information from certain files or reports for any
+29 such purpose, unless the person or governmental entity requesting the information
+30 submits a written release from the defendant or the disclosure is made pursuant to a
+31 lawful court order, subpoena or warrant. Section 3 further limits such disclosures to
+32 the information specifically required to comply with the lawful court order,
+33 subpoena or warrant.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 289 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Except as otherwise provided in subsection 3, a law
+4 enforcement agency shall require each uniformed peace officer it
+5 employs to prominently display, as part of his or her uniform, a
+6 badge, nameplate or other uniform component that clearly
+7 displays the name of the law enforcement agency and the name or
+8 identification number of the peace officer.
+9 2. Each law enforcement agency shall adopt policies and
+10 procedures governing the display of identification required by
+11 subsection 1. The policies and procedures must include, without
+12 limitation:
+13 (a) A requirement that uniformed peace officers display the
+14 identification required by subsection 1 while performing his or her
+15 duties or interacting with members of the public;
+16 (b) Except as otherwise provided in subsection 3, a prohibition
+17 against removing, concealing or otherwise preventing the display
+18 of identification and disciplinary actions for violations of the
+19 prohibition;
+20 (c) Requirements governing the placement, size and location
+21 of the identification to ensure that it is reasonably visible to
+22 members of the public with whom a peace officer interacts; and
+23 (d) A statement that the purpose of the policies and procedures
+24 is to promote transparency, accountability and public trust by
+25 ensuring that members of the public can identify uniformed peace
+26 officers.
+27 3. A peace officer who is engaged in the lawful discharge of
+28 his or her duties is not required to display the identification
+29 required by subsection 1 if the peace officer is also:
+-
+*AB118*
+
+– 3 –
+1 (a) Conducting an undercover investigation;
+2 (b) Wearing personal protective equipment that prevents the
+3 display of the identification;
+4 (c) Responding to exigent circumstances while off duty if the
+5 circumstances require the peace officer to respond; or
+6 (d) Facing a significant danger to his or her physical safety if
+7 identified.
+8 Sec. 2. NRS 199.430 is hereby amended to read as follows:
+9 199.430 Every person who [shall] falsely [personate]
+10 personates a public officer, civil or military, a federal law
+11 enforcement officer, including, without limitation, a federal
+12 immigration officer or agent, or a police officer, or a private
+13 individual having special authority by law to perform an act
+14 affecting the rights or interests of another, or who, without authority
+15 [shall assume] assumes any uniform or badge by which such an
+16 officer or person is lawfully distinguished, and in such assumed
+17 character [shall do] does any act purporting to be official, whereby
+18 another is injured or defrauded, [shall be] is guilty of a gross
+19 misdemeanor.
+20 Sec. 3. Chapter 697 of NRS is hereby amended by adding
+21 thereto a new section to read as follows:
+22 1. A bail enforcement agent shall not use his or her position
+23 to locate, apprehend or surrender a defendant for any purpose
+24 relating to immigration enforcement, except pursuant to a lawful
+25 order, subpoena or warrant issued by a court of competent
+26 jurisdiction.
+27 2. A bail enforcement agent shall not disclose personally
+28 identifiable information from a file or report relating to the
+29 location, apprehension or surrender of a defendant to any person
+30 or federal, state or local governmental entity for any purpose
+31 relating to immigration enforcement unless:
+32 (a) The person or governmental entity requesting the
+33 information submits a written release from the defendant; or
+34 (b) The disclosure is made pursuant to a lawful order,
+35 subpoena or warrant issued by a court of competent jurisdiction.
+36 3. A bail enforcement agent who discloses personally
+37 identifiable information pursuant to paragraph (b) of subsection 2
+38 shall not disclose more information than is specifically required to
+39 comply with the lawful order, subpoena or warrant.
+40 4. As used in this section:
+41 (a) “Immigration enforcement” means any action taken to
+42 assist in the investigation or enforcement of any federal, civil or
+43 criminal immigration law pursuant to Title 8 of the United States
+44 Code that concerns the immigration status of a person or penalizes
+-
+*AB118*
+
+– 4 –
+1 a person’s presence in, entry into or reentry into, or employment
+2 in, the United States.
+3 (b) “Personally identifiable information” means information
+4 that reveals the identity of a person, including, without limitation,
+5 a photograph, social security number, driver’s license number,
+6 name, address or telephone number of the person.
+H
+-
+*AB118*
