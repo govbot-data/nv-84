@@ -1,0 +1,81 @@
+{
+  "legislative_session": "84",
+  "identifier": "AB120",
+  "title": "Revises provisions relating to reckless driving. (BDR\u00a043-207)",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [],
+  "other_titles": [
+    {
+      "note": "",
+      "title": "AN ACT relating to crimes; revising the penalties for engaging in reckless driving; and providing other matters properly relating thereto."
+    }
+  ],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-nv-84-ab120"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Prefiled. Referred to Committee on Growth and Infrastructure. To printer.",
+      "date": "2026-12-30T08:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Growth and Infrastructure",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"Growth and Infrastructure\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-31T17:25:13Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jason Patchett",
+      "classification": "sponsor",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"chamber\": \"lower\", \"name\": \"Jason Patchett\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [
+    {
+      "identifier": "BDR 43-207",
+      "legislative_session": "84",
+      "relation_type": "replaces"
+    }
+  ],
+  "versions": [],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bill/13327/Overview",
+      "note": ""
+    }
+  ],
+  "extras": {
+    "BDR": "BDR 43-207"
+  },
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:nv/government",
+    "name": "Nevada",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:nv"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-31T17:25:13Z"
+  }
+}

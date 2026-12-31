@@ -33,11 +33,11 @@
   ],
   "sponsorships": [
     {
-      "name": "Edgar Flores",
+      "name": "Nicole Cannizzaro",
       "classification": "sponsor",
       "entity_type": "person",
       "primary": true,
-      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Edgar Flores\"}",
+      "person_id": "~{\"chamber\": \"upper\", \"name\": \"Nicole Cannizzaro\"}",
       "organization_id": null
     },
     {
