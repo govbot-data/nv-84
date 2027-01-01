@@ -1,0 +1,1122 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE (§ 12)
+S.B. 99
+SENATE BILL NO. 99–SENATOR NEAL
+PREFILED DECEMBER 14, 2026
+____________
+Referred to Committee on Commerce and Labor
+SUMMARY—Enacts provisions relating to artificial intelligence
+systems. (BDR 52-376)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to artificial intelligence systems; creating the
+Office of Artificial Intelligence within the Office of the
+Attorney General; providing for the registration and
+regulation of artificial intelligence companies by the
+Office; establishing the powers and duties of the Office;
+setting forth certain requirements and restrictions
+concerning the operations of an artificial intelligence
+company and an artificial intelligence system of the
+company; prohibiting a state agency from entering into
+certain agreements with an artificial intelligence
+company; setting forth certain requirements for consumer
+use agreements; requiring each county recorder to
+develop, implement and maintain certain policies,
+procedures and protocols; prescribing certain
+requirements governing the denial of requests for prior
+authorization; setting forth certain restrictions governing
+the use of artificial intelligence systems in schools;
+authorizing the Commissioner of Financial Institutions to
+adopt certain regulations; imposing certain requirements
+and restrictions on the use of an artificial intelligence
+system by an insurer; providing penalties; and providing
+other matters properly relating thereto.
+-
+*SB99*
+
+– 2 –
+Legislative Counsel’s Digest:
+1 This bill enacts various provisions relating to “artificial intelligence systems,”
+2 which section 4 of this bill defines to mean any machine-based system that, for any
+3 explicit or implicit objective, infers from the inputs such system receives how to
+4 generate outputs, including, without limitation, content, decisions, predictions or
+5 recommendations, that can influence physical or virtual environments.
+6 Section 11 of this bill creates the Office of Artificial Intelligence within the
+7 Office of the Attorney General. Section 11 requires the Office to employ such
+8 personnel as are necessary to perform the functions and duties of the Office.
+9 Sections 12-14 of this bill require an artificial intelligence company to register with
+10 the Office and set forth various requirements for the issuance and renewal of such a
+11 registration. Section 3 of this bill defines “artificial intelligence company” or
+12 “company” to mean a person registered with the Office who makes an artificial
+13 intelligence system developed by the person available for use in this State.
+14 Section 15 of this bill prohibits an artificial intelligence company from
+15 collecting or using any biometric data in connection with an artificial intelligence
+16 system of the company unless collected or used as part of a medical research
+17 project that meets certain requirements.
+18 Section 16 of this bill prohibits an artificial intelligence company from
+19 collecting any data concerning a user that the user has not affirmatively provided to
+20 the company or input into the artificial intelligence system of the company unless
+21 the company has provided the person certain notice and obtained his or her consent.
+22 Section 24 of this bill prohibits an artificial intelligence company from using
+23 certain data for certain purposes.
+24 Section 17 of this bill prohibits an artificial intelligence company from taking
+25 any retaliatory action against a person for reporting or providing information
+26 concerning certain violations or for enforcing any right of the person relating to his
+27 or her privacy.
+28 Section 18 of this bill prohibits an artificial intelligence company from
+29 developing or making available an artificial intelligence system that is autonomous
+30 to a degree in which the artificial intelligence system is capable of setting its own
+31 objectives without the involvement of a human being. Sections 21 and 22 of this
+32 bill require an artificial intelligence company to develop, implement and maintain
+33 certain policies, procedures and protocols.
+34 Section 19 of this bill prohibits a state agency from entering into an agreement
+35 with an artificial intelligence company that authorizes or requires the state agency
+36 to provide to the company certain information concerning residents of this State.
+37 Section 48 of this bill requires any such agreement in effect on January 1, 2028, to
+38 be terminated and the data received under the agreement to be deleted.
+39 Section 20 of this bill requires an artificial intelligence company to provide
+40 certain notice before purchasing a rare book. Section 20 requires the Division of
+41 State Library, Archives and Public Records of the Department of Administration to
+42 adopt regulations setting forth criteria for a book to constitute a rare book for the
+43 purposes of section 20.
+44 Existing law establishes various unlawful acts relating to computers and
+45 establishes civil and criminal penalties for persons who commit such acts. (NRS
+46 205.4765, 205.509, 205.511) Section 23 of this bill prohibits an artificial
+47 intelligence company from intentionally, knowingly or recklessly allowing an
+48 artificial intelligence system of the company to engage in any conduct that would
+49 violate such existing provisions of law if such conduct were engaged in by a human
+50 being. Section 23 also requires an artificial intelligence company to report to the
+51 Office any discovery that an artificial intelligence system of the company has
+52 engaged in such an act. Finally, section 23 requires the Office to submit to the
+53 Governor and the Director of the Legislative Counsel Bureau an annual report
+-
+*SB99*
+
+– 3 –
+54 detailing each such incident reported to the Office in the immediately preceding
+55 year.
+56 Section 25 of this bill prohibits an artificial intelligence company, with certain
+57 exceptions, from developing or making available an artificial intelligence system
+58 that is designed to imitate, simulate or encourage the formation of an intimate,
+59 romantic or sexual relationship between a human being and an artificial intelligence
+60 system.
+61 Section 26 of this bill sets forth certain restrictions on an artificial intelligence
+62 company with respect to a mobile application in which an artificial intelligence
+63 system is integrated or through which the system may be accessed.
+64 Sections 27 and 28 of this bill set forth certain requirements and restrictions for
+65 an artificial intelligence company that is a “wearable device provider,” which
+66 section 10 of this bill defines to mean a company that makes available for use in
+67 this State a wearable device manufactured by the company. Section 9 of this bill
+68 defines “wearable device” to mean, in general, a device designed to be worn or
+69 attached to the body that is capable of taking photographs or making video or audio
+70 recordings and uploading those photographs or recordings to an artificial
+71 intelligence system.
+72 Section 29 of this bill requires an artificial intelligence company to ensure that
+73 each image or video generated by an artificial intelligence system of the company
+74 contains a watermark indicating that the image or video was generated by an
+75 artificial intelligence system.
+76 Section 30 of this bill requires an artificial intelligence company to establish
+77 and comply with certain procedures by which a user may direct the company to: (1)
+78 refrain from making any sale of any information that the user has or will input into
+79 an artificial intelligence system of the company; and (2) delete any information
+80 concerning the finances of the user that the user has provided to the company.
+81 Section 31 of this bill prohibits an artificial intelligence company that provides
+82 or offers to provide computer software or hardware to a school district from
+83 engaging in certain actions.
+84 Section 32 of this bill sets forth certain requirements concerning the manner in
+85 which an artificial intelligence company is required to obtain any consent that is
+86 required by sections 2-34 of this bill.
+87 Section 33 authorizes the Office to impose certain penalties upon an artificial
+88 intelligence company for a violation of the provisions of sections 2-34. Section 34
+89 authorizes the Office to adopt regulations to carry out the provisions of sections 2-
+90 34. Sections 3-10 define certain words and terms for the purposes of sections 2-34.
+91 Section 35 of this bill provides that any term or condition in a consumer use
+92 agreement relating to the resolution of disputes: (1) must be limited to the
+93 resolution of disputes relating to the use, payment or provision of the good, service,
+94 money or credit provided by the consumer use agreement; and (2) is contrary to
+95 public policy, void and unenforceable if the term or condition violates this
+96 limitation. Section 35 defines “consumer use agreement” to mean a contract
+97 entered into by a person in order for the person to use, receive or otherwise enjoy a
+98 good, a service, money or credit primarily for personal, family or household
+99 purposes, including, without limitation, a contract entered into between an artificial
+100 intelligence company and a user for the user to use an artificial intelligence system
+101 of the company primarily for personal, family or household purposes.
+102 Section 36 of this bill requires a county recorder to develop, implement and
+103 maintain policies, procedures and protocols to verify the identity of any person
+104 filing a document and to protect against fraud committed in the filing of a
+105 document through the use of an artificial intelligence system.
+106 Subject to certain requirements and exceptions, existing law authorizes certain
+107 health insurers to require an insured to obtain prior authorization from the insurer
+108 before receiving certain care. (NRS 687B.970) Sections 38, 39 and 47 of this bill
+-
+*SB99*
+
+– 4 –
+109 prohibit certain health insurers from taking certain actions concerning the denial or
+110 modification of a request for prior authorization, including, without limitation,
+111 using an artificial intelligence system or an automated decision tool to: (1) deny a
+112 request for prior authorization; (2) modify a request for prior authorization
+113 submitted by a provider of health care; (3) reduce the scope of services or amount
+114 of coverage for care that is included within a request for prior authorization; or (4)
+115 terminate, reduce or modify coverage for previously approved care. Sections 40
+116 and 41 of this bill make conforming changes to clarify that certain provisions
+117 generally applicable to members of plans of self-insurance for employees of local
+118 governments are applicable to the provisions of sections 38 and 39, respectively.
+119 Section 42 of this bill prohibits any instruction or course of study for a pupil
+120 enrolled in a public school in kindergarten or grades 1 to 8, inclusive, from
+121 including an authorization or requirement for the pupil to use generative artificial
+122 intelligence, which section 42 defines, in general, to mean an artificial intelligence
+123 system that is capable of generating new content. Section 42 additionally requires
+124 the board of trustees of each school district to adopt a policy prohibiting the use of
+125 generative artificial intelligence on the premises of a public school or in connection
+126 with any assignment or coursework.
+127 Section 43 of this bill authorizes the Commissioner of Financial Institutions to
+128 adopt regulations governing the use of artificial intelligence systems by persons
+129 licensed by the Commissioner.
+130 Section 45 of this bill prohibits an insurer from using any data collected by the
+131 insurer relating to the health of an insured to train an artificial intelligence system
+132 developed by the insurer without providing certain notice and obtaining the consent
+133 of the insured to whom such data relates.
+134 Existing law set forth various practices that constitute an unfair or deceptive
+135 trade practice in the business of insurance. (NRS 686A.010-686A.310) Section 46
+136 of this bill requires an insurer to adopt practices designed to ensure that the use of
+137 an artificial intelligence system by the insurer does not result in the commission of
+138 an unfair or deceptive trade practice. Section 46 also requires an insurer to develop,
+139 implement and maintain a plan for the responsible use of artificial intelligence
+140 systems by the insurer and sets forth certain requirements for such a plan.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Title 52 of NRS is hereby amended by adding
+2 thereto a new chapter to consist of the provisions set forth as
+3 sections 2 to 34, inclusive, of this act.
+4 Sec. 2. As used in this chapter, unless the context otherwise
+5 requires, the words and terms defined in sections 3 to 10,
+6 inclusive, of this act have the meanings ascribed to them in those
+7 sections.
+8 Sec. 3. “Artificial intelligence company” or “company”
+9 means a person registered with the Office pursuant to section 12
+10 of this act who makes an artificial intelligence system developed by
+11 the person available for use in this State.
+12 Sec. 4. “Artificial intelligence system” means any machine-
+13 based system that, for any explicit or implicit objective, infers from
+14 the inputs such system receives how to generate outputs,
+-
+*SB99*
+
+– 5 –
+1 including, without limitation, content, decisions, predictions or
+2 recommendations, that can influence physical or virtual
+3 environments.
+4 Sec. 5. “Designated request address” means an electronic
+5 mail address, toll-free telephone number or Internet website
+6 established by an artificial intelligence company through which:
+7 1. A person may submit a verified request pursuant to section
+8 27 of this act; or
+9 2. A user may submit a verified request pursuant to section 30
+10 of this act.
+11 Sec. 6. “Office” means the Office of Artificial Intelligence
+12 within the Office of the Attorney General created by section 11 of
+13 this act.
+14 Sec. 7. “User” means a person who uses an artificial
+15 intelligence system in this State.
+16 Sec. 8. “Verified request” means a request that:
+17 1. Is submitted by:
+18 (a) A person to an artificial intelligence company that is a
+19 wearable device provider pursuant to section 27 of this act; or
+20 (b) A user to an artificial intelligence company pursuant to
+21 section 30 of this act; and
+22 2. For which an artificial intelligence company can
+23 reasonably verify the authenticity of the request and the identity of
+24 the user or other person using commercially reasonable means.
+25 Sec. 9. “Wearable device” means a device manufactured by a
+26 wearable device provider that:
+27 1. Is designed to be worn or attached to the body; and
+28 2. Has the capability to:
+29 (a) Take photographs or make video or audio recordings; and
+30 (b) Upload the photographs or recordings to an artificial
+31 intelligence system of the wearable device provider.
+32 Sec. 10. “Wearable device provider” means an artificial
+33 intelligence company that makes available for use in this State a
+34 wearable device manufactured by the company.
+35 Sec. 11. 1. The Office of Artificial Intelligence is hereby
+36 created in the Office of the Attorney General.
+37 2. The Office shall employ such personnel as are necessary to
+38 perform the functions and duties of the Office set forth in this
+39 chapter.
+40 Sec. 12. 1. A person shall not engage in the business of an
+41 artificial intelligence company in this State unless the person is
+42 registered with the Office pursuant to this section.
+43 2. A person who wishes to register with the Office as an
+44 artificial intelligence company must submit to the Office the fee
+-
+*SB99*
+
+– 6 –
+1 established pursuant to subsection 4 and an application, on a form
+2 prescribed by the Office, which contains:
+3 (a) The name and address of the applicant;
+4 (b) Information concerning the nature of the data the person
+5 maintains and the locations at which such data is stored; and
+6 (c) Such other information as the Office may require by
+7 regulation.
+8 3. Registration as an artificial intelligence company expires 1
+9 year after issuance and may be renewed upon submission of the
+10 fee established pursuant to subsection 4 and an application for
+11 renewal, on a form prescribed by the Office, which contains:
+12 (a) Information concerning the nature of the data the
+13 company maintains and the locations at which such data is stored;
+14 and
+15 (b) Such other information as the Office may require by
+16 regulation.
+17 4. The Office shall establish by regulation fees for the
+18 issuance and renewal of a registration as an artificial intelligence
+19 company.
+20 Sec. 13. 1. In addition to any other requirements set forth
+21 in this chapter, a natural person who applies for the issuance or
+22 renewal of a registration as an artificial intelligence company
+23 shall:
+24 (a) Include the social security number of the applicant in the
+25 application submitted to the Office.
+26 (b) Submit to the Office the statement prescribed by the
+27 Division of Social Services of the Department of Human Services
+28 pursuant to NRS 425.520. The statement must be completed and
+29 signed by the applicant.
+30 2. The Office shall include the statement required pursuant to
+31 subsection 1 in:
+32 (a) The application or any other forms that must be submitted
+33 for the issuance or renewal of the registration; or
+34 (b) A separate form prescribed by the Office.
+35 3. A registration may not be issued or renewed by the Office
+36 if the applicant:
+37 (a) Fails to submit the statement required pursuant to
+38 subsection 1; or
+39 (b) Indicates on the statement submitted pursuant to
+40 subsection 1 that the applicant is subject to a court order for the
+41 support of a child and is not in compliance with the order or a
+42 plan approved by the district attorney or other public agency
+43 enforcing the order for the repayment of the amount owed
+44 pursuant to the order.
+-
+*SB99*
+
+– 7 –
+1 4. If an applicant indicates on the statement submitted
+2 pursuant to subsection 1 that the applicant is subject to a court
+3 order for the support of a child and is not in compliance with the
+4 order or a plan approved by the district attorney or other public
+5 agency enforcing the order for the repayment of the amount owed
+6 pursuant to the order, the Office shall advise the applicant to
+7 contact the district attorney or other public agency enforcing the
+8 order to determine the actions that the applicant may take to
+9 satisfy the arrearage.
+10 Sec. 14. 1. If the Office receives a copy of a court order
+11 issued pursuant to NRS 425.540 that provides for the suspension
+12 of all professional, occupational and recreational licenses,
+13 certificates and permits issued to a person who is the holder of a
+14 registration as an artificial intelligence company, the Office shall
+15 deem the registration issued to that person to be suspended at the
+16 end of the 30th day after the date on which the court order was
+17 issued unless the Office receives a letter issued to the holder of the
+18 registration by the district attorney or other public agency
+19 pursuant to NRS 425.550 stating that the holder of the registration
+20 has complied with the subpoena or warrant or has satisfied the
+21 arrearage pursuant to NRS 425.560.
+22 2. The Office shall reinstate a registration that has been
+23 suspended by a district court pursuant to NRS 425.540 if the
+24 Office receives a letter issued by the district attorney or other
+25 public agency pursuant to NRS 425.550 to the person whose
+26 registration was suspended stating that the person whose
+27 registration was suspended has complied with the subpoena or
+28 warrant or has satisfied the arrearage pursuant to NRS 425.560.
+29 Sec. 15. 1. An artificial intelligence company shall not
+30 collect or use any biometric data in connection with an artificial
+31 intelligence system of the company unless the collection or use is
+32 part of a medical research project, including, without limitation, a
+33 clinical trial or study, that is conducted:
+34 (a) In compliance with all applicable state and federal laws
+35 and regulations, including, without limitation, 45 C.F.R. Part 46,
+36 if applicable.
+37 (b) Except as otherwise provided in subsection 3, in
+38 collaboration with an applicable organization or a qualified
+39 medical school with whom the artificial intelligence company has
+40 entered into an agreement that meets the requirements of this
+41 section.
+42 2. An agreement between an applicable organization or an
+43 accredited medical school and an artificial intelligence company
+44 required by subsection 1 must:
+-
+*SB99*
+
+– 8 –
+1 (a) Provide for the payment of compensation by the artificial
+2 intelligence company to the applicable organization or qualified
+3 medical school; and
+4 (b) Not contain any provision which is designed or tends to
+5 impair, influence or affect the independent judgment of the
+6 applicable organization or qualified medical school.
+7 3. If a medical research project involves any human subject,
+8 as defined in 45 C.F.R. § 46.102, the agreement required by
+9 subsection 1 must be entered into with an accredited medical
+10 school, which shall directly monitor all interactions between the
+11 artificial intelligence company and the human subject.
+12 4. As used in this section:
+13 (a) “Accredited medical school” means a medical school in
+14 this State that is accredited by the Liaison Committee on Medical
+15 Education of the American Medical Association and the
+16 Association of American Medical Colleges, or their successor
+17 organizations.
+18 (b) “Applicable organization” means the American Medical
+19 Association, the Nevada State Medical Association or the Clark
+20 County Medical Society.
+21 (c) “Biometric data” has the meaning ascribed to it in
+22 NRS 603A.415.
+23 Sec. 16. An artificial intelligence company shall not collect
+24 any data concerning a user that the user has not affirmatively
+25 provided to the company or input into the artificial intelligence
+26 system of the company, including, without limitation, a
+27 photograph, screenshot, video recording or audio recording taken
+28 through the computer or other electronic device through which
+29 the user accesses an artificial intelligence system of the company,
+30 unless:
+31 1. The artificial intelligence company has obtained the
+32 affirmative, voluntary consent of the user to allow the artificial
+33 intelligence company to collect the particular type of data to be
+34 collected; and
+35 2. Before giving the consent specified in subsection 1, the
+36 user has been provided with a clear and conspicuous statement
+37 informing the customer that:
+38 (a) The particular type of data to be collected may be collected
+39 without the user having affirmatively input the data into the
+40 artificial intelligence system; and
+41 (b) The user has the right to withhold his or her consent.
+42 Sec. 17. An artificial intelligence company shall not take any
+43 retaliatory action against any person, including, without
+44 limitation, blocking the person from accessing an artificial
+-
+*SB99*
+
+– 9 –
+1 intelligence system of the company or limiting any functionality of
+2 the system for that person, for having:
+3 1. Reported any violation of this chapter or any other
+4 provision of state or federal law by the artificial intelligence
+5 company;
+6 2. Provided information regarding a violation of this chapter
+7 or any other provision of state or federal law by the artificial
+8 intelligence company; or
+9 3. Taken any other action authorized by state or federal law
+10 to enforce any right of the person relating to his or her privacy.
+11 Sec. 18. 1. An artificial intelligence company shall not
+12 develop or make available for use in this State any artificial
+13 intelligence system that is autonomous to a degree in which the
+14 artificial intelligence system is capable of setting its own objectives
+15 without the involvement of a human being.
+16 2. The provisions of subsection 1 do not prohibit an artificial
+17 intelligence company from developing or making available for use
+18 in this State an artificial intelligence system that is autonomous to
+19 a degree in which the artificial intelligence system is capable of
+20 acting in accordance with an optimal path determined by the
+21 system to fulfill an objective set by a human being.
+22 Sec. 19. 1. Notwithstanding any other provision of law, a
+23 state agency shall not enter into an agreement with an artificial
+24 intelligence company that authorizes or requires the state agency
+25 to provide to the company any personal information of a person
+26 who is a resident of this State or any information concerning the
+27 finances, legal status or physical characteristics of such a person.
+28 2. Any provision of an agreement between a state agency and
+29 an artificial intelligence company that violates subsection 1 is void
+30 and unenforceable.
+31 3. As used in this section:
+32 (a) “Personal information” has the meaning ascribed to it in
+33 NRS 603A.040.
+34 (b) “State agency” has the meaning ascribed to it in
+35 NRS 223.470.
+36 Sec. 20. 1. An artificial intelligence company shall, before
+37 purchasing any rare book, provide to the seller of the rare book a
+38 written notice, which must be in a form prescribed by the Office
+39 and contain, without limitation, the name of the artificial
+40 intelligence company and the fact that the artificial intelligence
+41 company operates as an artificial intelligence company.
+42 2. The Division of State Library, Archives and Public
+43 Records of the Department of the Administration shall adopt
+44 regulations setting forth criteria for a book to constitute a rare
+45 book for the purposes of this section. The criteria may take into
+-
+*SB99*
+
+– 10 –
+1 consideration, without limitation, the scarcity of copies of the
+2 book, the age of the book, generally accepted conclusions of
+3 scholars in the applicable field of knowledge of the book as to the
+4 importance of the book, the condition of the book and physical
+5 and aesthetic properties of the book.
+6 Sec. 21. 1. An artificial intelligence company shall develop,
+7 implement and maintain policies, procedures and protocols to
+8 protect against:
+9 (a) Data poisoning;
+10 (b) Hallucinations;
+11 (c) Systemic bias; and
+12 (d) Computational and statistical bias.
+13 2. An artificial intelligence company that discovers the
+14 presence of any of the conditions described in subsection 1 with
+15 respect to an artificial intelligence system of the company shall
+16 take corrective action necessary to alleviate the condition to the
+17 extent possible.
+18 3. As used in this section:
+19 (a) “Computational and statistical bias” means any bias that is
+20 present in a dataset or algorithmic process used by an artificial
+21 intelligence system, including, without limitation, bias caused by
+22 systemic errors because of non-representative samples.
+23 (b) “Data poisoning” means a form of cyberattack against an
+24 artificial intelligence system in which an attacker, during a period
+25 in which the artificial intelligence system is being trained, controls
+26 a subset of training data by either inserting or modifying training
+27 samples.
+28 (c) “Hallucination” means any erroneous response generated
+29 by an artificial intelligence system that gives the appearance of
+30 being credible.
+31 (d) “Systemic bias” means any bias that is present in the
+32 organization norms, practices and processes involved in
+33 developing and deploying an artificial intelligence system or in
+34 how society uses an artificial intelligence system.
+35 Sec. 22. 1. An artificial intelligence company shall develop,
+36 implement and maintain policies, procedures and protocols to
+37 ensure that any unsupervised machine learning conducted by an
+38 artificial intelligence company is conducted safely and in
+39 compliance with the provisions of this chapter.
+40 2. As used in this section, “unsupervised machine learning”
+41 means a method of machine learning in which an artificial
+42 intelligence system is provided with datasets that are unlabeled to
+43 allow the artificial intelligence system to discover patterns and
+44 insights without explicit guidance or instruction.
+-
+*SB99*
+
+– 11 –
+1 Sec. 23. 1. An artificial intelligence company shall not
+2 intentionally, knowingly or recklessly allow an artificial
+3 intelligence system of the company to engage in any conduct that
+4 would constitute a violation of the provisions of NRS 205.4765 if
+5 such conduct were engaged in by a human being.
+6 2. If an artificial intelligence company discovers that an
+7 artificial intelligence system of the company has engaged in any
+8 conduct that would constitute a violation of the provisions of NRS
+9 205.4765 if such conduct were engaged in by a human being, the
+10 company shall report the discovery to the Office as soon as
+11 possible after making the discovery.
+12 3. On or before January 1 of each year, the Office shall
+13 submit to the Governor and the Director of the Legislative Counsel
+14 Bureau a report detailing each incident reported to the Office
+15 pursuant to subsection 2.
+16 Sec. 24. 1. An artificial intelligence company shall not use
+17 any data collected by the company in connection with an artificial
+18 intelligence system of the company to engage in horizontal data
+19 relations.
+20 2. As used in this section, “horizontal data relations” means
+21 the use of data concerning a person to reveal facts or make
+22 inferences about another person.
+23 Sec. 25. 1. Except as otherwise provided in this section, an
+24 artificial intelligence company shall not develop or make available
+25 for use in this State any artificial intelligence system that is
+26 designed to imitate, simulate or encourage the formation of an
+27 intimate, romantic or sexual relationship between a human being
+28 and an artificial intelligence system.
+29 2. An artificial intelligence company may develop and make
+30 available for use in this State an artificial intelligence system that
+31 contains features to imitate or simulate an intimate interaction if
+32 the artificial intelligence system:
+33 (a) Is primarily and customarily used to serve a medical
+34 purpose; and
+35 (b) Does not imitate, simulate or encourage the formation of a
+36 romantic or sexual relationship between a human being and an
+37 artificial intelligence system.
+38 Sec. 26. An artificial intelligence company shall not allow an
+39 artificial intelligence system of the company to be integrated into
+40 or otherwise be accessed through the use of a mobile application
+41 unless the functionality of the mobile application allows the
+42 mobile application to be removed from any mobile device onto
+43 which it is installed without reducing or limiting the functionality
+44 or performance of the mobile device that is unrelated to the mobile
+45 application.
+-
+*SB99*
+
+– 12 –
+1 Sec. 27. 1. Each artificial intelligence company that is a
+2 wearable device provider shall establish a designated request
+3 address through which a person may submit a verified request.
+4 2. A person may, at any time, submit a verified request
+5 through a designated request address to a wearable device
+6 provider directing the manufacturer to deidentify any data
+7 concerning the person that has been or will be collected through
+8 any wearable device of the provider and retained by the provider.
+9 3. A wearable device provider that has received a verified
+10 request submitted by a person pursuant to subsection 2 shall
+11 deidentify any data that has been or will be collected through any
+12 device of the provider and retained by the provider.
+13 4. A wearable device provider shall respond to a verified
+14 request submitted by a person pursuant to subsection 2 within 60
+15 days after receipt thereof. A wearable device provider may extend
+16 by not more than 30 days the period prescribed by this subsection
+17 if the provider determines that such an extension is reasonably
+18 necessary. A wearable device provider that extends the period
+19 prescribed by this subsection shall notify the person of such an
+20 extension.
+21 5. As used in this section, “deidentify” means removing any
+22 identifiable information in data or replacing such information
+23 with synthetic values for the purpose of preventing any insight
+24 regarding a specific person from being derived from the data.
+25 Sec. 28. If an artificial intelligence company that is a
+26 wearable device provider employs or contracts with a person to
+27 deliver goods to a customer and supplies the person with a
+28 wearable device of the provider for use in making such deliveries,
+29 the wearable device provider shall ensure that the person does not
+30 use the wearable device to take a photograph or make any audio
+31 recording or video recording of a person on the property of the
+32 customer who is:
+33 1. At any location on the property of the customer where a
+34 reasonable person would believe that he or she could act and
+35 speak freely without concern that a photograph would be taken or
+36 an audio recording or video recording would be made of the
+37 person; or
+38 2. Less than 18 years of age without the consent of the parent
+39 or legal guardian of the person.
+40 Sec. 29. 1. An artificial intelligence company shall ensure
+41 that each image or video generated by an artificial intelligence
+42 system of the company contains a watermark indicating that the
+43 image or video was generated by an artificial intelligence system.
+-
+*SB99*
+
+– 13 –
+1 2. The Office shall adopt regulations setting forth
+2 requirements concerning the form and content of a watermark
+3 required by subsection 1.
+4 Sec. 30. 1. Each artificial intelligence company shall
+5 establish a designated request address through which a user may
+6 submit a verified request pursuant to this section.
+7 2. A user may, at any time, submit a verified request through
+8 a designated request address to an artificial intelligence company
+9 directing the company to do either or both of the following:
+10 (a) Refrain from making any sale of any information that the
+11 user has or will input into an artificial intelligence system of the
+12 company.
+13 (b) Delete any information concerning the finances of the user
+14 that the user has provided to the company.
+15 3. An artificial intelligence company that has received a
+16 verified request through a designated request address pursuant to
+17 subsection 2 shall, as applicable to the request:
+18 (a) Not make any sale of any information that the user has or
+19 will input into an artificial intelligence system of the company.
+20 (b) Delete all information concerning the finances of the user
+21 that the user has provided to the artificial intelligence company.
+22 To delete the information in compliance with the provisions of this
+23 paragraph, the artificial intelligence company must, without
+24 limitation, ensure that neither the artificial intelligence company
+25 nor any artificial intelligence system of the company is able to
+26 access the information for any purpose, including, without
+27 limitation, for the purposes of training an artificial intelligence
+28 system.
+29 4. An artificial intelligence company shall respond to a
+30 verified request submitted by a user pursuant to subsection 2
+31 within 60 days after receipt thereof. An artificial intelligence
+32 company may extend by not more than 30 days the period
+33 prescribed by this subsection if the company determines that such
+34 an extension is reasonably necessary. An artificial intelligence
+35 company that extends the period prescribed by this subsection
+36 shall notify the user of such an extension.
+37 5. An artificial intelligence company shall make available on
+38 the Internet website of the company in a manner reasonably
+39 calculated to be accessible by users a notice that includes, without
+40 limitation, the designated request address established pursuant to
+41 this section and an explanation of the provisions of this section.
+42 Sec. 31. 1. If an artificial intelligence company provides or
+43 offers to provide computer hardware or software to a school
+44 district, some of which uses an artificial intelligence system and
+45 some of which does not use an artificial intelligence system, the
+-
+*SB99*
+
+– 14 –
+1 artificial intelligence company shall not limit or reduce the
+2 functionality or performance of the hardware or software that
+3 does not use an artificial intelligence system solely because the
+4 board of trustees of the school district refuses to use the hardware
+5 or software that uses an artificial intelligence system.
+6 2. An artificial intelligence company that violates subsection
+7 1 is liable for a civil penalty of not more than $10,000 for each
+8 violation, which must be recovered in a civil action brought in the
+9 name of the State of Nevada by the Attorney General or by the
+10 district attorney for the county in which the school district is
+11 located.
+12 3. Any money collected from a civil penalty imposed pursuant
+13 to subsection 2 must be deposited in the county school district fund
+14 for the applicable county, or in a separate account if the board of
+15 trustees of the school district has elected to establish such an
+16 account pursuant to the provisions of NRS 354.603, and used
+17 solely for the maintenance and operation of libraries in public
+18 schools controlled by the county school district.
+19 Sec. 32. To obtain any consent which is required by any
+20 provision of this chapter, an artificial intelligence company must
+21 provide to a user a written or electronic consent form that is
+22 separate from any other written or electronic document provided
+23 by the artificial intelligence company to the user. If an electronic
+24 consent form is provided, the consent form must not be in a form
+25 which requires the user to manifest his or her assent to the
+26 consent by clicking a button or pop-up window that reads “ok” or
+27 “agree” or conveys a similar message.
+28 Sec. 33. Except as otherwise provided in sections 23 and 31
+29 of this act, if an artificial intelligence company violates any
+30 provision of this chapter, the Office may:
+31 1. For a first violation within the immediately preceding 2
+32 years, impose a civil penalty of not more than $5,000 for each
+33 violation and treble the amount of actual damages caused by the
+34 violation.
+35 2. For a second violation within the immediately preceding 2
+36 years, suspend the registration of the artificial intelligence
+37 company.
+38 3. For a third or subsequent violation within the immediately
+39 preceding 2 years, revoke the registration of the artificial
+40 intelligence company.
+41 Sec. 34. The Office may adopt any regulations necessary to
+42 carry out the provisions of this chapter.
+-
+*SB99*
+
+– 15 –
+1 Sec. 35. Chapter 597 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Any term or condition in a consumer use agreement
+4 relating to the resolution of disputes must be limited to the
+5 resolution of disputes relating to the use, payment or provision of
+6 the good, service, money or credit provided by the consumer use
+7 agreement.
+8 2. Any term or condition in a consumer use agreement that
+9 violates subsection 1 is contrary to public policy and is void and
+10 unenforceable.
+11 3. As used in this section:
+12 (a) “Artificial intelligence company” has the meaning ascribed
+13 to it in section 3 of this act.
+14 (b) “Artificial intelligence system” has the meaning ascribed to
+15 it in section 4 of this act.
+16 (c) “Consumer use agreement” means a contract entered into
+17 by a person in order for the person to use, receive or otherwise
+18 enjoy a good, a service, money or credit primarily for personal,
+19 family or household purposes. The term includes, without
+20 limitation, a contract entered into between an artificial
+21 intelligence company and a user for the user to use an artificial
+22 intelligence system of the company primarily for personal, family
+23 or household purposes.
+24 Sec. 36. Chapter 247 of NRS is hereby amended by adding
+25 thereto a new section to read as follows:
+26 1. A county recorder shall develop, implement and maintain
+27 policies, procedures and protocols to verify the identity of any
+28 person filing a document and to protect against fraud committed
+29 in the filing of a document through the use of an artificial
+30 intelligence system.
+31 2. As used in this section, “artificial intelligence system” has
+32 the meaning ascribed to it in section 4 of this act.
+33 Sec. 37. Chapter 287 of NRS is hereby amended by adding
+34 thereto the provisions set forth as sections 38 and 39 of this act.
+35 Sec. 38. 1. The governing body of any county, school
+36 district, municipal corporation, political subdivision, public
+37 corporation or other local governmental agency of the State of
+38 Nevada that provides health insurance through a plan of
+39 self-insurance:
+40 (a) Shall not solely utilize, employ or rely upon an artificial
+41 intelligence system or automated decision tool to:
+42 (1) Deny a request for prior authorization for medical or
+43 dental care;
+44 (2) Modify a request for prior authorization for medical or
+45 dental care submitted by a provider of health care;
+-
+*SB99*
+
+– 16 –
+1 (3) Reduce the scope of services or the amount of coverage
+2 for medical or dental care included within a request for prior
+3 authorization; or
+4 (4) Terminate, reduce or modify coverage for previously
+5 approved medical or dental care.
+6 (b) Shall approve, without modification, a request for prior
+7 authorization submitted by an insured, or by a provider of health
+8 care acting within the scope of his or her practice on behalf of an
+9 insured, for medical or dental care that is covered by the plan of
+10 self-insurance, unless a licensed health care professional who
+11 possesses the education, training and expertise necessary to
+12 evaluate the specific clinical issues relevant to the request for prior
+13 authorization determines that the care requested is not medically
+14 necessary or is experimental or investigational after reviewing all
+15 available medical documentation, notes of the insured’s provider
+16 of health care, test results and other relevant medical records of
+17 the insured.
+18 2. The provisions of subsection 1 do not prohibit a governing
+19 body of any county, school district, municipal corporation,
+20 political subdivision, public corporation or other local
+21 governmental agency of the State of Nevada that provides health
+22 insurance through a plan of self-insurance from utilizing an
+23 artificial intelligence system or automated decision tool to
+24 automatically approve a request for prior authorization.
+25 3. As used in this section:
+26 (a) “Artificial intelligence system” has the meaning ascribed to
+27 it in section 4 of this act.
+28 (b) “Automated decision tool” has the meaning ascribed to it
+29 in NRS 687B.970.
+30 (c) “Licensed health care professional” has the meaning
+31 ascribed to it in NRS 687B.970.
+32 (d) “Medical or dental care” has the meaning ascribed to it in
+33 NRS 687B.970.
+34 (e) “Medically necessary” has the meaning ascribed to it in
+35 NRS 695G.055.
+36 (f) “Provider of health care” has the meaning ascribed to it in
+37 NRS 695G.070.
+38 Sec. 39. 1. If the Board provides health insurance through
+39 a plan of self-insurance, the Board:
+40 (a) Shall not solely utilize, employ or rely upon an artificial
+41 intelligence system or automated decision tool to:
+42 (1) Deny a request for prior authorization for medical or
+43 dental care;
+44 (2) Modify a request for prior authorization for medical or
+45 dental care submitted by a provider of health care;
+-
+*SB99*
+
+– 17 –
+1 (3) Reduce the scope of services or the amount of coverage
+2 for medical or dental care included within a request for prior
+3 authorization; or
+4 (4) Terminate, reduce or modify coverage for previously
+5 approved medical or dental care.
+6 (b) Shall approve, without modification, a request for prior
+7 authorization submitted by an insured, or by a provider of health
+8 care acting within the scope of his or her practice on behalf of an
+9 insured, for medical or dental care that is covered by the plan of
+10 self-insurance, unless a licensed health care professional who
+11 possesses the education, training and expertise necessary to
+12 evaluate the specific clinical issues relevant to the request for prior
+13 authorization determines that the care requested is not medically
+14 necessary or is experimental or investigational after reviewing all
+15 available medical documentation, notes of the insured’s provider
+16 of health care, test results and other relevant medical records of
+17 the insured.
+18 2. The provisions of subsection 1 do not:
+19 (a) Prohibit the Board from utilizing an artificial intelligence
+20 system or automated decision tool to automatically approve a
+21 request for prior authorization.
+22 (b) Affect the obligation of the Board to comply with the
+23 requirements of NRS 695G.150.
+24 3. As used in this section:
+25 (a) “Artificial intelligence system” has the meaning ascribed to
+26 it in section 4 of this act.
+27 (b) “Automated decision tool” has the meaning ascribed to it
+28 in NRS 687B.970.
+29 (c) “Licensed health care professional” has the meaning
+30 ascribed to it in NRS 687B.970.
+31 (d) “Medical or dental care” has the meaning ascribed to it in
+32 NRS 687B.970.
+33 (e) “Medically necessary” has the meaning ascribed to it in
+34 NRS 695G.055.
+35 (f) “Provider of health care” has the meaning ascribed to it in
+36 NRS 695G.070.
+37 Sec. 40. NRS 287.040 is hereby amended to read as follows:
+38 287.040 The provisions of NRS 287.010 to 287.040, inclusive,
+39 and section 38 of this act do not make it compulsory upon any
+40 governing body of any county, school district, municipal
+41 corporation, political subdivision, public corporation or other local
+42 governmental agency of the State of Nevada, except as otherwise
+43 provided in NRS 287.021 or subsection 4 of NRS 287.023 or in an
+44 agreement entered into pursuant to subsection 3 of NRS 287.015, to
+45 pay any premiums, contributions or other costs for group insurance,
+-
+*SB99*
+
+– 18 –
+1 a plan of benefits or medical or hospital services established
+2 pursuant to NRS 287.010, 287.015, 287.020 or paragraph (b), (c) or
+3 (d) of subsection 1 of NRS 287.025, for coverage under the Public
+4 Employees’ Benefits Program, or to make any contributions to a
+5 trust fund established pursuant to NRS 287.017, or upon any officer
+6 or employee of any county, school district, municipal corporation,
+7 political subdivision, public corporation or other local governmental
+8 agency of this State to accept any such coverage or to assign his or
+9 her wages or salary in payment of premiums or contributions
+10 therefor.
+11 Sec. 41. NRS 287.0402 is hereby amended to read as follows:
+12 287.0402 As used in NRS 287.0402 to 287.049, inclusive, and
+13 section 39 of this act, unless the context otherwise requires, the
+14 words and terms defined in NRS 287.0403 to 287.04064, inclusive,
+15 have the meanings ascribed to them in those sections.
+16 Sec. 42. Chapter 392 of NRS is hereby amended by adding
+17 thereto a new section to read as follows:
+18 1. The State Board shall not authorize or require a pupil to
+19 use generative artificial intelligence as part of any course of study
+20 for a pupil enrolled in kindergarten or grades 1 to 8, inclusive.
+21 2. The board of trustees of each school district shall:
+22 (a) Ensure that any instruction provided to pupils enrolled in
+23 kindergarten or grades 1 to 8, inclusive, in each public school
+24 within the school district does not require or authorize any such
+25 pupil to use generative artificial intelligence in connection with
+26 any assignment or coursework.
+27 (b) Adopt a policy concerning the use of generative artificial
+28 intelligence that prohibits the use of generative artificial
+29 intelligence by a pupil on the premises of a public school or in
+30 connection with any assignment or coursework. The policy must:
+31 (1) Prescribe appropriate measures for disciplining a pupil
+32 who violates the policy; and
+33 (2) Be included with each copy of the rules of behavior for
+34 pupils that the school district provides to pupils pursuant to
+35 NRS 392.463.
+36 3. The provisions of this section do not apply to the use of
+37 generative artificial intelligence:
+38 (a) Pursuant to an individualized education program or a plan
+39 developed in accordance with section 504 of the Rehabilitation Act
+40 of 1973, 29 U.S.C. § 794; or
+41 (b) By a pupil who is an English language learner in
+42 accordance with a policy developed pursuant to NRS 388.407.
+43 4. As used in this section:
+44 (a) “Generative artificial intelligence” means an artificial
+45 intelligence system that, by learning patterns from preexisting
+-
+*SB99*
+
+– 19 –
+1 data, is capable of generating new content, including, without
+2 limitation, text, images or video, based on inputs or prompts
+3 provided to the artificial intelligence system by a user.
+4 (b) “Individual education program” has the meaning ascribed
+5 to it in 20 U.S.C. § 1414(d)(1)(A).
+6 Sec. 43. Chapter 657 of NRS is hereby amended by adding
+7 thereto a new section to read as follows:
+8 The Commissioner may adopt regulations establishing
+9 requirements and restrictions on the use of artificial intelligence
+10 systems by persons licensed by the Commissioner pursuant to
+11 chapter 604A, 604C, 604D, 649, 672, 673, 675, 676A or 677 of
+12 NRS as the Commissioner determines to be necessary to protect
+13 the privacy and security of data relating to the finances of
+14 customers and the effective management of such persons. Such
+15 requirements and restrictions may include, without limitation,
+16 requirements and restrictions on the use of data relating to the
+17 finances of customers for the purposes of training an artificial
+18 intelligence system.
+19 Sec. 44. Chapter 679A of NRS is hereby amended by adding
+20 thereto the provisions set forth as sections 45 and 46 of this act.
+21 Sec. 45. 1. An insurer shall not use any data collected by
+22 the insurer that relates to the health of an insured to train an
+23 artificial intelligence system developed by the insurer unless:
+24 (a) The insurer has obtained the affirmative, voluntary
+25 consent of the insured to whom such data related; and
+26 (b) Before giving the consent specified in paragraph (a), the
+27 insured has been provided with a clear and conspicuous statement
+28 informing the insured that:
+29 (1) Data relating to his or her health may be used to train
+30 an artificial intelligence system if he or she consents; and
+31 (2) The insured has the right to withhold his or her
+32 consent.
+33 2. As used in this section, “artificial intelligence system” has
+34 the meaning ascribed to it in section 4 of this act.
+35 Sec. 46. 1. An insurer shall adopt practices designed to
+36 ensure that the use of an artificial intelligence system by the
+37 insurer does not result in the commission of an unfair or deceptive
+38 trade practice in violation of the provisions of NRS 686A.010 to
+39 686A.310, inclusive.
+40 2. An insurer shall develop, implement and maintain a plan
+41 for the responsible use of artificial intelligence systems by the
+42 insurer. The plan must:
+43 (a) Be in writing; and
+44 (b) Include, without limitation, a plan for the acquisition, use
+45 or reliance upon artificial intelligence systems which are
+-
+*SB99*
+
+– 20 –
+1 developed by a third party. Such a plan may include, without
+2 limitation, the establishment of standards, policies and procedures
+3 relating to:
+4 (1) The inclusion of terms in a contract with such a third
+5 party that requires the third party to cooperate with the insurer
+6 with respect to regulatory inquiries and investigations relating to
+7 the use by the insurer of the products or services of the third party.
+8 (2) The performance of contractual rights regarding audits
+9 or activities to confirm the compliance of the third party with
+10 contractual requirements and applicable statutory or regulatory
+11 requirements.
+12 3. As used in this section, “artificial intelligence system” has
+13 the meaning ascribed to it in section 4 of this act.
+14 Sec. 47. NRS 687B.970 is hereby amended to read as follows:
+15 687B.970 1. Except as otherwise provided in NRS 687B.980,
+16 689A.0405, 689A.0412, 689A.0413, 689A.0418, 689A.0434,
+17 689A.0437, 689A.044, 689A.0445, 689A.0459, 689B.031,
+18 689B.0312, 689B.0313, 689B.0315, 689B.03155, 689B.0317,
+19 689B.0319, 689B.03345, 689B.0374, 689B.0378, 689C.1654,
+20 689C.1665, 689C.1671, 689C.16715, 689C.16745, 689C.1675,
+21 689C.1676, 695A.1843, 695A.18445, 695A.1856, 695A.18565,
+22 695A.1865, 695A.18735, 695A.1874, 695B.1912, 695B.1913,
+23 695B.1914, 695B.19155, 695B.1919, 695B.19197, 695B.19199,
+24 695B.1924, 695B.1925, 695B.1942, 695C.1696, 695C.1699,
+25 695C.1713, 695C.1715, 695C.1735, 695C.17365, 695C.1737,
+26 695C.1743, 695C.1745, 695C.1751, 695G.1643, 695G.170,
+27 695G.1705, 695G.1709, 695G.171, 695G.1714, 695G.17145,
+28 695G.1715, 695G.1719 and 695G.177, any contract or policy of
+29 insurance issued by a health carrier which provides for payment of a
+30 certain part of medical or dental care may require the insured to
+31 obtain prior authorization for that care from the health carrier. The
+32 health carrier shall:
+33 (a) File its procedure for obtaining prior authorization pursuant
+34 to this section for approval by the Commissioner; and
+35 (b) Unless a shorter time period is prescribed by a specific
+36 statute, including, without limitation, NRS 689A.0446, 689B.0361,
+37 689C.1688, 695A.1859, 695B.19087, 695C.16932 and 695G.1703,
+38 and except as otherwise provided by subsection 2, respond to any
+39 request for prior authorization by the insured pursuant to this section
+40 within:
+41 (1) Two business days after it receives the request; or
+42 (2) If the Prior Authorization and Referrals Operating Rules
+43 prescribed by the Committee on Operating Rules for Information
+44 Exchange of the Council for Affordable Quality Healthcare, or its
+45 successor organization, would allow the health carrier more than 2
+-
+*SB99*
+
+– 21 –
+1 business days to respond to a particular request for prior
+2 authorization after receiving the request, the time period prescribed
+3 by the Rules.
+4 2. Notwithstanding any time period prescribed by the Rules
+5 described in subparagraph (2) of paragraph (b) of subsection 1, a
+6 health carrier shall respond to a request for prior authorization
+7 within 7 calendar days after receiving the request.
+8 3. The Commissioner, in collaboration with the Department of
+9 Human Services, shall review each revision to the Rules described
+10 in subparagraph (2) of paragraph (b) of subsection 1 to ensure their
+11 suitability for this State. If the Commissioner determines that a
+12 revision is not suitable for this State, the Commissioner shall give
+13 notice within 30 days after the hearing that the revisions are not
+14 suitable for this State. If the Commissioner gives such notice, a
+15 health carrier shall respond to any request for prior authorization
+16 that is submitted to the health carrier after the date on which such
+17 notice is given within 2 business days after receiving the request.
+18 4. The procedure for prior authorization may not discriminate
+19 among persons licensed to provide the covered care.
+20 5. A health carrier that requires an insured to obtain prior
+21 authorization for medical or dental care:
+22 (a) Shall not solely utilize, employ or rely upon an artificial
+23 intelligence system or automated decision tool to:
+24 (1) Deny a request for prior authorization for medical or
+25 dental care;
+26 (2) Modify a request for prior authorization for medical or
+27 dental care submitted by a provider of health care;
+28 (3) Reduce the scope of services or the amount of coverage
+29 for medical or dental care included within a request for prior
+30 authorization; or
+31 (4) Terminate, reduce or modify coverage for previously
+32 approved medical or dental care.
+33 (b) Shall approve, without modification, a request for prior
+34 authorization submitted by an insured, or by a provider of health
+35 care acting within the scope of his or her practice on behalf of an
+36 insured or member, for medical or dental care that is covered by
+37 the health carrier, unless a licensed health care professional who
+38 possesses the education, training and expertise necessary to
+39 evaluate the specific clinical issues relevant to the request for prior
+40 authorization determines that the care requested is not medically
+41 necessary or is experimental or investigational after reviewing all
+42 available medical documentation, notes of the insured’s provider
+43 of health care, test results and other relevant medical records of
+44 the insured.
+45 6. The provisions of subsection 5 do not:
+-
+*SB99*
+
+– 22 –
+1 (a) Prohibit a health carrier from utilizing an artificial
+2 intelligence system or automated decision tool to automatically
+3 approve a request for prior authorization.
+4 (b) Affect the obligation of any entity to which the
+5 requirements of NRS 695G.150 apply to comply with such
+6 requirements.
+7 7. As used in this section:
+8 (a) “Artificial intelligence system” has the meaning ascribed to
+9 it in section 4 of this act.
+10 (b) “Automated decision tool” means a computational process
+11 derived from machine learning, statistical modeling, data analytics
+12 or an artificial intelligence system that, for any number of inputs,
+13 is designed to produce a simple output or recommendation,
+14 including, without limitation, a score, classification or
+15 recommendation, that is used to assist or replace human
+16 decision-making.
+17 (c) “Healing art” means any system, treatment, operation,
+18 diagnosis, prescription or practice for the ascertainment, cure,
+19 relief, palliation, adjustment or correction of any human disease,
+20 ailment, deformity, injury, or unhealthy or abnormal physical or
+21 mental condition for the practice of which long periods of
+22 specialized education and training and a degree of specialized
+23 knowledge of an intellectual and physical nature are required.
+24 (d) “Licensed health care professional” means a person who is
+25 licensed in any state or territory of the United States to perform
+26 any healing art.
+27 (e) “Medical or dental care” includes, without limitation, the
+28 provision of prescription drugs.
+29 (f) “Medically necessary” has the meaning ascribed to it in
+30 NRS 695G.055.
+31 Sec. 48. 1. Any provision contained in an agreement
+32 between a state agency and an artificial intelligence company that is
+33 in effect on January 1, 2028, and which violates section 19 of this
+34 act is void and unenforceable.
+35 2. An artificial intelligence company that possesses
+36 information of the type described in subsection 1 of section 19 of
+37 this act that was obtained from a state agency pursuant to a
+38 provision contained in an agreement between the state agency and
+39 the artificial intelligence company that is in effect on January 1,
+40 2028, and which violates section 19 of this act shall delete the
+41 information from the artificial intelligence system of the artificial
+42 intelligence company and any books and records of the artificial
+43 intelligence company.
+44 3. As used in this section:
+-
+*SB99*
+
+– 23 –
+1 (a) “Artificial intelligence company” has the meaning ascribed
+2 to it in section 3 of this act.
+3 (b) “Artificial intelligence system” has the meaning ascribed to
+4 it in section 4 of this act.
+5 (c) “State agency” has the meaning ascribed to it in
+6 NRS 223.470.
+7 Sec. 49. The amendatory provisions of section 35 of this act
+8 apply to a consumer use agreement, as defined in section 35 of this
+9 act, entered into on or after January 1, 2028.
+10 Sec. 50. The provisions of NRS 218D.380 do not apply to any
+11 provision of this act which adds or revises a requirement to submit a
+12 report to the Legislature.
+13 Sec. 51. 1. This section becomes effective upon passage and
+14 approval.
+15 2. Sections 1 to 50, inclusive, of this act become effective:
+16 (a) Upon passage and approval for the purpose of adopting any
+17 regulations and performing any other preparatory administrative
+18 tasks that are necessary to carry out the provisions of this act; and
+19 (b) On January 1, 2028, for all other purposes.
+20 3. Sections 13 and 14 of this act expire by limitation on the
+21 date on which the provisions of 42 U.S.C. § 666 requiring each state
+22 to establish procedures under which the state has authority to
+23 withhold or suspend, or to restrict the use of professional,
+24 occupational and recreational licenses of persons who:
+25 (a) Have failed to comply with a subpoena or warrant relating to
+26 a proceeding to determine the paternity of a child or to establish or
+27 enforce an obligation for the support of a child; or
+28 (b) Are in arrears in the payment for the support of one or more
+29 children,
+30  are repealed by the Congress of the United States.
+H
+-
+*SB99*

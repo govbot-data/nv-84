@@ -1,0 +1,187 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 112
+ASSEMBLY BILL NO. 112–COMMITTEE
+ON GOVERNMENT AFFAIRS
+(ON BEHALF OF THE LEGISLATIVE COMMITTEE ON SENIOR
+CITIZENS, VETERANS AND ADULTS WITH SPECIAL NEEDS
+PREFILED DECEMBER 17, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to veterans.
+(BDR 37-428)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to veterans; requiring the Division of Human
+Resource Management of the Department of
+Administration to develop certain programs for the hiring
+and mentoring of veterans; requiring the Administrator of
+the Division to employ a Veterans Coordinator; revising
+the persons who are eligible to receive, free of charge, an
+annual permit for entering all state parks and recreational
+areas to include the family members of certain veterans;
+and providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 In 2019, the Governor established by executive order a peer mentor program
+2 for veterans. The executive order required the Division of Human Resource
+3 Management of the Department of Administration, under the supervision of the
+4 Veterans Coordinator, to develop a peer mentor program for certain veterans. The
+5 executive order further required each state agency that employs a veteran to
+6 identify one employee to serve as a peer mentor. Additionally, the Veterans
+7 Coordinator is required to provide an annual report regarding the progress of the
+8 peer mentor program to the Interagency Council on Veterans Affairs. (Executive
+9 Order 2019-05 (3-20-2019)) Section 6 of this bill codifies the peer mentor program
+10 in statute. Section 7 of this bill requires the Administrator of the Division to
+11 employ a Veterans Coordinator and requires the Veterans Coordinator to supervise
+12 the veteran hiring program and the peer mentor program established in sections 5
+13 and 6 of this bill, respectively.
+-
+*AB112*
+
+– 2 –
+14 Section 4 of this bill defines the term “Veterans Coordinator” for the purposes
+15 of sections 2-6 of this bill.
+16 Section 5 requires the Division, under the supervision of the Veterans
+17 Coordinator, to establish a veteran hiring program to support the recruitment and
+18 retention of employees who are veterans or the spouses of veterans or
+19 servicemembers. Section 5 further establishes certain requirements for the program
+20 and requires the Veterans Coordinator to provide to the Interagency Council on
+21 Veterans Affairs an annual report regarding the progress of the veteran hiring
+22 program.
+23 Existing law requires the Administrator of the Division of State Parks of the
+24 State Department of Conservation and Natural Resources to establish a program to
+25 issue, free of charge, an annual permit to enter all state parks and recreational areas
+26 in this State to any bona fide resident of this State who has been discharged, except
+27 a person who has been dishonorably discharged, from the Armed Forces of the
+28 United States. (NRS 407.0655) Section 8 of this bill requires the program to
+29 include the issuance of such annual permits to the widow, widower, parent or adult
+30 child of a person killed in the line of duty while serving on active duty in the
+31 Armed Forces of the United States.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 418 of NRS is hereby amended by adding
+2 thereto the provisions set forth as sections 2 to 6, inclusive, of this
+3 act.
+4 Sec. 2. As used in NRS 418.030 and 418.045 and sections 2
+5 to 6, inclusive, of this act, unless the context otherwise requires,
+6 the words and terms defined in sections 3 and 4 of this act have
+7 the meanings ascribed to them in those sections.
+8 Sec. 3. “Servicemember” means a person who is an active
+9 member of the:
+10 1. Armed Forces of the United States;
+11 2. National Guard or a reserve component of the Armed
+12 Forces of the United States; or
+13 3. Commissioned Corps of the United States Public Health
+14 Service or the Commissioned Corps of the National Oceanic and
+15 Atmospheric Administration of the United States and is serving in
+16 the capacity of a commissioned officer in defense of the United
+17 States.
+18 Sec. 4. “Veterans Coordinator” means the Veterans
+19 Coordinator in the Division of Human Resource Management of
+20 the Department of Administration employed by the Administrator
+21 of the Division pursuant to section 7 of this act.
+22 Sec. 5. 1. Under the supervision of the Veterans
+23 Coordinator, the Division of Human Resource Management of the
+24 Department of Administration shall establish a veteran hiring
+-
+*AB112*
+
+– 3 –
+1 program to support the recruitment and retention of employees
+2 who are veterans or the spouses of veterans or servicemembers.
+3 2. The program must:
+4 (a) Identify positions in the service of the State that align with
+5 the education, skills and experience of a qualifying person;
+6 (b) Advise and assist a qualifying person with the completion
+7 of profiles and job applications; and
+8 (c) Provide guidance to a qualifying person throughout the
+9 application and hiring process.
+10 3. On or before November 30 of each year, the Veterans
+11 Coordinator shall submit to the Interagency Council on Veterans
+12 Affairs a report concerning the progress of the program.
+13 4. As used in this section, “qualifying person” means a
+14 person who is a veteran or the spouse of a veteran or
+15 servicemember.
+16 Sec. 6. 1. Under the supervision of the Veterans
+17 Coordinator, the Division of Human Resource Management of the
+18 Department of Administration shall establish a peer mentor
+19 program to support mentoring, professional development and
+20 networking opportunities for veterans who are employed by the
+21 State.
+22 2. The peer mentor program must:
+23 (a) Improve the recruitment of veterans through outreach and
+24 raising awareness of career opportunities with state agencies;
+25 (b) Improve the retention of veterans by providing support,
+26 mentorship and professional development opportunities;
+27 (c) Improve employee morale through veteran recognition
+28 events and activities; and
+29 (d) Include quarterly meetings, which are open to all
+30 employees of the State, to provide information related to veteran
+31 resources, veteran services or any other information the Veterans
+32 Coordinator or the Division of Human Resource Management
+33 deems necessary.
+34 3. The Division of Human Resource Management shall
+35 coordinate with the Interagency Council on Veterans Affairs to
+36 encourage employers in this State to establish peer mentor
+37 programs for veterans within their organizations.
+38 4. Each state agency that employs a veteran shall coordinate
+39 with the Veterans Coordinator to identify at least one employee to
+40 serve as a peer mentor for veterans and participate in the peer
+41 mentor program. A peer mentor is not required to have prior
+42 military service and is not entitled to receive additional
+43 compensation for serving as a peer mentor.
+-
+*AB112*
+
+– 4 –
+1 5. On or before November 30 of each year, the Veterans
+2 Coordinator shall submit to the Interagency Council on Veterans
+3 Affairs a report concerning the progress of the program.
+4 Sec. 7. Chapter 284 of NRS is hereby amended by adding
+5 thereto a new section to read as follows:
+6 1. The Administrator of the Division shall employ a Veterans
+7 Coordinator who is in the classified service of the State.
+8 2. The Veterans Coordinator employed pursuant to
+9 subsection 1 shall supervise:
+10 (a) The veteran hiring program established pursuant to section
+11 5 of this act;
+12 (b) The peer mentor program established pursuant to section 6
+13 of this act; and
+14 (c) Any other programs or initiatives of the Division that
+15 support the recruitment and retention of employees who are
+16 veterans or the spouses of veterans or servicemembers.
+17 3. As used in this section, “servicemember” has the meaning
+18 ascribed to it in section 3 of this act.
+19 Sec. 8. NRS 407.0655 is hereby amended to read as follows:
+20 407.0655 The Administrator shall establish a program for the
+21 issuance of an annual permit, free of charge, to enter each state park
+22 and recreation area in this State to:
+23 1. Any member of an Indian tribe that is located in whole or in
+24 part in this State; [and]
+25 2. Any bona fide resident of this State who has been discharged
+26 from the Armed Forces of the United States, except a person who
+27 has been dishonorably discharged [.] ; and
+28 3. Any bona fide resident of this State who is the widow,
+29 widower, parent or adult child of a person killed in the line of duty
+30 while on active duty in the Armed Forces of the United States.
+31 Sec. 9. Any person who, on October 1, 2027, is employed by
+32 the Division of Human Resource Management of the Department of
+33 Administration as the Veterans Coordinator and is otherwise
+34 qualified to serve as the Veterans Coordinator may continue to serve
+35 in that capacity and may only be transferred, promoted, demoted or
+36 discharged in accordance with the provisions of chapter 284 of the
+37 Nevada Revised Statutes.
+H
+-
+*AB112*

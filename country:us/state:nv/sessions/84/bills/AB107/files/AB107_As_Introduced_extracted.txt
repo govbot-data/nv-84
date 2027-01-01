@@ -1,0 +1,280 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 107
+ASSEMBLY BILL NO. 107–ASSEMBLYMEMBER ANDERSON
+PREFILED DECEMBER 14, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to child care.
+(BDR 10-293)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to child care; prohibiting the unit-owners’
+association of certain common-interest communities from
+prohibiting the operation of certain licensed child care
+facilities; authorizing, with certain exceptions, a tenant to
+operate a certain licensed child care facility; requiring the
+governing body of a county or incorporated city to
+authorize the operation of certain licensed child care
+facilities in certain zoning districts; and providing other
+matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law sets forth certain requirements for the licensure and operation of
+2 child care facilities by the Division of Social Services of the Department of Human
+3 Services or the governing body of a county or an incorporated city. (NRS
+4 432A.131-432A.220) Existing law authorizes the unit-owners’ association of a
+5 common-interest community to adopt rules and regulations governing the common-
+6 interest community. (NRS 116.3102) Section 1 of this bill prohibits, with certain
+7 exceptions, the executive board and governing documents of a unit-owners’
+8 association from prohibiting the operation of a licensed child care facility by a
+9 unit’s owner or tenant provided that the licensed child care facility provides care for
+10 at least 5 but not more than 12 children. Section 1 authorizes the executive board
+11 and governing documents to: (1) impose conditions or restrictions on a licensed
+12 child care facility that are consistent with the conditions and requirements to obtain
+13 a license for a child care facility; (2) require a unit’s owner or tenant to file a notice
+14 of an application for licensure of a child care facility; or (3) require the licensed
+15 child care facility to add the unit-owners’ association as an additional insured on
+16 the policy of insurance maintained by the child care facility. Section 1 further
+17 provides that these provisions apply, with certain exceptions, to a common-interest
+18 community, including, without limitation, a master association and any
+-
+*AB107*
+
+– 2 –
+19 common-interest community that is subject to a master association. Additionally,
+20 section 1 provides that these provisions do not apply to a common-interest
+21 community that is housing for older persons or contains certain units that share an
+22 interior wall with another unit.
+23 Existing law sets forth various requirements for rental agreements between a
+24 landlord and tenant for the use and occupancy of a dwelling unit or premises.
+25 (Chapter 118A of NRS) Section 2 of this bill authorizes a tenant to operate a
+26 licensed child care facility that provides care for at least 5 but not more than 12
+27 children unless otherwise prohibited by the terms of the rental agreement.
+28 Existing law authorizes the governing body of a county or incorporated city to
+29 establish zoning districts and regulate the use of land within those districts. (NRS
+30 278.250) Section 3 of this bill requires the governing body to adopt an ordinance
+31 that authorizes a licensed child care facility that provides care for at least 5 but not
+32 more than 12 children to operate in a dwelling unit as a permitted residential use in
+33 any zoning district that is zoned for residential use. Section 3 prohibits such an
+34 ordinance from: (1) imposing restrictions on a child care facility that are more
+35 restrictive than the restrictions imposed on dwelling units in the zoning district; (2)
+36 requiring a licensed child care facility to obtain any additional permits relating to
+37 zoning or use of the dwelling unit; or (3) imposing a zoning fee that is not imposed
+38 on the residential use of other dwelling units in the same zoning district or that
+39 exceeds the amount imposed on such residential use. Section 6 of this bill includes
+40 section 3 in the purposes that a governing body is required to carry out when the
+41 governing body establishes zoning districts and makes its authority to regulate land
+42 use within a district subject to section 3.
+43 Section 4 of this bill applies the definitions in existing law governing planning
+44 and zoning to the provisions of section 3.
+45 Section 5 of this bill applies the provisions governing actions and proceedings
+46 for judicial relief or review from any final action, decision or order of any
+47 governing body, commission or board to the provisions of section 3.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 116 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. Except as otherwise provided in this section, the executive
+4 board shall not and the governing documents must not prohibit a
+5 unit’s owner or tenant from operating a licensed child care facility
+6 within such physical portion of the common-interest community as
+7 that owner or tenant has a right to occupy and use exclusively.
+8 2. The executive board and the governing documents may:
+9 (a) Impose conditions or restrictions on a licensed child care
+10 facility that are consistent with the requirements to obtain a
+11 license for a child care facility pursuant to chapter 432A of NRS;
+12 (b) Require a unit’s owner or tenant to file a notice with the
+13 executive board or a designee of the executive board of an
+14 application for licensure of a child care facility; or
+15 (c) Require the licensed child care facility to add the unit-
+16 owners’ association as an additional insured in an insurance
+-
+*AB107*
+
+– 3 –
+1 policy held by the licensed child care facility in an amount not to
+2 exceed the amount required by the licensing agency for the child
+3 care facility.
+4 3. Except as otherwise provided in subsection 4, the
+5 provisions of this section apply to a common-interest community,
+6 including, without limitation, a master association and any
+7 common-interest community that is subject to a master
+8 association.
+9 4. The provisions of this section do not apply to a common-
+10 interest community that:
+11 (a) Is housing for older persons; or
+12 (b) Contains units that share an interior wall with another
+13 unit, including, without limitation, a condominium or townhouse.
+14 5. Nothing in this section shall be construed to exempt a
+15 unit’s owner or tenant from compliance with any provision in the
+16 governing documents that apply to each unit’s owner or tenant,
+17 including, without limitation, any provisions governing nuisances,
+18 use of common-areas, parking, signage and traffic.
+19 6. As used in this section:
+20 (a) “Housing for older persons” has the meaning ascribed to it
+21 in 42 U.S.C. § 3607.
+22 (b) “Licensed child care facility” means a child care facility
+23 licensed pursuant to chapter 432A of NRS that provides care for at
+24 least 5 but not more than 12 children.
+25 Sec. 2. Chapter 118A of NRS is hereby amended by adding
+26 thereto a new section to read as follows:
+27 1. Unless otherwise prohibited by the terms of the rental
+28 agreement, a tenant may operate a licensed child care facility in
+29 the dwelling unit of the tenant.
+30 2. As used in this section, “licensed child care facility” means
+31 a child care facility licensed pursuant to chapter 432A of NRS that
+32 provides care for at least 5 but not more than 12 children.
+33 Sec. 3. Chapter 278 of NRS is hereby amended by adding
+34 thereto a new section to read as follows:
+35 1. The governing body shall adopt an ordinance that
+36 authorizes the operation of a licensed child care facility in a
+37 dwelling unit as a permitted residential use in any zoning district
+38 that is zoned for residential use.
+39 2. An ordinance adopted pursuant to this section must not:
+40 (a) Impose conditions or restrictions on the operation of a
+41 licensed child care facility that are more restrictive than the
+42 conditions or restrictions imposed on the residential use of
+43 dwelling units in the zoning district;
+-
+*AB107*
+
+– 4 –
+1 (b) Require a licensed child care facility to obtain any
+2 additional permits relating to zoning or use of the dwelling unit as
+3 a licensed child care facility; or
+4 (c) Impose a zoning fee for the use of a dwelling unit as a
+5 licensed child care facility that is not imposed on the residential
+6 use of other dwelling units in the same zoning district or that
+7 exceeds the amount imposed on such residential uses.
+8 3. As used in this section, “licensed child care facility” means
+9 a child care facility licensed pursuant to chapter 432A of NRS that
+10 provides care for at least 5 but not more than 12 children.
+11 Sec. 4. NRS 278.010 is hereby amended to read as follows:
+12 278.010 As used in NRS 278.010 to 278.630, inclusive, and
+13 section 3 of this act, unless the context otherwise requires, the
+14 words and terms defined in NRS 278.0103 to 278.0195, inclusive,
+15 have the meanings ascribed to them in those sections.
+16 Sec. 5. NRS 278.0235 is hereby amended to read as follows:
+17 278.0235 1. No action or proceeding may be commenced for
+18 the purpose of seeking judicial relief or review from or with respect
+19 to any final action, decision or order of any governing body,
+20 commission or board authorized by NRS 278.010 to 278.630,
+21 inclusive, and section 3 of this act, unless the action or proceeding
+22 is commenced within 25 days after the date of filing of notice of the
+23 final action, decision or order with the clerk or secretary of the
+24 governing body, commission or board.
+25 2. A petitioner or cross-petitioner who is seeking judicial
+26 review must serve and file a memorandum of points and authorities
+27 within 40 days after an action is commenced.
+28 3. The respondent or cross-petitioners shall serve and file a
+29 reply memorandum of points and authorities within 30 days after the
+30 service of the memorandum of points and authorities.
+31 4. The petition or cross-petitioner may serve and file a reply
+32 memorandum of points and authorities within 30 days after service
+33 of the reply memorandum.
+34 5. Within 7 days after the expiration of the time within which
+35 the petitioner is required to reply, any party may request a hearing.
+36 Unless a request for hearing has been filed, the matter shall be
+37 deemed submitted.
+38 6. All memoranda of points and authorities filed in proceedings
+39 involving petitions for judicial review must be in the form provided
+40 for appellate briefs in Rule 28 of the Nevada Rules of Appellate
+41 Procedure.
+42 7. The court, for good cause, may extend the times allowed in
+43 this section for filing memoranda.
+-
+*AB107*
+
+– 5 –
+1 Sec. 6. NRS 278.250 is hereby amended to read as follows:
+2 278.250 1. For the purposes of NRS 278.010 to 278.630,
+3 inclusive, and section 3 of this act, the governing body may divide
+4 the city, county or region into zoning districts of such number, shape
+5 and area as are best suited to carry out the purposes of NRS 278.010
+6 to 278.630, inclusive [.] , and section 3 of this act. Except as
+7 otherwise provided in NRS 278.02071 [,] and section 3 of this act,
+8 within the zoning district, [it] the governing body may regulate and
+9 restrict the erection, construction, reconstruction, alteration, repair
+10 or use of buildings, structures or land.
+11 2. The zoning regulations must be adopted in accordance with
+12 the master plan for land use and be designed:
+13 (a) To preserve the quality of air and water resources.
+14 (b) To promote the conservation of open space and the
+15 protection of other natural and scenic resources from unreasonable
+16 impairment.
+17 (c) To consider existing views and access to solar resources by
+18 studying the height of new buildings which will cast shadows on
+19 surrounding residential and commercial developments.
+20 (d) To reduce the consumption of energy by encouraging the use
+21 of products and materials which maximize energy efficiency in the
+22 construction of buildings.
+23 (e) To provide for recreational needs.
+24 (f) To protect life and property in areas subject to floods,
+25 landslides and other natural disasters.
+26 (g) To conform to the adopted population plan, if required by
+27 NRS 278.170.
+28 (h) To develop a timely, orderly and efficient arrangement of
+29 transportation and public facilities and services, including public
+30 access and sidewalks for pedestrians, and facilities and services for
+31 bicycles.
+32 (i) To ensure that the development on land is commensurate
+33 with the character and the physical limitations of the land.
+34 (j) To take into account the immediate and long-range financial
+35 impact of the application of particular land to particular kinds of
+36 development, and the relative suitability of the land for
+37 development.
+38 (k) To promote health and the general welfare.
+39 (l) To ensure the development of an adequate supply of housing
+40 for the community, including the development of attainable housing.
+41 (m) To ensure the protection of existing neighborhoods and
+42 communities, including the protection of rural preservation
+43 neighborhoods and, in counties whose population is 700,000 or
+44 more, the protection of historic neighborhoods.
+45 (n) To promote systems which use solar or wind energy.
+-
+*AB107*
+
+– 6 –
+1 (o) To foster the coordination and compatibility of land uses
+2 with any military installation in the city, county or region, taking
+3 into account the location, purpose and stated mission of the military
+4 installation.
+5 3. The zoning regulations must be adopted with reasonable
+6 consideration, among other things, to the character of the area and
+7 its peculiar suitability for particular uses, and with a view to
+8 conserving the value of buildings and encouraging the most
+9 appropriate use of land throughout the city, county or region.
+10 4. In exercising the powers granted in this section, the
+11 governing body may use any controls relating to land use or
+12 principles of zoning that the governing body determines to be
+13 appropriate, including, without limitation, density bonuses,
+14 inclusionary zoning and minimum density zoning.
+15 5. As used in this section:
+16 (a) “Density bonus” means an incentive granted by a governing
+17 body to a developer of real property that authorizes the developer to
+18 build at a greater density than would otherwise be allowed under the
+19 master plan, in exchange for an agreement by the developer to
+20 perform certain functions that the governing body determines to be
+21 socially desirable, including, without limitation, developing an area
+22 to include a certain proportion of attainable housing.
+23 (b) “Inclusionary zoning” means a type of zoning pursuant to
+24 which a governing body requires or provides incentives to a
+25 developer who builds residential dwellings to build a certain
+26 percentage of those dwellings as attainable housing.
+27 (c) “Minimum density zoning” means a type of zoning pursuant
+28 to which development must be carried out at or above a certain
+29 density to maintain conformance with the master plan.
+H
+-
+*AB107*

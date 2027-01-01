@@ -1,0 +1,96 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 117
+ASSEMBLY BILL NO. 117–ASSEMBLYMEMBER DELONG
+PREFILED DECEMBER 22, 2026
+____________
+Referred to Committee on Legislative Operations and Elections
+SUMMARY—Revises provisions relating to elections.
+(BDR 24-125)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to elections; prohibiting certain records from an
+electronic tabulator or counting device used to tabulate
+ballots in an election from being used for the count and
+inspection of ballots required for a recount; and providing
+other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes certain persons to demand and receive a recount of the
+2 vote for certain elections and requires, when such a recount is demanded, the
+3 county or city clerk to employ a recount board to conduct the recount. (NRS
+4 293.403, 293.404, 293.424) Existing law requires that such a recount include a
+5 count and inspection of all ballots and further requires all ballots to be recounted in
+6 the same manner in which the ballots were originally tabulated. (NRS 293.404)
+7 Section 1 of this bill prohibits, if ballots in an election were tabulated by an
+8 electronic tabulator or counting device, records from the electronic tabulator or
+9 counting device which contain information relating to the tabulation of votes for the
+10 election from being used for the count and inspection of the ballots required for the
+11 recount.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 293.404 is hereby amended to read as follows:
+2 293.404 1. Where a recount is demanded pursuant to the
+3 provisions of NRS 293.403 or 293.424, the:
+4 (a) County clerk of each county affected by the recount shall
+5 employ a recount board to conduct the recount in the county, and
+-
+*AB117*
+
+– 2 –
+1 shall act as chair of the recount board unless the recount is for the
+2 office of county clerk, in which case the registrar of voters of the
+3 county, if a registrar of voters has been appointed for the county,
+4 shall act as chair of the recount board. If a registrar of voters has not
+5 been appointed for the county, the chair of the board of county
+6 commissioners, if the chair is not a candidate on the ballot, shall act
+7 as chair of the recount board. If the recount is for the office of
+8 county clerk, a registrar of voters has not been appointed for the
+9 county and the chair of the board of county commissioners is a
+10 candidate on the ballot, the chair of the board of county
+11 commissioners shall appoint another member of the board of county
+12 commissioners who is not a candidate on the ballot to act as chair of
+13 the recount board. A member of the board of county commissioners
+14 who is a candidate on the ballot may not serve as a member of the
+15 recount board.
+16 (b) City clerk shall employ a recount board to conduct the
+17 recount in the city, and shall act as chair of the recount board unless
+18 the recount is for the office of city clerk, in which case the mayor of
+19 the city, if the mayor is not a candidate on the ballot, shall act as
+20 chair of the recount board. If the recount is for the office of city
+21 clerk and the mayor of the city is a candidate on the ballot, the
+22 mayor of the city shall appoint another member of the city council
+23 who is not a candidate on the ballot to act as chair of the recount
+24 board. A member of the city council who is a candidate on the ballot
+25 may not serve as a member of the recount board.
+26 2. Each candidate for the office affected by the recount and the
+27 voter who demanded the recount, if any, may be present in person or
+28 by an authorized representative, but may not be a member of the
+29 recount board.
+30 3. The recount must include a count and inspection of all
+31 ballots, including rejected ballots, and must determine whether all
+32 ballots are marked as required by law. All ballots must be recounted
+33 in the same manner in which the ballots were originally tabulated.
+34 Except as otherwise provided in NRS 293B.400, if an electronic
+35 tabulator or counting device was used to tabulate ballots for the
+36 election, no records from the electronic tabulator or counting
+37 device which contain information relating to the tabulation of
+38 votes for the election may be used for the count and inspection of
+39 the ballots required for the recount.
+40 4. The county or city clerk shall unseal and give to the recount
+41 board all ballots to be counted.
+42 5. The Secretary of State may adopt regulations to carry out the
+43 provisions of this section.
+H
+-
+*AB117*

@@ -1,0 +1,810 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+REQUIRES TWO-THIRDS MAJORITY VOTE
+(§§ 1, 10)
+A.B. 109
+ASSEMBLY BILL NO. 109–ASSEMBLYMEMBER D’SILVA
+PREFILED DECEMBER 17, 2026
+____________
+Referred to Committee on Growth and Infrastructure
+SUMMARY—Revises provisions governing special license plates.
+(BDR 43-194)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to special license plates; providing for the
+issuance of special license plates indicating support for
+the College of Southern Nevada; exempting such special
+license plates from certain provisions otherwise
+applicable to special license plates; imposing a fee for the
+issuance and renewal of such special license plates; and
+providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes the issuance of various special license plates. (NRS
+2 482.3672-482.3823) Section 1 of this bill requires the Department of Motor
+3 Vehicles, in cooperation with the College of Southern Nevada, to design, prepare
+4 and issue special license plates indicating support for the College of Southern
+5 Nevada. Section 1 requires a person wishing to obtain the special license plates to
+6 pay to the Department: (1) a fee for initial issuance of $35 and a fee for renewal of
+7 $10; (2) all applicable registration and license fees and governmental services
+8 taxes; and (3) an additional fee for initial issuance of $25 and an additional fee for
+9 renewal of $20, to be deposited with the State Treasurer who must, on a quarterly
+10 basis, distribute the fees evenly to the College of Southern Nevada to support
+11 athletic programs and the College of Southern Nevada Foundation to operate a
+12 program that provides certain necessary items to students, faculty and staff of the
+13 College of Southern Nevada. Section 1 authorizes a person wishing to obtain such
+14 special license plates to request that the special license plates be combined with
+15 personalized prestige plates if the person pays the additional fees for the
+16 personalized prestige plates. Section 2 of this bill makes a conforming change to
+17 apply provisions relating to the issuance and renewal of a special license plate for
+18 certain trailers to include a College of Southern Nevada special license plate.
+19 Section 4 of this bill prohibits the Department from issuing a College of Southern
+20 Nevada special license plate for a full trailer or semitrailer.
+-
+*AB109*
+
+– 2 –
+21 Under existing law, certain special license plates: (1) must be approved by the
+22 Department; (2) are subject to a limitation on the number of separate designs of
+23 special license plates which the Department may issue at any one time; and (3) may
+24 not be designed, prepared or issued by the Department unless a certain number of
+25 applications for the plates are received. (NRS 482.367002, 482.367008, 482.36705)
+26 Sections 5-7 of this bill exempt from such requirements the special license plates
+27 indicating support for the College of Southern Nevada.
+28 Section 8 of this bill excludes the College of Southern Nevada special
+29 license plates from the definition of “special license plate” for purposes of
+30 existing provisions governing investigations relating to finances of charitable
+31 organizations that receive additional fees from special license plates. (NRS
+32 482.38272-482.38279)
+33 Section 3 of this bill authorizes the Director of the Department to order the
+34 preparation of sample license plates that are of the same design and size as the
+35 College of Southern Nevada special license plates.
+36 Section 9 of this bill makes a conforming change to authorize the holder of the
+37 original registration of any vehicle to transfer the registration and use of the College
+38 of Southern Nevada special license plates to another vehicle under certain
+39 circumstances.
+40 Section 10 of this bill establishes a fee of $10 for the replacement of a College
+41 of Southern Nevada special license plate.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 482 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. The Department, in cooperation with the College of
+4 Southern Nevada, shall design, prepare and issue license plates
+5 that indicate support for the College of Southern Nevada using
+6 any colors and designs which the Department deems appropriate.
+7 2. The Department shall issue license plates that indicate
+8 support for the College of Southern Nevada for a passenger car or
+9 light commercial vehicle upon application by a person who is
+10 entitled to license plates pursuant to NRS 482.265 and who
+11 otherwise complies with the requirements for registration and
+12 licensing pursuant to this chapter. A person may request that
+13 personalized prestige license plates issued pursuant to NRS
+14 482.3667 be combined with license plates that indicate support for
+15 the College of Southern Nevada if that person pays the fees for the
+16 personalized prestige license plates in addition to the fees for the
+17 license plates that indicate support for the College of Southern
+18 Nevada pursuant to subsections 3 and 4.
+19 3. The fee for the license plates that indicate support for the
+20 College of Southern Nevada is $35, in addition to all other
+21 applicable registration and license fees and governmental services
+22 taxes. The license plates are renewable upon the payment of $10.
+-
+*AB109*
+
+– 3 –
+1 4. In addition to all other applicable registration and license
+2 fees, governmental services taxes and the fee prescribed pursuant
+3 to subsection 3, a person who requests a set of license plates that
+4 indicate support for the College of Southern Nevada must pay a
+5 fee of $25 for the issuance of the plates and a fee of $20 for each
+6 renewal of the plates, to be deposited in accordance with
+7 subsection 5.
+8 5. The Department shall deposit the fees collected pursuant to
+9 subsection 4 with the State Treasurer for credit to the State
+10 General Fund. The State Treasurer shall, on a quarterly basis,
+11 distribute equally the fees deposited pursuant to this subsection
+12 between:
+13 (a) The College of Southern Nevada to support athletic
+14 programs at the College of Southern Nevada; and
+15 (b) The College of Southern Nevada Foundation to operate a
+16 program to provide to students, faculty and staff of the College of
+17 Southern Nevada necessary items, including, without limitation:
+18 (1) Perishable and nonperishable food items;
+19 (2) School supplies;
+20 (3) Clothing; and
+21 (4) Personal hygiene products.
+22 6. The provisions of NRS 482.36705 do not apply to license
+23 plates described in this section.
+24 7. If, during a registration period, the holder of license plates
+25 issued pursuant to the provisions of this section disposes of the
+26 vehicle to which the plates are affixed, the holder shall:
+27 (a) Retain the plates and affix them to another vehicle that
+28 meets the requirements of this section if the holder pays the fee for
+29 transfer of the registration and any registration fee or
+30 governmental services tax due pursuant to NRS 482.399; or
+31 (b) Within 30 days after removing the plates from the vehicle,
+32 return them to the Department.
+33 8. The Department may accept any gifts, grants and
+34 donations or other sources of money for the production and
+35 issuance of the special license plates pursuant to this section. All
+36 money received pursuant to this subsection must be deposited in
+37 the Revolving Account for the Issuance of Special License Plates
+38 created by NRS 482.1805.
+39 Sec. 2. NRS 482.2065 is hereby amended to read as follows:
+40 482.2065 1. A trailer may be registered for a 3-year period as
+41 provided in this section.
+42 2. A person who registers a trailer for a 3-year period must pay
+43 upon registration all fees and taxes that would be due during the 3-
+44 year period if he or she registered the trailer for 1 year and renewed
+-
+*AB109*
+
+– 4 –
+1 that registration for 2 consecutive years immediately thereafter,
+2 including, without limitation:
+3 (a) Registration fees pursuant to NRS 482.480 and 482.483.
+4 (b) A fee for each license plate issued pursuant to NRS 482.268.
+5 (c) Fees for the initial issuance and renewal of a special license
+6 plate pursuant to NRS 482.265, if applicable.
+7 (d) Fees for the initial issuance and renewal of a personalized
+8 prestige license plate pursuant to NRS 482.367, if applicable.
+9 (e) Additional fees for the initial issuance and renewal of a
+10 special license plate issued pursuant to NRS 482.3667 to 482.3823,
+11 inclusive, and section 1 of this act, which are imposed to generate
+12 financial support for a particular cause or charitable organization, if
+13 applicable.
+14 (f) Governmental services taxes imposed pursuant to chapter
+15 371 of NRS, as provided in NRS 482.260.
+16 (g) The applicable taxes imposed pursuant to chapters 372, 374,
+17 377 and 377A of NRS.
+18 3. As used in this section, the term “trailer” does not include a
+19 full trailer or semitrailer that is registered pursuant to subsection 3 of
+20 NRS 482.483.
+21 Sec. 3. NRS 482.2703 is hereby amended to read as follows:
+22 482.2703 1. The Director may order the preparation of
+23 sample license plates which must be of the same design and size as
+24 regular license plates or license plates issued pursuant to NRS
+25 482.384. The Director shall ensure that:
+26 (a) Each license plate issued pursuant to this subsection,
+27 regardless of its design, is inscribed with the word SAMPLE and an
+28 identical designation which consists of the same group of three
+29 numerals followed by the same group of three letters; and
+30 (b) The designation of numerals and letters assigned pursuant to
+31 paragraph (a) is not assigned to a vehicle registered pursuant to this
+32 chapter or chapter 706 of NRS.
+33 2. The Director may order the preparation of sample license
+34 plates which must be of the same design and size as any of the
+35 special license plates issued pursuant to NRS 482.3667 to 482.3823,
+36 inclusive [.] , and section 1 of this act. The Director shall ensure
+37 that:
+38 (a) Each license plate issued pursuant to this subsection,
+39 regardless of its design, is inscribed with the word SAMPLE and the
+40 number zero in the location where any other numerals would
+41 normally be displayed on a license plate of that design; and
+42 (b) The number assigned pursuant to paragraph (a) is not
+43 assigned to a vehicle registered pursuant to this chapter or chapter
+44 706 of NRS.
+-
+*AB109*
+
+– 5 –
+1 3. The Director may establish a fee for the issuance of sample
+2 license plates of not more than $15 for each license plate.
+3 4. A decal issued pursuant to NRS 482.271 may be displayed
+4 on a sample license plate issued pursuant to this section.
+5 5. All money collected from the issuance of sample license
+6 plates must be deposited in the State Treasury for credit to the
+7 Motor Vehicle Fund.
+8 6. A person shall not affix a sample license plate issued
+9 pursuant to this section to a vehicle. A person who violates the
+10 provisions of this subsection is guilty of a misdemeanor.
+11 Sec. 4. NRS 482.274 is hereby amended to read as follows:
+12 482.274 1. The Director shall order the preparation of vehicle
+13 license plates for trailers in the same manner provided for motor
+14 vehicles in NRS 482.270, except that a vehicle license plate
+15 prepared for a full trailer or semitrailer that is registered pursuant to
+16 subsection 3 of NRS 482.483 is not required to have displayed upon
+17 it the month and year the registration expires.
+18 2. The Director shall order preparation of two sizes of vehicle
+19 license plates for trailers. The smaller plates may be used for trailers
+20 with a gross vehicle weight of less than 1,000 pounds.
+21 3. The Director shall determine the registration numbers
+22 assigned to trailers.
+23 4. Any license plates issued for a trailer before July 1, 1975,
+24 bearing a different designation from that provided for in this section,
+25 are valid during the period for which such plates were issued.
+26 5. The Department shall not issue for a full trailer or semitrailer
+27 that is registered pursuant to subsection 3 of NRS 482.483 a special
+28 license plate available pursuant to NRS 482.3667 to 482.3823,
+29 inclusive [.] , and section 1 of this act.
+30 Sec. 5. NRS 482.367002 is hereby amended to read as
+31 follows:
+32 482.367002 1. A person may request that the Department
+33 design, prepare and issue a special license plate by submitting an
+34 application to the Department. A person may submit an application
+35 for a special license plate that is intended to generate financial
+36 support for an organization only if:
+37 (a) For an organization which is not a governmental entity, the
+38 organization is established as a nonprofit charitable organization
+39 which provides services to the community relating to public health,
+40 education or general welfare;
+41 (b) For an organization which is a governmental entity, the
+42 organization only uses the financial support generated by the special
+43 license plate for charitable purposes relating to public health,
+44 education or general welfare;
+-
+*AB109*
+
+– 6 –
+1 (c) The organization is registered with the Secretary of State, if
+2 registration is required by law, and has filed any documents required
+3 to remain registered with the Secretary of State;
+4 (d) The name and purpose of the organization do not promote,
+5 advertise or endorse any specific product, brand name or service that
+6 is offered for profit;
+7 (e) The organization is nondiscriminatory; and
+8 (f) The license plate will not promote a specific religion, faith or
+9 antireligious belief.
+10 2. An application submitted to the Department pursuant to
+11 subsection 1:
+12 (a) Must be on a form prescribed and furnished by the
+13 Department;
+14 (b) Must specify whether the special license plate being
+15 requested is intended to generate financial support for a particular
+16 cause or charitable organization and, if so:
+17 (1) The name of the cause or charitable organization; and
+18 (2) Whether the financial support intended to be generated
+19 for the particular cause or charitable organization will be for:
+20 (I) General use by the particular cause or charitable
+21 organization; or
+22 (II) Use by the particular cause or charitable organization
+23 in a more limited or specific manner;
+24 (c) Must include the name and signature of a person who
+25 represents:
+26 (1) The organization which is requesting that the Department
+27 design, prepare and issue the special license plate; and
+28 (2) If different from the organization described in
+29 subparagraph (1), the cause or charitable organization for which the
+30 special license plate being requested is intended to generate
+31 financial support;
+32 (d) Must include proof that the organization satisfies the
+33 requirements set forth in subsection 1;
+34 (e) Must be accompanied by a surety bond posted with the
+35 Department in the amount of $5,000, except that if the special
+36 license plate being requested is one of the type described in
+37 subsection 3 of NRS 482.367008, the application must be
+38 accompanied by a surety bond posted with the Department in the
+39 amount of $20,000;
+40 (f) Must, if the organization is a charitable organization, not
+41 including a governmental entity whose budget is included in the
+42 executive budget, include a budget prepared by or for the charitable
+43 organization which includes, without limitation, the proposed
+44 operating and administrative expenses of the charitable
+45 organization; and
+-
+*AB109*
+
+– 7 –
+1 (g) Must be accompanied by suggestions for the design of and
+2 colors to be used in the special license plate. The suggestion must be
+3 made in consultation with the charitable organization for which the
+4 special license plate is intended to generate financial support, if any.
+5 3. If an application for a special license plate has been
+6 submitted pursuant to this section but the Department has not yet
+7 designed, prepared or issued the plate, the applicant shall amend the
+8 application with updated information when any of the following
+9 events take place:
+10 (a) The name of the organization that submitted the application
+11 has changed since the initial application was submitted.
+12 (b) The cause or charitable organization for which the special
+13 license plate being requested is intended to generate financial
+14 support has a different name than that set forth on the initial
+15 application.
+16 (c) The cause or charitable organization for which the special
+17 license plate being requested is intended to generate financial
+18 support is different from that set forth on the initial application.
+19 (d) A charitable organization which submitted a budget pursuant
+20 to paragraph (f) of subsection 2 prepares or has prepared a new or
+21 subsequent budget.
+22  The updated information described in this subsection must be
+23 submitted to the Department within 90 days after the relevant
+24 change takes place, unless the applicant has received notice that the
+25 special license plate is on an agenda to be heard at a public meeting
+26 of the Department held pursuant to subsection 4, in which case the
+27 updated information must be submitted to the Department within 48
+28 hours after the applicant receives such notice. The updating of
+29 information pursuant to this subsection does not alter, change or
+30 otherwise affect the issuance of special license plates by the
+31 Department in accordance with the chronological order of their
+32 authorization or approval, as described in subsection 2 of
+33 NRS 482.367008.
+34 4. The Department shall hold a public meeting before
+35 determining whether to approve or disapprove:
+36 (a) An application for the design, preparation and issuance of a
+37 special license plate that is submitted to the Department pursuant to
+38 subsection 1; and
+39 (b) Except as otherwise provided in subsection 6, an application
+40 for the design, preparation and issuance of a special license plate
+41 that has been authorized by an act of the Legislature after January 1,
+42 2007.
+43  In determining whether to approve such an application, the
+44 Department shall consider, without limitation, whether it would be
+45 appropriate and feasible for the Department to design, prepare and
+-
+*AB109*
+
+– 8 –
+1 issue the particular special license plate. The Department shall
+2 consider each application in the chronological order in which the
+3 application was received by the Department.
+4 5. Before holding a public meeting pursuant to subsection 4,
+5 the Department shall:
+6 (a) At least 30 days before the public meeting is held, notify:
+7 (1) The person who requested the special license plate
+8 pursuant to subsection 1; and
+9 (2) The charitable organization for which the special license
+10 plate is intended to generate financial support, if any; and
+11 (b) Post a notice of the public meeting that complies with
+12 chapter 241 of NRS.
+13 6. The provisions of paragraph (b) of subsection 4 do not apply
+14 with regard to special license plates that are issued pursuant to NRS
+15 482.3746, 482.37465, 482.37475, 482.3751, 482.3752, 482.3757,
+16 482.3783, 482.3785, 482.3787, 482.37901, 482.37902, 482.37906,
+17 482.37907, 482.3791, 482.3794 or 482.3817 [.] or section 1 of this
+18 act.
+19 7. The Department may design and prepare a special license
+20 plate requested pursuant to subsection 1 if the Department:
+21 (a) Determines that the application for that plate complies with
+22 subsection 2; and
+23 (b) Approves the application for that plate after holding the
+24 public meeting required pursuant to subsection 4.
+25 8. Except as otherwise provided in NRS 482.367008, the
+26 Department may issue a special license plate that:
+27 (a) The Department has designed and prepared pursuant to
+28 subsection 7; and
+29 (b) Complies with the requirements of NRS 482.367003,
+30  for any motorcycle, passenger car or light commercial vehicle
+31 upon application by a person who is entitled to license plates
+32 pursuant to NRS 482.265 and who otherwise complies with the
+33 requirements for registration and licensing pursuant to this chapter.
+34 A person may request that personalized prestige license plates
+35 issued pursuant to NRS 482.3667 be combined with a special
+36 license plate issued pursuant to this section if that person pays the
+37 fees for personalized prestige license plates in addition to the fees
+38 for the special license plate.
+39 9. Upon making a determination to issue a special license plate
+40 pursuant to subsection 8, the Department shall notify:
+41 (a) The person who requested the special license plate pursuant
+42 to subsection 1; and
+43 (b) The charitable organization for which the special license
+44 plate is intended to generate financial support, if any.
+-
+*AB109*
+
+– 9 –
+1 10. After making a determination to issue a special license
+2 plate pursuant to this section, if the Department determines not to
+3 use the design or colors suggested pursuant to paragraph (g) of
+4 subsection 2, the Department shall notify the person who requested
+5 the special license plate pursuant to subsection 1. The notice must
+6 include, without limitation, the reasons the Department did not use
+7 the design or colors suggested pursuant to paragraph (g) of
+8 subsection 2.
+9 11. Within 180 days after receiving the notice pursuant to
+10 subsection 10, the person who requested the special license plate
+11 pursuant to subsection 1 shall, in consultation with the charitable
+12 organization for which the special license plate is intended to
+13 generate financial support, if any, submit a revised suggestion for
+14 the design of and colors to be used in the special license plate. If the
+15 person does not submit a revised suggestion within 180 days after
+16 receiving the notice pursuant to subsection 10, the Department must:
+17 (a) Not issue the special license plate; and
+18 (b) Notify:
+19 (1) The person who requested the special license plate
+20 pursuant to subsection 1; and
+21 (2) The charitable organization for which the special license
+22 plate is intended to generate financial support, if any.
+23 12. After receiving the suggested design of and colors to be
+24 used in the special license plate pursuant to paragraph (g) of
+25 subsection 2 or subsection 11 and upon determining the design of
+26 and the colors to be used in the special license plate, the Department
+27 shall submit the design of and the colors to be used in the special
+28 license plate to the person who requested the special license plate
+29 pursuant to subsection 1 and to the charitable organization for which
+30 the special license plate is intended to generate financial support, if
+31 any. The person and the charitable organization, if any, shall
+32 respond to the Department within 30 days after receiving the design
+33 of and the colors to be used in the special license plate and shall:
+34 (a) Approve the design of and the colors to be used in the
+35 special license plate; or
+36 (b) Submit suggestions to revise the design of or colors to be
+37 used in the special license plate.
+38  If the person who requested the special license plate pursuant to
+39 subsection 1 and the charitable organization for which the special
+40 license plate is intended to generate financial support, if any, fail to
+41 respond within 30 days after receiving the design of and the colors
+42 to be used in the special license plate, the person and charitable
+43 organization shall be deemed to approve the design of and the colors
+44 to be used in the special license plate. The Department may adopt
+45 regulations to carry out this subsection.
+-
+*AB109*
+
+– 10 –
+1 13. The Department must promptly release the surety bond
+2 posted pursuant to subsection 2:
+3 (a) If the Department determines not to issue the special license
+4 plate;
+5 (b) If the Department distributes the additional fees collected on
+6 behalf of a charitable organization to another charitable organization
+7 pursuant to subparagraph (2) of paragraph (c) of subsection 5 of
+8 NRS 482.38279 and the surety bond has not been released to the
+9 initial charitable organization; or
+10 (c) If it is determined that at least 1,000 special license plates
+11 have been issued pursuant to the assessment of the viability of the
+12 design of the special license plate conducted pursuant to NRS
+13 482.367008, except that if the special license plate is one of the type
+14 described in subsection 3 of NRS 482.367008, the Department must
+15 promptly release the surety bond posted pursuant to subsection 2 if
+16 it is determined that at least 3,000 special license plates have been
+17 issued pursuant to the assessment of the viability of the design of the
+18 special license plate conducted pursuant to NRS 482.367008.
+19 14. If, during a registration period, the holder of license plates
+20 issued pursuant to the provisions of this section disposes of the
+21 vehicle to which the plates are affixed, the holder shall:
+22 (a) Retain the plates and affix them to another vehicle that meets
+23 the requirements of this section if the holder pays the fee for the
+24 transfer of the registration and any registration fee or governmental
+25 services tax due pursuant to NRS 482.399; or
+26 (b) Within 30 days after removing the plates from the vehicle,
+27 return them to the Department.
+28 15. On or before September 1 of each fiscal year, the
+29 Department shall compile a list of each special license plate the
+30 Department, during the immediately preceding fiscal year, designed
+31 and prepared pursuant to subsection 7 or issued pursuant to
+32 subsection 8. The list must set forth, for each such plate, the cause
+33 or charitable organization for which the special license plate
+34 generates or would generate financial support, and the intended use
+35 to which the financial support is being put or would be put. The
+36 Department shall make that information available on its Internet
+37 website.
+38 16. On or before January 31 of each year, the Department shall:
+39 (a) Compile a report that contains information detailing:
+40 (1) The requests submitted pursuant to subsection 1;
+41 (2) The list compiled pursuant to subsection 15 for the
+42 immediately preceding fiscal year;
+43 (3) Any special license plates that the Department will no
+44 longer issue pursuant to NRS 482.367008;
+-
+*AB109*
+
+– 11 –
+1 (4) The results of any activities conducted pursuant to NRS
+2 482.38272 to 482.38279, inclusive; and
+3 (5) Any actions taken by the Department pursuant to
+4 subsections 4 and 5 of NRS 482.38279; and
+5 (b) Submit the report to the Director of the Legislative Counsel
+6 Bureau for transmittal to the Legislature, if the Legislature is in
+7 session, or to the Legislative Commission, if the Legislature is not
+8 in session.
+9 Sec. 6. NRS 482.367008 is hereby amended to read as
+10 follows:
+11 482.367008 1. As used in this section, “special license plate”
+12 means:
+13 (a) A license plate that the Department has designed and
+14 prepared pursuant to NRS 482.367002 in accordance with the
+15 system of application described in that section;
+16 (b) A license plate approved by the Legislature that the
+17 Department has designed and prepared pursuant to NRS 482.3747,
+18 482.37903, 482.37917, 482.379175, 482.37918, 482.37919,
+19 482.3792, 482.3793, 482.37933, 482.37934, 482.37935,
+20 482.379355, 482.379365, 482.37937, 482.379375, 482.37938,
+21 482.37939, 482.37945 or 482.37947; and
+22 (c) Except for a license plate that is issued pursuant to NRS
+23 482.3746, 482.37465, 482.37475, 482.3751, 482.3752, 482.3757,
+24 482.3783, 482.3785, 482.3787, 482.37901, 482.37902, 482.37906,
+25 482.37907, 482.3791, 482.3794, 482.37941 or 482.3817, or section
+26 1 of this act, a license plate that is approved by the Legislature after
+27 July 1, 2005.
+28 2. Notwithstanding any other provision of law to the contrary,
+29 and except as otherwise provided in subsection 3, the Department
+30 shall not, at any one time, issue more than 30 separate designs of
+31 special license plates. Whenever the total number of separate
+32 designs of special license plates issued by the Department at any one
+33 time is less than 30, the Department shall issue a number of
+34 additional designs of special license plates that have been authorized
+35 by an act of the Legislature or the application for which has been
+36 approved by the Department pursuant to NRS 482.367002, not to
+37 exceed a total of 30 designs issued by the Department at any one
+38 time. Such additional designs must be issued by the Department in
+39 accordance with the chronological order of their authorization or
+40 approval by the Department.
+41 3. In addition to the special license plates described in
+42 subsection 2, the Department may issue not more than five separate
+43 designs of special license plates in excess of the limit set forth in
+44 that subsection. To qualify for issuance pursuant to this subsection:
+-
+*AB109*
+
+– 12 –
+1 (a) The Department must approve the design, preparation and
+2 issuance of the special plates as described in NRS 482.367002; and
+3 (b) The special license plates must have been applied for,
+4 designed, prepared and issued pursuant to NRS 482.367002, except
+5 that:
+6 (1) The application for the special license plates must be
+7 accompanied by a surety bond posted with the Department in the
+8 amount of $20,000; and
+9 (2) Pursuant to the assessment of the viability of the design
+10 of the special license plates that is conducted pursuant to this
+11 section, it is determined that at least 3,000 special license plates
+12 have been issued.
+13 4. Except as otherwise provided in this subsection, on October
+14 1 of each year the Department shall assess the viability of each
+15 separate design of special license plate that the Department is
+16 currently issuing by determining the total number of validly
+17 registered motor vehicles to which that design of special license
+18 plate is affixed. The Department shall not determine the total
+19 number of validly registered motor vehicles to which a particular
+20 design of special license plate is affixed if:
+21 (a) The particular design of special license plate was designed
+22 and prepared by the Department pursuant to NRS 482.367002; and
+23 (b) On October 1, that particular design of special license plate
+24 has been available to be issued for less than 12 months.
+25 5. If, on October 1, the total number of validly registered motor
+26 vehicles to which a particular design of special license plate is
+27 affixed is:
+28 (a) In the case of special license plates not described in
+29 subsection 3, less than 1,000; or
+30 (b) In the case of special license plates described in subsection
+31 3, less than 3,000,
+32  the Director shall provide notice of that fact in the manner
+33 described in subsection 6.
+34 6. The notice required pursuant to subsection 5 must be
+35 provided:
+36 (a) If the special license plate generates financial support for a
+37 cause or charitable organization, to that cause or charitable
+38 organization.
+39 (b) If the special license plate does not generate financial
+40 support for a cause or charitable organization, to an entity which is
+41 involved in promoting the activity, place or other matter that is
+42 depicted on the plate.
+43 7. If, on December 31 of the same year in which notice was
+44 provided pursuant to subsections 5 and 6, the total number of validly
+-
+*AB109*
+
+– 13 –
+1 registered motor vehicles to which a particular design of special
+2 license plate is affixed is:
+3 (a) In the case of special license plates not described in
+4 subsection 3, less than 1,000; or
+5 (b) In the case of special license plates described in subsection
+6 3, less than 3,000,
+7  the Director shall, notwithstanding any other provision of law to
+8 the contrary, issue an order providing that the Department will no
+9 longer issue that particular design of special license plate. Such an
+10 order does not require existing holders of that particular design of
+11 special license plate to surrender their plates to the Department and
+12 does not prohibit those holders from renewing those plates.
+13 Sec. 7. NRS 482.36705 is hereby amended to read as follows:
+14 482.36705 1. Except as otherwise provided in subsection 2:
+15 (a) If a new special license plate is authorized by an act of the
+16 Legislature after January 1, 2003, other than a special license plate
+17 that is authorized pursuant to NRS 482.379375, the Legislature will
+18 direct that the license plate not be designed, prepared or issued by
+19 the Department unless the Department receives at least 1,000
+20 applications for the issuance of that plate within 2 years after the
+21 effective date of the act of the Legislature that authorized the plate.
+22 (b) In addition to the requirements set forth in paragraph (a), if a
+23 new special license plate is authorized by an act of the Legislature
+24 after July 1, 2005, the Legislature will direct that the license plate
+25 not be issued by the Department unless its issuance complies with
+26 subsection 2 of NRS 482.367008.
+27 (c) In addition to the requirements set forth in paragraphs (a) and
+28 (b), if a new special license plate is authorized by an act of the
+29 Legislature after January 1, 2007, the Legislature will direct that the
+30 license plate not be designed, prepared or issued by the Department
+31 unless the Department approves the application for the authorized
+32 plate pursuant to NRS 482.367002.
+33 (d) In addition to the requirements set forth in paragraphs (a),
+34 (b) and (c), if a new special license plate is authorized by an act of
+35 the Legislature after July 1, 2021, the Legislature will direct that the
+36 license plate not be designed, prepared or issued by the Department
+37 unless the organization meeting the requirements described in
+38 subsection 1 of NRS 482.367002 submits suggestions for the design
+39 of and colors to be used in the special license plate within 180 days
+40 after the authorization of the special license plate. The provisions of
+41 subsections 10, 11 and 12 of NRS 482.367002 apply to suggestions
+42 submitted pursuant to this paragraph.
+43 2. The provisions of subsection 1 do not apply with regard to
+44 special license plates that are issued pursuant to NRS 482.3746,
+45 482.37465, 482.37475, 482.3751, 482.3752, 482.3757, 482.3783,
+-
+*AB109*
+
+– 14 –
+1 482.3785, 482.3787, 482.37901, 482.37902, 482.37906, 482.37907,
+2 482.3791, 482.3794, 482.37941 or 482.3817 [.] or section 1 of this
+3 act.
+4 Sec. 8. NRS 482.38276 is hereby amended to read as follows:
+5 482.38276 “Special license plate” means:
+6 1. A license plate that the Department has designed and
+7 prepared pursuant to NRS 482.367002 in accordance with the
+8 system of application and petition described in that section;
+9 2. A license plate approved by the Legislature that the
+10 Department has designed and prepared pursuant to NRS 482.37465,
+11 482.3747, 482.37903, 482.37904, 482.37905, 482.37907,
+12 482.37917, 482.379175, 482.37918, 482.37919, 482.3792,
+13 482.3793, 482.37933, 482.37934, 482.37935, 482.379355,
+14 482.379365, 482.37937, 482.379375, 482.37938, 482.37939,
+15 482.37945 or 482.37947; and
+16 3. Except for a license plate that is issued pursuant to NRS
+17 482.3746, 482.37475, 482.3757, 482.3785, 482.3787, 482.37901,
+18 482.37902, 482.37906, 482.3791, 482.3794 or 482.37941, or
+19 section 1 of this act, a license plate that is approved by the
+20 Legislature after July 1, 2005.
+21 Sec. 9. NRS 482.399 is hereby amended to read as follows:
+22 482.399 1. Upon the transfer of the ownership of or interest
+23 in any vehicle by any holder of a valid registration, or upon
+24 destruction of the vehicle, the registration expires.
+25 2. Except as otherwise provided in NRS 482.2155 and
+26 subsection 3 of NRS 482.483, the holder of the original registration
+27 may transfer the registration to another vehicle to be registered by
+28 the holder and use the same regular license plate or plates or special
+29 license plate or plates issued pursuant to NRS 482.3667 to
+30 482.3823, inclusive, and section 1 of this act or 482.384, on the
+31 vehicle from which the registration is being transferred, if the
+32 license plate or plates are appropriate for the second vehicle, upon
+33 filing an application for transfer of registration and upon paying the
+34 transfer registration fee and the excess, if any, of the registration fee
+35 and governmental services tax on the vehicle to which the
+36 registration is transferred over the total registration fee and
+37 governmental services tax paid on all vehicles from which he or she
+38 is transferring ownership or interest. Except as otherwise provided
+39 in NRS 482.294, an application for transfer of registration must be
+40 made in person, if practicable, to any office or agent of the
+41 Department or to a registered dealer, and the license plate or plates
+42 may not be used upon a second vehicle until registration of that
+43 vehicle is complete.
+-
+*AB109*
+
+– 15 –
+1 3. In computing the governmental services tax, the
+2 Department, its agent or the registered dealer shall credit the portion
+3 of the tax paid on the first vehicle attributable to the remainder of
+4 the current registration period or calendar year on a pro rata monthly
+5 basis against the tax due on the second vehicle or on any other
+6 vehicle of which the person is the registered owner. If any person
+7 transfers ownership or interest in two or more vehicles, the
+8 Department or the registered dealer shall credit the portion of the tax
+9 paid on all of the vehicles attributable to the remainder of the
+10 current registration period or calendar year on a pro rata monthly
+11 basis against the tax due on the vehicle to which the registration is
+12 transferred or on any other vehicle of which the person is the
+13 registered owner. The certificates of registration and unused license
+14 plates of the vehicles from which a person transfers ownership or
+15 interest must be submitted before credit is given against the tax due
+16 on the vehicle to which the registration is transferred or on any other
+17 vehicle of which the person is the registered owner.
+18 4. In computing the registration fee, the Department or its
+19 agent or the registered dealer shall credit the portion of the
+20 registration fee paid on each vehicle attributable to the remainder of
+21 the current calendar year or registration period on a pro rata basis
+22 against the registration fee due on the vehicle to which registration
+23 is transferred.
+24 5. If the amount owed on the registration fee or governmental
+25 services tax on the vehicle to which registration is transferred is less
+26 than the credit on the total registration fee or governmental services
+27 tax paid on all vehicles from which a person transfers ownership or
+28 interest, the person may apply the unused portion of the credit to the
+29 registration of any other vehicle owned by the person. Any unused
+30 portion of such a credit expires on the date the registration of the
+31 vehicle from which the person transferred the registration was due
+32 to expire.
+33 6. If the license plate or plates are not appropriate for the
+34 second vehicle, the plate or plates must be surrendered to the
+35 Department or registered dealer and an appropriate plate or plates
+36 must be issued by the Department. The Department shall not reissue
+37 the surrendered plate or plates until the next succeeding licensing
+38 period.
+39 7. If application for transfer of registration is not made within
+40 60 days after the destruction or transfer of ownership of or interest
+41 in any vehicle, the license plate or plates must be surrendered to the
+42 Department on or before the 60th day for cancellation of the
+43 registration.
+-
+*AB109*
+
+– 16 –
+1 8. Except as otherwise provided in subsection 2 of NRS
+2 371.040, NRS 482.2155, subsections 8 and 9 of NRS 482.260 and
+3 subsection 3 of NRS 482.483, if a person cancels his or her
+4 registration and surrenders to the Department the license plates for a
+5 vehicle, the Department shall:
+6 (a) In accordance with the provisions of subsection 9, issue to
+7 the person a refund of the portion of the registration fee and
+8 governmental services tax paid on the vehicle attributable to the
+9 remainder of the current calendar year or registration period on a pro
+10 rata basis; or
+11 (b) If the person does not qualify for a refund in accordance with
+12 the provisions of subsection 9, issue to the person a credit in the
+13 amount of the portion of the registration fee and governmental
+14 services tax paid on the vehicle attributable to the remainder of the
+15 current calendar year or registration period on a pro rata basis. Such
+16 a credit may be applied by the person to the registration of any other
+17 vehicle owned by the person. Any unused portion of the credit
+18 expires on the date the registration of the vehicle from which the
+19 person obtained a refund was due to expire.
+20 9. The Department shall issue a refund pursuant to subsection 8
+21 only if the request for a refund is made at the time the registration is
+22 cancelled and the license plates are surrendered, the person
+23 requesting the refund is a resident of Nevada, the amount eligible
+24 for refund exceeds $100, and evidence satisfactory to the
+25 Department is submitted that reasonably proves the existence of
+26 extenuating circumstances. For the purposes of this subsection, the
+27 term “extenuating circumstances” means circumstances wherein:
+28 (a) The person has recently relinquished his or her driver’s
+29 license and has sold or otherwise disposed of his or her vehicle.
+30 (b) The vehicle has been determined to be inoperable and the
+31 person does not transfer the registration to a different vehicle.
+32 (c) The owner of the vehicle is seriously ill or has died and the
+33 guardians or survivors have sold or otherwise disposed of the
+34 vehicle.
+35 (d) Any other event occurs which the Department, by regulation,
+36 has defined to constitute an “extenuating circumstance” for the
+37 purposes of this subsection.
+38 Sec. 10. NRS 482.500 is hereby amended to read as follows:
+39 482.500 1. Except as otherwise provided in subsection 2 or 3
+40 or specifically provided by statute, whenever upon application any
+41 duplicate or substitute certificate of registration, indicator, decal or
+42 number plate is issued, the following fees must be paid:
+43
+44 For a certificate of registration ........................................ $5.00
+45 For every substitute number plate or set of plates ............. 5.00
+-
+*AB109*
+
+– 17 –
+1 For every duplicate number plate or set of plates .......... $10.00
+2 For every decal displaying a county name ...................... .50
+3 For every other indicator, decal, license plate
+4 sticker or tab ................................................................. 5.00
+5
+6 2. The following fees must be paid for any replacement
+7 number plate or set of plates issued for the following special license
+8 plates:
+9 (a) For any special plate issued pursuant to NRS 482.3667,
+10 482.367002, 482.3672, 482.370 to 482.3755, inclusive, and section
+11 1 of this act, 482.376 or 482.379 to 482.3818, inclusive, a fee of
+12 $10.
+13 (b) For any special plate issued pursuant to NRS 482.368,
+14 482.3765, 482.377 or 482.378, a fee of $5.
+15 (c) Except as otherwise provided in paragraph (a) of subsection
+16 1 of NRS 482.3824, for any souvenir license plate issued pursuant
+17 to NRS 482.3825 or sample license plate issued pursuant to NRS
+18 482.2703, a fee equal to that established by the Director for the
+19 issuance of those plates.
+20 3. A fee must not be charged for a duplicate or substitute of a
+21 decal issued pursuant to NRS 482.37635.
+22 4. The fees which are paid for replacement number plates,
+23 duplicate number plates and decals displaying county names must
+24 be deposited with the State Treasurer for credit to the Motor Vehicle
+25 Fund and allocated to the Department to defray the costs of
+26 replacing or duplicating the plates and manufacturing the decals.
+27 Sec. 11. This act becomes effective on July 1, 2027.
+H
+-
+*AB109*

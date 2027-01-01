@@ -1,0 +1,969 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+A.B. 108
+ASSEMBLY BILL NO. 108–ASSEMBLYMEMBER NADEEM
+PREFILED DECEMBER 14, 2026
+____________
+Referred to Committee on Judiciary
+SUMMARY—Revises provisions relating to common-interest
+communities. (BDR 10-220)
+FISCAL NOTE: Effect on Local Government: No.
+Effect on the State: No.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to common-interest communities; revising
+provisions governing the collection of past due
+obligations by a unit-owners’ association; prohibiting the
+reporting of past due obligations to collection agencies
+under certain circumstances; and providing other matters
+properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law authorizes a unit-owners’ association to charge reasonable fees to
+2 cover the costs of collecting any past due obligation. (NRS 116.310313) Section 2
+3 of this bill prohibits an association from charging a unit’s owner any fees to cover
+4 the cost of collecting a past due obligation or reporting any past due obligation to a
+5 collection agency sooner than 6 months after the obligation becomes past due.
+6 Existing law provides that a unit-owners’ association has a lien on a unit for
+7 certain amounts that are past due and authorizes the unit-owners’ association to
+8 foreclose its lien through a nonjudicial foreclosure sale under certain circumstances.
+9 (NRS 116.3116-116.31168) In relevant part, not earlier than 60 days after a unit’s
+10 owner becomes delinquent on an amount owed to the unit-owners’ association and
+11 before the unit-owners’ association provides a notice of delinquent assessment or
+12 takes any other action to collect the past due obligation, existing law requires the
+13 unit-owners’ association to provide the unit’s owner with: (1) a schedule of the fees
+14 that may be charged if the unit’s owner fails to pay the past due obligation; (2) a
+15 proposed repayment plan; and (3) a notice of the right to contest the past due
+16 obligation at a hearing before the executive board and the procedures for requesting
+17 such a hearing. (NRS 116.31162) Section 5 of this bill makes various changes to
+18 this process by: (1) revising the period in which the unit-owners’ association may
+19 provide the information from 60 days to 6 months after the obligation becomes past
+20 due; (2) requiring the unit-owners’ association to additionally provide the unit’s
+21 owner with a statement of the total amount of the past due obligation and the
+22 contact information of a person authorized to discuss the proposed repayment plan;
+-
+*AB108*
+
+– 2 –
+23 and (3) requiring the proposed payment plan to be interest free. Sections 1-4, 6 and
+24 7 of this bill make conforming changes to remove provisions relating to charging
+25 interest on certain past due obligations for the purpose of effectuating the interest-
+26 free payment plan.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. NRS 116.310312 is hereby amended to read as
+2 follows:
+3 116.310312 1. A person who holds a security interest in a
+4 unit must provide the association with the person’s contact
+5 information as soon as reasonably practicable, but not later than 30
+6 days after the person:
+7 (a) Files an action for recovery of a debt or enforcement of any
+8 right secured by the unit pursuant to NRS 40.430; or
+9 (b) Records or has recorded on his or her behalf a notice of a
+10 breach of obligation secured by the unit and the election to sell or
+11 have the unit sold pursuant to NRS 107.080.
+12 2. If an action or notice described in subsection 1 has been
+13 filed or recorded regarding a unit and the association has provided
+14 the unit’s owner with notice and an opportunity for a hearing in the
+15 manner provided in NRS 116.31031, the association, including its
+16 employees, agents and community manager, may, but is not
+17 required to, enter the grounds of the unit, whether or not the unit is
+18 vacant, to take any of the following actions if the unit’s owner
+19 refuses or fails to take any action or comply with any requirement
+20 imposed on the unit’s owner within the time specified by the
+21 association as a result of the hearing:
+22 (a) Maintain the exterior of the unit in accordance with the
+23 standards set forth in the governing documents, including, without
+24 limitation, any provisions governing maintenance, standing water or
+25 snow removal.
+26 (b) Remove or abate a public nuisance on the exterior of the unit
+27 which:
+28 (1) Is visible from any common area of the community or
+29 public streets;
+30 (2) Threatens the health or safety of the residents of the
+31 common-interest community;
+32 (3) Results in blighting or deterioration of the unit or
+33 surrounding area; and
+34 (4) Adversely affects the use and enjoyment of nearby units.
+35 3. If:
+36 (a) A unit is vacant;
+-
+*AB108*
+
+– 3 –
+1 (b) The association has provided the unit’s owner with notice
+2 and an opportunity for a hearing in the manner provided in NRS
+3 116.31031; and
+4 (c) The association or its employee, agent or community
+5 manager mails a notice of the intent of the association, including its
+6 employees, agents and community manager, to maintain the exterior
+7 of the unit or abate a public nuisance, as described in subsection 2,
+8 by certified mail to each holder of a recorded security interest
+9 encumbering the interest of the unit’s owner, at the address of the
+10 holder that is provided pursuant to NRS 657.110 on the Internet
+11 website maintained by the Division of Financial Institutions of the
+12 Department of Business and Industry,
+13  the association, including its employees, agents and community
+14 manager, may enter the grounds of the unit to maintain the exterior
+15 of the unit or abate a public nuisance, as described in subsection 2, if
+16 the unit’s owner refuses or fails to do so.
+17 4. If a unit is in a building that contains units divided by
+18 horizontal boundaries described in the declaration, or vertical
+19 boundaries that comprise common walls between units, and the unit
+20 is vacant, the association, including its employees, agents and
+21 community manager, may enter the grounds and interior of the unit
+22 to:
+23 (a) Abate a water or sewage leak in the unit and remove any
+24 water or sewage from the unit that is causing damage or, if not
+25 immediately abated, may cause damage to the common elements or
+26 another unit if the unit’s owner refuses or fails to abate the water or
+27 sewage leak.
+28 (b) After providing the unit’s owner with notice but before a
+29 hearing in accordance with the provisions of NRS 116.31031:
+30 (1) Remove any furniture, fixtures, appliances and
+31 components of the unit, including, without limitation, flooring,
+32 baseboards and drywall, that were damaged as a result of water or
+33 mold damage resulting from a water or sewage leak to the extent
+34 such removal is reasonably necessary because water or mold
+35 damage threatens the health or safety of the residents of the
+36 common-interest community, results in blighting or deterioration of
+37 the unit or the surrounding area and adversely affects the use and
+38 enjoyment of nearby units, if the unit’s owner refuses or fails to
+39 remediate or remove the water or mold damage.
+40 (2) Remediate or remove any water or mold damage in the
+41 unit resulting from the water or sewage leak to the extent such
+42 remediation or removal is reasonably necessary because the water or
+43 mold damage threatens the health or safety of the residents of the
+44 common-interest community, results in blighting or deterioration of
+45 the unit or the surrounding area and adversely affects the use and
+-
+*AB108*
+
+– 4 –
+1 enjoyment of nearby units, if the unit’s owner refuses or fails to
+2 remediate or remove the water or mold damage.
+3 5. After the association has provided the unit’s owner with
+4 notice and an opportunity for a hearing in the manner provided in
+5 NRS 116.31031, the association may order that the costs of any
+6 maintenance or abatement or the reasonable costs of remediation or
+7 removal conducted pursuant to subsection 2, 3 or 4, including,
+8 without limitation, reasonable inspection fees [,] and notification
+9 and collection costs , [and interest,] be charged against the unit. The
+10 association shall keep a record of such costs [and interest] charged
+11 against the unit and has a lien on the unit for any unpaid amount of
+12 the charges. The lien may be foreclosed under NRS 116.31162 to
+13 116.31168, inclusive.
+14 6. [A lien described in subsection 5 bears interest from the date
+15 that the charges become due at a rate determined pursuant to NRS
+16 17.130 until the charges, including all interest due, are paid.
+17 7.] Except as otherwise provided in this subsection, a lien
+18 described in subsection 5 is prior and superior to all liens, claims,
+19 encumbrances and titles other than the liens described in paragraphs
+20 (a) and (c) of subsection 2 of NRS 116.3116. If the federal
+21 regulations of the Federal Home Loan Mortgage Corporation or the
+22 Federal National Mortgage Association require a shorter period of
+23 priority for the lien, the period during which the lien is prior and
+24 superior to other security interests shall be determined in accordance
+25 with those federal regulations. Notwithstanding the federal
+26 regulations, the period of priority of the lien must not be less than
+27 the 6 months immediately preceding the institution of an action to
+28 enforce the lien.
+29 [8.] 7. A person who purchases or acquires a unit at a
+30 foreclosure sale pursuant to NRS 40.430 or a trustee’s sale pursuant
+31 to NRS 107.080 is bound by the governing documents of the
+32 association and shall maintain the exterior of the unit in accordance
+33 with the governing documents of the association. Such a unit may
+34 only be removed from a common-interest community in accordance
+35 with the governing documents pursuant to this chapter.
+36 [9.] 8. Notwithstanding any other provision of law, an
+37 association, its directors or members of the executive board,
+38 employees, agents or community manager who enter the grounds or
+39 interior of a unit pursuant to this section are not liable for trespass.
+40 [10.] 9. Nothing in this section gives rise to any rights or
+41 standing for a claim for a constructional defect made pursuant to
+42 NRS 40.600 to 40.695, inclusive.
+43 [11.] 10. As used in this section:
+44 (a) “Exterior of the unit” includes, without limitation, all
+45 landscaping outside of a unit, the exterior of all property exclusively
+-
+*AB108*
+
+– 5 –
+1 owned by the unit owner and the exterior of all property that the unit
+2 owner is obligated to maintain pursuant to the declaration.
+3 (b) “Remediation” does not include restoration.
+4 (c) “Vacant” means a unit:
+5 (1) Which reasonably appears to be unoccupied;
+6 (2) On which the owner has failed to maintain the exterior to
+7 the standards set forth in the governing documents of the
+8 association; and
+9 (3) On which the owner has failed to pay assessments for
+10 more than 60 days.
+11 Sec. 2. NRS 116.310313 is hereby amended to read as
+12 follows:
+13 116.310313 1. An association may [charge] , not sooner
+14 than 6 months after an obligation becomes past due:
+15 (a) Charge a unit’s owner reasonable fees to cover the costs of
+16 collecting [any] the past due obligation [.] ; and
+17 (b) Report any past due obligation to a collection agency.
+18 2. The Commission shall adopt regulations establishing the
+19 amount of the fees that an association may charge pursuant to this
+20 section.
+21 [2.] 3. The provisions of this section apply to any costs of
+22 collecting a past due obligation charged to a unit’s owner, regardless
+23 of whether the past due obligation is collected by the association
+24 itself or by any person acting on behalf of the association, including,
+25 without limitation, an officer or employee of the association, a
+26 community manager or a collection agency.
+27 [3.] 4. As used in this section:
+28 (a) “Costs of collecting” includes any fee, charge or cost, by
+29 whatever name, including, without limitation, any collection fee,
+30 filing fee, recording fee, fee related to the preparation, recording or
+31 delivery of a lien or lien rescission, title search lien fee, bankruptcy
+32 search fee, referral fee, fee for postage or delivery and any other fee
+33 or cost that an association charges a unit’s owner for the
+34 investigation, enforcement or collection of a past due obligation.
+35 The term does not include any costs incurred by an association if a
+36 lawsuit is filed to enforce any past due obligation or any costs
+37 awarded by a court.
+38 (b) “Obligation” means any assessment, fine, construction
+39 penalty, fee [,] or charge [or interest] levied or imposed against a
+40 unit’s owner pursuant to any provision of this chapter or the
+41 governing documents.
+42 Sec. 3. NRS 116.3115 is hereby amended to read as follows:
+43 116.3115 1. Until the association makes an assessment for
+44 common expenses, the declarant shall pay all common expenses.
+45 After an assessment has been made by the association, assessments
+-
+*AB108*
+
+– 6 –
+1 must be made at least annually, based on a budget adopted at least
+2 annually by the association in accordance with the requirements set
+3 forth in NRS 116.31151. Unless the declaration imposes more
+4 stringent standards, the budget must include a budget for the daily
+5 operation of the association and a budget for the reserves required
+6 by paragraph (b) of subsection 2.
+7 2. Except for assessments under subsections [4] 3 to [7,] 6,
+8 inclusive, or as otherwise provided in this chapter:
+9 (a) All common expenses, including the reserves, must be
+10 assessed against all the units in accordance with the allocations set
+11 forth in the declaration pursuant to subsections 1 and 2 of
+12 NRS 116.2107.
+13 (b) The association shall establish adequate reserves, funded on
+14 a reasonable basis, for the repair, replacement and restoration of the
+15 major components of the common elements and any other portion of
+16 the common-interest community that the association is obligated to
+17 maintain, repair, replace or restore. The reserves may be used only
+18 for those purposes, including, without limitation, repairing,
+19 replacing and restoring roofs, roads and sidewalks, and must not be
+20 used for daily maintenance. The association may comply with the
+21 provisions of this paragraph through a funding plan that is designed
+22 to allocate the costs for the repair, replacement and restoration of the
+23 major components of the common elements and any other portion of
+24 the common-interest community that the association is obligated to
+25 maintain, repair, replace or restore over a period of years if the
+26 funding plan is designed in an actuarially sound manner which will
+27 ensure that sufficient money is available when the repair,
+28 replacement and restoration of the major components of the
+29 common elements or any other portion of the common-interest
+30 community that the association is obligated to maintain, repair,
+31 replace or restore are necessary. Notwithstanding any provision of
+32 the governing documents to the contrary, to establish adequate
+33 reserves pursuant to this paragraph, including, without limitation, to
+34 establish or carry out a funding plan, the executive board may,
+35 without seeking or obtaining the approval of the units’ owners,
+36 impose any necessary and reasonable assessments against the units
+37 in the common-interest community. Any such assessments imposed
+38 by the executive board must be based on the study of the reserves of
+39 the association conducted pursuant to NRS 116.31152.
+40 3. [Any assessment for common expenses or installment
+41 thereof that is 60 days or more past due bears interest at a rate equal
+42 to the prime rate at the largest bank in Nevada as ascertained by the
+43 Commissioner of Financial Institutions on January 1 or July 1, as
+44 the case may be, immediately preceding the date the assessment
+45 becomes past due, plus 2 percent. The rate must be adjusted
+-
+*AB108*
+
+– 7 –
+1 accordingly on each January 1 and July 1 thereafter until the balance
+2 is satisfied.
+3 4.] Except as otherwise provided in the governing documents:
+4 (a) Any common expense associated with the maintenance,
+5 repair, restoration or replacement of a limited common element
+6 must be assessed against the units to which that limited common
+7 element is assigned, equally, or in any other proportion the
+8 declaration provides;
+9 (b) Any common expense benefiting fewer than all of the units
+10 or their owners, including, without limitation, common expenses
+11 consisting of the payment, on behalf of a unit’s owner, of delinquent
+12 property taxes or utility charges owed by the unit’s owner, may be
+13 assessed exclusively against the units or units’ owners benefited;
+14 and
+15 (c) The costs of insurance must be assessed in proportion to risk
+16 and the costs of utilities must be assessed in proportion to usage.
+17 [5.] 4. Assessments to pay a judgment against the association
+18 may be made only against the units in the common-interest
+19 community at the time the judgment was entered, in proportion to
+20 their liabilities for common expenses.
+21 [6.] 5. If damage to a unit or other part of the common-interest
+22 community, or if any other common expense is caused by the willful
+23 misconduct or gross negligence of any unit’s owner, tenant or
+24 invitee of a unit’s owner or tenant, the association may assess that
+25 expense exclusively against his or her unit, even if the association
+26 maintains insurance with respect to that damage or common
+27 expense, unless the damage or other common expense is caused by a
+28 vehicle and is committed by a person who is delivering goods to, or
+29 performing services for, the unit’s owner, tenant or invitee of the
+30 unit’s owner or tenant.
+31 [7.] 6. The association of a common-interest community
+32 created before January 1, 1992, is not required to make an
+33 assessment against a vacant lot located within the community that is
+34 owned by the declarant.
+35 [8.] 7. If liabilities for common expenses are reallocated,
+36 assessments for common expenses and any installment thereof not
+37 yet due must be recalculated in accordance with the reallocated
+38 liabilities.
+39 [9.] 8. The association shall provide written notice to each
+40 unit’s owner of a meeting at which an assessment for a capital
+41 improvement is to be considered or action is to be taken on such an
+42 assessment at least 21 calendar days before the date of the meeting.
+43 Sec. 4. NRS 116.3116 is hereby amended to read as follows:
+44 116.3116 1. The association has a lien on a unit for any
+45 construction penalty that is imposed against the unit’s owner
+-
+*AB108*
+
+– 8 –
+1 pursuant to NRS 116.310305, any assessment levied against that
+2 unit or any fines imposed against the unit’s owner from the time the
+3 construction penalty, assessment or fine becomes due. Unless the
+4 declaration otherwise provides, any penalties, fees, charges, late
+5 charges [,] and fines [and interest] charged pursuant to paragraphs
+6 (j) to (o), inclusive, of subsection 1 of NRS 116.3102 and any costs
+7 of collecting a past due obligation charged pursuant to NRS
+8 116.310313 are enforceable as assessments under this section. If an
+9 assessment is payable in installments, the full amount of the
+10 assessment is a lien from the time the first installment thereof
+11 becomes due.
+12 2. A lien under this section is prior to all other liens and
+13 encumbrances on a unit except:
+14 (a) Liens and encumbrances recorded before the recordation of
+15 the declaration and, in a cooperative, liens and encumbrances which
+16 the association creates, assumes or takes subject to;
+17 (b) A first security interest on the unit recorded before the date
+18 on which the assessment sought to be enforced became delinquent
+19 or, in a cooperative, the first security interest encumbering only the
+20 unit’s owner’s interest and perfected before the date on which the
+21 assessment sought to be enforced became delinquent, except that a
+22 lien under this section is prior to a security interest described in this
+23 paragraph to the extent set forth in subsection 3;
+24 (c) Liens for real estate taxes and other governmental
+25 assessments or charges against the unit or cooperative; and
+26 (d) Liens for any fee or charge levied pursuant to subsection 1 of
+27 NRS 444.520.
+28 3. A lien under this section is prior to all security interests
+29 described in paragraph (b) of subsection 2 to the extent of:
+30 (a) Any charges incurred by the association on a unit pursuant to
+31 NRS 116.310312;
+32 (b) The unpaid amount of assessments, not to exceed an amount
+33 equal to assessments for common expenses based on the periodic
+34 budget adopted by the association pursuant to NRS 116.3115 which
+35 would have become due in the absence of acceleration during the 9
+36 months immediately preceding the date on which the notice of
+37 default and election to sell is recorded pursuant to paragraph (b) of
+38 subsection 1 of NRS 116.31162; and
+39 (c) The costs incurred by the association to enforce the lien in an
+40 amount not to exceed the amounts set forth in subsection 5,
+41  unless federal regulations adopted by the Federal Home Loan
+42 Mortgage Corporation or the Federal National Mortgage
+43 Association require a shorter period of priority for the lien. If federal
+44 regulations adopted by the Federal Home Loan Mortgage
+45 Corporation or the Federal National Mortgage Association require a
+-
+*AB108*
+
+– 9 –
+1 shorter period of priority for the lien, the period during which the
+2 lien is prior to all security interests described in paragraph (b) of
+3 subsection 2 must be determined in accordance with those federal
+4 regulations, except that notwithstanding the provisions of the federal
+5 regulations, the period of priority for the lien must not be less than
+6 the 6 months immediately preceding the recording of a notice of
+7 default and election to sell pursuant to paragraph (b) of subsection 1
+8 of NRS 116.31162 or the institution of a judicial action to enforce
+9 the lien.
+10 4. This section does not affect the priority of mechanics’ or
+11 materialmen’s liens, or the priority of liens for other assessments
+12 made by the association.
+13 5. The amount of the costs of enforcing the association’s lien
+14 that are prior to the security interest described in paragraph (b) of
+15 subsection 2 must not exceed the actual costs incurred by the
+16 association, must not include more than one trustee’s sale guaranty
+17 and must not exceed:
+18 (a) For a demand or intent to lien letter, $165.
+19 (b) For a notice of delinquent assessment, $325.
+20 (c) For an intent to record a notice of default letter, $90.
+21 (d) For a notice of default, $400.
+22 (e) For a trustee’s sale guaranty, $400.
+23  No costs of enforcing the association’s lien, other than the costs
+24 described in this subsection, and no amount of attorney’s fees may
+25 be included in the amount of the association’s lien that is prior to the
+26 security interest described in paragraph (b) of subsection 2.
+27 6. Notwithstanding any other provision of law, an association,
+28 or member of the executive board, officer, employee or unit’s owner
+29 of the association, acting under the authority of this chapter or the
+30 governing documents of the association, or the community manager
+31 of the association, or any employee, agent or affiliate of the
+32 community manager, while engaged in the management of the
+33 common-interest community governed by the association, is not
+34 required to be licensed as a collection agency pursuant to chapter
+35 649 of NRS or hire or contract with a collection agency licensed
+36 pursuant to chapter 649 of NRS to collect amounts due to the
+37 association in accordance with subsection 1 before the recording of
+38 a notice of default and election to sell pursuant to paragraph (b) of
+39 subsection 1 of NRS 116.31162.
+40 7. The holder of the security interest described in paragraph (b)
+41 of subsection 2 or the holder’s authorized agent may establish an
+42 escrow account, loan trust account or other impound account for
+43 advance contributions for the payment of assessments for common
+44 expenses based on the periodic budget adopted by the association
+45 pursuant to NRS 116.3115 if the unit’s owner and the holder of that
+-
+*AB108*
+
+– 10 –
+1 security interest consent to the establishment of such an account. If
+2 such an account is established, payments from the account for
+3 assessments for common expenses must be made in accordance with
+4 the same due dates as apply to payments of such assessments by a
+5 unit’s owner.
+6 8. Unless the declaration otherwise provides, if two or more
+7 associations have liens for assessments created at any time on the
+8 same property, those liens have equal priority.
+9 9. Recording of the declaration constitutes record notice and
+10 perfection of the lien. No further recordation of any claim of lien for
+11 assessment under this section is required.
+12 10. A lien for unpaid assessments is extinguished unless a
+13 notice of default and election to sell is recorded as required by
+14 paragraph (b) of subsection 1 of NRS 116.31162, or judicial
+15 proceedings to enforce the lien are instituted, within 3 years after the
+16 full amount of the assessments becomes due.
+17 11. This section does not prohibit actions to recover sums for
+18 which subsection 1 creates a lien or prohibit an association from
+19 taking a deed in lieu of foreclosure.
+20 12. A judgment or decree in any action brought under this
+21 section must include costs and reasonable attorney’s fees for the
+22 prevailing party.
+23 13. The association, upon written request, shall furnish to a
+24 unit’s owner a statement setting forth the amount of unpaid
+25 assessments against the unit. If the interest of the unit’s owner is real
+26 estate or if a lien for the unpaid assessments may be foreclosed
+27 under NRS 116.31162 to 116.31168, inclusive, the statement must
+28 be in recordable form. The statement must be furnished within 10
+29 business days after receipt of the request and is binding on the
+30 association, the executive board and every unit’s owner.
+31 14. In a cooperative, upon nonpayment of an assessment on a
+32 unit, the unit’s owner may be evicted in the same manner as
+33 provided by law in the case of an unlawful holdover by a
+34 commercial tenant, and:
+35 (a) In a cooperative where the owner’s interest in a unit is real
+36 estate under NRS 116.1105, the association’s lien may be foreclosed
+37 under NRS 116.31162 to 116.31168, inclusive.
+38 (b) In a cooperative where the owner’s interest in a unit is
+39 personal property under NRS 116.1105, the association’s lien:
+40 (1) May be foreclosed as a security interest under NRS
+41 104.9101 to 104.9709, inclusive; or
+42 (2) If the declaration so provides, may be foreclosed under
+43 NRS 116.31162 to 116.31168, inclusive.
+44 15. In an action by an association to collect assessments or to
+45 foreclose a lien created under this section, the court may appoint a
+-
+*AB108*
+
+– 11 –
+1 receiver to collect all rents or other income from the unit alleged to
+2 be due and owing to a unit’s owner before commencement or during
+3 pendency of the action. The receivership is governed by chapter 32
+4 of NRS. The court may order the receiver to pay any sums held by
+5 the receiver to the association during pendency of the action to the
+6 extent of the association’s common expense assessments based on a
+7 periodic budget adopted by the association pursuant to
+8 NRS 116.3115.
+9 16. Notwithstanding any other provision of law, any payment
+10 of an amount due to an association in accordance with subsection 1
+11 by the holder of any lien or encumbrance on a unit that is
+12 subordinate to the association’s lien under this section becomes a
+13 debt due from the unit’s owner to the holder of the lien or
+14 encumbrance.
+15 Sec. 5. NRS 116.31162 is hereby amended to read as follows:
+16 116.31162 1. Except as otherwise provided in subsection 5, 6
+17 or 7, in a condominium, in a planned community, in a cooperative
+18 where the owner’s interest in a unit is real estate under NRS
+19 116.1105, or in a cooperative where the owner’s interest in a unit is
+20 personal property under NRS 116.1105 and the declaration provides
+21 that a lien may be foreclosed under NRS 116.31162 to 116.31168,
+22 inclusive, the association may foreclose its lien by sale after all of
+23 the following occur:
+24 (a) The association has mailed by certified or registered mail,
+25 return receipt requested, to the unit’s owner or his or her successor
+26 in interest, at his or her address, if known, and at the address of the
+27 unit or, if authorized by the parties, delivered by electronic
+28 transmission, a notice of delinquent assessment which states the
+29 amount of the assessments and other sums which are due in
+30 accordance with subsection 1 of NRS 116.3116, a description of the
+31 unit against which the lien is imposed and the name of the record
+32 owner of the unit.
+33 (b) Not less than 30 days after mailing or delivering by
+34 electronic transmission the notice of delinquent assessment pursuant
+35 to paragraph (a), the association or other person conducting the sale
+36 has executed and caused to be recorded, with the county recorder of
+37 the county in which the common-interest community or any part of
+38 it is situated, a notice of default and election to sell the unit to satisfy
+39 the lien which must contain the same information as the notice of
+40 delinquent assessment and which must also comply with the
+41 following:
+42 (1) Describe the deficiency in payment.
+43 (2) State the total amount of the deficiency in payment, with
+44 a separate statement of:
+-
+*AB108*
+
+– 12 –
+1 (I) The amount of the association’s lien that is prior to the
+2 first security interest on the unit pursuant to subsection 3 of NRS
+3 116.3116 as of the date of the notice;
+4 (II) The amount of the lien described in sub-subparagraph
+5 (I) that is attributable to assessments based on the periodic budget
+6 adopted by the association pursuant to NRS 116.3115 as of the date
+7 of the notice;
+8 (III) The amount of the lien described in sub-
+9 subparagraph (I) that is attributable to amounts described in NRS
+10 116.310312 as of the date of the notice; and
+11 (IV) The amount of the lien described in sub-
+12 subparagraph (I) that is attributable to the costs of enforcing the
+13 association’s lien as of the date of the notice.
+14 (3) State that:
+15 (I) If the holder of the first security interest on the unit
+16 does not satisfy the amount of the association’s lien that is prior to
+17 that first security interest pursuant to subsection 3 of NRS 116.3116,
+18 the association may foreclose its lien by sale and that the sale may
+19 extinguish the first security interest as to the unit; and
+20 (II) If, not later than 5 days before the date of the sale, the
+21 holder of the first security interest on the unit satisfies the amount of
+22 the association’s lien that is prior to that first security interest
+23 pursuant to subsection 3 of NRS 116.3116 and, not later than 2 days
+24 before the date of the sale, a record of such satisfaction is recorded
+25 in the office of the recorder of the county in which the unit is
+26 located, the association may foreclose its lien by sale but the sale
+27 may not extinguish the first security interest as to the unit.
+28 (4) State the name and address of the person authorized by
+29 the association to enforce the lien by sale.
+30 (5) Contain, in 14-point bold type, the following warning:
+31
+32 WARNING! IF YOU FAIL TO PAY THE AMOUNT
+33 SPECIFIED IN THIS NOTICE, YOU COULD LOSE YOUR
+34 HOME, EVEN IF THE AMOUNT IS IN DISPUTE!
+35
+36 (c) The unit’s owner or his or her successor in interest has failed
+37 to pay the amount of the lien, including costs, fees and expenses
+38 incident to its enforcement, for 90 days following the recording of
+39 the notice of default and election to sell.
+40 (d) The unit’s owner or his or her successor in interest, or the
+41 holder of a recorded security interest on the unit, has, for a period
+42 which commences in the manner and subject to the requirements
+43 described in subsection 3 and which expires 5 days before the date
+44 of sale, failed to pay the assessments and other sums that are due to
+45 the association in accordance with subsection 1 of NRS 116.3116.
+-
+*AB108*
+
+– 13 –
+1 (e) The association or other person conducting the sale has
+2 executed and caused to be recorded, with the county recorder of the
+3 county in which the common-interest community or any part of it is
+4 situated, an affidavit which states, based on the direct, personal
+5 knowledge of the affiant, the personal knowledge which the affiant
+6 acquired by a review of a trustee sale guarantee or a similar product
+7 or the personal knowledge which the affiant acquired by a review of
+8 the business records of the association or other person conducting
+9 the sale, which business records must meet the standards set forth in
+10 NRS 51.135, the following:
+11 (1) The name of each holder of a security interest on the unit
+12 to which the notice of default and election to sell and the notice of
+13 sale was mailed, as required by subsection 2 of NRS 116.31163 and
+14 paragraph (d) of subsection 1 of NRS 116.311635; and
+15 (2) The address at which the notices were mailed to each
+16 such holder of a security interest.
+17 2. The notice of default and election to sell must be signed by
+18 the person designated in the declaration or by the association for that
+19 purpose or, if no one is designated, by the president of the
+20 association.
+21 3. The period of 90 days described in paragraph (c) of
+22 subsection 1 begins on the first day following:
+23 (a) The date on which the notice of default and election to sell is
+24 recorded; or
+25 (b) The date on which a copy of the notice of default and
+26 election to sell is mailed by certified or registered mail, return
+27 receipt requested or delivered by electronic transmission, as
+28 applicable, to the unit’s owner or his or her successor in interest at
+29 his or her address, if known, and at the address of the unit,
+30  whichever date occurs later.
+31 4. An association may not mail or deliver by electronic
+32 transmission to a unit’s owner or his or her successor in interest a
+33 letter of its intent to mail or deliver by electronic transmission a
+34 notice of delinquent assessment pursuant to paragraph (a) of
+35 subsection 1, mail or deliver by electronic transmission the notice of
+36 delinquent assessment or take any other action to collect a past due
+37 obligation from a unit’s owner or his or her successor in interest
+38 unless the association has complied with the provisions of
+39 subsections 4 and 5 of NRS 116.311625 and subsections 4 and 5 of
+40 NRS 116.311627 and:
+41 (a) Not earlier than [60 days] 6 months after the obligation
+42 becomes past due, the association mails to the address on file for the
+43 unit’s owner or, if authorized by the parties, delivers by electronic
+44 transmission:
+-
+*AB108*
+
+– 14 –
+1 (1) A statement of the total amount of the past due
+2 obligation;
+3 (2) A schedule of the fees that may be charged if the unit’s
+4 owner fails to pay the past due obligation;
+5 [(2)] (3) A proposed repayment plan [;] that:
+6 (I) Must not bear interest on the past due obligation;
+7 and
+8 (II) Provides the contact information of a person
+9 authorized to discuss the proposed repayment plan with the unit’s
+10 owner; and
+11 [(3)] (4) A notice of the right to contest the past due
+12 obligation at a hearing before the executive board and the
+13 procedures for requesting such a hearing; and
+14 (b) Within 30 days after the date on which the information
+15 described in paragraph (a) is mailed or delivered by electronic
+16 transmission, as applicable, the past due obligation has not been
+17 paid in full or the unit’s owner or his or her successor in interest has
+18 not entered into a repayment plan or requested a hearing before the
+19 executive board. If the unit’s owner or his or her successor in
+20 interest requests a hearing or enters into a repayment plan within 30
+21 days after the date on which the information described in paragraph
+22 (a) is mailed or delivered by electronic transmission, as applicable,
+23 and is unsuccessful at the hearing or fails to make a payment under
+24 the repayment plan within 10 days after the due date, the association
+25 may take any lawful action pursuant to subsection 1 to enforce its
+26 lien.
+27 5. The association may not foreclose a lien by sale if the
+28 association has not mailed a copy of the notice of default and
+29 election to sell and a copy of the notice of sale to each holder of a
+30 security interest on the unit in the manner and subject to the
+31 requirements set forth in subsection 2 of NRS 116.31163 and
+32 paragraph (d) of subsection 1 of NRS 116.311635.
+33 6. The association may not foreclose a lien by sale based on a
+34 fine or penalty for a violation of the governing documents of the
+35 association unless:
+36 (a) The violation poses an imminent threat of causing a
+37 substantial adverse effect on the health, safety or welfare of the
+38 units’ owners or residents of the common-interest community; or
+39 (b) The penalty is imposed for failure to adhere to a schedule
+40 required pursuant to NRS 116.310305.
+41 7. The association may not foreclose a lien by sale if the
+42 association has received notice pursuant to NRS 107.086 that the
+43 unit is subject to foreclosure mediation pursuant to that section,
+44 unless:
+-
+*AB108*
+
+– 15 –
+1 (a) The trustee of record has recorded the certificate provided to
+2 the trustee pursuant to subparagraph (1) or (2) of paragraph (e) of
+3 subsection 2 of NRS 107.086; or
+4 (b) The unit’s owner has failed to pay to the association any
+5 amounts enforceable as assessments pursuant to subsection 1 of
+6 NRS 116.3116 that become due during the pendency of foreclosure
+7 mediation pursuant to NRS 107.086, other than past due obligations
+8 as described in subsection 11 of NRS 107.086.
+9 Sec. 6. NRS 116.4103 is hereby amended to read as follows:
+10 116.4103 1. Except as otherwise provided in NRS
+11 116.41035, a public offering statement must set forth or fully and
+12 accurately disclose each of the following:
+13 (a) The name and principal address of the declarant and of the
+14 common-interest community, and a statement that the common-
+15 interest community is a condominium, cooperative or planned
+16 community.
+17 (b) A general description of the common-interest community,
+18 including to the extent possible, the types, number and declarant’s
+19 schedule of commencement and completion of construction of
+20 buildings, and amenities that the declarant anticipates including in
+21 the common-interest community.
+22 (c) The estimated number of units in the common-interest
+23 community.
+24 (d) Copies of the declaration, bylaws, and any rules or
+25 regulations of the association, but a plat is not required.
+26 (e) The financial information required by subsection 2.
+27 (f) A description of any services or subsidies being provided by
+28 the declarant or an affiliate of the declarant, not reflected in the
+29 budget that the declarant provides, or expenses which the declarant
+30 pays and which the declarant expects may become at any
+31 subsequent time a common expense of the association and the
+32 projected common expense assessment attributable to each of those
+33 services or expenses for the association and for each type of unit.
+34 (g) Any initial or special fee due from the purchaser or seller at
+35 closing, including, without limitation, any transfer fees, whether
+36 payable to the association, the community manager of the
+37 association or any third party, together with a description of the
+38 purpose and method of calculating the fee.
+39 (h) The terms and significant limitations of any warranties
+40 provided by the declarant, including statutory warranties and
+41 limitations on the enforcement thereof or on damages.
+42 (i) A statement that unless the purchaser or his or her agent has
+43 personally inspected the unit, the purchaser may cancel, by written
+44 notice, his or her contract for purchase until midnight of the fifth
+-
+*AB108*
+
+– 16 –
+1 calendar day following the date of execution of the contract, and the
+2 contract must contain a provision to that effect.
+3 (j) A statement of any unsatisfied judgment or pending action
+4 against the association, and the status of any pending action material
+5 to the common-interest community of which a declarant has actual
+6 knowledge.
+7 (k) Any current or expected fees or charges to be paid by units’
+8 owners for the use of the common elements and other facilities
+9 related to the common-interest community.
+10 (l) In addition to any other document, a statement describing all
+11 current and expected fees or charges for each unit, including,
+12 without limitation, association fees, fines, assessments, late charges
+13 or penalties, [interest rates on delinquent assessments, additional]
+14 costs for collecting past due fines and charges for opening or closing
+15 any file for each unit.
+16 (m) Any restraints on alienation of any portion of the common-
+17 interest community and any restrictions:
+18 (1) On the leasing or renting of units; and
+19 (2) On the amount for which a unit may be sold or on the
+20 amount that may be received by a unit’s owner on the sale or
+21 condemnation of or casualty loss to the unit or to the common-
+22 interest community, or on termination of the common-interest
+23 community.
+24 (n) A description of any arrangement described in NRS
+25 116.1209 binding the association.
+26 (o) The information statement set forth in NRS 116.41095.
+27 2. The public offering statement must contain any current
+28 balance sheet and a projected budget for the association, either
+29 within or as an exhibit to the public offering statement, for 1 year
+30 after the date of the first conveyance to a purchaser, and thereafter
+31 the current budget of the association, a statement of who prepared
+32 the budget and a statement of the budget’s assumptions concerning
+33 occupancy and inflation factors. The budget must include:
+34 (a) A statement of the amount included in the budget as a
+35 reserve for repairs, replacement and restoration pursuant to
+36 NRS 116.3115;
+37 (b) A statement of any other reserves;
+38 (c) The projected common expense assessment by category of
+39 expenditures for the association; and
+40 (d) The projected monthly common expense assessment for each
+41 type of unit, including the amount established as reserves pursuant
+42 to NRS 116.3115.
+43 3. A declarant is not required to revise a public offering
+44 statement more than once each calendar quarter, if the following
+45 warning is given prominence in the statement: “THIS PUBLIC
+-
+*AB108*
+
+– 17 –
+1 OFFERING STATEMENT IS CURRENT AS OF (insert a
+2 specified date). RECENT DEVELOPMENTS REGARDING (here
+3 refer to particular provisions of NRS 116.4103 and 116.4105) MAY
+4 NOT BE REFLECTED IN THIS STATEMENT.”
+5 Sec. 7. NRS 116.4109 is hereby amended to read as follows:
+6 116.4109 1. Except in the case of a sale in which delivery of
+7 a public offering statement is required, or unless exempt under
+8 subsection 2 of NRS 116.4101, a unit’s owner or his or her
+9 authorized agent shall, at the expense of the unit’s owner, furnish to
+10 a purchaser a resale package containing all of the following:
+11 (a) A copy of the declaration, other than any plats, the bylaws,
+12 the rules or regulations of the association and the information
+13 statement required by NRS 116.41095.
+14 (b) A statement from the association setting forth the amount of
+15 the monthly assessment for common expenses and any unpaid
+16 obligation of any kind, including, without limitation, management
+17 fees, transfer fees, fines, penalties, [interest,] collection costs,
+18 foreclosure fees and attorney’s fees currently due from the selling
+19 unit’s owner.
+20 (c) A copy of the current operating budget of the association and
+21 current year-to-date financial statement for the association, which
+22 must include a summary of the reserves of the association required
+23 by NRS 116.31152 and which must include, without limitation, a
+24 summary of the information described in paragraphs (a) to (e),
+25 inclusive, of subsection 3 of NRS 116.31152.
+26 (d) A statement of any unsatisfied judgments or pending legal
+27 actions against the association and the status of any pending legal
+28 actions relating to the common-interest community of which the
+29 unit’s owner has actual knowledge.
+30 (e) A statement of any transfer fees, transaction fees or any other
+31 fees associated with the resale of a unit.
+32 (f) In addition to any other document, a statement describing all
+33 current and expected fees or charges for each unit, including,
+34 without limitation, association fees, fines, assessments, late charges
+35 or penalties, [interest rates on delinquent assessments, additional]
+36 costs for collecting past due fines and charges for opening or closing
+37 any file for each unit.
+38 (g) Proof of the insurance policies that an association is required
+39 to carry pursuant to NRS 116.3113.
+40 2. The purchaser may, by written notice, cancel the contract of
+41 purchase until midnight of the fifth calendar day following the date
+42 of receipt of the resale package described in subsection 1, and the
+43 contract for purchase must contain a provision to that effect. If the
+44 purchaser elects to cancel a contract pursuant to this subsection,
+45 the purchaser must hand deliver the notice of cancellation to the
+-
+*AB108*
+
+– 18 –
+1 unit’s owner or his or her authorized agent, mail the notice of
+2 cancellation by prepaid United States mail to the unit’s owner or his
+3 or her authorized agent or deliver the notice of cancellation by
+4 electronic transmission to the unit’s owner or his or her authorized
+5 agent. Cancellation is without penalty, and all payments made by
+6 the purchaser before cancellation must be refunded promptly. If the
+7 purchaser has accepted a conveyance of the unit, the purchaser is
+8 not entitled to:
+9 (a) Cancel the contract pursuant to this subsection; or
+10 (b) Damages, rescission or other relief based solely on the
+11 ground that the unit’s owner or his or her authorized agent failed to
+12 furnish the resale package, or any portion thereof, as required by this
+13 section.
+14 3. Within 10 calendar days after receipt of a written request by
+15 a unit’s owner or his or her authorized agent, the association shall
+16 furnish all of the following to the unit’s owner or his or her
+17 authorized agent for inclusion in the resale package:
+18 (a) Copies of the documents required pursuant to paragraphs (a)
+19 and (c) of subsection 1; and
+20 (b) A certificate containing the information necessary to enable
+21 the unit’s owner to comply with paragraphs (b), (d), (e), (f) and (g)
+22 of subsection 1.
+23 4. If the association furnishes the documents and certificate
+24 pursuant to subsection 3:
+25 (a) The unit’s owner or his or her authorized agent shall include
+26 the documents and certificate in the resale package provided to the
+27 purchaser, and neither the unit’s owner nor his or her authorized
+28 agent is liable to the purchaser for any erroneous information
+29 provided by the association and included in the documents and
+30 certificate.
+31 (b) The association may charge the unit’s owner a reasonable
+32 fee to cover the cost of preparing the certificate furnished pursuant
+33 to subsection 3. Such a fee must be based on the actual cost the
+34 association incurs to fulfill the requirements of this section in
+35 preparing the certificate and must not exceed $185, except that if a
+36 unit’s owner or an authorized agent thereof requests that the
+37 certificate be furnished sooner than 3 business days after the date of
+38 the request, the association may charge a fee, which must not exceed
+39 $100, to expedite the preparation of the certificate. The amount of
+40 the fee may increase, on an annual basis, by a percentage equal to
+41 the percentage of increase in the Consumer Price Index (All Items)
+42 published by the United States Department of Labor for the
+43 preceding calendar year, but must not increase by more than 3
+44 percent each year.
+-
+*AB108*
+
+– 19 –
+1 (c) The other documents furnished pursuant to subsection 3
+2 must be provided in electronic format to the unit’s owner. If the
+3 association is unable to provide such documents in electronic
+4 format, the association may charge the unit’s owner a reasonable
+5 fee, not to exceed 25 cents per page for the first 10 pages, and 10
+6 cents per page thereafter, to cover the cost of copying.
+7 (d) Except for the fees allowed pursuant to paragraphs (b) and
+8 (c), the association may not charge the unit’s owner any other fees
+9 for preparing or furnishing the documents and certificate pursuant to
+10 subsection 3.
+11 5. Neither a purchaser nor the purchaser’s interest in a unit is
+12 liable for any unpaid assessment or fee greater than the amount set
+13 forth in the documents and certificate prepared by the association. If
+14 the association fails to furnish the documents and certificate within
+15 the 10 calendar days allowed by this section, the purchaser is not
+16 liable for the delinquent assessment. A resale package provided to a
+17 unit’s owner or his or her authorized agent pursuant to this section
+18 remains effective for 90 calendar days.
+19 6. Upon the request of a unit’s owner or his or her authorized
+20 agent, or upon the request of a purchaser to whom the unit’s owner
+21 has provided a resale package pursuant to this section or his or her
+22 authorized agent, the association shall make the entire study of the
+23 reserves of the association which is required by NRS 116.31152
+24 reasonably available for the unit’s owner, purchaser or authorized
+25 agent to inspect, examine, photocopy and audit. The study must be
+26 made available at the business office of the association or some
+27 other suitable location within the county where the common-interest
+28 community is situated or, if it is situated in more than one county,
+29 within one of those counties.
+30 7. A unit’s owner, the authorized agent of the unit’s owner or
+31 the holder of a security interest on the unit may request a statement
+32 of demand from the association. Not later than 10 calendar days
+33 after receipt of a written request from the unit’s owner, the
+34 authorized agent of the unit’s owner or the holder of a security
+35 interest on the unit for a statement of demand, the association shall
+36 furnish a statement of demand to the person who requested the
+37 statement and provide a copy of the statement to any other interested
+38 party. The association may charge a fee of not more than $165 to
+39 prepare and furnish a statement of demand pursuant to this
+40 subsection and an additional fee of not more than $100 to furnish a
+41 statement of demand within 3 business days after receipt of a written
+42 request for a statement of demand. The amount of the fees for
+43 preparing and furnishing a statement of demand and the additional
+44 fee for furnishing a statement of demand within 3 business days may
+45 increase, on an annual basis, by a percentage equal to the percentage
+-
+*AB108*
+
+– 20 –
+1 of increase in the Consumer Price Index (All Items) published by
+2 the United States Department of Labor for the preceding calendar
+3 year, but must not increase by more than 3 percent each year. The
+4 statement of demand:
+5 (a) Must set forth the amount of the monthly assessment for
+6 common expenses and any unpaid obligation of any kind, including,
+7 without limitation, management fees, transfer fees, fines, penalties,
+8 [interest,] collection costs, foreclosure fees and attorney’s fees
+9 currently due from the selling unit’s owner; and
+10 (b) Remains effective for the period specified in the statement of
+11 demand, which must not be less than 15 business days after the date
+12 of delivery by the association to the unit’s owner, the authorized
+13 agent of the unit’s owner or the holder of a security interest on the
+14 unit, whichever is applicable.
+15  As used in this subsection, “interested party” includes the unit’s
+16 owner selling the unit and the prospective purchaser of the unit.
+17 8. In preparing, copying, furnishing or expediting or otherwise
+18 providing any document or other item pursuant to this section, an
+19 association, or entity related to or acting on behalf of an association,
+20 shall not charge a unit’s owner, the authorized agent of a unit’s
+21 owner, a purchaser or, pursuant to subsection 7, the holder of a
+22 security interest on a unit, any fee:
+23 (a) Not authorized in this section; or
+24 (b) In an amount which exceeds any limit set forth in this
+25 section.
+26 9. If the association becomes aware of an error in a statement
+27 of demand furnished pursuant to subsection 7 during the period in
+28 which the statement of demand is effective but before the
+29 consummation of a resale for which a resale package was furnished
+30 pursuant to subsection 1, the association must deliver a replacement
+31 statement of demand to the person who requested the statement of
+32 demand. Unless the person who requested the statement of demand
+33 receives a replacement statement of demand, the person may rely
+34 upon the accuracy of the information set forth in the statement of
+35 demand provided by the association for the resale. Payment of the
+36 amount set forth in the statement of demand constitutes full payment
+37 of the amount due from the selling unit’s owner.
+H
+-
+*AB108*

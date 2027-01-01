@@ -1,0 +1,737 @@
+Title: 
+Official Title: 
+Source: versions - As Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+S.B. 105
+SENATE BILL NO. 105–SENATOR DALY
+PREFILED DECEMBER 14, 2026
+____________
+Referred to Committee on Government Affairs
+SUMMARY—Revises provisions relating to local governments.
+(BDR 20-646)
+FISCAL NOTE: Effect on Local Government: May have Fiscal Impact.
+Effect on the State: May have Fiscal Impact.
+Effect on the State Highway Fund: No.
+~
+EXPLANATION – Matter in bolded italics is new; matter between brackets [omitted material] is material to be omitted.
+AN ACT relating to local governments; designating the office of
+county commissioner in certain counties as a full-time
+position; revising provisions relating to the annual
+compensation of county commissioners; designating the
+offices of certain elected county officers as nonpartisan;
+requiring, under certain circumstances, that the names of
+the two candidates who received the highest number of
+votes in the primary election for certain nonpartisan
+offices be placed on the ballot for the general election;
+and providing other matters properly relating thereto.
+Legislative Counsel’s Digest:
+1 Existing law prescribes various responsibilities and duties for county
+2 commissioners. (Chapter 244 of NRS) Section 1 of this bill designates the office of
+3 county commissioner in a county whose population is 100,000 or more (currently
+4 Clark and Washoe Counties) as a full-time position. Section 1 also: (1) requires a
+5 county commissioner of such a county to devote his or her entire time and attention
+6 to the business of his or her office; and (2) prohibits a county commissioner of such
+7 a county from pursuing any other business or occupation or holding any other
+8 office of profit. Section 15 of this bill provides that the provisions of section 1 do
+9 not apply to a person first elected to the office of county commissioner in a county
+10 whose population is 100,000 or more before July 1, 2027.
+11 Existing law sets forth the annual compensation paid to county commissioners
+12 for Fiscal Year 2025-2026 and provides that for the 5 fiscal years following Fiscal
+13 Year 2025-2026, each county commissioner is entitled to an increase in the amount
+14 of his or her annual salary of 3 percent per fiscal year. (NRS 245.043) For the 10
+15 fiscal years following Fiscal Year 2030-2031, section 2 of this bill provides an
+16 increase in the compensation of the county commissioners of Clark County and
+-
+*SB105*
+
+– 2 –
+17 Washoe County of $2,500 per fiscal year and an increase in the compensation of all
+18 other county commissioners of $1,500 per fiscal year.
+19 Existing law designates certain elected offices as nonpartisan and prohibits the
+20 party affiliation of a candidate for a nonpartisan office from being printed on the
+21 ballot. (NRS 293.195) Section 3 of this bill designates county officers other than
+22 county commissioners as nonpartisan. Section 15 provides that the designation of
+23 certain county officers as nonpartisan: (1) does not apply to the current term of any
+24 county officer; and (2) applies to the term of any elected county office that will
+25 begin on or after January 1, 2028.
+26 Existing law and certain city charters provide that if certain nonpartisan
+27 candidates receive a majority of the vote at the primary election for the office for
+28 which he or she is a candidate, that candidate must be declared elected to the office
+29 and the candidate’s name must not be placed on the ballot for the general election.
+30 (NRS 293.260, 293C.175; Boulder City Charter § 96, Carson City Charter § 5.010,
+31 Henderson City Charter § 5.010, Las Vegas City Charter § 5.010, Mesquite City
+32 Charter § 5.020, North Las Vegas City Charter § 5.020, Sparks City Charter §
+33 5.020) Sections 4 and 6-14 of this bill instead require that the names of the two
+34 candidates who received the highest number of votes be placed on the ballot for the
+35 general election. Section 5 of this bill makes conforming changes to eliminate the
+36 requirement that in the event of a tie vote between certain candidates in a primary
+37 election who did not receive the highest number of votes, if the candidate with the
+38 highest number of votes received a majority of the votes, that candidate is declared
+39 the winner. Sections 10, 11 and 13 clarify that if only two persons file a declaration
+40 of candidacy for certain city offices, their names will not be placed on the ballot for
+41 the primary election and instead will be placed on the ballot for the general
+42 election.
+THE PEOPLE OF THE STATE OF NEVADA, REPRESENTED IN
+SENATE AND ASSEMBLY, DO ENACT AS FOLLOWS:
+1 Section 1. Chapter 244 of NRS is hereby amended by adding
+2 thereto a new section to read as follows:
+3 1. The office of county commissioner in a county whose
+4 population is 100,000 or more, is a full-time position.
+5 2. A county commissioner in a county whose population is
+6 100,000 or more shall devote his or her entire time and attention
+7 to the business of his or her office and shall not pursue any other
+8 business or occupation or hold any other office of profit.
+9 Sec. 2. NRS 245.043 is hereby amended to read as follows:
+10 245.043 1. As used in this section:
+11 (a) “County” includes Carson City.
+12 (b) “County commissioner” includes the Mayor and supervisors
+13 of Carson City.
+14 (c) “Elected officer” means a district attorney, sheriff, county
+15 clerk, county assessor, county recorder, county treasurer and public
+16 administrator.
+17 2. Except as otherwise provided in this section, each elected
+18 officer of a county of this State is entitled to receive for Fiscal Year
+19 2025-2026, an annual salary in the base amount as determined
+-
+*SB105*
+
+– 3 –
+1 pursuant to subsection 3 or an amount that is calculated to be 3
+2 percent more than the salary of the employee under the supervision
+3 of the elected officer who has the highest salary of all employees
+4 under the supervision of the elected officer, as determined by the
+5 salaries of all employees under the supervision of the elected officer
+6 on January 1, 2025, whichever is higher. For each fiscal year
+7 thereafter, the annual salary of an elected officer is the base salary
+8 for Fiscal Year 2025-2026 as adjusted pursuant to subsection 4 or an
+9 amount that is calculated to be 3 percent more than the salary of the
+10 employee under the supervision of the elected officer who has the
+11 highest salary of all employees under the supervision of the elected
+12 officer, as determined by the salaries of all employees under the
+13 supervision of the elected officer on July 1 of that fiscal year that
+14 have been approved by the board of county commissioners,
+15 whichever is higher. The annual salary is in full payment for all
+16 services required by law to be performed by such elected officer.
+17 Except as otherwise provided by law, all fees and commissions
+18 collected by elected officers in the performance of their duties must
+19 be paid into the county treasury each month without deduction of
+20 any nature. For the purposes of this subsection, approval of a salary
+21 by a board of county commissioners includes, without limitation,
+22 the approval of a salary or pay increase where the board of county
+23 commissioners:
+24 (a) Was informed that the salary or pay increase would increase
+25 the salary of an elected officer;
+26 (b) Approved a collective bargaining agreement; or
+27 (c) Approved a range of salaries for the department or division
+28 that includes the position of the elected officer.
+29 3. Except as otherwise provided in subsection 2, the base salary
+30 for each elected officer for Fiscal Year 2025-2026, is the base salary
+31 that was in effect for Fiscal Year 2018-2019 pursuant to this section,
+32 as it existed on July 1, 2015, adjusted for each fiscal year starting
+33 with Fiscal Year 2019-2020 and ending with Fiscal Year 2024-2025
+34 by compounding the annual percentage increase in the Consumer
+35 Price Index for All Urban Consumers, West Region (All Items), as
+36 published by the United States Department of Labor.
+37 4. A board of county commissioners may elect to provide a
+38 cost-of-living increase of 2 percent to the base salary of each elected
+39 officer. Such an increase may be provided annually or at any time
+40 the board of county commissioners deems appropriate. Each time
+41 the board of county commissioners provides such an increase, the
+42 total increased salary becomes the base salary for that elected officer
+43 for purposes of this section. A board of county commissioners shall
+44 not use a cost-of-living increase as a one-time pay incentive or
+45 bonus to increase the base salary of an elected officer in such a
+-
+*SB105*
+
+– 4 –
+1 manner that would prevent an increase to the base salary of a person
+2 elected to such office at a later date.
+3 5. The base salary of an elected officer as determined pursuant
+4 to subsections 2, 3 and 4 does not:
+5 (a) Include any increases to the salary of an elected officer for
+6 longevity under NRS 245.044;
+7 (b) Decrease when a new person is elected to that office; and
+8 (c) Decrease when a person who is elected and has a base salary
+9 which is more than 3 percent more than the salary of the employee
+10 under the supervision of the elected officer who has the highest
+11 salary of all employees under the supervision of the elected officer.
+12 6. Except as otherwise provided in this section, the annual
+13 salary for county commissioners commencing on July 1 of Fiscal
+14 Year 2025-2026 is:
+15 (a) For Clark County, $121,000;
+16 (b) For Washoe County, $116,000;
+17 (c) For Lyon County, Carson City, Elko County, Nye County,
+18 Douglas County, and Storey County, $39,000;
+19 (d) For Churchill County and Humboldt County, $36,000;
+20 (e) For White Pine County and Pershing County, $33,000; and
+21 (f) For Lander County, Mineral County, Lincoln County, Eureka
+22 County and Esmeralda County, $30,000.
+23  The annual salaries set forth in this subsection for Fiscal Year
+24 2025-2026 are effective for that fiscal year. For the following 5
+25 fiscal years, each county commissioner is entitled to a 3 percent
+26 increase per fiscal year. For the following 10 fiscal years
+27 thereafter, each county commissioner for Clark County and
+28 Washoe County is entitled to an increase of $2,500 per fiscal year
+29 and each county commissioner for any other county is entitled to
+30 an increase of $1,500 per fiscal year. For each fiscal year
+31 thereafter, each county commissioner is entitled to the salary that
+32 was in effect for that county commissioner during Fiscal Year
+33 [2030-2031.] 2040-2041.
+34 7. Any elected officer or county commissioner who is entitled
+35 to a salary pursuant to this section may elect not to receive any part
+36 of the salary to which he or she is entitled pursuant to this section.
+37 8. The increased annual salaries for each elected officer and
+38 county commissioner for a fiscal year must not be paid in a fiscal
+39 year if the board of county commissioners determines that sufficient
+40 financial resources are not available to pay increased annual salaries
+41 in that fiscal year. If increased annual salaries are paid in a
+42 subsequent fiscal year:
+43 (a) Those increased annual salaries must be in the amounts
+44 provided for in this section.
+-
+*SB105*
+
+– 5 –
+1 (b) An elected officer or county commissioner is not entitled to
+2 any retroactive payment of the salary increase for any previous
+3 fiscal year in which increased annual salaries were not paid.
+4 9. Notwithstanding the provisions of this section, if a board of
+5 county commissioners determines not to pay increased salaries
+6 pursuant to subsection 8, the board of county commissioners may
+7 pay each elected officer and county commissioner a reduced salary.
+8 Any reduction in salary must be applied to all elected officers and
+9 county commissioners using a calculation that is equally
+10 proportional or using the same reduction calculation applied to any
+11 other employee or group of employees of the county, whichever is
+12 lower.
+13 Sec. 3. NRS 293.195 is hereby amended to read as follows:
+14 293.195 1. Judicial offices, school offices, [the office of
+15 county sheriff,] the Board of Regents of the University of Nevada,
+16 county officers other than county commissioners, city and town
+17 officers, the office of constable, the State Board of Education and
+18 members of boards of hospital trustees of public hospitals are
+19 hereby designated nonpartisan offices.
+20 2. No words designating the party affiliation of a candidate for
+21 nonpartisan offices may be printed upon the ballot.
+22 Sec. 4. NRS 293.260 is hereby amended to read as follows:
+23 293.260 1. If there is no contest of election for nomination to
+24 a particular office, neither the title of the office nor the name of the
+25 candidate may appear on the ballot at the primary election.
+26 2. If a major political party has two or more candidates for a
+27 particular office, the person who receives the highest number of
+28 votes at the primary election must be declared the nominee of that
+29 major political party for the office.
+30 3. If not more than the number of candidates to be elected have
+31 filed for nomination for:
+32 (a) Any partisan office or the office of judge of a district court,
+33 judge of the Court of Appeals or justice of the Supreme Court, the
+34 names of those candidates must be omitted from all ballots for a
+35 primary election and placed on all ballots for the general election.
+36 (b) Any nonpartisan office, other than the office of judge of a
+37 district court, judge of the Court of Appeals, justice of the Supreme
+38 Court or member of a town advisory board, the names of those
+39 candidates must appear on the ballot for a primary election unless
+40 the candidates were nominated pursuant to subsection 2 of NRS
+41 293.165. If a candidate receives one or more votes at the primary
+42 election, the candidate must be declared elected to the office and his
+43 or her name must not be placed on the ballot for the general
+44 election. If a candidate does not receive one or more votes at the
+-
+*SB105*
+
+– 6 –
+1 primary election, his or her name must be placed on the ballot for
+2 the general election.
+3 (c) The office of member of a town advisory board, the
+4 candidate must be declared elected to the office and no election
+5 must be held for that office.
+6 4. If there are not more than twice the number of candidates to
+7 be elected to a nonpartisan office, the candidates must, without a
+8 primary election, be declared the nominees for the office, and the
+9 names of the candidates must be omitted from all ballots for a
+10 primary election and placed on all ballots for the general election.
+11 5. If there are more than twice the number of candidates to be
+12 elected to a nonpartisan office, the names of the candidates must
+13 appear on the ballot for a primary election. [Except as otherwise
+14 provided in NRS 293.400, those] Those candidates who receive the
+15 highest number of votes at the primary election, not to exceed twice
+16 the number to be elected, must be declared nominees for the office
+17 and the names of those candidates must be placed on the ballot for
+18 the general election, except that if one of those candidates receives a
+19 majority of the votes cast in the primary election for [:
+20 (a) The] the office of judge of a district court, judge of the Court
+21 of Appeals or justice of the Supreme Court, the candidate must be
+22 declared the only nominee for the office and only his or her name
+23 must be placed on the ballot for the general election.
+24 [(b) Any other nonpartisan office, the candidate must be
+25 declared elected to the office and his or her name must not be placed
+26 on the ballot for the general election.]
+27 Sec. 5. NRS 293.400 is hereby amended to read as follows:
+28 293.400 1. If, after the completion of the canvass of the
+29 returns of any election, two or more persons receive an equal
+30 number of votes, which is sufficient for the election of one or more
+31 but fewer than all of them to the office, the person or persons
+32 elected must be determined as follows:
+33 (a) In a general election for a United States Senator,
+34 Representative in Congress, state officer who is elected statewide or
+35 by district, district judge, or district officer whose district includes
+36 area in more than one county, the Legislature shall, by joint vote of
+37 both houses, elect one of those persons to fill the office.
+38 (b) In a primary election for a United States Senator,
+39 Representative in Congress, state officer who is elected statewide or
+40 by district, district judge, or district officer whose district includes
+41 area in more than one county, the Secretary of State shall summon
+42 the candidates who have received the tie votes to appear before the
+43 Secretary of State at a time and place designated by the Secretary of
+44 State and the Secretary of State shall determine the tie by lot. If the
+-
+*SB105*
+
+– 7 –
+1 tie vote is for the office of Secretary of State, the Governor shall
+2 perform these duties.
+3 (c) In a primary election for any partisan office of or general
+4 election for any partisan or nonpartisan office of a county, township,
+5 incorporated city, city organized under a special charter where the
+6 charter is silent as to determination of a tie vote in such an election,
+7 or district which is wholly located within one county, the county
+8 clerk shall summon the candidates who have received the tie votes
+9 to appear before the county clerk at a time and place designated by
+10 the county clerk and determine the tie by lot. If the tie vote is for the
+11 office of county clerk, the board of county commissioners shall
+12 perform these duties.
+13 (d) In a primary election for any nonpartisan office of a county,
+14 township, incorporated city, city organized under a special charter
+15 where the charter is silent as to determination of a tie vote in such an
+16 election, or district which is wholly located within one county:
+17 (1) If the candidates who received the tie votes received the
+18 highest number of votes at the primary election, all of those
+19 candidates must be declared nominees for the office and placed on
+20 the ballot for the general election.
+21 (2) If the candidates who received the tie votes did not
+22 receive the highest number of votes but received the next highest
+23 number of votes, the candidate who received the highest number of
+24 votes at the primary election and the candidates who received the tie
+25 votes at the primary election must be declared the nominees for the
+26 office and placed on the ballot for the general election . [unless:
+27 (I) The candidate who received the highest number of
+28 votes at the primary election received a majority of the votes cast in
+29 the primary election; and
+30 (II) The provisions of NRS 293.260 or 293C.175 or any
+31 other law or special charter require such a candidate to be declared
+32 elected to the office at the primary election.]
+33 2. The summons mentioned in this section must be mailed to
+34 the address of the candidate as it appears upon the candidate’s
+35 declaration of candidacy at least 5 days before the day fixed for the
+36 determination of the tie vote and must contain the time and place
+37 where the determination will take place.
+38 3. The right to a recount extends to all candidates in case of a
+39 tie.
+40 Sec. 6. NRS 293C.175 is hereby amended to read as follows:
+41 293C.175 1. A primary city election must be held in each city
+42 of population category one, and in each city of population category
+43 two that has so provided by ordinance, on the second Tuesday in
+44 June of each even-numbered year, at which time there must be
+-
+*SB105*
+
+– 8 –
+1 nominated candidates for offices to be voted for at the next general
+2 city election.
+3 2. A candidate for an office to be voted for at the primary or
+4 general city election must file a declaration of candidacy with the
+5 city clerk not earlier than:
+6 (a) For the office of judge of a municipal court, the first Monday
+7 in January of the year in which the applicable election is to be held
+8 and not later than 5 p.m. on the second Friday after the first Monday
+9 in January.
+10 (b) For any other office, the first Monday in March of the year
+11 in which the applicable election is to be held and not later than 5
+12 p.m. on the second Friday after the first Monday in March.
+13 3. At the time that a candidate files a declaration of candidacy,
+14 the city clerk shall charge and collect from the candidate, and the
+15 candidate must pay to the city clerk, a filing fee in an amount fixed
+16 by the governing body of the city by ordinance or resolution. The
+17 filing fees collected by the city clerk must be deposited to the credit
+18 of the general fund of the city.
+19 4. All candidates, except as otherwise provided in NRS
+20 266.220, must be voted upon by the electors of the city at large.
+21 5. [If, in a primary city election held in a city of population
+22 category one or two, one] Regardless of whether a candidate
+23 receives a majority of votes cast in [that] the primary city election
+24 for the office for which he or she is a candidate, [the candidate must
+25 be declared elected to the office and the candidate’s name must not
+26 be placed on the ballot for the general city election. If, in the
+27 primary city election, no candidate receives a majority of votes cast
+28 in that election for the office for which he or she is a candidate,] the
+29 names of the two candidates receiving the highest number of votes
+30 must be placed on the ballot for the general city election.
+31 Sec. 7. NRS 293C.180 is hereby amended to read as follows:
+32 293C.180 1. If at 5 p.m. on the last day for filing a
+33 declaration of candidacy, there is only one candidate who has filed
+34 for nomination for an office, that candidate must be declared elected
+35 and no election may be held for that office.
+36 2. Except as otherwise provided in subsection 1, if not more
+37 than twice the number of candidates to be elected have filed for
+38 nomination for an office, the names of those candidates must be
+39 omitted from all ballots for a primary city election and placed on all
+40 ballots for a general city election.
+41 3. If more than twice the number of candidates to be elected
+42 have filed for nomination for an office, the names of the candidates
+43 must appear on the ballot for a primary city election. [Except as
+44 otherwise provided in NRS 293.400 and subsection 5 of NRS
+45 293C.175, those] Those candidates who receive the highest number
+-
+*SB105*
+
+– 9 –
+1 of votes at that election, not to exceed twice the number to be
+2 elected, must be declared nominees for the office.
+3 Sec. 8. Section 96 of the Charter of Boulder City, being
+4 chapter 637, Statutes of Nevada 1999, as last amended by chapter
+5 619, Statutes of Nevada 2019, at page 4130, is hereby amended to
+6 read as follows:
+7 Section 96. Conduct of municipal elections.
+8 1. All municipal elections must be nonpartisan in
+9 character and must be conducted in accordance with:
+10 (a) The provisions of NRS 293.5772 to 293.5887,
+11 inclusive, which supersede and preempt any conflicting
+12 provisions of this Charter;
+13 (b) All other provisions of the general election laws of
+14 this State, so far as those laws can be made applicable and are
+15 not inconsistent with the provisions of this Charter; and
+16 (c) Any ordinance regulations as adopted by the City
+17 Council which are consistent with law and this Charter. (1959
+18 Charter)
+19 2. On the first Tuesday after the first Monday in
+20 November 2022, and at each successive interval of 4 years,
+21 there must be elected by the qualified voters of the City, at a
+22 general municipal election to be held for that purpose, a
+23 Mayor and two Council Members who shall hold office for
+24 a period of 4 years and until their successors have been
+25 elected and qualified.
+26 3. On the first Tuesday after the first Monday in
+27 November 2024, and at each successive interval of 4 years,
+28 there must be elected by the qualified voters of the City, at a
+29 general municipal election to be held for that purpose, two
+30 Council Members who shall hold office for a period of 4
+31 years and until their successors have been elected and
+32 qualified.
+33 4. All full terms of office in the City Council are 4 years,
+34 and Council Members must be elected at large without regard
+35 to precinct residency. In each election, the candidates
+36 receiving the greatest number of votes must be declared
+37 elected to the available full-term positions. (Add. 17; Amd. 1;
+38 11-5-1996)
+39 5. In the event one or more 2-year term positions on the
+40 Council will be available at the time of a general municipal
+41 election as provided in section 12, candidates must file
+42 specifically for such position(s). Candidates receiving the
+43 greatest respective number of votes must be declared elected
+44 to the respective available 2-year positions. (Add. 15; Amd.
+45 2; 6-4-1991)
+-
+*SB105*
+
+– 10 –
+1 6. Except as otherwise provided in subsection 7, a
+2 primary municipal election must be held:
+3 (a) On the first Tuesday after the first Monday in April
+4 2019; and
+5 (b) Beginning in 2022, on the second Tuesday in June of
+6 each even-numbered year.
+7 7. A primary municipal election must not be held if no
+8 more than double the number of Council Members to be
+9 elected file as candidates. A primary municipal election must
+10 not be held for the office of Mayor if no more than two
+11 candidates file for that position. The primary municipal
+12 election must be held for the purpose of eliminating
+13 candidates in excess of a figure double the number of Council
+14 Members to be elected. (Add. 17; Amd. 1; 11-5-1996)
+15 8. [If, in the primary municipal election, a candidate
+16 receives votes equal to a majority of voters casting ballots in
+17 that election, he or she shall be considered elected to one of
+18 the vacancies and his or her name shall not be placed on the
+19 ballot for the general municipal election. (Add. 10; Amd. 7;
+20 6-2-1981)
+21 9.] In each primary and general municipal election,
+22 voters are entitled to cast ballots for candidates in a number
+23 equal to the number of seats to be filled in the municipal
+24 elections. (Add. 11; Amd. 5; 6-7-1983)
+25 [10.] 9. The conduct of all municipal elections must be
+26 under the control of the City Council, which shall adopt by
+27 ordinance all regulations which it considers desirable and
+28 consistent with law and this Charter. Nothing in this Charter
+29 shall be construed as to deny or abridge the power of the City
+30 Council to provide for supplemental regulations for the
+31 prevention of fraud in such elections and for the recount of
+32 ballots in cases of doubt or fraud. (Add. 24; Amd. 1; 6-3-
+33 2003)
+34 Sec. 9. Section 5.010 of the Charter of Carson City, being
+35 chapter 213, Statutes of Nevada 1969, as last amended by chapter
+36 295, Statutes of Nevada 2015, at page 1481, is hereby amended to
+37 read as follows:
+38 Sec. 5.010 Primary election.
+39 1. A primary election must be held on the date fixed by
+40 the election laws of this state for statewide elections, at which
+41 time there must be nominated candidates for offices to be
+42 voted for at the next general election.
+43 2. A candidate for any office to be voted for at any
+44 primary election must file a declaration of candidacy as
+45 provided by the election laws of this state.
+-
+*SB105*
+
+– 11 –
+1 3. All candidates for the office of Mayor and Supervisor,
+2 and candidates for the office of Municipal Judge if a third
+3 department of the Municipal Court has been established, must
+4 be voted upon by the registered voters of Carson City at large.
+5 4. If only two persons file for a particular office, their
+6 names must not appear on the primary ballot but their names
+7 must be placed on the ballot for the general election.
+8 5. [If in the primary election one candidate receives a
+9 majority of votes cast in that election for the office for which
+10 he or she is a candidate, the candidate must be declared
+11 elected to the office and his or her name must not be placed
+12 on the ballot for the general election. If] Regardless of
+13 whether a candidate in the primary election [no candidate]
+14 receives a majority of votes cast in that election for the office
+15 for which he or she is a candidate, the names of the two
+16 candidates receiving the highest numbers of votes must be
+17 placed on the ballot for the general election.
+18 Sec. 10. Section 5.010 of the Charter of the City of Henderson,
+19 being chapter 266, Statutes of Nevada 1971, as last amended by
+20 chapter 558, Statutes of Nevada 2019, at page 3553, is hereby
+21 amended to read as follows:
+22 Sec. 5.010 Primary municipal election.
+23 1. A primary municipal election must be held:
+24 (a) On the first Tuesday after the first Monday in April
+25 2019; and
+26 (b) Beginning in 2022, on the second Tuesday in June of
+27 each even-numbered year,
+28  at which time there must be nominated candidates for
+29 offices to be voted for at the next general municipal election.
+30 2. A candidate for any office to be voted for at any
+31 primary municipal election must file a declaration of
+32 candidacy as provided by the election laws of this State.
+33 3. All candidates for elective office, other than
+34 candidates for the office of Council Member, must be voted
+35 upon by the registered voters of the City at large.
+36 4. A candidate for the office of Council Member must be
+37 voted upon only by the registered voters of the ward that he
+38 or she seeks to represent.
+39 5. If only two persons file for a particular office, their
+40 names must not be placed on the ballot for the primary
+41 municipal election but must be placed on the ballot for the
+42 general municipal election.
+43 6. Regardless of whether a candidate in the primary
+44 municipal election [no candidate] receives a majority of votes
+45 cast in that election for the office for which he or she is a
+-
+*SB105*
+
+– 12 –
+1 candidate, the names of the two candidates receiving the
+2 highest number of votes must be placed on the ballot for the
+3 general municipal election. [If in the primary municipal
+4 election, regardless of the number of candidates for an office,
+5 one candidate receives a majority of votes cast in that election
+6 for the office for which he or she is a candidate, he or she
+7 must be declared elected and no general municipal election
+8 need be held for that office. Such candidate shall enter upon
+9 his or her respective duties at:
+10 (a) If the primary municipal election was held in 2019,
+11 the second regular meeting of the City Council held in June
+12 2019.
+13 (b) If the primary municipal election was held on the
+14 second Tuesday of June of an even-numbered year, the first
+15 regular meeting of the City Council held in January of the
+16 year following the primary municipal election.]
+17 Sec. 11. Section 5.010 of the Charter of the City of Las Vegas,
+18 being chapter 517, Statutes of Nevada 1983, as last amended by
+19 chapter 558, Statutes of Nevada 2019, at page 3558, is hereby
+20 amended to read as follows:
+21 Sec. 5.010 Primary municipal elections.
+22 1. A primary municipal election must be held in the
+23 City:
+24 (a) On the first Tuesday after the first Monday in April
+25 2019; and
+26 (b) Beginning in 2022, on the second Tuesday in June of
+27 each even-numbered year.
+28 2. In the primary municipal elections:
+29 (a) The candidates for Council Member who are to be
+30 nominated must be nominated and voted for separately
+31 according to the respective wards.
+32 (b) If the City Council has established an additional
+33 department or departments of the Municipal Court pursuant to
+34 section 4.010 and, as a result, more than one office of
+35 Municipal Judge is to be filled at any election, the candidates
+36 for those offices must be nominated and voted upon
+37 separately according to the respective departments.
+38 3. Each candidate for municipal office must file a
+39 declaration of candidacy with the City Clerk. All filing fees
+40 collected by the City Clerk must be paid into the City
+41 Treasury.
+42 4. [If, in the primary municipal election, regardless of
+43 the number of candidates for an office, one candidate receives
+44 a majority of votes which are cast in that election for the
+45 office for which he or she is a candidate, he or she must be
+-
+*SB105*
+
+– 13 –
+1 declared elected for the term which commences on the day of
+2 the first regular meeting of the City Council next succeeding
+3 the meeting at which the canvass of the returns is made, and
+4 no general municipal election need be held for that office.] If
+5 [,] only two persons file for a particular office, their names
+6 must not be placed on the ballot for the primary municipal
+7 election but must be placed on the ballot for the general
+8 municipal election.
+9 5. Regardless of whether a candidate in the primary
+10 municipal election [, no candidate] receives a majority of
+11 votes which are cast in that election for the office for which
+12 he or she is a candidate, the names of the two candidates who
+13 receive the highest number of votes must be placed on the
+14 ballot for the general municipal election.
+15 Sec. 12. Section 5.020 of the Charter of the City of Mesquite,
+16 being chapter 325, Statutes of Nevada 2017, at page 1885, is hereby
+17 amended to read as follows:
+18 Sec. 5.020 Primary municipal election.
+19 1. A primary municipal election must be held on the
+20 second Tuesday in June in each even-numbered year pursuant
+21 to NRS 293.175, as amended from time to time.
+22 2. In a primary municipal election, [if] regardless of
+23 whether the number of votes a candidate receives is [:
+24 (a) Equal] equal to or greater than a majority of the
+25 number of voters participating in the primary election for that
+26 seat, [that candidate must be declared elected and the name of
+27 the candidate must not be placed on the ballot for the general
+28 municipal election.
+29 (b) Less than a majority of the number of voters
+30 participating in the primary election for that seat,] the names
+31 of the two candidates receiving the highest number of votes
+32 must be placed on the ballot for the general municipal
+33 election.
+34 [3. For the purposes of this section, a majority of the
+35 number of voters participating in a primary municipal
+36 election for a seat is determined as follows:
+37 (a) If there is an even number of voters participating in
+38 the primary election for a seat, a majority of those voters is
+39 determined by dividing the number of voters in half and
+40 adding one.
+41 (b) If there is an odd number of voters participating in the
+42 primary election for a seat, a majority of those voters is
+43 determined by dividing the number of voters in half and
+44 rounding up to the nearest whole number.]
+-
+*SB105*
+
+– 14 –
+1 Sec. 13. Section 5.020 of the Charter of the City of North Las
+2 Vegas, being chapter 573, Statutes of Nevada 1971, as last amended
+3 by chapter 558, Statutes of Nevada 2019, at page 3562, is hereby
+4 amended to read as follows:
+5 Sec. 5.020 Primary municipal elections; declaration of
+6 candidacy.
+7 1. The City Council shall provide by ordinance for
+8 candidates for elective office to declare their candidacy and
+9 file the necessary documents. The seats for City Council
+10 Members must be designated by the numbers one through
+11 four, which numbers must correspond with the wards the
+12 candidates for City Council Members will seek to represent.
+13 A candidate for the office of City Council Member shall
+14 include in his or her declaration of candidacy the number of
+15 the ward which he or she seeks to represent. Each candidate
+16 for City Council must be designated as a candidate for the
+17 City Council seat that corresponds with the ward that he or
+18 she seeks to represent.
+19 2. A primary municipal election must be held:
+20 (a) On the Tuesday following the first Monday in April
+21 2019; and
+22 (b) Beginning in 2022, on the second Tuesday in June of
+23 each even-numbered year.
+24 3. In the primary municipal election:
+25 (a) A candidate for the office of City Council Member
+26 must be voted upon only by the registered voters of the ward
+27 that he or she seeks to represent.
+28 (b) Candidates for all other elective offices must be voted
+29 upon by the registered voters of the City at large.
+30 4. [Except as otherwise provided in subsection 5, after]
+31 If only two persons file for a particular office, their names
+32 must not be placed on the ballot for the primary municipal
+33 election but must be placed on the ballot for the general
+34 municipal election.
+35 5. After the primary municipal election, the names of the
+36 two candidates who receive the highest number of votes must
+37 be placed on the ballot for the general municipal election.
+38 [5. If, regardless of the number of candidates for an
+39 office, one candidate receives a majority of the total votes
+40 cast for that office in the primary municipal election, he or
+41 she must be declared elected to that office and no general
+42 municipal election need be held for that office.]
+-
+*SB105*
+
+– 15 –
+1 Sec. 14. Section 5.020 of the Charter of the City of Sparks,
+2 being chapter 470, Statutes of Nevada 1975, as last amended by
+3 chapter 158, Statutes of Nevada 2021, at page 716, is hereby
+4 amended to read as follows:
+5 Sec. 5.020 Primary elections.
+6 1. At the primary election:
+7 (a) Candidates for the offices of Mayor, City Attorney
+8 and Municipal Judge must be voted upon by the registered
+9 voters of the City at large.
+10 (b) Candidates to represent a ward as a member of the
+11 City Council must be voted upon by the registered voters of
+12 the ward to be represented by them.
+13 2. If at 5 p.m. on the last day for filing a declaration of
+14 candidacy:
+15 (a) There is only one candidate who has filed for
+16 nomination for an office, that candidate must be declared
+17 elected to the office and no election may be held for that
+18 office.
+19 (b) Except as otherwise provided in paragraph (a), not
+20 more than twice the number of candidates to be elected have
+21 filed for nomination for an office, the names of those
+22 candidates must be omitted from all ballots for a primary
+23 election and placed on all ballots for a general election.
+24 (c) More than twice the number of candidates to be
+25 elected have filed for nomination for an office, the names of
+26 the candidates must be placed on the ballot for the primary
+27 election.
+28 3. [If at the primary election:
+29 (a) One] Regardless of whether a candidate receives the
+30 majority of votes cast in the election for the office for which
+31 he or she is a candidate, [he or she must be declared elected to
+32 the office and no general election need be held for that office.
+33 (b) No candidate receives the majority of votes cast in the
+34 election for the office for which he or she is a candidate,] the
+35 names of the two candidates who receive the highest number
+36 of votes must be placed on the ballot for the general election.
+37 Sec. 15. 1. The provisions of section 1 of this act do not
+38 apply to a person first elected to the office of county commissioner
+39 in a county whose population is 100,000 or more before July 1,
+40 2027.
+41 2. The provisions of NRS 293.195, as amended by section 3 of
+42 this act:
+43 (a) Do not apply to the current term of any county officer.
+44 (b) Apply to the term of any elected county office that will begin
+45 on or after January 1, 2028.
+-
+*SB105*
+
+– 16 –
+1 Sec. 16. This act becomes effective on July 1, 2027.
+H
+-
+*SB105*
