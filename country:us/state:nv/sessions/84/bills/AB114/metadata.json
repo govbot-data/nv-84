@@ -89,9 +89,9 @@
   },
   "_processing": {
     "logs_latest_update": "2026-12-23T16:57:56Z",
-    "text_extraction_latest_update": "2026-12-23T16:58:38.910982Z",
+    "text_extraction_latest_update": "2027-01-01T17:57:53.519797Z",
     "text_extraction_from_logs_update": "2026-12-23T16:57:56Z",
-    "text_extraction_from_content_update": "versions-not-held",
+    "text_extraction_from_content_update": "",
     "substance_rebuild": "nv:2027-01-01-nv-settings"
   }
 }
