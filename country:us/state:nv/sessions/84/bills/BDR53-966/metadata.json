@@ -58,6 +58,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-22T17:04:05Z",
     "text_extraction_latest_update": "2026-12-22T17:04:55.441403Z",
-    "text_extraction_from_logs_update": "2026-12-22T17:04:05Z"
+    "text_extraction_from_logs_update": "2026-12-22T17:04:05Z",
+    "substance_rebuild": "nv:2027-01-01-nv-settings"
   }
 }

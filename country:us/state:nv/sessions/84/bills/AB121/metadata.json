@@ -79,6 +79,7 @@
     "logs_latest_update": "2026-12-31T17:25:12Z",
     "text_extraction_latest_update": "2026-12-31T17:26:08.362721Z",
     "text_extraction_from_logs_update": "2026-12-31T17:25:12Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "nv:2027-01-01-nv-settings"
   }
 }
